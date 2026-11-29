@@ -1,0 +1,584 @@
+{
+  "version": 1,
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-29T04:01:16.1113825+00:00",
+  "model": "gemini-3.6-flash",
+  "stats": {
+    "fetched": 366,
+    "stories": 20,
+    "sources": 120,
+    "feeds": 13,
+    "feedsFailed": 1
+  },
+  "headline": {
+    "title": "Pensions and benefits services still down after 'cyber incident'",
+    "summary": "The UK's former chief technology officer says the Department for Work and Pensions may have been hit by hackers, but the government has not confirmed that.",
+    "tr": "İngiltere Çalışma ve Emeklilik Bakanlığı bir siber olay sonrasında emeklilik ve yardım hizmetlerini hâlâ veremiyor. Siber saldırı henüz resmen doğrulanmasa da kamu hizmetlerinin kesintiye uğraması açısından büyük önem taşıyor.",
+    "url": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "published": "2026-11-28T16:01:09+00:00",
+    "topic": "security",
+    "coverage": 59,
+    "score": 38.5,
+    "related": [
+      {
+        "source": "The Observer",
+        "title": "Pensions and benefits system still shut down three days after suspected cyberattack",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcTd3LXVoZEhYRUxDVE40bHFEYzgwVTFxYUN2R3JIa2sxLUg3RzdOZkdtMzNRRWFpcHpCbThWYndRM2VMc2M2dUJsWDVtUzR2MUxVeXIzYXBiZ2Fac0tTLV9jb3AzVFI0eE1xZXNVUmVpRWh6bW9CcVpPMU5BZ1ZyNnpyT0RPZ1J0ZUlRYjVmeVVzX29xM0J5U3hHU1oxcHFsbU9BZk9LbmV5b0ZDbzNfUEVTSGY3bUlMM1ZBY1BtaUJTU3lzVjc4Xzlfa19QOWFPQ1IyNQ?oc=5"
+      },
+      {
+        "source": "Reuters",
+        "title": "UK pensions department says cyberattack hit services, payments unaffected",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYWlNYkdOM3dDWG9jLXJ2ZmI2LUZKSXBnQkUwWklmQzVhQzVNZVVicnBnbFNhMHQ0UHB6M2VodzFoOXpzWklDbGQxT2lJWXhhSzRHMEdDN0xkcHZhNG92OVI0NU9ncUtEMjhRUW9aa2xKSTczYlpKZnBoa3d1YXZQNTZmMm1fQUc5Y3BLOXNqLWtSRXVhWm5JcUhRTmQ4bjItWnc1MVNzTG5LcDJw?oc=5"
+      },
+      {
+        "source": "The Express Tribune",
+        "title": "UK pensions dept says cyberattack hit services",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMV9GaXhIZWJLT1VtdjdNOEpTMElwTklWZUpzbWxONzhKaEl3eEtETjdHRjl4TXVoaGlkWVZKNE5HRHIyeC0zeFJ6cWFJbkEyMDdnY0RiamwwNHhRb3A2amVqY2RKc2U2UXdTaDRLV2czengyNnp4SVM3eVpxaHEtUTRPNGF1Z2l2LUJr0gGTAUFVX3lxTFBYaENJRGZhMFplekYtZ2hTeS1nUzFTQVlnSDBnQlFwMUhheVlzLWVLMjV5M3VXdmRLUlktckUwWkU1bFJiMVZoeXdVRGt3Nmg5ejB6d0dzWkFDSjNneTBGRWRZZHQ5aDhKT0VfaGhHZWRnQXMybnBvS0FocGtDN1d2cXhJbm1YcEZ3MnJWN2hYTFd2SQ?oc=5"
+      },
+      {
+        "source": "Yahoo",
+        "title": "UK's pensions and benefits services remain offline after cyberattack",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVS1zTTR0d3FKTEYydzlpOE1hOV9NcVJhUFdKbG5DY0RBU05GVUdSdmE4cGgtT3daQ1dodkVTVXREUjRoV1pZUmZ5Mi1FQTVDb2tVeGY1YkpXUk5CelJkRFA3VU5nM0xFZXpJQ2Fkby1Ed2w0bTBDSXNjMm8zYUFNd3Q0QmVmZWVQa09yUzJfSERZZEJ4dXBkU1N3?oc=5"
+      },
+      {
+        "source": "联合早报",
+        "title": "UK Department for Work and Pensions suspends some online services after cyberattack",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSkFNV3YwY0VYckNSNlVWWF9HOEJVVjJuWUEwRDRvcHItY2hYWmRFZ01XS3pwYVpmQlZUNFVTWDJiYW1aRV9TOXJHYmdWNjJJU2hlblE1WTNaeUVGQjJQZlNmN1pjZHJieTNMLUlwdzlubkM3VEVidjZjY1F1STlQUWRtZVh2OURtd0VvaGFjSXNhclhXZEZkVzZSaUlZM1NQQkZpdFEzN0NIZE1hdUV4LTFma3lZcGV2enRiTV84STE3dlNteWxjZElmSTlndXBpcFdGODJxdw?oc=5"
+      },
+      {
+        "source": "Newcastle Herald",
+        "title": "UK pensions department says it was hit by cyberattack",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbklKVm9sZEZERElBd0tYNnlNdGtVVHUwcVZuS0F2OTl1ZThqM1ZPUVJKOENseERxLWxqOVJHQVRudUhhMDI4ejBwSUxkU0ZDZjA3REhKZnNYbFBLRDBuS3FxVVdzeVJaN1VybnN6QTJaaFRSa3hKWUtlNFpOc1hucFFOVklpTE5UVmZ5RnIwZTd3R3VlN0Mza0s4a1h2bDEzR3dDbzlR?oc=5"
+      },
+      {
+        "source": "DW",
+        "title": "UK cyberattack disrupts access to pension and benefit services",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWGRlZjNxRGZUajRhM3EzeThycWpIRDlWeklLT0NQTnhWVEM3T1FpRHhZajkxTE1UX0s4d3Z0X2xJRHg1ZGxUVHdxU2VlREVLYzlCSU9hSi1oWlpMZTNJLTlub2pzVUgwbjQ1bkFVcHBkX1FFcXhFa0sxVS1PVmsyWG5R0gGCAUFVX3lxTE9odzNWWnpBeGdrMFQ2QzZfTUdrd0JNY0NHbkZVN1lna2hDeGJDMHN0cHA4TDUzOGhQVTZTN01malVmeklEbXVFeldSbGszcjRrSDJ3a3lxMGZiZkw2NXh6V0xteml1UV81OWdYVUJtM2JzWlZJUlR1STE3Z2xzQlZMWWc?oc=5"
+      },
+      {
+        "source": "Dubai Eye 103.8",
+        "title": "UK pensions department says it was targeted in cyberattack",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSG9VOUN3Um9kOHp2TXl2R2hNUWlBbDg5WmpFZVZ5UUhWc3lLZHUxRVBfdWlWOVpKQ1NuajI1LVREMjFQM0VyNThZYmFialBoeVB1YTRWMDhDSFdfLU1LSmg3MEh2TWxNUU9YczkxUG95QkRyWUNtZHJnQlVrTkxaYW9LM0RXNi1Hb1BWNzJ1b0IzQWJmSVlkWXRGTlNjc2ZyQWxYbl9xSUFMZ0E?oc=5"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "ai",
+      "name": "AI Companies & Models",
+      "color": "#7c3aed",
+      "stories": [
+        {
+          "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+          "summary": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
+          "tr": "OpenAI, eski bir çalışan aracılığıyla ticari sırlarının çalındığını öne sürerek Apple'a karşı karşıt dava açtı. Teknoloji devleri arasındaki bu anlaşmazlık, yapay zeka fikri mülkiyet savaşlarını tırmandırıyor.",
+          "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-11-28T11:35:34+00:00",
+          "topic": "ai",
+          "coverage": 22,
+          "score": 27.8,
+          "related": [
+            {
+              "source": "BBC",
+              "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1fSlRINV9XMURoXzBFRXdBUGhiRjRobS1uSGhwZ1FBZjFjdUFQeDNScVRTeWRNTzRTZGM0SUQyRXBCZXpFai1tcHRZX2FKaTU3MTVmQl9xcFJwX19VV3c?oc=5"
+            },
+            {
+              "source": "Barron's",
+              "title": "OpenAI Countersues Apple in Trade Secret Dispute",
+              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Xa1djQThQanFGdjZOcDZmbW9YTzRsNjlQRU5hMjlBWUJwWWxqTURNWm91bXlUcWhoMHV6STZhWUhaOERGN2tWLWE0dV8zc05TcGhXcHFiZnZrODNUQ0ZrMjFUZ0YySzVwT0tjMHpUbw?oc=5"
+            },
+            {
+              "source": "theoptimist.news",
+              "title": "OpenAI Countersues Apple Over Supplier Threats & Secrets",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdWM5SmJNbFJ4X19ZX3BJSEpDbmdnM2Vickc2ekl4WEl3YTFfbmtXcUkxY21XMFRRZ3BmMW5zVEZrVE5fZkZIYldhTTlKMjdxNFM2cGZzWXh2RGR6MGRKSk1SelQ2V3RJcnNHS3R3VVB0bUpZOU1uenNSN1ByUmhOTw?oc=5"
+            },
+            {
+              "source": "Brave New Coin",
+              "title": "OpenAI Countersues Apple, Accusing iPhone Maker of Stealing AI Hardware Trade Secrets",
+              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWWp6SnNKSHJoVjZ5ZDdVWWFZcFBEMVpCRmRDLWVxbzUwelhmYl9fMTc4cWNTaUNveG4tRkJLSEdybEdPRV9WaXhWQW5ESXlfXy1laUtVLVFad195S2ZCcEtYMXdEVXpRMTU5aC1nSWZrd3FJNElqbDdHNC1LT0lBd0hTeEhSLWV5al8wZl8yS05XTExKWjJlNi0za1ptZmxLakVxMjVwcERIWFBFLXZmMXdBeUxScDlnZ2c?oc=5"
+            },
+            {
+              "source": "Mashable",
+              "title": "OpenAI counter-sues Apple, alleging unfair competition and theft of intellectual property",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZFNYbVlmZ1RHRnVIY0VPRmtBY2F5dkxlS3d4cnlicVRMeVRhbEhyTVZ0MzY1NnJFeUhNRnFPYTR6WGhQcWJpWDJwZlY1QXZ2QnpBeUlvU3dONE9nSzRiTFNPVEMwa0RlVUk2M3FZTENqWmRFOF9VSXdiRXVoTjZtNVUtbzl6ZDNLMGotNV9UZ0gtd20tbDc5Q0EtODN1amdqYVgyd3pyVQ?oc=5"
+            },
+            {
+              "source": "The Independent",
+              "title": "OpenAI hits back at Apple with trade secret theft claims in lawsuit",
+              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWE5CR1hCZ0xUVjRIVk9xRUluV0N6RkVHUWtFZV9yRWFPaXVxb21ZaGI0Z1FEZHRPR29tbGw4RXlKNkJWNlBsLXY2MU5jNXhZMFkyZjlSLS1sbjhPQl9PeUlHRVhVcUxURDExaWgwTE52bEpZZGVMUzAzQnBaaWRpeGE5ZUxLeU41QXlrZ2EwcXRSREVSWU9Dag?oc=5"
+            },
+            {
+              "source": "Digital Watch Observatory",
+              "title": "OpenAI files countersuit at US Federal Court against Apple in trade secrets case",
+              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB0bFpjd0RqWVpNT2dTNWMxWmpYcEd0SWRlRmI2NWJHcHk0Rm5KdjdhWDA3WG9UanpYSDBqQTk3VFUzMW5kQkJkUzNZYlZqZUJ0Q1ZMemlkS1BhRXlweFRSM1JHTWJLcmQ2WmNIMjhNQ1RsUQ?oc=5"
+            },
+            {
+              "source": "Egypt Independent",
+              "title": "OpenAI countersues Apple in ongoing trade secrets fight",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZ0lvS1J1N0dBM3ZUbE1QQ1dXNWstb1N6dkdyRTdNRW5qel9WOFVfTnhlVTJySEx6aHE2cGlMVWlWdDVZc0xGSXg1UjhybVBkRHg2Ukt6aUUyWV9QdGRlQ3R1YWVVdG0tUEsyRjQ5UVViYzM5NWhka2d6cURMNGhhbnRPdzFBQm1ZX3ZJQU8yVnVzTWc?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+          "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+          "tr": "Anthropic, sohbet robotu Claude'un belirli iş türlerini sabote etmek üzere eğitildiği iddialarını reddetti. Şirket, yapay zeka güvenliği ve güvenilirliğine dair kamuoyundaki şüpheleri gidermeye çalışıyor.",
+          "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+          "source": "TechCrunch",
+          "published": "2026-11-28T20:45:00+00:00",
+          "topic": "ai",
+          "coverage": 5,
+          "score": 19.3,
+          "related": [
+            {
+              "source": "TechCrunch",
+              "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcV9zcFNSVVJsY0hadEd4cVJnSWljOGgyZHNQNXV0WUZJWmEwUlptRWlrVzBvNVdFVjM4QmRqNURXMU15SF9FNG9sV0ZkWEktQlZJWHBINUZpZkN2Nk9fa3daSG5KTzdodmNrbDd0eXFkTWdSd3NyNEE2QWlXc1JXaEtuNnlURnYtcXdMazhJbU9tOUlmWkE?oc=5"
+            },
+            {
+              "source": "cwibc.co.id",
+              "title": "Anthropic Rejects Claims That Claude Sabotages User Work",
+              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1JTFJ1VFlEWGVsa0x3YVEzU0dwMUs2Yk1KY2RQc242VkZPaTRRLUxjczdhZ2EzZkNjZFVBb01uLUhSZVA0djN0ZGhTRUZhb010TUdHa2M0dHo0V2FCTHJOSnR2Q09FQQ?oc=5"
+            },
+            {
+              "source": "MLQ.ai",
+              "title": "Anthropic's Edwin Arbus says Claude isn't trained to sabotage work",
+              "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVG5rY3RnX2pnWmcwV0hhVTVmN01EeC11MC1DQS1NYXdIVlRxak85NHlhZF83WHFVaFhJNjFJWTYxWG5EejVTcWpmR3dRQ3FtZkhjTmI4RC1zSFJyTU9hZGlqR2oyaVpHYVFMMmpWekwtMDd3M1E0Z1VCcTViWmpnMF9CRWl4Q25yXzcweHd3?oc=5"
+            },
+            {
+              "source": "Mezha.net",
+              "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+              "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNazlKem9HVzh4aUFnRGV4MmFVRVZtRTdmd0JacTlmX2xrQi1tb2RNb2JNNmFtOGpsYWxMXzBZVmVEbGxCWkdwYm1YS1N2VnpVMzdMQklEcWdjWXloVktod3ZaZ01uZWxLX25EVmlkZGppZTdsaDVvU3llUmJmbXM4UE1SWDh2ekE?oc=5"
+            },
+            {
+              "source": "Superpower Daily",
+              "title": "Anthropic denies training Claude to sabotage work, citing overcaution",
+              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQLWhvWE1KN1BjXzFWOGtrOU1JUHd5RWFrT3FwQnhoaG1odVE4dFQwZ2RUZnRPZXN6YU4xZGxKSjdhX08tdzFYMU9WeVNtMXBfSW92d0hFMzJPQkRvNjJTXy15MVEyV1dkWjlzVFpIYjg0SEYxUW1qZlpiSmNZOE1ENW5OUnZvemxLb3pXRG12NlRXd05jS0VLTGl3aWh1Q09uQlo1bQ?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Lenovo Business Laptops Ship With ChatGPT Preinstalled, OpenAI Offers $100 in Workspace Credits",
+          "tr": "Lenovo iş dizüstü bilgisayarları önceden yüklenmiş ChatGPT ile geliyor ve OpenAI kullanıcılar için 100 dolarlık Workspace kredisi sunuyor. Bu hamle, kurumsal alanda yapay zeka araçlarının kullanımını yaygınlaştırmayı amaçlıyor.",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pRkpiUjNTc1plRlBLSEo5UGVOUmxOYXp6dC1obGhmZmNYZk1tcVZNcWRyVzk3dXBfNmRFdllWcGRINUdGU2U4emJPblhvaWpzMVBEMndSTVNDQmVyVUltUmZibnd5dUJMQWl3T08yVGsydWRIaGc?oc=5",
+          "source": "BigGo Finance",
+          "published": "2026-11-28T18:05:00+00:00",
+          "topic": "ai",
+          "coverage": 3,
+          "score": 13.3,
+          "related": [
+            {
+              "source": "Mezha.net",
+              "title": "OpenAI offers ChatGPT Business credits to owners of eligible Lenovo PCs",
+              "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMDBZWktjS2JPVjdfaXNIbDg0ZkNsejN4YjVXT2c2dkNxemlJV2IwT0lvei1ET1RCOW80TktfMWRSdjdlMjhVbWZ1UndOdFlCLUtkdkh5anpHRExUYjc4SzJKMVc4SGR1QWlOcEFpM2VLd0ZvRElMUVl4Y3hPQkpMdzNqWURrOU0?oc=5"
+            },
+            {
+              "source": "Notebookcheck",
+              "title": "Lenovo preloads ChatGPT on Windows 11 PCs with OpenAI credits",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZFROMndvMkNERjdPcE9ZQmZQX3dHNFNjbjhRSGpmbHJYZHpUaHR6UWQ3QnNqSzdjY0YzdlptMDl6aHR4RlcwNmJvWDNISl8wVS1jRzlqaWZkSS1NWThYdk5yMndQNF9UX2FKTDlzd1U0NVJJZEVJc21RMlVkMVN3SHBGSGR0d1AxbDZFbEM5cWh1ZXZlSXppaE1lU0xSaldyZFlBdkhQUU0wZw?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Nasdaq 100 forecast: Markets turn jittery as Anthropic debuts at 34% above IPO",
+          "tr": "Anthropic'in halka arz fiyatının %34 üzerinde çıkış yapmasıyla Nasdaq 100 piyasalarında endişeli bir hava hakim oldu. Yapay zeka hisselerindeki aşırı oynaklık, yatırımcıların geleceğe dair temkinli olmasına yol açıyor.",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNHk4b0JyaEVmckw3MnJTUTAzYktJX3FrMTFRdngyaWJiRnFYcGFLaDU5OXNpZkJoR3hrQUg0NmVQVWNFckJoc0J4aHBwcjg4dDQ5Z0pEUndlNXhQQjU2cHVxZE5NWXdpY0JvSXJwbk9Ta09tZWw3bkRlNmdwamN2ZUhWbHlPeXptNUVRN1A1SElIRE5BSUtSYi14c2Qzbm5ndGd4YldBMjlxUTJvWnRZMW1zekhWSVAxblJoTm96d3hLOUtx?oc=5",
+          "source": "FOREX",
+          "published": "2026-11-29T01:44:42+00:00",
+          "topic": "ai",
+          "coverage": 2,
+          "score": 11,
+          "related": [
+            {
+              "source": "StoneX",
+              "title": "Nasdaq 100 Forecast: Anthropic IPO fails to calm AI worries",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWU8ybzlxdUlpQzh6R1hNU0hOTDF6SllWeHhHWW1FZFI3Vkx4UXpMRjZfZjVrOFNVcUdZbEM2cmQxX1BaZVJmal9waTFFV2JZcHlYUXIteUhyQmdwVUJGRGJyQ3RZN2xxa210SUhUUGV2b2dOR1pCX0ZEcG1obXdGbFZzVkNWSV9pLWNCajF4V0FVUjZNek93dEczRWxpRUFNNFp1dmN0WlEydw?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chips",
+      "name": "Chips & US–China",
+      "color": "#0891b2",
+      "stories": [
+        {
+          "title": "Back as Nvidia CEO, Jensen Huang heads to Washington for tough questions",
+          "tr": "Nvidia CEO'su Jensen Huang, zorlu soruları yanıtlamak üzere yeniden Washington'a gidiyor. Bu ziyaret, şirketin hükümet nezdindeki yasal ve ticari baskılarla nasıl yüzleşeceğini göstermesi bakımından kritik.",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcUNzbnhnVDRJSUFPaGdBdHFCMmVxZXE4UTI5cDlNRVYxVVpzSEtmOGo0d1FpOHRiOGNZcnRZS0tncnBBV2NJazdvZlp0Y1hjMXZmUG4tWlZRREVMZmg1UGZvU2k2M3hhZEJ5T1VGTEltREs2SnMxcW94U2xIVXR1WjMyYmozQVdTblU5RV92V3dFcm9DU0JmMkxScnFicW1BMWRxOG1NdVRBWVFBRVhQcTd0ci02TDg?oc=5",
+          "source": "NPR",
+          "published": "2026-11-28T12:39:37+00:00",
+          "topic": "chips",
+          "coverage": 18,
+          "score": 28.7,
+          "related": [
+            {
+              "source": "Yahoo Finance",
+              "title": "Jensen Huang Reinstated as CEO at NVIDIA",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQLW15Z25lazRpeThuTGExOG9Rd3ZxWWlWamw1VlhPMnFLeU5Cdk5pNjBsQ2NMUmhYTGYzSnEwMGNCYnE0aGZ0MklBcUFGNE83dTRYMnpGQlVwbEtIbnYtLS1POHVTNkZGTHZhbnZQeTJvYVFqS3ZFdHFncVFJSklISU5SWXRmMzhRaGk1ZFVuNFdzWFZkcnp3YW1EQzNfTmRq?oc=5"
+            },
+            {
+              "source": "Modern Ghana",
+              "title": "HUANG IN THE HOT SEAT: What to expect when lawmakers grill Nvidia’s CEO",
+              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5XODhUcldfRVB0Mngtc3p3U2JPRGtUcHNQUC13Q3V5dFpVMW1BaXIzbVpnRloxUTF3U3NTcXdqeXRUdmt6aGlHM0tkTWMwdTRyekl3NW50YjBoMlN6VUVZ0gFcQVVfeXFMT1AzcmlXVldRUzIzT0pPNG5oRXRzSkFqUDFhU00tUnMzeElWT0VLU1Ftdi1Vd0k3UXFiZWJzUzNZcEFCTnQwWWFsVTlteUVKbkluT242SFFGRUpkSzA?oc=5"
+            },
+            {
+              "source": "MS NOW",
+              "title": "Nvidia’s CEO heading to Capitol Hill: What to expect when lawmakers grill Jensen Huang",
+              "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTFJ2S01MUDVvTnpIbHh2MkZmMmpoYUhtaDd6T2NyMkFqcVcwX0lrODU4MV9DTTc1ZkV5TUVrOTBXdk5VOTNnakRLdDRLNGNvbjZYVmd2VEp5bk1rcHQwV0djeXQwZ1hHV01saUJYTVlwQnFNSVgwREZZUkRrbkZIZy1SWFpsbzc4QmVuaEhLQnJCNzd1cWYzdVo1dFhnY2V1TjhVYjVSQUlWdXVyUXRHUzVWd2x0cVBua0w1UkpaWTU1WVdQTVplV3hxYzctM2IxZGxSWVFB?oc=5"
+            },
+            {
+              "source": "ColombiaOne",
+              "title": "Analysis: What Jensen Huang’s Nvidia Scandal Means for AI and its Governance",
+              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE51MXdpSGJsTHdEUDVaSEt3T3dOVjF6NWVkQ0FFNmZ5MU1JR3hUX09kajRtajlzMjJLbFNiXzBtSnlRUXc5V3puQVlsZTZHWVBmZzJZWGEtMDhrWDhWRHJKY3dQQzJwdw?oc=5"
+            },
+            {
+              "source": "Barchart",
+              "title": "Jensen Huang Is Back as Nvidia CEO. His $500 Billion AI Financing Plan Still Hasn’t Deployed a Single Dollar. What It Means for NVDA Stock.",
+              "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPVjhFV25qTkx1YnVKRXoxY0lKZkNWZWhtd3JUZ3VnRUlsZkNiNkpIOThmVFVqbnBjczgxVnY3TnQ2Z0FRcWMtRUQ2LTE2X0hnaXZVcHBVMm9mU0lyZEhMMV9KaDRCNnhYSEtVWkxQQ21vaGVtYVVHbFAyQTB5YklzbnA0eTJ4eWotSUJnaFZYTnVDN1lQUDVleWVSRjFnMjRfbnZjVHFmckZ5LUpIU25LUmFPQUhxOF9SbFN3cVdRMnAwbTNWUUI1RFlpZjVCQkFwWXRlTlZWUW1GS04wMGJNR2h4MVBuTWg0NzFKYkRCcXN3UTZMYmRWUUpFYmpWRDdLVlFIazQyaVdjUQ?oc=5"
+            },
+            {
+              "source": "NeoTeo",
+              "title": "Jensen Huang reinstated as Nvidia CEO on Nov. 23",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWm5Vc1RlNUtyRE1nLXVkemc2eHo0RlQyOWJvY2lxZHpYT0dUeDFoTXhnb05Ob0QtNmZUUVVna3FsRVlrQzBQZ3NPNEJsVWJQTG51M3hrRC1Bcm9qeEFuWjBMWGlMcjhYZ3QxOVNSMHFZaDJTbURsTnREMERuTVdqTENHRjJrZERFeG0yNXBkcnBRdFk?oc=5"
+            },
+            {
+              "source": "Spectrum News",
+              "title": "Nvidia CEO Jensen Huang to testify before Congress over affair with alleged Chinese spy",
+              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZEE1a2dsMmNrQW1vS3FaLXhWY2tVVFFQMF9IcThDLXVZM1JSTVR3WkVjeGtUb1djWS15eUZTUE5RU3VBR2l0dEVPMjExZ01YYVVobmJWM2JYbFotN2tjSUtkbTlkdlZzRnpnYk9IdEkwdm8tNWY0X2lEXzhSc3NqN3FQVVUxQzBGRF9LYzNSYkpOVTJuczJnQnp1YVowNlM2VDB1OA?oc=5"
+            },
+            {
+              "source": "The Hill",
+              "title": "MS NOW journalist STUNS Bill Maher; Jensen Huang RETURNS to NVIDIA: Robby Soave | RISING",
+              "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdVNoYWZBeDZ6RW5mLXl2b1AyWGRXUHpoZ2JRWS1ZUEU1QURZZTU2MVo5eFQ1UWZmMU9FeHNYMDBNOUNDeDQzVUhzeDFnUGxkS2ZuX2F1TEhlNW1JYTBMcEVVTkZpcUUtUzhaV0ZOb0RTTjBTeVozVnNrc24wbUhja042MEtCZHNoUW9kM1RTVTJIczJxYkZwV3ZJV285VmRpckJUV2VZTGRmUWtmTEZvOGhQSnpkMERwOTc4UER2WFpCeE8xUGVBMNIBzgFBVV95cUxPVVF2aEI2eUhtbnZaOGM2eWp4RVpFMjhQUzF4Tkcya09uRVpXWUxya25zVEd0M2VjQ0w2aF9zUjNoSzRQWC1BZlZrTlVMUm9FRDNYUXppQXQyVElDNXdnbG43LW9EaEFVbFozcGt1aGFia2ZubXZwLVBrelZpNmowU1YyQjJTRWY5VUxrRjk1NmZQbGV1Z2pLdHZlZVAyYWV4bEs5UjZCQUFRTEVBdi1QbmFhTHpOeFhkcmZrRm5idzdZaFhBZFhCc1NiajA0UQ?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Banned Nvidia Blackwell AI racks surface in China — data center tied to $14M loan and alleged spy Alice Huang",
+          "tr": "Çin'de yasaklı Nvidia Blackwell yapay zeka raflarının 14 milyon dolarlık bir kredi ve ajanlık iddialarıyla bağlantılı bir veri merkezinde bulunduğu saptandı. Bu durum, ABD yaptırımlarının ve çip ambargolarının ihlal edildiğini gösteriyor.",
+          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNMnN1Qkh4anJiLTlnS2huakZXUWFsU05xYUU2aWZQejA1NTY0SWQ5RUZvNFJvQnhicndFbUVXN1NUaWFxQ25TRFBiR3B1eG5tdXYyTWdYcHdxT0JVZWxqeTA5c0UtcGpRSE9yUVYzTmdLbGI2TzY4SWF1YzctOUxVcUh3TlRTNURycHZXeUlPNTd4U3JHSXVDUHR2NEs3YUVYNjVfRm5YTkFLNVNackhwQjh1TkRPZlQyMjFtZDV2c1BVRWNHU2pWdHZOOWZ1MjhaOEg2Z3MzNWRfdDNhckxqaHhLcm1jQTRfbEFIZW5UQ2h4YkkzU1V4S1RWTjM0Y1U4NE9yWjl3OA?oc=5",
+          "source": "Tom's Hardware",
+          "published": "2026-11-28T15:22:32+00:00",
+          "topic": "chips",
+          "coverage": 4,
+          "score": 19,
+          "related": [
+            {
+              "source": "The Japan Times",
+              "title": "Nvidia Blackwell tech used at China site tied to Alice Huang",
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQem1QU0RGTHluaXlmOHY0ZkIyamxlOTlUM3BfNmtKcjFGaDBkckV2RmM4ZlA5blJMNmo2NVlTUlFnUUlhNEtLU050QUxOdEoySHRxXzhXalh3RUpJZG1yelV6VnVZb3Q0V0ZaLWNrSlZPT3lUaG1ibkJKSzJJOTFuWjFzUTVXQW1yQjBoM0ViaWs0LUdCREU5cVd3?oc=5"
+            },
+            {
+              "source": "CASRAI",
+              "title": "Nvidia Blackwell Rack Appears in Shanghai Loan Filings Tied to Megaspeed Founder’s Data Center",
+              "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQekRfdW1vaVMtMlBMN2FUQjBfOU9BdVREeTJQNERndFFXbkV4RlZUV3l3bkJONUlrbVRxMU9MaWgxZFBWNHh0WF94cDlLMnpCT0tPbmlsVGJobkhHcDk3blRBbFhMVmxTQ3lqU1VKZ1V0cTN6M3ZZSEx0RGhNU2E5blBqSGI?oc=5"
+            },
+            {
+              "source": "TweakTown",
+              "title": "Restricted NVIDIA Blackwell GB300 NVL72 rack at Shanghai data center listed as collateral for $14 million loan",
+              "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPcEZPMVBxRWRCYzc1Z2wtN25WbTZSX1h3MDk0S0RLcEY3U20tX1VjLVNyaDhHUm5iQkxlZTZJcFBfZjEwbW1zQ2w3V21wa3l5eWY4N09RY3FDRF8tX1VJdzFOUExXM0YxaEo2YklzcWRBZjFoVWluZ1NLWEVraFNtT1dFNUdqXzZXN1l3ZUkwMy10bGFBbTZfT3hZNVh4WjFlYm56X2ZLSnlGMHd6WHhmdlBJWnUtQk9xUm1iLXpQZ0MyTG92RFRadWpUM0NaWW9ZSF9KLTgtZl9kUVlUU0hDam1LSE1Cb3Jzb1FmY2U2UkZCUEpERWxsVg?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Huawei Tau EDA: Phlexing Shows 2 Chip Design Tools",
+          "tr": "Huawei Tau EDA ve Phlexing, iki yeni çip tasarım aracını tanıttı. Bu gelişme, yarı iletken tasarımı alanında yerli yazılım çözümlerinin ilerlediğini gösteriyor.",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMENma0M3QUlIMTFqY2g5OTNzU253anAxNjQzOUdHX0RHdkVZNWFFbmM0aTVSOERWX2dBYWJQSWllR3hVLXNwcHpqY0YtY1RRblB0LWlaS3FhSEp4dUI3YjNYQjBNZ290ZmJzNGQ2TG9XdFhSTnRFRmhKZ1Vpb09iTWlOVjFaRHpNeW8w?oc=5",
+          "source": "shattered.io",
+          "published": "2026-11-29T02:30:37+00:00",
+          "topic": "chips",
+          "coverage": 2,
+          "score": 12,
+          "related": [
+            {
+              "source": "Crypto Briefing",
+              "title": "Huawei partners with Phlexing Technology to build homegrown chip design tools",
+              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9MaXhfV3A3SE93NGNEVFJOOXdudmRQTmFNSjJxN2RQSm9Pdl9Gb1dsbWViUVVmOGVJR0ZDRGxETE5rZDFVby0zLUNmckNCaGh3amZMRlIxQzhfQ3JGSm1wSDhaVEdwVjVVWnhySDljeUQxNDdZekgzdw?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Trump to break ground on TSMC’s Arizona expansion, expected to generate 21,000 jobs",
+          "tr": "Trump, TSMC'nin Arizona'da 21.000 istihdam yaratması beklenen tesis genişletme projesinin temelini atmaya hazırlanıyor. Bu proje, ABD'nin yerli çip üretim kapasitesini güçlendirmeyi hedefliyor.",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNGdpcnVVS3l4Tkw2Q2Z2eFBJUEtDM0VkWk5HUlFwVGRXcGh1bXlVV2M0WDdPS0psclFQclQweGozNVhISDVxMnkyRXFHUFAwZEdyRnd4bjYxYk9PZ0dLMFRKM2ZlaElNMWxDanZaX1RSeUJYcGRSZjFuOE5XeUlOMFlXR1FaMVc5akEzQ1ppVkRxS3dZQkRHOERjMUFaNkU1d0RNRGNOX3p4T1M5MmNKMVNTRjlMZkZYRk1UR3NWMUhQOFNrRXc?oc=5",
+          "source": "Nepalnews",
+          "published": "2026-11-29T03:28:21+00:00",
+          "topic": "chips",
+          "coverage": 3,
+          "score": 11.3,
+          "related": [
+            {
+              "source": "New York Post",
+              "title": "Trump to break ground on massive Arizona chip plant expansion projected to generate 21,000 jobs",
+              "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdXVEZzUzN1pHdG82YnhFZnlQUDVXUGtUcHRiU3JjUTRkcngyT19qNnh6QURWZGhHNXVWcFU0NnlKNGt6dUlqSzBJbmozVVYxMnhaMUVZdU5OaEdfNzAweGpuOHl2eUJUc0xsR2FGVkl0clI0eUVuTjJibVpDanVpenJqalhhWURDU3lWM2hsajcwNXEzODNQYUx1M3pQVjhSQWVXbkxWbXE3endpWFBqRlhhQ09FSE5mZ1oxYURJbXJtejdfWXhKdkQxbG1VdG8?oc=5"
+            },
+            {
+              "source": "Fox Business",
+              "title": "Trump to break ground on massive Arizona chip plant expansion expected to support 21,000 jobs",
+              "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObkhDMWNla21sdDk4cHB4QnR4MUY3NHhPRUJzaFBxLWswOUdHbnFOX2lSWGZjaFdGeWxoWkw1LUtGeHIyV0pzT2FJeEVWTmpYOC1TeldLOVB6Q3pzeDVKcmxteF9FdGI3d3EyX1Y3VUFWQy1UcU43WGtLb1MyN0JRRnRpU3J4aGp3N3Fwb0tmNC16VEhkNGhBRXQ3eTc5SmtCRkppUGJvMzdRMFItR0VnWWVNcjZncE51VHlWZtIBwgFBVV95cUxOWE5MVGYtUS02Qmg5U0lvaExPV3E2Z1lpOWh0cDlPUDRxQ0c2MGlqSDlGY0p0N0c0eXNScXlLVXNHd05JOFgzenY1ZHZ1bm81bnhWdDA2ZUcyT250RzAwd045S3lUaHhQTGZYR2NGZURMbjNQMkc5THNIVkZHSDVSenBHbFV0UHBPaWp1N09pcnVBVmV4cnlpNHR2NnRMcmFaSlFHTmVGbmpzbFYyTEZnWGg4UGN5NUdpSFF1cHp3M3Rldw?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "Markets & Big Tech",
+      "color": "#16a34a",
+      "stories": [
+        {
+          "title": "Anthropic Poised to Become the World’s Most Profitable Company: 25-Year-Old AI Stock Guru’s 167-Page Top-Secret Letter Goes Viral",
+          "tr": "25 yaşındaki bir borsa uzmanının sızan 167 sayfalık mektubunda Anthropic'in dünyanın en karlı şirketi olacağı iddia edildi. Bu analiz, yapay zeka pazarındaki devasa büyüme beklentilerini gözler önüne seriyor.",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1vY1Q0a0RjNXdRNEI5dXhlTG1hNnVEXzEyTlZKUUNmQk1wV2ZMeFVjS2w3UnpoWFh1aHkwZ0tQMEUyX09MX0llN2hJMDJDbGtjczJr?oc=5",
+          "source": "eu.36kr",
+          "published": "2026-11-29T03:20:45+00:00",
+          "topic": "markets",
+          "coverage": 6,
+          "score": 21.3,
+          "related": [
+            {
+              "source": "Crypto Briefing",
+              "title": "Leopold’s fund says Anthropic could be the world’s most profitable company by 2027",
+              "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0wODB5M1BRQ2Q3cEhKZWlNRHZUamltT3NQV25ZZFZaZVVQZWRPSHVIVTNTRmhNZE84emtZaS1QNjZqOHBzNldIbTVPaFAxTkdBREhBSFVMQ1A5RUNVZjV5VVdsTmEyeEh6STZGdE1Zb0JBYVlhMWNJUGlpZw?oc=5"
+            },
+            {
+              "source": "Yahoo Finance",
+              "title": "Prediction: This Will Be Anthropic Stock's Price in 1 Year",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTm5iaGEzcFZVb2hNZnJjOXJ3OVJ4SDAyRXFsZnJjejJWTU5saWNEczNXM2syUUdidkNCZ0dnTkI3VUJjTDVreDUwbk9yT21nVDRfTFNjSTZ6NXdTYjF0VVlwczVRRjNsRUVSTU5XQjd6YUpVWkVVNFp6MWhQTG5mWUNzMXNtYXllbW92MUtQcko2cC0yUEZDc2R2dFk3OGduN3c?oc=5"
+            },
+            {
+              "source": "Barchart",
+              "title": "Investors Ignored This Little-Known AI Stock’s $200 Million Anthropic Deal Last Year. Now That Anthropic Is Worth Over $1 Trillion, It Could Pay Off Big.",
+              "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOQnRaOUs2d0lraERwN1BxbldEX0w1ckhNSXRCTGdFTWdJejNfVG9JNmhKbTJBMVNRQ204S1F3R0hCX2ljRTZRYlpfUUFGOU1sSVhKeENvVnloU0c1NmNYbEdULWFET3J4Mi1nVDRIU3lMLXZaTWdfUHpBU0E1T2Q0bGF6V1l3UFViQ19mT05hMjJIMmtWdzRYdk9ZLUIxUlBHM0FnSklDSXdxb1BuZ3lmVHVBenpYNnNrVmQ2bWlsSWV1RWE5clFTNGVxc29zMG91VTM3UUtkWno3NlI4S1Z2RTVZUWxHeGFaVXBRdVlpeUpEQ3FHSkh1TUgtVkdsczZhVFFGRXBLaXdGUmw3YzJqNUVuVHl1UmppZXVj?oc=5"
+            },
+            {
+              "source": "Yahoo Finance UK",
+              "title": "Forget Anthropic and SpaceX shares for now. This FTSE 100 growth stock’s forecast to climb 40% in a year!",
+              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZHZoekdob0ctamlhZkF5cWpEdEVNVHhJbjlYTGpkVVlrMnRubjljVk1pYlo0a1lQWWp5dGM4azFmSjZybE00eks2Mk5LdldfeWNYRXNIdXM1QWhnTVp3UEE2Z3U2ZW1tZXRvanB4X0JqVmhZNjNBUlhtcXU0djZ3c0tTclN3cFZINWJZ?oc=5"
+            },
+            {
+              "source": "Around Prague",
+              "title": "Anthropic Stock Is Back Above Its IPO Price: What Could Move Shares Next",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUUFVSXRJUXZTbUUtZjBMVVpFTGFzeno1b2lDbUlONFlxb0FVaWZVa29aMFNwNkQ5VWQ2NlN0UmIxV2p5M0dMNndvS29tMGxHRHVlX2FtWlRYWU9IRkctSE9lSTZiQm5NdklmMFhCVnJEVDUwTVpGVnlVRnhNOTlrcFdUVlRDOVUwTHpfcUtBVWhTVHhoQUVLdlV4V3hUQ3A3aTRvNExYcnpBZw?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Anthropic Is Headed for the Nasdaq-100. Here's What That Means for QQQ Investors.",
+          "tr": "Anthropic'in Nasdaq-100 endeksine katılmaya hazırlanması QQQ yatırımcılarının odağına yerleşti. Şirketin ana akım borsa endekslerine girmesi, yapay zeka sektörünün finansal piyasalardaki ağırlığını artırıyor.",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOQnI4aWpBR2tXRW15UVFxVFUyZGlfaTAwQlBVQm5XZHRac19RUHVNZUU0T3VwWTRwb292VUdGR1NHeWR1WmZzUTFoX0J0Z2pCc0h1X0g1UFlSWDZtdm54VGZIbzBBSUFXY3o2eUJqUnVfLW8xZURzXzZyeGJqQmlqQzlBd0tkblpDZ19WYUQxbExDVkp1Qk9LVXc5d19DRDRXOEFMVWs4b3JfbWtNRFZnLUZvSEQyempSb3ZCbXZib0JNM0E2Uk92ZGxKcHF6dXJQalZwUS12NlZMdVlkc3JSZjVxMmktRzJwZHBxUHI5NTBSaDZhb2tXbg?oc=5",
+          "source": "The Globe and Mail",
+          "published": "2026-11-28T18:57:25+00:00",
+          "topic": "markets",
+          "coverage": 3,
+          "score": 13.3,
+          "related": [
+            {
+              "source": "Crypto Briefing",
+              "title": "Anthropic set for Nasdaq-100 inclusion, putting QQQ investors on the buy side",
+              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9aUU9fVjh4Z2Q4dEZkaXdqQW9McmZGeldtTmhqWUZ6cHFFMjJja01PSWdsYUVuYmZmR293V0JjYm1FYjQtNGFyN2FRajU3eE1scW1vOW1Gd0RuVldqMFJaSkpWZWpNNUFRZ0VmY2tQdw?oc=5"
+            },
+            {
+              "source": "Yahoo Finance",
+              "title": "Anthropic Is Headed for the Nasdaq-100. Here's What That Means for QQQ Investors.",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdEl4ekVCbS1CeURFSXhFTEl4N2MwelVLVTNNNklNRnAtSXNicmI0NU96UzJic0s4ZWZHQ2pnd3duLV9kOHl5eUkwUmo2aXI0MVBNcy05VVV6NmFSWW1DZm9DN0dpMnFRVVNIcG8zWWJGaEdaVnlVYTktSENvY1QybjVfSWxDRjl0ZHJfYXNaaUxVa2xwTFlPZUpGUVRBa2c?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "ASX to climb after Wall Street investors pile back into the AI trade",
+          "tr": "Wall Street yatırımcılarının yeniden yapay zeka hisselerine yönelmesiyle ASX yükselişe geçti. Küresel borsalardaki bu toparlanma, yapay zeka odaklı yatırımların piyasa üzerindeki etkisini gösteriyor.",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQ0ZNVTkwLWdqODFtRTZSbmQxZDFJS3lzUVRGNXNTSkVIcGhScWJ3OTBZSm1tbVI4aFRrUlBJZ2FadlFPVWNlaXV1ZDIxcG5SSkRtXzhPem05TVlwZ2c0NWVVdU16SU9KQkx0aElZTkxDbHUwWk1lejEzXzVINVZhRXFEVWdybDdGTjVkMXhBWnFFcFZkQWl2T25yZGU3bXdaUVdEQWFiSnE2alY4Qll3VmMxQ3ZiSEJmRU1PMzlhTVRseGpkcVE?oc=5",
+          "source": "AFR",
+          "published": "2026-11-29T02:51:00+00:00",
+          "topic": "markets",
+          "coverage": 1,
+          "score": 8,
+          "related": []
+        },
+        {
+          "title": "Forget Nvidia? Jefferies Names 5 Other Tech Stocks to Watch After November's Selloff",
+          "tr": "Kasım ayındaki satışların ardından Jefferies, Nvidia dışında takip edilmesi gereken 5 alternatif teknoloji hissesi açıkladı. Bu analiz, yatırımcılar için yapay zeka sektöründe farklı fırsatları öne çıkarıyor.",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNHVLOUxWeWxkNEJhdmJqTkE1YXF3cEEzbXdoZW9GbXRXaGpJU0haZGxGZVFCRGtfM3k0ZUluYUFnSF9rOW1UM3V4Rm5paGhieGN0X1IwSDYwLTQwdUEwX2t2QV9zUWlub05IUlFTWWZyV0I0Wm1jNWgycG5ibVNCeHc5QTVCUm5pbDZzU0lZRC15Tm1Hbmk3Yi1DbHVYQzdKT2pjRHVpY1BmWVltRDVNSA?oc=5",
+          "source": "Coinpaper",
+          "published": "2026-11-28T19:26:28+00:00",
+          "topic": "markets",
+          "coverage": 1,
+          "score": 7,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "software",
+      "name": "Software & Developers",
+      "color": "#2563eb",
+      "stories": [
+        {
+          "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+          "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move […]",
+          "tr": "Samsung, çekilmiş fotoğrafların açısını değiştirmeye imkan tanıyan Recompose özelliğini test ediyor. One UI 9.5 ile gelecek bu yenilik, mobil fotoğraf düzenlemeyi bir üst seviyeye taşımayı hedefliyor.",
+          "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+          "source": "The Verge",
+          "published": "2026-11-28T13:54:58-05:00",
+          "topic": "software",
+          "coverage": 1,
+          "score": 4,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "name": "Security",
+      "color": "#dc2626",
+      "stories": [
+        {
+          "title": "FinCEN Cyberattack Disrupts America’s Financial Crime Monitoring",
+          "tr": "FinCEN'e düzenlenen siber saldırı, ABD'nin finansal suç izleme mekanizmalarını aksattı. Saldırı, devletin kritik finansal güvenlik altyapısındaki zaafları gözler önüne seriyor.",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMmxUN1BhZF9iY2RjVHJNcXh2NUZpYlg4NE1SYWlWZG1LY3hxS0dLZ0xNOTVqTnh2ZjR0LTRDZ3lwTWxJTTNXNC04Y0V1dmNQQ1FicEZnazNKZ0tLYllrRl9hdUlqMzNFU2ZXQTd0MjZJVnp3RUtQYXdsTS1mV1NZVzNWM3RmLTM1VmtkcWpMS21QZ0VqSDZ3NVlJLWpNd2xFRGk0ZWNlSQ?oc=5",
+          "source": "cedarnews.net",
+          "published": "2026-11-29T02:22:47+00:00",
+          "topic": "security",
+          "coverage": 2,
+          "score": 9,
+          "related": [
+            {
+              "source": "varindia",
+              "title": "FinCEN Cyberattack Disrupts America’s Financial Crime Monitoring",
+              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdU42OVJkVmxLU2UzZmM2RE9xT21lLS1yX2kycjRrWmpWUl9oY2M2XzNCV3dNSG9UNWRrdlkySXRLWHR3cmlfaVozb25KWlZwTGQ0OFIyVEFoemZTeHM2VVRobE1DeVQ5dVpVajRkaDJBeUN3cldPSFFCRWVhT2R2c1o1ZzIwckx3Y0JOQklsOEFiRGR3d244aVk4M3hLbDZGN2xPQg?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "New Mexico Cancer Center Patients' Medical Data Exposed in Vendor Breach",
+          "tr": "New Mexico Kanser Merkezi hastalarının tıbbi verileri, bir tedarikçide yaşanan siber ihlal nedeniyle sızdırıldı. Olay, sağlık sektöründe üçüncü taraf hizmet sağlayıcılarının veri güvenliği riskini vurguluyor.",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeFl1UWRITFZZR1FFYi0yT0NNWkI0cFpyZmdCYjdkVGhFcTIyYllYcHNzTjVOR2lSdDNORnFtTE90c0FRU1haYVgyMTJCd1otd3RuMTZrSTVwb2pzNFQyN1I3UmNCbFp2SFIza1pMbzlpek5DdHdRNjV5X0RJa3o0VnNzSVlUQk1PUkxYLWxneWx1MHR5UDVaajFfcGNNR3RzQmpF?oc=5",
+          "source": "Hoodline",
+          "published": "2026-11-28T23:32:40+00:00",
+          "topic": "security",
+          "coverage": 2,
+          "score": 9,
+          "related": [
+            {
+              "source": "Albuquerque Journal",
+              "title": "Data breach exposes New Mexico Cancer Center patients’ medical information",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdk5mUGpqSlh1aDZGRVFVc3hwNmZkemJNNjYtUXVucnBCY2pqZGNUN0p4UWFUbW1IUFdGMWRGMzkyZFdzdk1WcDB2MmM4cWFBQnNFcWdRZ1pNT0xFT05EdVItUTZpVlRpU3BRUFlZT3F6T180WUE0cVpmbnFsNkZQVHFSaUJLTEJtaVF2RFdsLUZaaXY2MjNZNkE3dkpIc0ltZi16U3E2dXZPaTRFZURWSkh4QnVZZnky?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Cyberattack on Air Force cloud computing platform leads to new questions over what could be at risk",
+          "tr": "Hava Kuvvetleri bulut bilişim platformuna yapılan siber saldırı, hangi askeri verilerin risk altında olduğuna dair endişeleri artırdı. Saldırı, savunma teknolojilerindeki siber güvenlik açığını gündeme taşıyor.",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPVS1uVFpvaDd0NjBWOFlRcV9IQ2ZhUXVaRzRhazYxZm5sYkVtRWpXd29YZUd0ZEFLV1Nzazl4NkxsTVdMWnAxZG9CczRKVnh3U2daejZacXpVRWVnSXpLRFR2Q210REVTOEM3RVlNR3hqYkF0bHRKM0gzak5xRnU1dExLdklxRWNtZUk5bGt2aUFCMl9ZTGs1Nms4T2VVOXRVcEFzeE43RlBiTmJCdWxoT1pLR0FUUDBWeWppUVFGZ1cyQXZYdVdQSldocVM0SENidGFnRkMybDhpdGdMSUswcXpaWFhILW9I?oc=5",
+          "source": "MS NOW",
+          "published": "2026-11-28T21:34:26+00:00",
+          "topic": "security",
+          "coverage": 2,
+          "score": 8,
+          "related": [
+            {
+              "source": "Yahoo",
+              "title": "Cyberattack on Air Force cloud computing platform leads to new questions over what could be at risk",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaWhSZHdpR2dsS2ItRzdpbEkxeGc5Z1R1dzhINkgwZDlXYjFHZEc3ZnpMUHE5NmhmajJTOXNoVDA5MVNhalYwRHpqRExDODNRb0lqeEg3QmpaeWdxd2lycmtURkFaTTFJN1J1SW4xbVpIQ19feDlFRkMycGdhSU1KXzNuTHEwOHJKeU56eE80QQ?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "SAP hit by 'Project Granite' cyberattack: Hackers may have accessed source code, report says",
+          "tr": "SAP, 'Project Granite' siber saldırısına uğradı ve korsanların kaynak kodlarına eriştiği bildirildi. Kurumsal yazılım devinin veri ihlaline uğraması, uluslararası yazılım güvenliği açısından büyük bir risk taşıyor.",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB4WUlQQUc4NTBjMUNMY3pjVUY2aVdCb0E3ejJ5MUdWclFJa2FTVk42VnZSVW9NbkVXeWc0SlZnTEJXcFh6aWgxc1dNdGladmZVYXEw?oc=5",
+          "source": "شبكة تواصل الإخبارية",
+          "published": "2026-11-28T16:10:01+00:00",
+          "topic": "security",
+          "coverage": 1,
+          "score": 7,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "policy",
+      "name": "Regulation & Policy",
+      "color": "#d97706",
+      "stories": [
+        {
+          "title": "Democrats probe Trump ahead of Nvidia CEO testimony before Congress",
+          "tr": "Demokratlar, Nvidia CEO'sunun Kongre'de vereceği ifade öncesinde Trump'ı incelemeye aldı. Bu soruşturma, teknoloji sektörü ile siyaset arasındaki gerilimi daha da tırmandırıyor.",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOelNSb19vRnMwZW5laWNnbTdZOTN6cWlSRnhtTjhjQnczNTdkTTI3bmFOTHVFRVZKMzhoMElrVUlLSHl5VTFzR0ZQcDBEQU5teVlaUEFRWWZCcHRxRlg5TGZFUWFUUkllVmlQQ0J1SUJ2T0J2Zk92RnJ0VHhKRFZBM25CZDRVWW5hRldnQ0hOWTF5aWx2aGs4b094eHJPOG52RWthVWZSYw?oc=5",
+          "source": "The Black Chronicle",
+          "published": "2026-11-28T19:44:53+00:00",
+          "topic": "policy",
+          "coverage": 1,
+          "score": 5,
+          "related": []
+        },
+        {
+          "title": "Police reportedly turn water cannons on protesters outside Meta offices in India",
+          "summary": "Police in the Indian state of Haryana turned water cannons on protesters from the opposition Congress party outside Meta's offices, according to Reuters. The protests are just the latest from the party's youth wing, which has accused Meta of bowing to pressure from Prime Minister Narendra ​Modi's Bharatiya Janata Party (BJP) and censoring Congress party […]",
+          "tr": "Hindistan polisi, Meta'nın hükümet baskısına boyun eğdiğini iddia eden muhalefet göstericilerine tazyikli suyla müdahale etti. Olay, sosyal medya platformlarının siyasi tarafsızlığı tartışmasını yeniden alevlendirdi.",
+          "url": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
+          "source": "The Verge",
+          "published": "2026-11-28T11:04:47-05:00",
+          "topic": "policy",
+          "coverage": 1,
+          "score": 4,
+          "related": [
+            {
+              "source": "The Verge",
+              "title": "Police reportedly turn water cannons on protesters outside Meta offices in India",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNV0xwbUhxcHQ4eXJYWkhFWmtodVZfRmtGNzlnQWxzMVl6MFlLZVlFRG12eTlhbGxUbDFTVWJJb29uNmFDeGVGOFVEN1ZBc1BQQXBIM1U2TTZTRFBPSlA1UFd4TjJjNGVMSkxVVWJiSHMzRUhVTV9VWUU5R3owSjZIeTVCLU5aUVp6MHU1UFA0SXFkMGdodUtYek9wSG5BZDI1TFM2X1pncm1YWmdfdFRCT3dfVGtYUEU?oc=5"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "alleged",
+      "partOfSpeech": "adjective",
+      "meaningEn": "said or thought to have happened but not proven",
+      "meaningTr": "iddia edilen, sözde",
+      "example": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+      "storyUrl": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "word": "sabotage",
+      "partOfSpeech": "verb",
+      "meaningEn": "deliberately destroy, damage, or obstruct something",
+      "meaningTr": "sabote etmek, baltalamak",
+      "example": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "storyUrl": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+    },
+    {
+      "word": "break ground",
+      "partOfSpeech": "verb phrase",
+      "meaningEn": "to start digging the earth for a new building or construction project",
+      "meaningTr": "temel atmak, inşaata başlamak",
+      "example": "Trump to break ground on TSMC’s Arizona expansion, expected to generate 21,000 jobs",
+      "storyUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNGdpcnVVS3l4Tkw2Q2Z2eFBJUEtDM0VkWk5HUlFwVGRXcGh1bXlVV2M0WDdPS0psclFQclQweGozNVhISDVxMnkyRXFHUFAwZEdyRnd4bjYxYk9PZ0dLMFRKM2ZlaElNMWxDanZaX1RSeUJYcGRSZjFuOE5XeUlOMFlXR1FaMVc5akEzQ1ppVkRxS3dZQkRHOERjMUFaNkU1d0RNRGNOX3p4T1M5MmNKMVNTRjlMZkZYRk1UR3NWMUhQOFNrRXc?oc=5"
+    },
+    {
+      "word": "jittery",
+      "partOfSpeech": "adjective",
+      "meaningEn": "nervous, uneasy, or showing signs of unpredictable movement",
+      "meaningTr": "gergin, huzursuz, çalkantılı",
+      "example": "Markets turn jittery as Anthropic debuts at 34% above IPO",
+      "storyUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNHk4b0JyaEVmckw3MnJTUTAzYktJX3FrMTFRdngyaWJiRnFYcGFLaDU5OXNpZkJoR3hrQUg0NmVQVWNFckJoc0J4aHBwcjg4dDQ5Z0pEUndlNXhQQjU2cHVxZE5NWXdpY0JvSXJwbk9Ta09tZWw3bkRlNmdwamN2ZUhWbHlPeXptNUVRN1A1SElIRE5BSUtSYi14c2Qzbm5ndGd4YldBMjlxUTJvWnRZMW1zekhWSVAxblJoTm96d3hLOUtx?oc=5"
+    },
+    {
+      "word": "disrupts",
+      "partOfSpeech": "verb",
+      "meaningEn": "interrupts an event, activity, or process by causing a disturbance",
+      "meaningTr": "aksatmak, sekteye uğratmak",
+      "example": "FinCEN Cyberattack Disrupts America’s Financial Crime Monitoring",
+      "storyUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMmxUN1BhZF9iY2RjVHJNcXh2NUZpYlg4NE1SYWlWZG1LY3hxS0dLZ0xNOTVqTnh2ZjR0LTRDZ3lwTWxJTTNXNC04Y0V1dmNQQ1FicEZnazNKZ0tLYllrRl9hdUlqMzNFU2ZXQTd0MjZJVnp3RUtQYXdsTS1mV1NZVzNWM3RmLTM1VmtkcWpMS21QZ0VqSDZ3NVlJLWpNd2xFRGk0ZWNlSQ?oc=5"
+    }
+  ]
+}
