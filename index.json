@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated": "2026-11-29T04:07:45.5912813+00:00",
+  "updated": "2026-11-30T04:09:29.6383416+00:00",
   "days": [
+    {
+      "date": "2026-11-30",
+      "stories": 20,
+      "headline": "Watch Nvidia's Huang to Face Congress After Latest Chip Reveal",
+      "topic": "chips",
+      "topics": [
+        "ai",
+        "chips",
+        "markets",
+        "software",
+        "security"
+      ]
+    },
     {
       "date": "2026-11-29",
       "stories": 20,

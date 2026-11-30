@@ -1,0 +1,595 @@
+{
+  "version": 1,
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T04:01:28.2150942+00:00",
+  "stats": {
+    "fetched": 429,
+    "stories": 20,
+    "sources": 87,
+    "feeds": 14,
+    "feedsFailed": 0
+  },
+  "headline": {
+    "title": "Watch Nvidia's Huang to Face Congress After Latest Chip Reveal",
+    "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down […]",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNDd3RFlneTQ1VDJYVEFoV1lLa0VUeTJ5dHhjOUhMUGhtM1d6ZHpfSmRBdnlLNkhfeTFETl8zci1Fd0JVMUViX05CNXhXb3R2Tm5ZYUhkSHhTaEpHWmszdFFDRHBkVlprTmlQcTV4eExrdG5kUTN1eEF6aDRZUUYwQzkzUzZJRi1tT21IcFpnb2piUW9YQ0l4SGV5TllIZ3hGaDUtQmhtcndmLU9tejlWWg?oc=5",
+    "source": "Bloomberg",
+    "published": "2026-11-30T02:53:47+00:00",
+    "topic": "chips",
+    "coverage": 15,
+    "score": 27.6,
+    "related": [
+      {
+        "source": "shattered.io",
+        "title": "Huang’s Nvidia Faces 3 Congress Sessions From Dec. 1",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcW5FNkk0U0Z1YW5iUHl5Umk2dm9URG1fVVdHS29ySngtczVsT3NfSFpwYXJUUEp5SlpxZmROSjJKU3dSQjZnRUFsT0FkXzNEQXFhS1BjaGFSQ0g2SkEzWkNxQjQ3bnRhSHd0YmFCVERLSE9FZC1qdkNScU93aTlxRE1vT0g2am9VVm9SLUQ0MlU?oc=5"
+      },
+      {
+        "source": "13WMAZ",
+        "title": "Nvidia CEO Jensen Huang set to face Congress after President Trump vouched for his reinstatement",
+        "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQeDdQdUR3Mm9WcjVqSzRubXczRzlUODFXYmFvdk5pdllPajdCS2ZJVGl1NjBLdFhOMWcwX1hJdDNEdURqbnpBZ2hIVXdtZUtWaDFTNnhoZHU2bG1Za1pIZXZkeGhSa2pwbkdzQ2liYUJjdFNveDRpc2NLNEZoSUdlZWQ4aHJkOWotNkVQVko1bUVnc0dDWTdiSVNZUV9jMV9ISUFwY2ZaRk5ldTVPMXVqZjJmV0pEeDlPSzFFWDdid216enJLR21qeHF5YUlqR3BnbEp0QzdFbmEzQmEybjFaemcwd0VWS2pheFRIM1FaYkFnWWI3LUZzMFpGaDN5N21lMXVhd1I4WVR2TFk?oc=5"
+      },
+      {
+        "source": "Forbes",
+        "title": "Why Jensen Huang May Not Be Nvidia CEO For Much Longer",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbnpUM2FfbUdWeFNJOWdhbTE1ZEZneFQ3bHF2SzBHcFdEM3kzN0pjS1dzSHZsT1ZSTXVGSUJ0LW5CdjdOX0xMVkxxRTRUckVvMVZ5VkNpV0N2ZXQ4eUNjbER6VEV1R1JFSkRGUWgtVDZWNFdXRUVjMExFTmdEWkRSVjMySEZqNkpEZXB0NV9WODhLMVM2TlZFRXZWNFVMQ0luMlFTV3l4Zw?oc=5"
+      },
+      {
+        "source": "The Verge",
+        "title": "Nvidia CEO Jensen Huang is back. What happens next?",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOU2llVFEzTzBjQ2VGVjBFbTFScmR1NjVfbFY1MHc3eHFEc3NMWHIySnZZVEUtb2xKc0p5UmRoYkFSbWpuVldIMHNRVFJhc2tlaHUzVDNfZ3p6MkprcDZ4MTI5V2JrTDhXSG9Ja211enlHd201SmFxemZvbHF5ZTVMNHpYTmlRVDZMQmR1dG1fWGhXWnFqU1NLcy11WENrV3haVWc?oc=5"
+      },
+      {
+        "source": "The Hindu",
+        "title": "White House downplays security risk of Jensen Huang's affair as Nvidia CEO heads to Capitol Hill",
+        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPclFwbS1acTNia2xjM1BWSnJlWUxJZm1ySGVZbUpoVFJZVW05cU1hVWpxWG9rbmFVQmNaTkQwTE1RTjNBX2g0eVE1Q2NWU0VhX2hpOExGemhTUUVOUmJzY1E5cTBLLUdmZF93eTE0UVpMRWlhR0E5cV92ZjVIdU44ZUpFR3YycTBiLVlqbE5oaFNaa05UN3dMTThkYUpid3d3QUlsNTZXcUlhbVNwdzMtSGlMdlduUjVGc3NEUnAwdXlfdW9ZdFBCYm1KTkE1MVZMSGFPLTlqS01rYVBtRV9FVmcyOUZmeWl5T2RCUThYal9BdmFKUDRz0gH3AUFVX3lxTE9yUXBtLVpxM2JrbGMzUFZKcmVZTElmbXJIZVltSmhUUllVbTlxTWFVanFYb2tuYVVCY1pORDBMTVFOM0FfaDR5UTVDY1ZTRWFfaGk4TEZ6aFNRRU5SYnNjUTlxMEstR2ZkX3d5MTRRWkxFaWFHQTlxX3ZmNUh1TjhlSkVHdjJxMGItWWpsTmhoU1prTlQ3d0xNOGRhSmJ3d3dBSWw1NldxSWFtU3B3My1IaUx2V25SNUZzc0RScDB1eV91b1l0UEJibUpOQTUxVkxIYU8tOWpLTWthUG1FX0VWZzI5RmZ5aXlPZEJROFhqX0F2YUpQNHM?oc=5"
+      },
+      {
+        "source": "Indiana Gazette Online",
+        "title": "White House downplays security risk of Jensen Huang's affair as the Nvidia CEO heads to Capitol Hill",
+        "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQXzA3MHJIRmhCRjdwS0pSa2ZrWUp6NWhjZGVEWXdPcXhuc3JLWTlibGJDbHVSSFVJN3ZycGp3elpVd0xqUUdEMXdidnp2NUZCUXBnR0swbGp4b3dzajFiWDhYeWJaRl9tSnhOVlV6N204ekhlZ1U0VTZ2LTRoMHlUSS13Q3h0bWFsZjNmM0x1WnJGVnRTMnlfSlhNbDBZb1VFaW1VUThRVW5HMHkxcng4OVpZZ0R5dkNfb3hQYTJuVGJmX0M0U1RoM242V29uZkk1bkREaUUxZzZnSEN2N3JDdHBiZDdVc1QzaWhRWk4tQ1VMR0lzUXlnYTlfQ0RhTVprd2c?oc=5"
+      },
+      {
+        "source": "KCCI",
+        "title": "White House downplays security risk of Jensen Huang's affair as the Nvidia CEO heads to Capitol Hill",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTkhzSUNkTjl1eEhRMW9YeENxWnVVRnRSenhFQ1E4ZGdabEk4ZVd6anN4NWhVeTh6anhORXJCaE1zTXJvSE5UZ2ZpZTIxSi1ZS3IwY1NXS1BaRDhHeUp4SEtnSVFkdEtNalU0UUEyUUQ4a01VblNyVVVMREVoOGo4VUR0UWdFbVVlTkItV1c2bGxvekVHN0RnTHZ3blV5djNqN1MyT3U4c003MmtjYThVZ0dEOGNqei1rOUhfQXZUX1FuUThKRXJDMExhWHo?oc=5"
+      },
+      {
+        "source": "PBS",
+        "title": "Top Trump economic adviser downplays security risk of Huang affair as Nvidia CEO heads to D.C.",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMjRFaVBwdHljdjkzZHV3Ymc1NnEtRXdEemZqS0hSeFN4czhaaGZwNklZTGduTHZUSjRoX1AwTUZCWXlNNkc4aDNvUHBacGVpSXBIUklxZ1JQbktscnhWd2FCNVRGUFR4SUhHYVVxMTR5YkNYSzEzMWtON1dmZXJ5alJLMXFtVlBBSTJ5cGt5M3pLaHg3MVlpSnFXbXVPMXhiMmVHdmcySmZyVTE0T05JMGhMbW5uWkhYM2c2MGNaWEYtMHE2RWh6ZmpXVdIB0AFBVV95cUxOUjZ3ckc3cFZCbXlTVGNxQXAxODVDR2FOUGZPUWozNGlMMlBEcDVoR1ZFTG5nUmR5NVBJcVdEOWFGRnF3WlpEUERJWlRRUHhxN2E5MlBXVGpDa2lGRnFjQldhR3BPeFliQ3F4eF9QZVBLS0h2N1Jqc0I3amcxclJ0MlN3cUFlWXlhWnZFZzAxb1ktUDRHT2czS2U5NjFYQXFHek5id0VQZE1SZWo4WTNkRUxfSno3X3B4dHRfVk14anktaVdkaWE4OGlqREJ1ZEZs?oc=5"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "ai",
+      "name": "AI Companies & Models",
+      "color": "#7c3aed",
+      "stories": [
+        {
+          "title": "OpenAI fires back at Apple with trade secrets countersuit",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZTZNcnY0Y3BKTzBCR0lER0lNc1BXWjRBNW02NVpBZEFoaEVkSDhJc1dDSWJBVWFhYkhEVllDWG8yUU1jS3VNZk5Nc0pENmpBbUVBeUJxQWg4eXR6ZzBlNkU5b19LQnpRNTIxSWxKZ0tfY3FjcDdfV1RHcmljN0YzbUxFY2N2RUdtblhUV3RyaVNRUVNNbEJ0REd3Ml9mdE9mNnB4WGd3?oc=5",
+          "source": "Human Resources Director",
+          "published": "2026-11-30T02:28:59+00:00",
+          "topic": "ai",
+          "coverage": 9,
+          "score": 18.7,
+          "related": [
+            {
+              "source": "ChannelNews.com.au",
+              "title": "OpenAI Hits Back At Apple With Trade Secret Theft Allegations",
+              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOR2RuUTA0X0hRdEJYYjVfekMwTTIzaC04QU56bkNacVpmLWU1aHJZV3J6WTE4eGpVNGVPYkpiVy1vTXBOeVdXYzJIVWswVmJOaUFxZ3VscHo3VnFCVS1ZQ0gzV0tYWXVWZG03ZGlSVkdtRUF5NW8zYTZHUlM4bUFfcHRjdmtnVDUteHhpaGdGTXdrQkJ0Z3BVeQ?oc=5"
+            },
+            {
+              "source": "PYMNTS",
+              "title": "OpenAI Countersuit Accuses Apple of Stealing Trade Secrets",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVG5pRHdNMC0yR0UwM0w2OVY4UHFmNFhSOEVkekNvb2lHZkFOaHdzRmFnbXBPMzB3R2ptWHg4NlZKb2ZQU01RalRMSjhmeGJLbEE5QWU1ekZZUl9nTFJRd2xjNnN0dGJublFtV3djOGRBeTUtdjBqVGJsVkFmN3piMFJ5emt2bXZ6WFo1RmZaMkNiUWh3RWRjbFNUaWxVRmVicHFiUXdrdzA3ZEstRTh6S2s3bFI3YVk?oc=5"
+            },
+            {
+              "source": "Ticker News",
+              "title": "OpenAI countersues Apple over trade secrets dispute",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9GX2xZOElxV1I1c2NKS0hQOTBDaTFzTWZkeU5hbTdORlFkUUM2VWxINjF5SmJZb1h1X3J4cUdscDl1dThNTVpuTGcxLUNaVnM2UElTa1VMVFRhNDRpajd4eGQ2R2NCenFmaXBFVjBHSG9fb3lBWUV6cHpKRXhJSUE?oc=5"
+            },
+            {
+              "source": "NeoTeo",
+              "title": "OpenAI countersues Apple over trade-secret claims",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYjRZSmxiOFJZRUNZbzV6R0tfSnZQZzNhWUdhSFdoWks5UFV5M2d1aDJ5S0syYWp6LWxRU3NnUERzVUVfdmVvbHdUeGVjUHNsZ1duV245YlFhVGVZaWFkdDRZWjhYSWdwMWhPRFNHWkg1QzQwV3FDR19WOWgtdHBWdg?oc=5"
+            },
+            {
+              "source": "Deccan Chronicle",
+              "title": "OpenAI Countersues Apple For Stealing Trade Secrets",
+              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNam01dFhKb0Q5X2VqdnVFZWtTck9lVWV0TldtajRwUGFxOHhTTlJaeHEtYXpCUm04ZjR1dDQ1MmhSTWY0bnhZTlhBUjZwcEFVWE1IclBCSU5saHZUbHFoaV9HWkhGWGlvV0p4R0ZXVmxTeWxnR1VWMFFIT28ydExST29ieXlUZ3QyZGNXTHJrSUNEclVrVlJEYkZ5ZDhLN2FDNVJRY9IBqgFBVV95cUxNUUpUZGtFa0JyUXFTWER4WGRTM2tMdnN2UlRidFV5Q3haa2lhakRhY0doZ2w3dmFJcFBpUmppck5QZlhhM0p3Y2Q4bXhOLURfbzZ2TnU2TmdLOThJejZtcnJQOFN5ejNvUUFCQnlwTHdTQnEyX1ZITmdqUzJra0lBZzluUGlFdlowNDdibzFaT25weTdhR1FaNjdleC0zVFEtcnZxdTk4WTBOdw?oc=5"
+            },
+            {
+              "source": "Crypto Briefing",
+              "title": "OpenAI sues Apple over alleged use of former employees for trade secrets",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVEVmUmJlSkN5dTdLYkR2NkxUODg3bnB6aUhOT0NWVGE1Y2E0akphdUxFaC1JZFc3X0NiUDlETE1BZWw5MUtBOEVxeWNnOFhiZUJvSGFFa0xTU1lfSm1WRXd4eEZvemZFRmtNS0FQTmh4SzFxdXpGVWV4MUdicVRac0hDR2YzdWZFak0yczd1WDBvOHlxZmktNEVKcVN6VlJwaGc?oc=5"
+            },
+            {
+              "source": "36Kr",
+              "title": "Bro, see you in court! OpenAI countersues Apple for trade secret theft",
+              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1WdkxGN1hmWWg5MmllcDRnUmtVaGtFdWRIdzJXMjc1RzBicDBFVmZzX0NuaXZDNGVYeGgtaF9SY010UDhnMGVKUF9aN3daamVVS080?oc=5"
+            },
+            {
+              "source": "The South Shore Press",
+              "title": "OpenAI Counterclaims Accuse Apple of Taking Hardware Secrets and Pressuring Suppliers",
+              "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNa2wtTWZuSE92N3BzOTg5V3hHU0JnUU1SSkRiRG4tRmRpNjEwb2lPMTdZc21iLXV1T3VGbHdRSnBUUmhYRDdWM01wdTBJd1pWcHBqTV8tdXJYd0FTTVBfbzNObVVndXNrODJ2WUREcnhlNHl1XzR2Tng1amtZRE9tWGQxdWNKeV9DaHM2RTRPU0trYy1aNk1wTHl0ZGVNVWZUTEVnUk1LdUx0VDBIbVhkd284bGttem9pdDE2SE1xQ051UDBpcml4SlZ3?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "China-U.S. AI gap could widen as Washington cracks down on chip access",
+          "summary": "The restrictions, alongside efforts to curb model distillation, could widen the gap between leading U.S. and Chinese AI models through 2027.",
+          "url": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
+          "source": "CNBC",
+          "published": "2026-11-29T23:03:44+00:00",
+          "topic": "ai",
+          "coverage": 3,
+          "score": 17.3,
+          "related": [
+            {
+              "source": "CNBC",
+              "title": "China-U.S. AI gap could widen as Washington cracks down on chip access",
+              "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBURkFMYmNrRXM5UkZfeWY1TGM0d3dtUXRWUU10bGM2SXFDR3hiSldpeElxamNtaXVLdVU5NEpjSDdBNDJpS1pQNDJWeEZoZDVqNjR5Ung0c3VSLVBEZ0JnSnRnd0hGWGQ4Q2xBV3JCUzlpeDE3TjJJbzhn0gF6QVVfeXFMUFRGQUxiY2tFczlSRl95ZjVMYzR3d21RdFZRTXRsYzZJcUNHeGJKV2l4SXFqY21pdUt1VTk0SmNIN0E0MmlLWlA0MlZ4RmhkNWo2NHlSeDRzdVItUERnQmdKdGd3SEZYZDhDbEFXckJTOWl4MTdOMklvOGc?oc=5"
+            },
+            {
+              "source": "Traders Union",
+              "title": "U.S. chip curbs could widen China AI model gap through 2027",
+              "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTzQyNzJ1a3VNb0gzbnNGdFh0R3doZkRoMEZUd3VmNTdKemttUmNZb0c1UUd0V3ZEbWR3SGdtZjRsOUZPRmlBYU94bEx6S3hvbW9FeURPcGM3dGs4UzFvUzg3NFlneGFQYUNvTUxEdlBVakpacC1xbndoeU1paTBubXZnNUZZMTBMYVBESm5CZVU3UQ?oc=5"
+            },
+            {
+              "source": "South China Morning Post",
+              "title": "China Telecom trains AI model on Huawei chips as US tightens export curbs",
+              "url": "https://www.scmp.com/tech/tech-war/article/3376194/china-telecom-trains-ai-model-huawei-chips-us-tightens-export-curbs"
+            }
+          ]
+        },
+        {
+          "title": "Anthropic Denies Training Claude to Sabotage AI Research and Developers’ Work",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSlJWczNaZk9UeDlxOVBwelM1MVpjTE9JV1VuT29TS0ZTWTFtb2tVbHZRdUktZGlyXzk1WWs4YWUydExPcEZxVmJld1lJOWtiU2IwR01tb29tQ2VQV2IwczNGNVBYYVRJTEJLZjRONi00SjA2cVdNZTdSWDUzOHZadDZQY0M2QQ?oc=5",
+          "source": "The420",
+          "published": "2026-11-29T12:55:30+00:00",
+          "topic": "ai",
+          "coverage": 5,
+          "score": 17.3,
+          "related": [
+            {
+              "source": "The Mac Observer",
+              "title": "Anthropic Denies Claude Sabotages AI Research and Blames Overcaution",
+              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTElJbUlzam9fV21oeWtsYTRKTXpJbzZld2hOYW5pNGk2SkxhY1ZJNXQwRkhkZ19XbFdNZ0g1bHFndVBBdlBjSUstVFJnR05mUkwzMV9nS0tsVm9CUGNzUUE3YW9sV2F2TUlNLWF6ajhMNFNnLWxDZ3lwd1VrbEF2MGpNdy0taVRmV3dsXzdVWWR4b1hDQW93c2tRcnRlRmwzV0V5VA?oc=5"
+            },
+            {
+              "source": "The Decoder",
+              "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPc3lGTjdiT19XNF9fNU9FUVZoclpmTmVnaXBpR0U4eTdUUmxSN2hIdmhWb0h0aTYxcTJqa0JfdFlSeEtjd2YyR3hrLURQVTBLOEtmdWpiRnVVMVIyMVlKVlFzaWNGOUFWdzlCdm5tWlBfSkNMWmhKZl9uanJtMGJyRFhaSXJrXzhacldSeE0zS1BKeHFPbm94cUxzcFhnUEYtaEZ6ZWdRQjhfQQ?oc=5"
+            },
+            {
+              "source": "The Times of India",
+              "title": "Startup founder claims Claude sabotages AI work 'at every stage'; Anthropic says: Yes, it sometimes makes",
+              "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxQbVlZWFh0dG5IU040a2txYjJyZFFySmRvS3BIbDNUZVV5TG5JVHlwZUMzaXlhZEdGbEVPcjNUMEpKd0FQUW1ZU1hfNVJ4YmtaRkhHMFpGWHJ3N0tjVUZrZ0dVcXd3WC1fMzEwem1qclNlNDlMUGM5Y1lfYkppellibXZGNDVqTlVrZTNCR2R5ZFRhZExJbEJ6U05WUENoRHJ5UEVWNnExVUNQaXlpOGEtWFJUdFZUTUdYMWVMSU01VUlGQ2pyWnVxTWJTTDJYWU41VVpvLVpFR29PT1ZHU3pjeEpzR3VlM1hVRUJhOEx5Ymk0ZWM1Y1Fmd2R0bzdCT0lDcWxBQVplV0FRVE45VWFqMVJZOTRaZldTQWl0WWJ4dG1WVW4zeFpPcllwUllUNlVJdlhSRTloa3RSQXJUWWN4WE5OcUpsTng1YS00Z3VKZFBkR1EwVHZxcmlrN21ma1hnTGfSAecCQVVfeXFMTmpyYVp3OVllZ3NvdXNUcnFRN1ppbjFtV2VGMGpvc1lhZnprU0dZSVdkc1c0Sk80NXNTdmg3YWdERkEtd1VYZEFEU29YNTFQTFlTa01fMWNPak1EdTdpNk16emlMa3BUeHNhWUl4Y1FjU0FFenIzb1NjbzMyd1NDaTlXLVotNktFRXdaQ01GZ3ZKcDl3UzhrRGZBMElQQ0g1b2M1NThRbmJDbGVuV2NDYzNJQnlrVy03UFVxbXlsQUpGc190UEI0U3gzRWVFQndXdEVVSG1UUXhHRlByU3IwMThsTWxRZk5LVktJMEdFNXRpVWJFam40amRGYktxb181ckduLWFfcUdPUUxQLUZTS01EbXd0bVdXYm1FY012TzdSU1g1TnEyNktSeE55V2JMdDhnQXVVdFAxTmRHSVRPY0VMNkdNeVlpUktPcEFVZnBxY04yQ2RZcnRCdk8yMzJxQkl1ZmhNdGc?oc=5"
+            },
+            {
+              "source": "Nacionale",
+              "title": "Is Claude sabotaging people's work? Anthropic says no, and blames 'overcaution'",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZGphRWI2SThkZGxKN2ZnM0pVc245Y0dxdG1NdWxyOThnc25WbUZpZXlJQkxsMGpUMmFPQ1lYVHRhVzhkcUNJN2hUNFFEZUFGWmIzcFc1SVdHVldwVzZrUDdQbVM4a0k1UmpZT2RTUno1djBGZnZMbVRjQmtpbWVCYmEtNkY3ak9IX3ZzdEJRMkd3TDRLNVlfODBYQkxxeWxzZUFKRjVvcFM5czVLTnJyM1dB?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "North Korea shows off AI chatbot that tells users not to ask political questions",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPakMzbnNIZFNoekxyNHROOG5fZkxXdjVFR3dtVHY4RndLQk9NNHltaFg5S0FVSmxZSUo0RThTek9DbjN0bGNDb0RPeXNCWmkwVHpFZGdzZE1Bb3NOYm1ZN1VSeVlLRHdHbDlSMHh4Z3NacHcyVFUyM1hPZTE4SGxqYVBtb2NXdDZvQ3JzYkNzVlAzZWdoLWtFV011TkhJZmJDRmxxRUFTOGF3T0Jid0xXTl94R2c?oc=5",
+          "source": "Superpower Daily",
+          "published": "2026-11-29T20:41:38+00:00",
+          "topic": "ai",
+          "coverage": 2,
+          "score": 10,
+          "related": [
+            {
+              "source": "Yahoo Tech",
+              "title": "North Korea shows off 'Fountain of Wisdom' AI chatbot — homegrown LLM bans socio-political queries and warns users they are 'fully responsible' for consequences",
+              "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTENkTDNEMnd5NmM2Q1NGUmdBX21DNlBrUy1WdTREMTNvU2tWUnhxY2lOdkdCX0drQWl2RGpfR3JWMlBjaFhlM2tkelNxbVYxSVVjcXp6RDRvS0JxOXlfc2JJaDdwY3BZZzc2X1lROWFkQnJCZlRUaGFfVXVxWkRHOTYtYWNHcW05ZmpMNDdsYkdCdw?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chips",
+      "name": "Chips & US–China",
+      "color": "#0891b2",
+      "stories": [
+        {
+          "title": "The best Cyber Monday deals you can already shop",
+          "summary": "Cyber Monday is just around the corner, giving you one last chance to save big on our favorite goods and gear before the holidays. We’ve been monitoring the deal landscape since Black Friday kicked off in earnest, and the good news is that not much has changed since then. Many of the best deals are […]",
+          "url": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
+          "source": "The Verge",
+          "published": "2026-11-29T17:21:43-05:00",
+          "topic": "chips",
+          "coverage": 6,
+          "score": 20.3,
+          "related": [
+            {
+              "source": "Business Insider",
+              "title": "The best Cyber Monday streaming deals: Hulu, Disney+, Apple TV, Peacock, Paramount+, HBO Max, and more",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaHNWbUY1MFZsQmpBZTZybmlLcWNLZTV6dExuNE9KVktEUzNUaXB1b3hpWE9oNkFmdHd5aWVjcXcyWk5MSEtfTUk0QXJRZFoxZFpOQkh0cldXUVQzTm1YMFFvNVNxTTRoNlYxbmMzTFNZajloZnAyeF93NmZtV3hVRnA4ZnlzLWVBbk5oUk8ydzFPQnM?oc=5"
+            },
+            {
+              "source": "Mashable",
+              "title": "The best free Cyber Monday deals: How to get Kindle+, Audible, Apple Music, gift cards, and more at zero cost",
+              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBIV3E1YmYwbEpaSGVZWXE3RV9rNU5lUGI0Um9xSG9waVhjLWJQdFR4ZzV3eVJCNnJMZ3MyUmN2SUJHT1RYbnUyTUZpYWF1LVVQeHNtTjZCYndRNTcwRmNTQnZieGRVZmxsLXJj?oc=5"
+            },
+            {
+              "source": "CNET",
+              "title": "Best Cyber Monday Deals Under $50: Apple, Sony, JBL and More",
+              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XdHNidFpFSnBVbEtMV3FOMldEYWJMUGFmeG9TTjJIc0dkVWJ1bjAyMlFNQlhQZ3UxbTkyWXYxY2VKbm1YekRDczQ3TUNqN05JN09WUDRpM2VId0dtbzBGVGFjMWpZVjJ5cm5wYUhkcWNWVFk?oc=5"
+            },
+            {
+              "source": "ZDNET",
+              "title": "You can save up to 28% on Apple Watches with these early Cyber Monday deals",
+              "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNa1V1alpTVnBkVHlMVnhEZjh1eWR0ampoQ3RLR1NFQ0VlUTRRRE9rbW5tVFVyZzViTTBjbUhQLXBDY19YazdGcEZJM0x5Q2hqOUMtbUdadXk3S1BKUkhEcmNvYkdtY0FXR2VfSFM4Z2RXYktlSGNZeWoxOWZiQnppVDdiamlHc2s?oc=5"
+            },
+            {
+              "source": "PCMag",
+              "title": "The 187+ Best Cyber Monday Tech Deals From Amazon, Apple, Bose, Dyson, Samsung, and More",
+              "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1UUlZFZmE4U0lhTHJWaVJ0eklfc21lU1hKR1pMZFgwb2dTZmRqNHBHQW1HUVdCU1BxSXg3TU8tTjlVZGxnQnFQTDJTeXpBSXM4ZnhycUQwb3lPX2ExWHlSNkctOVl5Y3YwWkVLQjdoclUyWDVFUXBobXFHTzg?oc=5"
+            },
+            {
+              "source": "The Verge",
+              "title": "These early Cyber Monday gaming laptop deals offer the most GPU for the least money",
+              "url": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer"
+            }
+          ]
+        },
+        {
+          "title": "Huang’s Nvidia Comeback Tour Takes Him to a Hostile Congress",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZXNBd195bWFZTmEzTDhaN3ZSazVEbVRKNW9UVUVzYVMyUW5zS2xuck10ejZhejlJM3ZJT3V0aF9iN1FLVlMtb0k3MFdsRGJUc0pUblJjUy1vQ1pzaFFsZGR2V2xCSTNEYkUwQjlwS1lmSWlfSzlhcHRPanROWnhUcWJ5anJXWU9HVkIyNWM4RFJyeWZhczJJVVctYnFCcnBCbGlvN0dqckFYbmRDRl9PcA?oc=5",
+          "source": "Bloomberg",
+          "published": "2026-11-29T22:16:35+00:00",
+          "topic": "chips",
+          "coverage": 3,
+          "score": 18.3,
+          "related": [
+            {
+              "source": "The Straits Times",
+              "title": "Jensen Huang’s Nvidia comeback tour takes him to a hostile Congress",
+              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObW5iTW0wTDNiYnZwbXpUeHNSX29GbnNnVzhFbnFNX2N3U3pPVFNYaEc1RWd4WXh5Z21vRTRKbVBnUGFjdVZsRmtSREE4MXhhUER5SUFSWHFmNjBIb1BGUzY5SVJMc0tlcTFwUklPN3AxaWV4X29MUkFhZktWYXlaNnFuWXBWMXIwR3pZVklITUI5R05HUFN4Uml2WXpWMnVRUDF5WmE1cFRUV1pzblRybGNzUWVNZw?oc=5"
+            },
+            {
+              "source": "Yahoo Finance",
+              "title": "Huang’s Nvidia Comeback Tour Takes Him to a Hostile Congress",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeEhoak9pa09ucWVQUUQ1c2h2WDItM1VfVFNVaG1DeXEyVEJJcm9wQkVveVRUVzJlTXM1RE4tbHZJSEVkSDE3R0ZaMl90M2hVYmVReERRSnU4SUpEVF9NNUpzUDRNSGxrYTF0UzlOTEFxay03NjE2WXVsak1ZV1VkanlQX0F1NHRXaldNLURUYUZnWDUzSmU1c1BsR0g?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Trump says Nvidia's new chips could make its Blackwell AI chip obsolete",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRGp1bWYzd25RQ2tQeUNILVJndHkwRjNzM3BHbnBydUh5Tm40Q3ZHUkt1YnlDWVpSYXoyRm8zcmFhYnVlQ0p3Z1NsQWpjWlpKM3dOUVRnY3E4aWNKdE5PaFpZRmtONDVDWmczdFl5U25lbTlSdEd2NmVVTURsSmU4VWoxNERaajkzYmF2UVdIZHRZUTZUekl0b2dUYl9UVGVHb1VzZFQxUm0zcEdySTAwVzhB?oc=5",
+          "source": "Anadolu Ajansı",
+          "published": "2026-11-30T03:08:40+00:00",
+          "topic": "chips",
+          "coverage": 3,
+          "score": 17.3,
+          "related": [
+            {
+              "source": "NDTV",
+              "title": "'Blackwell Will Be Obsolete': Trump Teases 2 New Nvidia Chips, Backs Jensen Huang",
+              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTmZ6VDR5ZEZKSGt5TGhQTm4tOTl5ZXZPdkV2QS1nMUpKZTZTVmVXY0U1b2pKUnhFZVY5aU9vNnFNdXFTNnNuMTZUUmE4RDBybHJ1WHpqSVdzN3lzUXpGMUVyNzNyMm5nY1M0bmdRekpxMXVBU0VabGRyNXNXQ1RFcDdsTktDcXhNdDRjSElBZHJVcXJDTEwzX19FWFBvWGJRRWs4WHBON1hnZ2ZwTzhCNWh1SDIxWXZIVEHSAcIBQVVfeXFMT0k4d1I2dWttQlBjN2poMTk5SHc1MXhrbkRoWXM5Ni03MXJWZ1huY21idjU3RXladG5ESFd5eFNrS3Y5d1hWVVVVLXdCQzFfXzJDZDhYWnhpOWdCdHlrZ1ZhdFJsWHE5WmdjNWhHM25JNFZUVFdCNS13RjllOUlsLW52MlZ3MXR1YWhPZVNnOE9oQ1hFeWY1MnZPbzE2MGkzVWhhZmp2a1BOMlBTeFFJZkhRN1B0SnplMlJLWE4xSzNCalE?oc=5"
+            },
+            {
+              "source": "Crypto Briefing",
+              "title": "Trump says China should not get access to Nvidia’s Blackwell AI chips",
+              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5aYWk4WHVfMGVKSzFaZm95RUduYi1fNnNNRi1CV0VfaXZPVW9QUGk5RXItUS12UmEyUjV0MWwtWHBxWjItVVh6cU5xWGdtT29zNkMzeXEtYnFmT2FKTVN1c09teUVoaFk5SVAzNXNfZmdXcFE?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "GOP House member criticizes Trump intervention for Huang’s Nvidia reinstatement",
+          "summary": "'I don't think it was': House Republican says Trump intervention in Jensen Huang Nvidia reinstatement not appropriate ABC News - Breaking News, Latest News and Videos",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcjRRV3Qyd0tEUGdJVi12WmZEc1VkbWpfZmFTQUhSNEFWbWdLWDVwbmw1VVQtOHRfaTZJcU5ZRmZjTW9pV09WZmJRZ2gxRnlOekE5RjNqTlQzZnAtYnFvRXFFeTljMktra1FoOEtnbW11VTlmbV9OVkk5RG9ZWlh2Z21ZZUJDSWxGOU1MSW1JSG1TOFBVNXdmMHdxbjhfeC1iU1BMdElJQnlRc3d2bW5UY3QzaGl2OXVJVnd1N29oSHpYVUha?oc=5",
+          "source": "The Washington Post",
+          "published": "2026-11-30T03:04:48+00:00",
+          "topic": "chips",
+          "coverage": 2,
+          "score": 16,
+          "related": [
+            {
+              "source": "Breaking News, Latest News and Videos",
+              "title": "'I don't think it was': House Republican says Trump intervention in Jensen Huang Nvidia reinstatement not appropriate - ABC News",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWDItNkZxdFRZc3F6T284WldqMktadGJJcW12d0kwSEdRQU96Q2tZa3owTmF2LWdaem91ZW44Tkl6ZFA0UWZJZEs3a21mM2dfOS1JRTZnZGlXZmVYVi00MWxMb3pUT0twemljeEhtM3JnMTdreFpRSnBtdzQ3aWM5TGJtV3AybWx1RVByU0VJbHZkWDhlbXpTMlB0RjZnMnF0M05iZmRXdWRnN3ozUkI5WW9GeEtkME500gG-AUFVX3lxTFBlNnQ2clFHRkN5LWl5YjhsTXg4anFIaDEtQXJYQUNkVHF5MmwtYWdRek9qNFdja0JzWTRmVFNlRkdWRjhSdnVqblNBZGRHbWNTSi1YZkcweTNDZ3hXcDNYamFxTjdZbGVISFljM09Nc3BSckxCYWZXa3FPbTVPRV9GbDFoN3F4MExMZldsNG1ZejAzajAzQkZJMTFCbDduUVlIaXluc1loMXlrb1UzY19hOHZ3MnRtVDRxWWdtUEE?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "Markets & Big Tech",
+      "color": "#16a34a",
+      "stories": [
+        {
+          "title": "Dow, S&P 500, Nasdaq Futures Build On Thanksgiving Rally As Nvidia Hearing, Jobs Report Loom: TSLA, SPCX, MRK, JNJ, ABBV, MA Stocks In Focus",
+          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOczMtVzI4OW9mbHZ4QzJnY0g0cUo5UnNheEpnUkszQTRNUGlyZFRHYmtQYUp6ZlpWNVpSR21xMVdkcjR3bDd5allxcnFlM0lnVzJRVDBNUXlNZlNaSGpKWFpsa25wYVlwRWw2MXVZNGg4MHNKNGhfRVFybE1xa3Q1bVdHMkh2QUVhdnd1OTR1NS1pSXozWng0U0NtZGZ0ZFFydHhUeDkyS0xuWEgtVXJXbWdyLWgwbnR0UUdKSEtRN0hXQk5FMVRUM0t0enFFRGtabmtYZUtVUEN4eGRqWWo4ZzcxRE1xQlFGUENpZ0c2YlE4WWF3ODQ1eVB4WEx1Y0RmSXBRZGdOdmdhampvN1NUMFhBa0NEN0NNR3FV?oc=5",
+          "source": "TradingView",
+          "published": "2026-11-30T01:51:13+00:00",
+          "topic": "markets",
+          "coverage": 2,
+          "score": 15,
+          "related": [
+            {
+              "source": "Yahoo Finance",
+              "title": "Dow, S&P 500, Nasdaq Futures Build On Thanksgiving Rally As Nvidia Hearing, Jobs Report Loom: TSLA, SPCX, MRK, JNJ, ABBV, MA Stocks In Focus",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORWNiWGtFSUwxSFRsQ0JpYVI4dW5nN1NpSXdMTERsNVczX242Mm5ERTBEMlk4eDFpOGxvem00OWhoaUxRRno0VDdId1hLY1dGdmVubkl6aDNQZWNpTFVlQ2d2NC1tVDcxVFlhTHFzbklub1VqaFhQRVBpQi05cFVIOGNQNTh5ZmRURWF5dVI5T2RpVG8?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Nvidia stock is dancing around $150. What should investors make of it?",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdFlzWGpTYl9sdHFFMEVQUzVYcHY5YlMtWndkRHhEX0t0cmVTY0V2NmczUm1YUkNhODB3LVBITC1Ga3Ftb2pzaXc3ZFFfd2dxVzFqcTNITGZRckhwZ0FCa2l3dVNBdm1ua01JWFNuS2ZNZ2Nud0F0WGNVN0NWTVRQLXFuWXlrcDd5RlNhN0VVT09oSXRZMDNRM1JrbGhvdmlkOXZZ?oc=5",
+          "source": "investingLive",
+          "published": "2026-11-30T02:33:20+00:00",
+          "topic": "markets",
+          "coverage": 1,
+          "score": 8,
+          "related": []
+        },
+        {
+          "title": "Retail investors pour $4B into Nvidia, Anthropic shares in November",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPa09aekhEWkxBU25XVk1BeUpmczZmZWh4enN0XzItT0Njem9hZ195UDM2SzZ6VU5QTi1IdXlxaHROc0dtSGlYaU9TNDFXTFI0Qlg2V1JLdUN0bC1ydTRFXzFCME1kdEpPSmFMYkxKQmdvV3h2RDZQQzJOb3QtckxBdWU2QVUwVXRxemR4dGJydTIxN1puM3BzTA?oc=5",
+          "source": "Crypto Briefing",
+          "published": "2026-11-29T16:27:48+00:00",
+          "topic": "markets",
+          "coverage": 1,
+          "score": 7,
+          "related": [
+            {
+              "source": "Crypto Briefing",
+              "title": "Retail investors pour $4.4B into Nvidia and Anthropic in November",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5IaW5PeG50VkRxNFJXaF94U0lLOHl4VkJiUl9JNXIzWU1GZ1U0bmNXamdpOFN4dWUtQjZwTFZzeGhSTjJZTF9tZ2JIUUV4NE0tYWN4SHp3VDhoZzdTSTlCU2hPdEwxQTY2NmdJSV9jMUtycEFkN0lWUENZVjJXLUU?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "software",
+      "name": "Software & Developers",
+      "color": "#2563eb",
+      "stories": [
+        {
+          "title": "Bill Gates warns open-source AI can break bank and hospital software",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTjNBLTdKVENCZTJPQ2pRcmtFcm5HMkpDSy1mdGNHbW8zd29EYmg5aWljMF9HNEhEajRrUXBKU2h1bkMydDFMOWRYblEzZWVDa1hZSVlHVlU5cHBMTVozd3BaejQ3bWtIZUNaMVNCN2c2Qm5VRFFiTk1pYVZpcTFUOXpqTzlmR0lQbTlFOWk0SXN3Ni1Nd1E5ajhkTzdrTzdKdE1JeXZkR3J1NXNDbTFta2pn?oc=5",
+          "source": "Billionaires.Africa",
+          "published": "2026-11-29T22:28:27+00:00",
+          "topic": "software",
+          "coverage": 3,
+          "score": 12.3,
+          "related": [
+            {
+              "source": "shattered.io",
+              "title": "Bill Gates: Open-Source AI Cyberattacks Warning",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZVR0aFpPcEI4MDVGTllFUEZWcVhoVWgzbWp6RVNaVmVDdFdKNExJNzdKWWlkUjNGYzFLNzJvVmZidnhFMi1uWHdKME1pOUFJbHdhT1N1RjZZNnVtbl80MlZHZ1UzZktsc1d1dFhRSUtFSlAxaThtN0d0Tko2VURPYWVDd0p4Y3VLMU9teDg4aVNVUjBLbU9fa1hQREhsbGJk?oc=5"
+            },
+            {
+              "source": "The Times of India",
+              "title": "Bill Gates says open-source AI can now break the software that runs hospitals, banks and power grids; war",
+              "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxOUlhpZmFXS3lIM1NJMnUwcC13YnZ1WGJ3SVlYdk5KR3V6TW1PNGJjTUx0YWZvMGg4b0NTNEhQY0xKLWlUeXhvLXg5NjV4bjNYVXZvNzJoT1hkTHFEM0F0MWtlcjdYdkNSb2tadS1LdVo3M25TVmU4dndBRU14RjZDZWVGWVA4MGdsMXVvSEVQVTlBYkVUUkhqS0hNSzJPMWdqdU9nMndMZmJ2ckxiczZkMHhTQmVTZjMxRUtFTUliVm9hY3dlVFh0NGlaOU5sZ3dCZkxBYUhDajhtOHREQVhsSzMyOGlyTGpwTTQ0Q0h5bTFqTFd5WGNsTjQ3VnNyZlNQaGdlZHBpeTZadkc4THdjMGZlanZlaGxhbnkycDVTbldsclVrQ0kyLS01Y0RpdWU3cll0V2NhNmZ4bmNNTDVNSG1GdEhQaHVqZWxUaEhtTWTSAdYCQVVfeXFMTWJENkVITmFYR09WQzZBTmVUOUpsUHNhaU5paEZ4ZVVtb3BkMi1UN3ZSRjRUOHlUTm55WU1ObUNESWQyTXFTRGFXdGRUdGJ2cDhmRWVlZTRaLWVKT01Gc1ZGNFpUTnJDRjlLUkFuSExnTVZXQks0WElMU2VnOFdWNzVRNzJPUHIyYXYzUXpoUXFkdXV4RW9UVS1PbTBuZEJzR3QySldvWXN4czFzbHQ2eVQ5WnZrX2pjVlFHSmRTRVEwV0F5Y2s0MmVRYzRza3dERGsyZ3dhdGNFOTBXY1dWcThpTXhMM0Nnal9JZjBJdGlKMGdUckFRVjZtQWs3Z0dMSFZLUHFWR3RWcnRBNFFydG1YNzFmSUM2UzNmTmZ4NEFKRlZHQ0FPeWwtY3pTMTM5LUlLZFVpblI3ZkxVeXU2LVZMQkFzdS14RkhreDR3X1Fwa0R3VkdB?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Free Editor Patchy Matches Photoshop in PSD Tests",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSXA5ajYwR016NXdTRHRqdmYtZHFjX1p5bTlRSlZVdFBpT29kNFBYMjlHUGNLWkFHMWtiX0tzNkpXRm9COEpTVTdfU2tWSmExckI0U3pOeWtKOWV1Rk1yRjNERlFyeEt5QmtLbDFLa1V1TjFESjFWLVV1WFFhajZYb3plWDQ2LWpycFlydi1R?oc=5",
+          "source": "Wisevoter",
+          "published": "2026-11-29T19:53:25+00:00",
+          "topic": "software",
+          "coverage": 2,
+          "score": 11,
+          "related": [
+            {
+              "source": "Wccftech",
+              "title": "Patchy Is a Free, Open-Source Photoshop Alternative With 98.7% PSD Rendering Accuracy, Outperforming GIMP, Krita, and Photopea in Developer Tests",
+              "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOZEM0V3E0QkhiNURLVnp4X2gxUHZvYnpZVXM1bk9WZXVGdHZHMEt1TmZMaldYaHl2SEpXQVRlUkRrQmM5MmhRNjFDSkc3a09hQ1FfWV9iMndfWWRfUGpKcG9rbDQydkZ6ak1Eb0N2c1lTX0RwMUZUZkE2OE1uYUpYdFdWRlp0Q0hkWTZ1aG9aVVdoYzAyeEFZbWkxTThITHN0WUxGZDN6SkZVcUtqS0dpZW4temVHN2h1a2g1a3lEZm10eE1BRmtfTUtuTENlSk8tanNhTXNQTXVVTkxuSkwzY254d1Y0cXhtWXp6amJxTnB5UWwt0gH6AUFVX3lxTE1aeWtGTnBJN3gzOWx5eTQzM2k2RExNRXpkVnpmX1hkSFA0RG5qMmJ1SnRHUjFOa2VoeDBXeTg4MWVHaFVFUUJEdWw5RXRHcEhoRVptb3NibkZ4aU5TMG5qVDNQSlRKc3VabW9HWWZLUjdvb1VyYm1yeUdIaGJhVXVCZ3J5ckZLQS0tNWlVRTV3c3lmSnJ1RndTeEcwam9ZcjhjRzBRaHkyYmZ0N19sdC00SGtGYkhEcGlndWFLdG55RExIcWtJdXF0TGVNMXNBMEJ4dU9wT3phOHVPMVVZS1BzYUlYVXBBcmkyOFZYdEhaOHNvU2lzQlNxOUE?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "SAP Secures GitHub Code After Reported Cyberattack",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA0NUkwZWdSSnFacjJSNUdxOVdGRDFHTUtBQjZ2NHdLWlBqUWExcE5QYVE3ZDJyMGF5Q0ItUVpYaWRMWHZJS1NDZnMtRXpaMEI5WkFzUWY2OVNSTmkyRlNPQS1DZkt5dFBWLThJ?oc=5",
+          "source": "SuaraGarut.ID",
+          "published": "2026-11-29T11:08:59+00:00",
+          "topic": "software",
+          "coverage": 3,
+          "score": 9.3,
+          "related": [
+            {
+              "source": "Demokratis.co.id",
+              "title": "SAP Investigates Cyberattack Targeting Its GitHub Source Code",
+              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5BTzRKV1NrSmEzbmhPOHowVE1DZURSUmphZVFZQnh3dFkyQTZsN2hoUElmSnRXRWdpMVBfREVNbEFTOEtDQ0lWVS1fSW03cnRvQ3FWdWhMQUJ5U0dwUVBpam1ub2hqUGpmbGhYbHNzVQ?oc=5"
+            },
+            {
+              "source": "cwibc.co.id",
+              "title": "SAP Investigates Cyberattack Involving Source Code on GitHub",
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HdEtPX0hoYm5oNGkxb2NRUjZaMVRUSUhBT19UNjVLVkdBTHZ2cjZ4TWRiR19pWG1sS2VRLVRIbE84ZXpCeldFdGVldFZPaVgweVloc1llNE1HUkljMlZlRVI5ZGlsWlZP?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "GTA 6 AI PC port: What GitHub’s takedown means",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZWNZNUFVTDhtdGp4RjZfNXBiS3NLOHk2R1l5dTdmQTNIY2NhMUlDQjRiWV9sRERhbU9jWVAtc05PcmtNdXlKZC1QdGJ5d3BOQnRGLTNsdFc0bklxUV8ybXdPbTR2aFpVQkJMd1FHMGk1M1ZndExOWmNjN2E0ZExaRUctT1JnZDF0?oc=5",
+          "source": "NeoTeo",
+          "published": "2026-11-29T21:04:49+00:00",
+          "topic": "software",
+          "coverage": 2,
+          "score": 8,
+          "related": [
+            {
+              "source": "TheRadar",
+              "title": "GTA 6 PC port: Take-Two takes down 3,007 GitHub repositories",
+              "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPalZBcnVPR004dU9ITklDSlFxd1U1QnNVYk96NWdpTDBKVFFXcHZVVlRiME9mbWNwX21yNUxnQkYxSXJTc28teWlpakZCUi14a0QzMml0VmRsc2lBNmZUSFZ2U0VyMUpITFd3MFZGcjhQWlk4Q1k0RmlDbFhLbi1IV3FtZHhmakVReG1EQkRHUFZtdnFNT3hvYjAyNTlkLWtiRmRr?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "name": "Security",
+      "color": "#dc2626",
+      "stories": [
+        {
+          "title": "DWP confirms cyber attack forced it to take pension and benefits systems offline",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90ZjR6MFNuUzZkWjJ0T3ZoWFk5c254NnBqaFBwUUxaTWtJbTBtZGh5TEY4SjEyZ3hta1d2UUg1b3I2V0RpeVpNeXVpUVNJMFJzQk5JUnpweTN1SEU?oc=5",
+          "source": "BBC",
+          "published": "2026-11-29T09:34:00+00:00",
+          "topic": "security",
+          "coverage": 16,
+          "score": 25,
+          "related": [
+            {
+              "source": "South China Morning Post",
+              "title": "UK’s biggest-spending government department confirms it was hit by a cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRnMxcTdzT1F6SWJvbnVGdHFDRENLRmhsdmFLX3VBUml5Y2p3cXkzbjY4WmpRbUtiVl9YVllDMGlBT0JydHByWEU3MXBRSjBRRFllb2gtRlZhNE9mbkg1M29DZFRrLUdnVjMwX2l6WkFQaGxObTJUNm90c1JYRzZnTnRvajBlTndVcFFVVTJKNHpVUHVyeExEZkluRTdTQVVCc1JDUFhxQzFFdkM4eXVnTVFXbFdVVTJHeTk2RHlXeXBPX19RTXI4NdIByAFBVV95cUxQRnMxcTdzT1F6SWJvbnVGdHFDRENLRmhsdmFLX3VBUml5Y2p3cXkzbjY4WmpRbUtiVl9YVllDMGlBT0JydHByWEU3MXBRSjBRRFllb2gtRlZhNE9mbkg1M29DZFRrLUdnVjMwX2l6WkFQaGxObTJUNm90c1JYRzZnTnRvajBlTndVcFFVVTJKNHpVUHVyeExEZkluRTdTQVVCc1JDUFhxQzFFdkM4eXVnTVFXbFdVVTJHeTk2RHlXeXBPX19RTXI4NQ?oc=5"
+            },
+            {
+              "source": "macau daily times 澳門每日時報",
+              "title": "UK’s biggest-spending government department confirms it was hit by a cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTzRxakNDZkZ0MW9hbGpSVTdGR2VrcDlsZXhCTlhTT3BsdEVNMzRQT29zbFM5QVloX1d0cTdiNmt6QklJc01OcmNMaVRiYTZpNkJrQ0I0dzRFM0hzR3ZpQ05BTWhCTXZqUHhqVTlmMWswVWNoV3NuQkxuclVfSDFiR2NyNjZXbHhwaGZLMHZ1Vi1hcWIzRk5aYjJ1UDIzODlrbzd3cTBBZC1QWm03aVBhTE50RFhLdw?oc=5"
+            },
+            {
+              "source": "Borneo Bulletin",
+              "title": "UK pensions department confirms cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0wcWpHck1qWW1tOVp6RzhLVy1UdHhiTEgxTDF0OXBLbmlQVDg3bVdqeTlnaE9rckFIQVBCLVlxUUdhS1l3UDgwNng1NmVwa1dSZTNoaUV1cG0tNXlJMWFSeEYtaFREZ2NRSU4ya0w5UDdPZ1hJYzF2clpDSTQxYnc?oc=5"
+            },
+            {
+              "source": "cwibc.co.id",
+              "title": "UK Confirms Cyberattack on Pension and Welfare Systems",
+              "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9kMHRXOGlpVnlGWUJtTnF3V1lxNm5IMFNTRzZyb2VtQTBRaFVxenpQcElqVmtidVNsOW9CX2NuZjNIcUNVU1hhUGxUR19BNE0xSTFTbnROTE11Z3YyMW1RbVJyYw?oc=5"
+            },
+            {
+              "source": "شبكة تواصل الإخبارية",
+              "title": "Uk Dwp Cyberattack Pension And Welfare Systems: services remain offline",
+              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9HaFhScnctOHBES0pwbzVjdVFIZF9sS0U5cU1qY21DLW1OVWlJdGdjbjdmOU0zVTJHRDNMVmNid2VkUUI0UHFKVzVQVTNYbHBVd1c4?oc=5"
+            },
+            {
+              "source": "Inshorts",
+              "title": "UK pensions department takes services offline after cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRmVCNVk2QVdiTXFtNW51c0ZjWHNRdmdFdGs0SWJXazZqR3cydmFZUnV0bnpLOXJ3cHRrUlJZdUs5VEluS0VLSEZZcXVxRF8zVmRnVmZFZ1l5SldjR1p5TE1yYVlKeXJsc0NlMGw2Y25PVHlyY0tlWWM2dmVzMld2OXI1azZoRzJPOGNMVmNtMlpFc0UtdlVqMmc1OTI1TVFuN3dDbTU1VzdVUQ?oc=5"
+            },
+            {
+              "source": "Muscat Daily",
+              "title": "UK pensions department confirms cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNTFrQzRFS2ZMb0ROTU9MbmNEanNDQjEtMmhGd1gxbGtwQTFUTEFqQzlIRFJHaGtwSDd6NFAzU3p1MmtzWXowUFZGWDRvTlBxcG9ua0Z3RFpxZzItdWhnYUlhaVhWeVpWSUxjeTRDMWt2dlFtRXozQTQxWThpUG1JeXVoamhTbmVQYVpJ?oc=5"
+            },
+            {
+              "source": "New York Post",
+              "title": "UK’s welfare department hit by cyberattack, systems pulled offline for safety",
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdWZTUkpyQWR4bEdMWE5Lc1czWVpicUo1QmpOeW5jUGttRXFVZUhrTVhCUnY5YVAxMkJyMllSOVNVUmFQbHJkYXkzSjJFRnNMdW0zWXJ3N2llREprSFdMaGZyV1ZFRWpnWjh3aHZ5YkswanhfMkRUdFUzRnlPVWtWTC1MaDJJa0luX0ZwX05jLW9lMFlCaV9KdERB?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "College Board investigating possible AI cyberattack that exposed user data - ABC News",
+          "summary": "College Board investigating possible AI cyberattack that exposed user data ABC News - Breaking News, Latest News and Videos",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWlhiN1ZmWUd4cVdWdkJTVXdtSk5XMFZ6UnJtbnlEUFQ4b1p5MlVsN1BzWFBhU1RJanFRajNvNWRWXzNpaEY4Q3FXb3ZSLUNEUkdmbkFSazBTdFFtWDBURmFneWtXYnV4VHdWVFBXQkw2TWVIeEJNelIwcTk1UkptZXczb2tmYVhDcnljV3ZCRWJKV3ZfaktHSnNUaElBdjMzLU5uRNIBqgFBVV95cUxPdUhkRlMzeHRiRVl2MWI3STVMQmt4LV84S3F5bUhRMnlCblF3QURxMXh0WlNQWVN4ems0ZmZqTkdmM2lnWEhGcUVXQnpfR0lCM2hqY2dMTnlUTWFpbkpPMHJZeGdEUHdGWlFVTElBQTdoZ2tzUlpnN3BTTVlyVXJVYldfazlCYUlWX2xnS3dnX21QM1lRQm9vcDdhSXZNdnRyZDMzZEtEd2dVUQ?oc=5",
+          "source": "Breaking News, Latest News and Videos",
+          "published": "2026-11-30T02:42:24+00:00",
+          "topic": "security",
+          "coverage": 18,
+          "score": 24.7,
+          "related": [
+            {
+              "source": "Breaking News, Latest News and Videos",
+              "title": "College Board investigating potential cyberattack - ABC News",
+              "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5NQ1Q0WGNOeXNteDZkenFUc3J0aktLUWFiZUtMYmpVbmtKU3dzcERkU2F3UHlqSjltT2cwcEhwWDlQS0pfdjgzVlVxZk8?oc=5"
+            },
+            {
+              "source": "Modern Ghana",
+              "title": "College Board investigating potential cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1aRGItYW9FMk1yZkRnVlZ3TkpIcUp4aGVZZnhyZDhpVkk5MkZvb1JEWmRWb1U3akVxa3lKZVNzVmw2UkY0dXRIUTd2Rnkwa0Z4aGJCQUc1VDA5SkxkdHVN0gFcQVVfeXFMUERrVndqZzBGX2RfZWhwc0dMQ3VKb3NrdDVWbFhFb1hMMlIwQ2E0VDB6M2lfR1NZOG5ETnQ4cklLenpaUlFrbEJiTkRUU1lwRWVVWDBiMEdGT2ZidGU?oc=5"
+            },
+            {
+              "source": "Goulburn Post",
+              "title": "Cyberattack on US College Board exposed user data",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNX1AySGRRcVlicEFYaWhYNENfcjBTcGpfQjFWSnI3Q2tpYkd2WDRsamFiMEV6cjlhaUpkcHY1bXQ4QWN0alR2YThBZXdBZDRjcVRmZXpDUnUxaWRwRFlKWEQ0cS1rdl9HT09vN0NJUTAxQmRpTy1BSVBsdElTdHFLR0xWRng4YVhCVmdGUmhwSHEtTllieXlnbUhzY1U?oc=5"
+            },
+            {
+              "source": "Great Lakes Advocate",
+              "title": "Cyberattack on US College Board exposed user data",
+              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWVhWQlhhMG8wcnMzYlZ6aF9qZmlfaW5QNlZ6LUk5NlduU3U3bTFxS3dYcmEwbVJ4R3JUQ0NiRXF1Z0xiRlJkSzFNXzBKelFoUlJjMlh1NEJBM3pWU2JWOTJmZmRIQ3F1S1N4anBuN1RtR1p5NXM3djFwWnZwR0x5SDhoWnN0TENXVUVrdWNnX1U1SzJrRnF4WEhjSVNwUkJFNG1xNQ?oc=5"
+            },
+            {
+              "source": "ET Education",
+              "title": "Cyberattack on SAT administrator College Board exposed user data, organization says",
+              "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQbDBvZC01dDY3TlNqSjBEMnFqakpsU1pMYk1JRG1yOWxaZm1lZlcyV0pOLVZqcmJhQmtNYTNYLUlJampZcS1oQXRHTkN3STdpeTZ2OVJ6Z1l1UnVocXVqV1VIS2xkWXltTXVkWUNSRHZxM1NZV0FabHZWRS1OTVNZam9ZYWNTNmFsWGZRUWFjTkUyZExDaVk2U3lKRWhRcWw3aDdOYVZzWXc4NU44M2lSNmFrZHhYWmU4ZTBTUElLdHQwNlFsdWdlTjNiaWFJRjFyY21OM1BTaF9EMmxyZWlpVU9mNER2dWhmelROS2tPc9IB9AFBVV95cUxNYVROUWtRNmNjZTJfV0xQQnBiYlJ1ZjVzWWgwMWNHOEsySkMwbjZZbkVZZXJ4UXBncW51NkR5QWNVeEZ4Wnh5ckFQSnVGTzMtczdDTjNNbWdhdHFvQXp3Um1MNkREZnNfZ25NelNvdk9RWEZrdXJlRlNTQVUtTjhaT0JmWFJ5Z0VNTU0zUm9hSVptOXIzLUU4VUJzck12OW4yQXUyMnZ6dlpzLUlMMXNWVUYzRkdvOGI5a3pmWHMyWXQ4dGRaNnpsckpXUzJXX1pqbWxVQ1VPU2lIa3QyZkhVdHBicDROXzhlYjFrUmc4Y28tY09i?oc=5"
+            },
+            {
+              "source": "Cyber Daily",
+              "title": "Exclusive: Wolters Kluwer investigating “potential” cyber incident following ransomware claims",
+              "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRldPQlozVDB5TGlYbmF5cExaMENIanloUkszTWVLeF9PN3JoT19sMU8xeDFrblJXMXNPZlJtWW5ZcDIzOTJvRzVJYi1aODM3ZG9NU1B2VEN3YTVkalJpb1MtNWs0ZjNpYXdvUmFiSlhrSnJtNWVuUG1acmZSY19TR3pvRTItSF9SbUVfQUE4QTFTR0hPbmxKV0E5czFFS0hvc29PU0NlMzB5dHNydnpkMEpHWU1jZ1ZpU2RpUnVsUDNQS0pTQ1pwa09qTjM?oc=5"
+            },
+            {
+              "source": "Mashable",
+              "title": "College Board breach: Cyberattack on Thanksgiving affects student data",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUWtLY1dOY0ZVR0pmNGNZeU9CTnhlUFFyYlU2djcxWHdLOWJ2SWxBd0ZCd1lfaktiSW10akdQWXpCTnR5WEM3TUwyajdpLUxIaXZRWE9faWVFZTB0c2J1ZEpHS2JzS2tubVBuYWFrdnBfeUZoZXdSaWp1TlAtakkwMW1LSDBQLUhIbjEyQTRJdTg3OG8?oc=5"
+            },
+            {
+              "source": "Poets&Quants for Undergrads",
+              "title": "Business News Roundup: College Board Student Data Compromised By Cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUVQxa1JpZWVwbkdzcjRNY2x1azNBNVdNYlVmU2ZQTGtINGQtWV83dUdCdVVRYUx1T0xTNEREZDB5QVJLM2lBV2g4eGpmRmtiYmhQbGYwVWxlR3R4V0szX2hKMTI5X1hFZjlEdjF0V3MtOG1fbGYwUUl5M21ZNEZPMUtnajh3cVI1VUdGallOMUtacVU4cEVXQTdBZmxXcGlvU2NKUk5qYW9iRzJ5OGFzcmViOUNYMzd2enpCa2N3?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Ransomware Attacks Double in Philippines as Hackers Turn to AI",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1pWURtbHVST0RaVWZvb3Y4V3B1bllyRzRLcGVGbWwzQWZsSjFfRUZ5YmZubkozT1hRY0kydVZvbmdfMFdTS1k1SmxDODR1ZkVodWkxUTV3Vmt0NV8yUEszTnduaWlsbmNSUVFDM3VxeGU?oc=5",
+          "source": "The420",
+          "published": "2026-11-30T02:44:59+00:00",
+          "topic": "security",
+          "coverage": 3,
+          "score": 14.3,
+          "related": [
+            {
+              "source": "Daily Guardian",
+              "title": "Philippine ransomware attacks more than double to 42",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMUFhZ2tKX1FPaFl5NXVIUFBMVlh1aWxLNXdIaHhSSGFIcjlFeFBRQjhZelVpLXk1VGZjandtU3E3ZnE4SDViaTdZX3FpSWloTkw0d2RjOGJMVm5PU0pSaVNUWnI2Y1lZWUxJYVhlUmI4azFONDVkWGJRZkhmTEFnXzR1cmxfSFQzNWp6bVd3bmR1NDFK?oc=5"
+            },
+            {
+              "source": "Daily Tribune",
+              "title": "Phl ransomware attacks more than double in 2026",
+              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWXRfaWJheEtTeGtfY3MxTm8yRE9GVEpfTVlubTZfZHo2dzNOQTVTc0Q5cEIxdFJZVWxhejl4aWYxbjZmQV9JcHpyYTdHUllHMnNUUlYwY2t1Z0lXWTFDVHRxSW9qUzNkVE1ja1ppcTVFdXZwczk4Rmd1eUJCSDlLbVowYTJfRWFq?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "RuneScape breached, dev says change your password ASAP",
+          "summary": "RuneScape and Old School RuneScape went offline Saturday after developer Jagex detected unauthorized access to its systems. It later confirmed a breach that exposed millions of player email addresses and potentially hashed passwords and authenticator information. Service has been restored, and Jagex is recommending that all players immediately change their passwords. While it's very difficult […]",
+          "url": "https://www.theverge.com/tech/1045947/runescape-breach",
+          "source": "The Verge",
+          "published": "2026-11-29T15:02:26-05:00",
+          "topic": "security",
+          "coverage": 4,
+          "score": 14,
+          "related": [
+            {
+              "source": "Mezha.net",
+              "title": "Jagex confirms RuneScape data breach and urges players to change passwords",
+              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdE8tY1MzUlc5TlhTaVZUeXF4VTRUV2FOM05iYVdPN1c5bVMxZ0ttdlRwbDk4ZVFVYzFUV2tGNkRYVF8tNkpuWmpDeHV6R3ZLSDVfMmNFV01lZ2YtRE5zQUhhVjY2Mi0zUUV5YkVZcFJRSElwZ01aS0taOXMwcVhKdlRyZXVaNmU5ekNz?oc=5"
+            },
+            {
+              "source": "Eurogamer.net",
+              "title": "RuneScape has been hit by a data breach, and Jagex wants you to change your password now",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUjNMc19FQUl0d0dYdzgtblIzei12b194U21Vc09XTFRiWTNtdGYzOHpOamVLa1hxR2pjRXVXSFJ3bEcxaFBCZFVRSXBlVDlnOWR6WDFkTm5OVXR1VkQxal9uZDZBMVltRzVpcHRZYlhsSThmQl9JdXNBMEphWC1pM2dPa1NrX2JxSUY0SEFzYjYtdXhJSDdQbUxDZ21YNm9tMFpLOEJUYjJxWWV0YUI4c0xpSGxQamNT?oc=5"
+            },
+            {
+              "source": "Gamereactor UK",
+              "title": "Jagex confirms RuneScape data breach and urges players to change passwords",
+              "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE11RFZ4NFJNOGpwM3d4a29kSktsT2RhVFhYa0syZXpXcnJFbXNocVF5R3ZDYzl4X19HRmpLR1RRMm5xYUV2MUZGU2QwZnVYdnJRdVNOT18yNzV5OUZQajZ5RFVnd1ZNX2ZmM09jellDc1VVWFlCSGtRdXBXSQ?oc=5"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vocabulary": []
+}
