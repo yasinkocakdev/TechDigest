@@ -1,7 +1,21 @@
 {
   "version": 1,
-  "updated": "2026-12-01T04:04:53.7510967+00:00",
+  "updated": "2026-12-01T23:25:21.4736207+00:00",
   "days": [
+    {
+      "date": "2026-12-02",
+      "stories": 20,
+      "headline": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+      "topic": "chips",
+      "topics": [
+        "ai",
+        "chips",
+        "markets",
+        "software",
+        "security",
+        "policy"
+      ]
+    },
     {
       "date": "2026-12-01",
       "stories": 20,

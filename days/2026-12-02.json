@@ -1,0 +1,645 @@
+{
+  "version": 1,
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-01T23:24:02.0595822+00:00",
+  "model": "gemini-3.8-flash",
+  "stats": {
+    "fetched": 506,
+    "stories": 20,
+    "sources": 90,
+    "feeds": 14,
+    "feedsFailed": 0
+  },
+  "headline": {
+    "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+    "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
+    "tr": "Nvidia CEO'su Jensen Huang, Kongre komitelerine verdiği ifadede Çinli bir casusa hassas bilgi aktardığı iddialarını reddetti. Olay, şirketin ulusal güvenlik incelemeleriyle karşı karşıya kaldığı kritik bir dönemde gerçekleşiyor.",
+    "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "published": "2026-12-01T21:10:26+00:00",
+    "topic": "chips",
+    "coverage": 27,
+    "score": 34,
+    "related": [
+      {
+        "source": "WSJ",
+        "title": "Nvidia CEO Says He Doesn’t Think He Gave Alice Huang Sensitive Information",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQ2hmSGM0dDNNNDU4bUtTZjAzcTlNVFNTWGRaQUVrUlNNMXJoaGtOcjJnY0pJZnY1Q3YtM1drTHRQRjVMODU2XzAyUWpUS1F5X2lVRGpJOVVzV1kzSXFUbmVLN3VhZElGUjJJRV9VWE1WbnE5OXFpb09HenF1WVlVbmdaMml5OUlUXzZHN2pTOFhvaWpHR1NvbHhBdWJPZmRFNl85MVdNX3c5REVkS055QXMyUnAzWFN1VEpXcU9kWllQN204QlR6X3ZKYw?oc=5"
+      },
+      {
+        "source": "BBC",
+        "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40enU1MGdKTVZPc0ZhNGlfbk5WMlYydWpKci1YRVRQTDhMS1QtbjlqXzQyZ2V2cldlcDJDOUxnTFU4eElDOGVGekJkWEdjSDZqbTk1eDdoeV9oTVE?oc=5"
+      },
+      {
+        "source": "Breaking News, Latest News and Videos",
+        "title": "Nvidia CEO Jensen Huang says he doesn't believe he provided sensitive information to Alice Huang - ABC News",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTzREVFAyVUtiSEtZYzI2anNPTTN4ZzF0bnY3ejVZZEhoWE9uMUNROGMyVGhzV3pfbm1SUS0tZXhIUktMZ2V5MmpLVTBabkhNa2dBaDZUYjd5VHp1aDZCZzQtWHJKZldZWW9IOWZDa3E2Qjk2UG5mUVJwaXFUcFlJRTN1TUlNaVVEVkxnZXgtWF9SN296d0ZhRWZST214SjMwMWVkbXRn0gGrAUFVX3lxTFBycDJoLXc2cjAtR0dXbFJzc0UxYWt0QUhMekc4R1IxQXpxRlFHbVdKY3RiemRWN2Zpb1dsZWVxMHZYRWd6Z0UySWc5eFN5MkVDQzZfVzBFUjZ4UjVTdWRRT2pGRFV5ZF9vc3RfQUtpX1lYX25mcHQtN21KTWc2LWZtRmZqY3Axa2xTM0otSFk3RUFLOXk1dkRlbGxELUZFSEpxSFJJa2tiWHdNcw?oc=5"
+      },
+      {
+        "source": "USA Today",
+        "title": "Jensen Huang denies providing sensitive Nvidia information to Alice Huang",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRFM4eGlNd2RzQVRSRnV3UFMyMUVVTUNBUDV2SFdWZUJzU3phRmd5ZVlHRUVFTGhmQjI0WkxoNTRNSjBnS2d0N3dwNlphbWotOURFWVpXZFZiZnZLNktqQTFaNkxvMTJCcVhXOHNmNWtSTS1IbTBzRXpPa3o2d0NhMThWS2xuMnNFRGdSMnZpUkk4M0JSb29Vb1V6M0M0dWRVUGVXV3ZrTXl4cnVtTzVKSmJn?oc=5"
+      },
+      {
+        "source": "NBC News",
+        "title": "Jensen Huang says he doesn’t believe he compromised national security",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYTJrVmVqRmpUaUtiWjVzdzdnTDJoVEZiNFpaZTNGY2JjWTRuWDhFeEs3c2pzZTJ2Z1NnVTJKbmh6dUpFRm9wd28xemFvRVRzZ3VJMm84YU9QUFM1MVgwNUJIblVwdHcxd1lzaHJvTlNyVm1uLWV1WHhvWXo3aUNxZ0FBay1zZGNfR3ZkVkpjOXlEbkVyMlhjU3NUSXk1WVgzVWc?oc=5"
+      },
+      {
+        "source": "The New York Times",
+        "title": "Nvidia’s Jensen Huang Tells Congress He Doesn’t Think He Revealed Secrets During Affair",
+        "url": "https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html"
+      },
+      {
+        "source": "AP News",
+        "title": "Nvidia's Jensen Huang tells House panels he did not believe woman with whom he had affair was a spy",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTWNOTHFjNnBIWnBnVTJKU09fdXY0N1NfeWZMREU0SFZoRkUwQnNCRmFzbDdGazdqOV90dWl1UnZyMmxGakl1b3RjUUZsX0VLS0Y0bjZReUR4U2JMOVFGSDFVTHV3dzUydUd1TmJqTTlvX2FHbWRFdExyZHhUemJMWWxUQ1dyd3FUYmhmLVl2djQ5alNpRUtKNjc0ZU81Nm9GaDB5cmRheExBdw?oc=5"
+      },
+      {
+        "source": "The Washington Post",
+        "title": "Nvidia CEO Jensen Huang tells lawmakers he did not believe Alice Huang was a Chinese spy",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRTRTblBDZG9ibmNDNzZnTVNNM0lId052Q3p0WkNoNS04R3BwVHpqaF9nVWpIUlZ6RHdQZGxMcUQxenlWZlA0STJaWEx4anpOVkZ3SkJIMVVLTzhkaHhDS3MzbWdYNE9TYXpOc0NsVUplZ1BvX0hCY21kQjdSQ0xPb1lBQVVYUGlQOVdOZU5sVWZoN3FIbjR3LW5RTFhFOVhNNGVka1paajBXd1E1YVJSdmZsMA?oc=5"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "ai",
+      "name": "AI Companies & Models",
+      "color": "#7c3aed",
+      "stories": [
+        {
+          "title": "Amazon unveils new open-weight AI model, faster chip at annual conference",
+          "summary": "The introduction comes weeks after a report said the Trump administration was looking at requiring companies to disclose use of Chinese generative models.",
+          "tr": "Amazon, yıllık konferansında açık ağırlıklı yeni bir yapay zeka modeli ve daha hızlı bir çip tanıttı. Tanıtım, ABD yönetiminin şirketlerin Çin yapay zeka modellerini açıklamasını zorunlu kılmayı tartıştığı bir dönemde yapıldı.",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSTA1VDkyWkIyNExZTjVoaGNHVWhuT2EzMUFfdU1ybHFiU19tNEltR1p4MG45RW5oU1VoSFlaSDFOTzZhVE5xTXEtbE0tek9QSFFuUlF0XzN4N1FIV2VSZEstUVJUa2RFN201aE1hT0RZa0FBN1lJRHlJNFZfaDBaVEIxSXFuOWE1cGtESTVvdlByWjVYMnFUX09ITWpDSTBIcXBLZmdjTlE5NlA0aDRidXNxTS03blhTajYtUkpDNm5HWWtUNHdMUjB3?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-01T21:01:31+00:00",
+          "topic": "ai",
+          "coverage": 18,
+          "score": 28.7,
+          "related": [
+            {
+              "source": "CNBC",
+              "title": "Amazon unveils new open weight AI model 'Ergo'",
+              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWHp1Mmx4R2pqR1AzdXptS1l5dVZVNzRTVlVha1JJT1YtWFZMZ0x1dHlGaDNvM1RWMmM4WENlTFVPVm9UWmNQb3NoT3pvTkp4WmdHMmIwd01jUUhVaEpxN0h0UWx5RmppbThFam5GVGxENHo1YWdXRHdVM2ViWjJzQzlWbEZsUEdQTjdLMkVYQVI?oc=5"
+            },
+            {
+              "source": "WIRED",
+              "title": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbjhaTEkxMUtKTG4wS1lrdDY0T3JXNEdfNWFYak53dlZUUTljaWdBcEI3UXhGRnNYczg5dEo4WGk3c0VXaVkyMnNSR0ZMM1VqbW9zVnhzeDJkbUhybV9BQ2FoRWdRaFozajJoRXlVRXJYV2Y3TFR4cFNDQm5aU3dqWDN4cTRoeGZGUk9xUUZsRklLdGMzdVJZRk9ZdDc0bTg?oc=5"
+            },
+            {
+              "source": "Reuters",
+              "title": "Amazon's AWS unveils new software bugfinder at annual conference",
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUkRwczlKcmJFZXY2Q3ZZWHdoRmNtdnJmamNnaHQtX1h5aHdBNVNQbUY5MVZQc25aUzF5aVRIRTl6LUFuT3Z0VUVqTDhxSGRrTFdKNjJoVUhFQndzcmRIN0swbEVsandXQU1jZHNrWTZIQ0R0Z0ladktYWlBDQVlqV3NyUE1IZ1hBd0FkSDVGVHFYeW1fcDdQRDBpZlEtN0g1Q1dTOXBxSnZBMFE?oc=5"
+            },
+            {
+              "source": "TechCrunch",
+              "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+              "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+            },
+            {
+              "source": "TradingView",
+              "title": "Amazon Unveils Project C2 to Detect Software Bugs AI Models Miss",
+              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNX3pxcWxDN3F5dHM5QnJjR0dvN1lOVmtCMmk3WG5XM2UtZjZSWnNyNzIwVlJPMmJKVF8wTWRYeGJrM0dLQWJUU3h2N3lMRTF5ZDFKSjVINnd5aDRQdkJWX0hoRW5DeFZnLWU1Q2dsbkNKYzByX2o4TXhrVWNuamh5Rk5PbnlaR0dCeGFsZG1HMlhhTkN4V2p1a0YtVEtxRFU0Vzd4TmN6OWE3NGh4c01zRzl2RTNhQnVFdXdpX1N4VWVJZw?oc=5"
+            },
+            {
+              "source": "The Times of India",
+              "title": "Amazon Web Services’ Project C2 catches rare bugs top AI models miss, company says it has found 800-plus",
+              "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOTER3ZjhrWW5SNGoxOFlaeTNMVU4wZkpneVdkNThXbTkyVWlCZ292em11VDJlRkdYN1owNkFuTmVSTFB6YldGNllSYVFUemVtWG9UNTVDc3VxdFlITE5NQkNzU3hnM0RJbVZ2THVHcmdISXNBRlJQdFdweHpxSlltOWhhb0Zhc3F4ajkyWWdfdWVOUXhueDlhREtjcGR5T1ZXUXJJdS1ROGtDaU56cjVubFZYam9Cb0M5UDdoeEZvQmR3TVlaWE5aRzhzLV9CN2pCbW5NTnA0M191Ymd1R09WWVJqVkFZdzN5cHJsWGFUelJpSHVpemZMTFo4TXNvVGdiUzJvcjNRRm45YjJfaHlhYU11YXJxcTdsWmpNQ1Y3TG5aQ3VsSWdQc0Nqcy11Y1p6NFJyUjRJZ2dhUdIBvwJBVV95cUxOdFJnZHpSemo5Qm84UUZYdFhBNEdmeHhxNkk2YUM3V2V0Snk1bGFWcmVnZmNOcy1nVG90b1JVbWt0dnZYWkZOOGg3WWtFRDhfWG41NTYyRmlVVmlmUlRNRHRqZWVxUDFuQTVTOGRrX0pzY0tHY2NyQTZVRWk0QUJGbE5rNUkyaEZ2MzdjNlVlUDFxVXVLZWc0Q2o5QVRFc21vRVRhbnVRbWJqYTdBN2Z0Wk9rbkoyWURINTFEdHlWUlRRT0F3VE1kb09GX0ZRcnk5SVBlNmM5OWZoN2tsckVJMUxodkNlbVI0X05aejZoMS15SWZDbERUZ3dLQlRBa0pxbTA0bGg4OTRzYWpneXZOMFNVWTdhejZtV0pGbm9TQnBfSkRLMUdkemVUMXIxY2dEbHN5dzh1M1JpMkJXaDJv?oc=5"
+            },
+            {
+              "source": "BigGo Finance",
+              "title": "AWS Debuts Project C2 Bug Finder, Logs 800 Flaws Across 22 Open-Source Projects",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE94dEJaM1Y3N0F4TXRLN05kbk9Fa0FpZ1NMU2hhZGRYTEJmR2RNMjNhbWNzTjBpRGFTYlJPcGgwNlJPby0xSGR4emlOdlh0bHRyRVFWTFpJMHVhNTh6aXNsVF9HR2d5TE1RcTVYbHdKQ1l3aFNRSWc?oc=5"
+            },
+            {
+              "source": "FourWeekMBA",
+              "title": "AWS’s Project C2 Found 800+ Bugs in 22 Open-Source Projects",
+              "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONTdfY0tFOHgwXzcteUh1MEdpMW9DUXc5RGFjZ2RKSHJ6QzFkN2ZWZ05jTlB3WDhZc3FnZllFYW1OOEcyZWJkYVZVWGw2YTF4N3JxTkJQb1Z4b3B6V0REMUFJWWtRLUt5ZkhyZ0NfYUVtUG5RTTBzTktyZWZQLThYMTlFajI3MFpSWm56SUtR?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Meta’s Muse Charm Shows That AI Devices Are Poised to Rival Phones",
+          "summary": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.",
+          "tr": "Meta, telefonlara rakip olmaya aday yeni yapay zeka giyilebilir cihazı Muse Charm'ı piyasaya sundu. Bu gelişme, yapay zeka donanımlarının tüketici elektroniğinde akıllı telefonların yerini alma potansiyelini öne çıkarıyor.",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObndUWjhyWXdfdmFGOHVYLWFyVm1zaHRGX3UwZm40Z3N4THF4WUU0bGlJTDVRWmt5bE1CcW00SzJ2bWltVnV6Xzd5TkNaLU10dVRXTkNrZHJsMGkwY09vWGxScm5BYUZ6aHhtc3BvX250RjVZa3NLbmNiV3RkZ3ZsS010Q3lDRnNsLUlZU3JVUkszYi11NlNVTHJPbVI1UC1IcThUemJLeUM0dHZYcWJLbGJCdlpXVUVF?oc=5",
+          "source": "Bloomberg",
+          "published": "2026-12-01T17:31:06+00:00",
+          "topic": "ai",
+          "coverage": 7,
+          "score": 21.2,
+          "related": [
+            {
+              "source": "TechCrunch",
+              "title": "Meta’s Muse Charm is officially on sale",
+              "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/"
+            },
+            {
+              "source": "CNBC",
+              "title": "Meta’s Muse Charm will cost $299 as company tests whether consumers want AI hardware",
+              "url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html"
+            },
+            {
+              "source": "The Verge",
+              "title": "Muse Charm launches this week, and it’s going on sale today",
+              "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUkt0Yko0ak9qbmJLaDRkOV9hSXE0WjhfX2kya0xpMWs5RnQzeWdDYXVzbGs2akY5UFA4TmQtQ2tRdkJETXB6dGVDSHFUSWQ3enA4OHBzNHlRV21Vemo3QVQ2WkgxbjhTSnNkM1lWd04tLV9WNTVCZzZWR01uSmNOV2ltOHN1aXlBQjJBS19YNEwyZw?oc=5"
+            },
+            {
+              "source": "Yahoo Finance",
+              "title": "Meta beats OpenAI to market with $299 Muse Charm AI gadget",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZW8yc2NFZmxyYXpmZGkxVTlCcFZCQXdtSXo5OTZjWWNfUTNFVTNQdFhudHVUdnFnSmZLUzRIeTB1UHFMNDYxSk9oWGJKVnR5Y1ZmbUdlYmpEY1ktcDFJQUtkSVFVREF2ZTIzVEd2czVSUi1ZcU12T3BpaUhtSl8tTmxnbF9RZ3UtT2ItYTROUThkcWVpZnZQX1FQZXItYzROLXlNaWhRSWprV25oQmFfdzE2OTVTSzBF?oc=5"
+            },
+            {
+              "source": "Benzinga",
+              "title": "Anthropic Stock Is Trending Today: What's Going On?",
+              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMjVOSEUycmlOWWx0RVhoT3VTMHcxdHczUThtWEQ1TFN3bXljbTFFSmpiWnZfVWFXM3ZCY2hwaVN0V3oxMHhPNHhkZFpaQjBBaU9ZWWpNOTFoSE4xUWJaYTN2UVNIRU5ZMXhVTTVLMjZLdUlkNjVITG52ejVoSWctNWx6Yzh1Zi1EZUNOMm5aQUhRazlza1d1Yk1NQUNWaXQxTEN1ZWluVlBaVmJEenc?oc=5"
+            },
+            {
+              "source": "Barron's",
+              "title": "Nvidia, Cerebras, Bloom Energy, Anthropic, Marvell, and More Stocks That Explain Today’s Market",
+              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBBTFVqZHRjQUMyQV9ycnZxa0k2SVhFSGhESHRsRXB0OUpJMWFabmJFYUotNnIxTTRuZXUyeEU5ZzBPcFBDNF9WYXpXbEJsYXBycnZtWDJNSlZITVhDMFFDbGs2WnU?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "OpenAI expects cash burn to surge to $45 billion in 2026, The Information reports",
+          "tr": "The Information'ın haberine göre OpenAI'ın nakit yakma oranının 2026'da 45 milyar dolara fırlaması bekleniyor. Yüksek model eğitim ve altyapı maliyetleri şirketin finansal sürdürülebilirliğine yönelik soru işaretlerini artırıyor.",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeGpoVm5HNjVMaHRfTkhPOEhleW9SbGlzaTVjUmxNS3N3aVhleFJHek5pbmh6SlZpdnJiYmd6aVdoOGhpSjRucDhENVptV0pVRF9ScXVvUmVRdnRoeFk1N3BFeEFkMDNxZVlnMHFjSEN0WG5Lb1MyTHZleVZmazR2aDBCZWpKRG1zeS13Nmc1WjN1RVFiUmkwZXFJNFFVNnQydWxpVk5yOFNRVlByVmc2Tk5yTQ?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-01T19:16:44+00:00",
+          "topic": "ai",
+          "coverage": 5,
+          "score": 18.3,
+          "related": [
+            {
+              "source": "Bloomberg",
+              "title": "OpenAI’s Cash Burn to Hit $45 Billion in 2026, Information Says",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTDdreWVmMzFVaDNpV1JlVmZPVlN6MmxieFV0cmNMeTZrcUxsTE5KemdRS1owUVktWmNUQXZTRVc5QjBBNS0tcFpIRDFXbEdiOWFmdHViOXZ1MVNFU2I3N05IQ0ZRMlgyVmZOUXNvSlBBQW5BYTNtZlZLX1U1LVVPM1pTOEJTQnVxeVZEUFB1VHp4emRuMkozbTM4V2FGWmo3MXd5bmxrZmYxaFFocFI0Z2d3?oc=5"
+            },
+            {
+              "source": "The Information",
+              "title": "OpenAI Expects Cash Burn to Surge to $45 Billion This Year, Above Forecasts",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOV8zYjRkUmgzWHR6bjV6NHA3dVRMV1pPNjFZWW0ybWczc0d5dUUtVklSLU51cTgzcDZSM0NidUw2OTZnVFd6NEF2WVNUWUduLVlDaXRBdzJtUGgzMlN4ZWw4cUJjOHlCN1V3eUh1S3lUMGl5VmRacWRROENKbk1mTEdrOFlRNDJUa3l4UGZQUEplYkd2MU1nZ1EzOWo?oc=5"
+            },
+            {
+              "source": "PYMNTS",
+              "title": "OpenAI Raises 2026 Cash Burn Projection by 80% to $45 Billion",
+              "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdWRpQndhQ1JhbEdmOVI1ZnpHcHM3TURLSW9WWDhmNFJHY1czOF9HekpHN0RQa0dZQU50dFlkeG5GS0VzOW5EVW5xMFU0Q0lhRzRXdkRBa2tqLXRYYnlOT1R1dkYxMGM1TVRfS09DRS03N1dtWlM2eGFqZFpsNFg1elpHR3YxQlhHZFZZcWtyYWZ0d2hKT1hIWWI5TGkyR2U5M2k5TnhCdnUtV1A4ellEN0tpMWRLcXdCLVd1YmxVd2hPY250?oc=5"
+            },
+            {
+              "source": "Yahoo Finance",
+              "title": "OpenAI Expects Revenue to Hit $105B Next Year Despite $45M Cash Burn",
+              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQ2VGQnBOdDE5a01tRjYxdml1X1ZkUGxhVXBDV09jSGFXaTM1OHVaNGgtVndYVFNyNXlDN21aNlJzTkZtWGJYa0pZT09ORGRpSGR1V0FGZHBXaks0NXVFMzdOV3hxTkd5VFR6elpiaFduay1WVTc4YTgxd3RaS05WNkIyc1VGbWNncDJjdUN0ZG5jZE01NmVMbHd2Yw?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "OpenAI struggles to close $20 billion fundraise as investor doubts grow, FT reports",
+          "tr": "FT'ye göre yatırımcı şüphelerinin artmasıyla OpenAI, 20 milyar dolarlık fon toplama turunu kapatmakta zorlanıyor. Bu durum, yapay zekaya olan aşırı sermaye ilgisinin dengelenmeye başladığına işaret ediyor.",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQa0JPTG1nelJnd2k0SllSRjZPTEtoQXQtTFpBcUtLNjNHWDJfUUZrQlFkSzFFakJTSFZuRzA5RVFDU25PZ1JpUC1CRnRNNzNFbjRUSFBoemZwZXFkM243dWkyaG9HRkVER0hqdkVNREJsSGVrYVlINFdrMWFBeTJHMlpfWWNnbGVZNFJPTGJYb0JTMHQ5ZmRJZnBWMkFYSnNjeFJUNTE4YllUaGFreHdtaGRub0hVaUN0bE41Y0M5QXpEc2JUajQyY3M4cw?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-01T05:12:00+00:00",
+          "topic": "ai",
+          "coverage": 3,
+          "score": 17.3,
+          "related": [
+            {
+              "source": "Gizmodo",
+              "title": "OpenAI Struggles to Close Funding Round as Investors Grow Skeptical of AI",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWGhReXlDM0RSN0FjQkxBNzhQbGtEa05xdDhPVDk5YVhfM0hwQVJodTgwcG05TXgzdl85OHlIWTJQc3pxR2FNckFuN0YyOG9QODBYTk1KRmZveUNYYXNSY3RzVExBUVU0UjJ6empsVHI1QTRDNWhiVWZnb2pJd3ZKNmxiY2NNeFhhZ2J2QmFhU2NtaUFWQk4xdjc4RXhXVGRMTUhmWmV3TQ?oc=5"
+            },
+            {
+              "source": "New York Post",
+              "title": "OpenAI struggles to close $20B funding round as investors fear AI trade: report",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMkJaaE5hamFVNS14aHBGR01iaVc1Y1pDYVgtZDU5SXd4YzFnMFlaNFUwMEdvbVNiOEN4R2EtNWtlOF92VWR4dXFaRVZaeHU4OW1SSHRUZU01Z1ZUZWoyRDllMVdQMzNwYlBwc1ctVVU5NG9OV2tpNUNyM1otbkpQdEdiMWluR0czSkZ0Ry11bWQycF95cnFzQmRnX1RFemdzbXk5OTk2Ykswb1M5aVMydVI1UnFaRGFJ?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chips",
+      "name": "Chips & US–China",
+      "color": "#0891b2",
+      "stories": [
+        {
+          "title": "Nvidia debuts supercomputer for space data centers amid lawmakers' scrutiny of CEO",
+          "summary": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
+          "tr": "Nvidia, uzaydaki veri merkezleri için süper bilgisayarını duyurdu ancak çevre düzenlemelerinin projeyi yavaşlatabileceği belirtiliyor. Bu hamle, şirketin uzay teknolojileri pazarına yönelik iddialı genişlemesini gösteriyor.",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNaEUxTmVJV21VVlFHZUE0QjJvb2FJbEpLajROa2ZKWFdSRndqamNONEVnYUctTHJnMGRaWlNtMklQTVFRN0hDcWNvdWhDWU0zNTdKbEVtZ3h5cGpiSXl6MVY0WVI2NlBTWWlqbWtHS3NkRlFwY0JmcHVZX0FxalhQNFd3NXdOazNyLWdNZmZvUmVGdUNhX2VuV1lQbEhpeVRNT0UtdXFaZXRyWC1nTDF1ZVZFRDhPdV9rZ3ptZmtBbmFnQ2RQMlJTdXNxeGlFZw?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-01T21:02:11+00:00",
+          "topic": "chips",
+          "coverage": 8,
+          "score": 24,
+          "related": [
+            {
+              "source": "Semafor",
+              "title": "Nvidia, SpaceX plan data centers in space",
+              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNDNNalFwSUtsdFptQ2ExZ21rQzdhWDF4SjA3YTBURkQ5NXYzZy05d3hlMEpOQjBqT1BrU1JweVNiOFN3d1ZIdGFuc0tqalhPbnNaUDRSdjhPSWVmSDdXV3ZZVUVVSFBNYWU5dUhaZEh3R0tTREZQQ2Y5QWs0Z0swWXljend4b3RDSTRn?oc=5"
+            },
+            {
+              "source": "Yahoo Finance",
+              "title": "Nvidia debuts space-based AI server for orbital data centers designed with SpaceX",
+              "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSEJhbWNaZEFyR1BZSkVQdTZacGtDQVktcEU5TnQ1NTBEa0ZwZl9iMDJqUGFVOENtUFZSNXdFR0dFM0hTSnVIWjZROHZMSGtpOGNGOFgzSDZhNGVkbUYyUUNaTTdsM1hfZUxoQ0RNYkk2SFE2akFBQ0VUZ0RaQVB1NWQwbHNsYnJ2Njk3ay1QbF9FZ2RVMVIzTE5VOG53U1FySnA3Mzk1Y2dRUUtNX09QTjVPRGZIMmo0NnFOSlhfSVk4eU5kVDJyWW9wUUZuT042NE1xRjI5Mms?oc=5"
+            },
+            {
+              "source": "TechCrunch",
+              "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+              "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/"
+            },
+            {
+              "source": "CNBC",
+              "title": "Nvidia develops GPU system for space that will launch next year with SpaceX",
+              "url": "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html"
+            },
+            {
+              "source": "Via Satellite",
+              "title": "Nvidia Debuts Computing Platform for Space, Working With SpaceX",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeVEzX2Q3OXVIX2JnVDhTNmg4cUwwNGtDdmNSaHcwRlJFOFFqYmoyMi1mU2ZLNUEwMVB5ZEZFNnR5YlBULVF4dWNQdldoZ1pwOTdwWTRQd1c2SFdHYUhyT1VDa21EdmJwaHBPa0laNlhlcFZOcU5yOWlfWm5XSXV4R3pVdkU4Z29ncU5TMUFMajRGWVNxN0NpZkZFSC04OEo3ekNtY0R1RkFJUEVwQ3c3SGNvVFJ4dGc?oc=5"
+            },
+            {
+              "source": "NVIDIA Newsroom",
+              "title": "NVIDIA Launches Vera Rubin NVL72 Space Computing Platform in Partnership With SpaceX",
+              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVFlnZ21WWjE5R2xDUE9HeW1lVnFGeDNhTTNsdVlSSkEtZFA4MnpqUXdCbktDZzJhSGl1OU1Ia2NLUWxTSXoxSlMzSURHZ3ZGTEhMLUdlWUFEMV8wUEV0YUxZZ1k1UVNLd2ZBaEhKSE5BcE9BdnBld29HbGpRaGdvMWRmODl2ajAxS3NXUm84SllHeXlHa2ZxazBQeEo3dXZGcUtlRW1tb2ZyRC14c1dfWFpxVHExaXRwSTc0?oc=5"
+            },
+            {
+              "source": "NVIDIA Developer",
+              "title": "NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents",
+              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPOFhwM3A4YlFCZ2c4RzhFRlBOenMxWmtlLTVVc0RlMHpvNXRwdTBSLUs5VlJIYWpTdll3ZWZjRjFpWlFGcFh3b2lUUjNERDFzRzNINmozdWMxY1l4TVdUYnUzZm9hOTJIMTJoX2tDWHVjUEFCQVlvek04aEJtVU9tR2VjZDJqLVlEd09FbTRmc3dyRkU1TzFmaHRqVjFnREFHUDVzNmk4UHN6cjJmb2JZX3BkcnJ0RF9RdnlZWkEwVi1YVU1HU1E?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Restricted Nvidia Chips Found at Firms in China Linked to Alice Huang",
+          "summary": "Corporate filings show that nearly 400 servers equipped with some of Nvidia’s most powerful A.I. chips ended up at companies tied to Alice Huang and her family.",
+          "tr": "Alice Huang ve ailesiyle bağlantılı Çinli firmalarda kısıtlanmış yüzlerce Nvidia yapay zeka sunucusu tespit edildi. Bu bulgular, ABD çip ihracatı kontrollerinin baypas edildiğine yönelik endişeleri güçlendiriyor.",
+          "url": "https://www.nytimes.com/2026/12/01/business/nvidia-china-ai-chips.html",
+          "source": "The New York Times",
+          "published": "2026-12-01T18:36:37+00:00",
+          "topic": "chips",
+          "coverage": 2,
+          "score": 17,
+          "related": [
+            {
+              "source": "The New York Times",
+              "title": "Restricted Nvidia Chips Found at Firms in China Linked to Alice Huang",
+              "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAyV0MyUVdfMzViSXh6YlM3ZHdVZWtfSVdMQjA5SGlpNWM1MUZsS0ZhLUNRcDRyeHFHU3pEOVNBdkF5S3BfWkFSNERfUnViZmd5YTZRd0dYNU10UW1wVU95clRMM29ycjBTSEdHWHhBMHdhc1NBM2Y5b0ZB?oc=5"
+            },
+            {
+              "source": "Forbes",
+              "title": "More Nvidia Chips Found At Chinese Companies Tied To Alice Huang, Report Says",
+              "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVE5OeTN3TWhBRjVfc3JjSllDTm1HdUNLUUVreHRSTi05TVVwZDFqcUR4R2NZOUhDMmhMMTBjQUl1bUlIODVWTWpVcGZVbEFpakNLTGxiaXg2NHNQQ2NqM21QUDc4cTdoWDRiNXNWbGhQaDFwZ05HQVcxOUZUTFB4X3RWVTVLVS1uaEkzeHpuWnZabm1nVmJwOXpJRnZzSy03V05OS05jR2hzMW9wRklpZ2tqN21WZ2RSUWxSdnhpSDlHRGNt?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "GOP senator floats Lutnick subpoena in Nvidia case",
+          "summary": "Lutnick has come under scrutiny over his handling of Nvidia, which is embroiled in controversy over CEO Jensen Huang's relations with a Megaspeed executive.",
+          "tr": "Cumhuriyetçi bir senatör, Jensen Huang hakkındaki tartışmalar nedeniyle Lutnick'e Nvidia soruşturması kapsamında celp gönderilmesini gündeme getirdi. Nvidia'nın siyasi denetimi giderek derinleşiyor.",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeVNIRFlsU0I5TkNJUVFJa1ZQUGgxeENybnJMXzNXWEVRUTBDM1AzejJLU3Y3Q2FjWE5rMXBYQUtfX3VVNmQxZlhLam1TSDJGeE1WdGlQeGx2aHZabTlQY0VRUE1LTXZmMl9ZbFZ3OEhjbjhnNVc1VldLNXVJaUVqczhFSEpfMnp2c2ZRNUd4bkpEMnZkQVE3NkZxRGtNOW8y?oc=5",
+          "source": "The Washington Post",
+          "published": "2026-12-01T22:59:19+00:00",
+          "topic": "chips",
+          "coverage": 2,
+          "score": 14,
+          "related": [
+            {
+              "source": "CNBC",
+              "title": "GOP Sen. says he’d subpoena Lutnick if he refuses to testify on Nvidia",
+              "url": "https://www.cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html"
+            }
+          ]
+        },
+        {
+          "title": "Video: How Nvidia’s A.I. Chips Were Smuggled Into China",
+          "tr": "The New York Times, Nvidia'nın gelişmiş yapay zeka çiplerinin Çin'e nasıl kaçırıldığını detaylandıran bir video yayınladı. Küresel teknoloji ambargolarının pratikte nasıl aşıldığı gözler önüne seriliyor.",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPc1l4N3pLTW1tYVhJaXdhS1lSOF9WaDdwVExFNWdOX0c2UHEwMmJWeFc2V1Fmd3owXzNXNnM2enk5UFN4Qzk5YmVXWURLd2pKWGVYN1g0MjFUN19CTlZoaGlYSUYwVG1tb1hrX2ZQcW9HMnpNVXkzTXJxeEVWejJTNXlXVUhhdkRpY3Z6V2FYZS1HaWt1dzFXZWxXRFdyeGZvRmNEZUlncng?oc=5",
+          "source": "The New York Times",
+          "published": "2026-12-01T20:41:23+00:00",
+          "topic": "chips",
+          "coverage": 1,
+          "score": 13,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "Markets & Big Tech",
+      "color": "#16a34a",
+      "stories": [
+        {
+          "title": "Nasdaq, S&P 500 Extend Rally to Third Day as Tech Stocks Gain",
+          "tr": "Teknoloji hisselerindeki değer artışıyla Nasdaq ve S&P 500 yükseliş trendini üçüncü güne taşıdı. Yatırımcıların teknoloji hisselerine olan güveninin sürdüğü görülüyor.",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRXZUWFY3dWotRXZGUXRwQXJIamxDeU1FZmZOT3NDVWhHQ2pfMFNlc2s5c09rVzBhWmtfZ19JcHJ4TXQ4SEFnUklZNTZXd2xLRW5wVVBXUXlqRkthc1RLbTVNQWdpTklMeFFsdFlYb050QnpfSFVqeDIzeXpEa2hvSU8wQ3ZGbGpMc1VPYkU0clVMbVpOQXZTajNJTmRxT2VFMzNEN0ctSzRGWXJ0bXdleGwzRQ?oc=5",
+          "source": "marketscreener",
+          "published": "2026-12-01T21:26:42+00:00",
+          "topic": "markets",
+          "coverage": 2,
+          "score": 15,
+          "related": [
+            {
+              "source": "Yahoo Finance",
+              "title": "Anthropic stock holds gains after stunning rally",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZkRqcXRoN1ZTTVYwTkVPaU9jdF9wcXhzMm9RNVcxT3F4WFZoRlBIcmI3d2ktaUxSSU1NLWFFZWkwUWN4cHpuLU1qLWw1SlNsZFJadWkwWmJMR0RucnI2bF95T25SRXEyLXRodUV0czZzUEUwa29zWDRZbW5GWlkzOWd4SmJZMzlrcW14SXR0Z25ZVmVuUXcwaENxcHNLTWVJRTNxdi1wWEtqOW1JOHVUSERR?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Is Vanguard's Tech ETF (VGT) a Buy During the Nasdaq Correction?",
+          "tr": "Nasdaq'ta yaşanan düzeltme sürecinde Vanguard'ın Tech ETF'sinin (VGT) alım fırsatı olup olmadığı analiz ediliyor. Piyasadaki geri çekilmenin uzun vadeli teknoloji fonları için potansiyeli tartışılıyor.",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxON3ZNNmdKem5UWC1aRnVDVVBBZHZxcEtOX2RiMkxqOWk2QVV4QXczQWJRblFnbC1saDgtbGdESm9zbkt1Y3dmYTN5UzFfMmltQU5raW5tTDBuWm9MQXI2MG9za1M5akkwemNCdmFZUDVROTUwa3FrOUo3U0xOS3pSZVdLbTMtcHVGZC1YRUR0WWZIcGFCc01oMkxoV3lSZm81VXVkdjJaX2tBZmh0Q3hxa1ZHcUNDQUpQOWdmMEtTNFZweHJFUzdhOUlGWE5NLVd1WVpPT1hxQ2xUc0pxY0E?oc=5",
+          "source": "The Globe and Mail",
+          "published": "2026-12-01T15:55:57+00:00",
+          "topic": "markets",
+          "coverage": 2,
+          "score": 14,
+          "related": [
+            {
+              "source": "The Globe and Mail",
+              "title": "With the Nasdaq in a Correction, This Tech ETF Is the One I'd Buy Now",
+              "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQnVEaGJvbWxpYzJndFFaTjJHcV9adm1xRk9PdlMxbWxvQ3Y2eFBoSGE5bkVwTi1HYmNzQjhzcFowS295WEFyQlRPZ25GVG5yczlTQVBlU0JfeUZzZHpucGpVY0FCVjVRNHdOTGVYaWNOdVBLa1ZibDNUREdLWGhJcWJtMVdablg4QWszQ2NyWVdqY19aVHE1LTM3NFlYUWN6Sm5Qdmk5aXFXalNaRVVqY0tMbmhmWWZIUkxnanNweXZJWkUwM1VfT2NIMVg4YmRuazRNUmVlOUxhcXF4QXpwRU1Pa2szSEk?oc=5"
+            },
+            {
+              "source": "Yahoo Finance",
+              "title": "Nasdaq Correction: 3 Tech Stocks I'd Buy if the Sell-Off Deepens",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWFNGYkFZX2xrNEFWRVEwS2N0aGdBMTh5UkhHX2trNWJxV2JfSm9CUFhmb1o5QmJFeFBYak1iNEg3NmZFcklVcGF4UmwyMUU3TGJ0MVdmZElrSW5FN1dHbGlORlRfYUU2YklodzZaeEM1c0g4N1RHa2JEZmZCa3Q2MWN2ano3cXNBM2l4UDVQOUFBU0NYbmpRWmtFX2o?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Nvidia and other AI stocks recover more of their losses as Wall Street's winning streak hits 3 days",
+          "tr": "Wall Street'in üç günlük çıkışıyla birlikte Nvidia ve diğer yapay zeka hisseleri önceki kayıplarını telafi etti. Yatırımcıların yapay zeka odaklı şirketlere yönelik iyimserliği piyasayı destekliyor.",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVkxoYnVCckxrU25XWW1GUnFTZC1ER1ZhY3M5OEVrX1FwRmJfRXN6Ql9fdktwdk1kZzcwZ011YXZfckFUaDk5eElPUGNFRmI3bC0tVjdNejdadl8xc1ZYeWpTTjgyUkx4RDF3aEs3N2RlcGxrMG1KUlBrOU5wZ042SnRQaXV0dUhyejFaY3ZGOFozUEU?oc=5",
+          "source": "AP News",
+          "published": "2026-12-01T22:02:00+00:00",
+          "topic": "markets",
+          "coverage": 1,
+          "score": 12,
+          "related": []
+        },
+        {
+          "title": "Investors await Huang's hearing with stock futures cautiously higher",
+          "summary": "Anthropic shares dip in premarket trading after topping $100 a share.",
+          "tr": "Yatırımcılar temkinli bir yükseliş ortamında Jensen Huang'ın ifade oturumunu bekliyor. Duruşma öncesinde piyasada belirsizlik ve dikkatli bir bekleyiş hakim.",
+          "url": "https://www.cnbc.com/2026/12/01/investors-await-huangs-hearing-with-stock-futures-cautiously-higher.html",
+          "source": "CNBC",
+          "published": "2026-12-01T12:22:21+00:00",
+          "topic": "markets",
+          "coverage": 1,
+          "score": 10,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "software",
+      "name": "Software & Developers",
+      "color": "#2563eb",
+      "stories": [
+        {
+          "title": "Developer Releases Open Source Rust Driver for NVIDIA Hardware on Linux",
+          "tr": "Bir yazılım geliştirici, Linux üzerindeki NVIDIA donanımları için açık kaynaklı bir Rust sürücüsü yayınladı. Bu adım, açık kaynak ekosisteminde donanım entegrasyonu ve güvenliği açısından önem taşıyor.",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWmRZT1M2YkI3STlWRVhlZloteWQtRVY0NHNVVGZ6YVU0aks0S3BGRzVpVV9ITFd2NWZFeXNIWk9zeXhDNmVkT2ViTUYyWnJHT2R5NzRhSmVEZ0duSE9QMGlpNFZmc2JTRHZDcHdWc2NacXEySVF0SkRzbkNHY1UtVkxjZw?oc=5",
+          "source": "Technetbook",
+          "published": "2026-12-01T16:24:00+00:00",
+          "topic": "software",
+          "coverage": 2,
+          "score": 14,
+          "related": [
+            {
+              "source": "news.lavx.hu",
+              "title": "QuixiAI/nvdriver: A Rust driver for GPU hardware",
+              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbDB3b3NhX0g3VmJRcWdhUXhCZ2ZnOEZjdnBqLVJGbUpfcmlyeUp3WXRqSjV6WlJXTURPbnZNcFZrOVVKSjhEMWRRQjFLZFVjbXo4bTZZRmxGc1dfbno1bEhVUm9pWlVIZG9PcnZGSkd0VEVHR3NHVWl6WjdnZldXMGFreUJ0RzRidUlTeUtEbTk?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Anaconda Launches Python Vulnerability Remediation for Enterprises",
+          "tr": "Anaconda, kurumsal işletmeler için Python güvenlik açıklarını giderme aracını duyurdu. Yazılım geliştirme süreçlerinde açık kaynak bağımlılıklarının güvenliğini artırmak hedefleniyor.",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMnlodE53Z0ZUUnJ3dHgzcjJzY2U2a2puQlAwbGE5VUo5M194UWNOSDZwQXI3ZG12anRDWFVJNkJhVzMyNDRMQUtuN3J2TGZ1ZDhMOWVaRlRYYU9yck93U2xlNTNrVXp2XzZxekRlSWMzM1FVTXE3U1d5Wm1ZQlZZbW5VZG9weUlzc3BocVJLTzNsQQ?oc=5",
+          "source": "Unite.AI",
+          "published": "2026-12-01T18:58:03+00:00",
+          "topic": "software",
+          "coverage": 2,
+          "score": 9,
+          "related": [
+            {
+              "source": "Yahoo Finance",
+              "title": "Anaconda Introduces On-Demand Vulnerability Remediation",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdUNSX1pLdVBTWlFIOWdhcFp3aVRBQnhhYVF2V1ZudmpVZm1DV0s3T203TDFYQmFoRTZTSmVCdEJ5MkZmZlBoT010OW84VmxKbzZrRy1tS2x3enBCTFlEY2pVUUJXdGQ2b2YtSEhQN1BWWU54RWhkTnFiMnAyTmJlTGZFbE8zX01fYjJQcEZGX05zeEpYVWVHVHV2TDFORXBIVFBVNXI3M3MwZGpqSmZLV1dWNmdkVEk?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "name": "Security",
+      "color": "#dc2626",
+      "stories": [
+        {
+          "title": "Carney says data compromised in Canadian cyberattack, warns of growing AI national security threat - ABC News",
+          "summary": "Carney says data compromised in Canadian cyberattack, warns of growing AI national security threat ABC News - Breaking News, Latest News and Videos",
+          "tr": "Kanada'da yaşanan siber saldırıda verilerin tehlikeye girdiği açıklandı ve yapay zeka kaynaklı ulusal güvenlik tehditlerinin büyüdüğü uyarısı yapıldı. Siber tehditlerin kritik altyapılar üzerindeki etkisi vurgulanıyor.",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdE5MZ3BicXQtNjB0WEJXdXgxdkFteHFUVmtIZjdCTF9TRjVuUkRPenBncFZKOWRDcm85SkRsWTgtOER2Smw2YjRfZ0dld3dxLUExelJQdmthcWFCMlNKOEo4dV9TZkxDM1hpUFZxS0l3ZVFXZ05zZTVJcVRwSHI5cG1sTFRQeXFrRUNvMWhTRm5xd2llNnlFUlFmS205eXlMWDJoS2pleXVqRVphdEJV0gG0AUFVX3lxTE51MzhhSENFYnVGWUlzTTBta2NHaXR1ZXFmOEtMWHdFYWgwTEFWZ3kzRXdTN1VfUk9tOVRaT04zV21FdTZELXVQdmtOeUtHNXpDbjhXSDROXzYzMnJNbnhwOFZXOVloQzRYQ3VBSy1MZld0bEppU1hHdmxPZld0dEZzOEVuRGFlMFRjMXNFSU14dDdzem54S0NoR09HMmhjNjk1WnFaQVFMZ0NkZ3JLWGh1MTNSVw?oc=5",
+          "source": "Breaking News, Latest News and Videos",
+          "published": "2026-12-01T16:01:08+00:00",
+          "topic": "security",
+          "coverage": 22,
+          "score": 25.8,
+          "related": [
+            {
+              "source": "WRAL",
+              "title": "Canada confirms government data stolen in cyberattack as Carney warns of AI threat",
+              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNV1J3SHBnbzI4N1RBRzJfeDdLdEczME1vUHVialdaVG1ST3lPbDlWM3lndi0walJWOUpkMHgzeDdOanI1aHNoVnd2eVpLZTRTWkhOdng0aWdsRDc5ZWQxOHUyQ19QVlZmT3cxUXU2VjNWd29iei1OazBvemxsRXg1NjVMY3NaTXotNHQ4cHdJSGZjU2NwT09GXzlickYta0JBeEREc0RLSklmVzJqQTVsbVdHNlVkaXpVd3c?oc=5"
+            },
+            {
+              "source": "The Batesville Daily Guard",
+              "title": "Canada confirms government data stolen in cyberattack as Carney warns of AI threat",
+              "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQNzI2czQ5VjRmRjAzQlJMOWJUazdGdThPM2JGYUNkbWZKYmlYcXFhS2FtUC0wOEl0ZHZGU1hrcnF1cXB4OUJPMFVDeXFYdEJKRkVlemRETmdOSlBBZGZzel9uQ0h3OXBBdk0yeDRmaE15SjAyNW1xc2I2TExUTXMyQ2lCb1dsdHRrSGlSdjVCSmQydkVoREluWHN0bXNmREpjT3N2Z3FaWXJLNmtZRWdEb3dBc3ZTM2lvN3RJcVJpZUl2R0Q2OWlBUWFrQlA0M1Q1cTktV3lXdjVCaTRQZTRRODVGNVdfT0dXNVJRd0RVZVdBcHRWTFRwUnBTSmJRNTBC?oc=5"
+            },
+            {
+              "source": "Gulf News",
+              "title": "Canada confirms data breach in AI-assisted cyberattack on government networks",
+              "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLW9ydXBNclAxdXAzbUdfd2RmRDVBS2lINURSY29PSzd5M1Mza1pnV3diejRqZnhEMUhnbC1uZHQxV19Db1UzMnpsZ29XcEY0Q29sb2VLLU9FM2RtZGF4amwxblFlMmliSFd3STRHYjN6Q3liQmNEODl1emNyV3ZhUElqOUcydkVSd0R4aFJPZ29mRFV4ZmtiQ285TmIzcXFVZldDU1ZkbTF2d3Eybzl0RGtHYlJyUlF6MXJfUTJlUVdSdkHSAdYBQVVfeXFMTVZfSXpQSmlVaF9SQVlOU1I4NDNhZl9tUWFJTEFhUFRPWm1BNnFtbXo2NE85TDhhQ1lJSHV4Tk9vOU8wbWw2dDZQS3RvNFVoSmdBdFNPcmktb3RVd2M0Z1BXSHJZMGFwajZMQVZZUmFXVHpvY1lZYTlaS2dmeWpYZ1BMZkJlWHpneUZmNFpfemJpeE4tMlZ6NDRLdXdWNTJiaUNYM2twcTlHUTUxNmRCMnZxbVVidVdSMVc3VTl0cU1NOE5Gano1YnQzTENQVktTRUxFYVNuQQ?oc=5"
+            },
+            {
+              "source": "News Channel 5 Nashville",
+              "title": "Canada confirms government data stolen in cyberattack as Carney warns of AI threat",
+              "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQQVFybHl2bnBESVNVd1RnYmoyN3M3OVBlV1VYV2FWSU0yRnhOQ1BrRS1DLXA0dFdvbGh0SzVOOGw3aUdtaUVLX3NxWXdMSGdZT2tXLUNET1ROa2ZXMTdzZWdCUmNfSU5rTzh2VEp5WmdwdXgwVG1aUGt0bGZncTB5ZnRWWmE2dzgtVzZad3VjZHFzY1lZendLTGoyc0NlZHlQeUZRQnhRSWhXR3NTbk8tSGJ5UFhHUy1IYmVQWlktQ0VhaURMb0YwZ0RkU0dnekZGY2pHTjFyNGs3eWlvQ1hyOVNPZEdfMDEyZjllYlZJcEQ?oc=5"
+            },
+            {
+              "source": "WXYZ Channel 7",
+              "title": "Canada confirms government data stolen in cyberattack; Carney warns of AI threat",
+              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMWhNX2hjajk5TmVnMFRSYVB6NkJldU5zMkRuME1mYjJ4TDhQRmpubkFBcnZuOEVvS1pFRUtEOW0xTmJaWFd0a1A4blcyQXdMLUZsclQxWmFIRzloRVhSd0lZSXNpeUdwWjhsdUhWUkoxN0JkSUt0aS1SQ3E4NXlFaWl5dFY3SG51YmhFTm5wVVdmanpaVlpDaU93SGpmMGJzQWxwc3RSdVFRNTRGUDh2WExfLVhUZUJHbzBQczZR?oc=5"
+            },
+            {
+              "source": "FOX 13 News Utah",
+              "title": "Canada confirms government data stolen in cyberattack; Carney warns of AI threat",
+              "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcGxQc2FNdzBfQ2RwMnNRc1lfU1BQWkN2aVQyS0lXNGNCSzZXNXM4YVhDUURtVVRYWHNrTlZoOUV3V2IyQzNFUGFLSTFZU29vcXVBckhVcDk2NlJtcmxzLUZOd1ZhRTdlelRSNHNIRUt5VHVPc3dXallWUV9LR3lWcjJVQnA4dEV4UG9rOXFGNGw4U09HbmpwcFplcVNwbGhNcjVPM0hIR2pzRjllRlQweklwYnNTajdUYnVMNmFNUE1MVHlwMVJyNVpn?oc=5"
+            },
+            {
+              "source": "Dayton Daily News",
+              "title": "Canada confirms government data stolen in cyberattack as Carney warns of AI threat",
+              "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQSVBvLWtXU1lraWM3RUF5UWdBSjlVczl4RkwxRHJ0R0tFdWozT2Mya1lQdV9ocHBCdG9LRm1YeG5zbTJOVE1DbVZVTEJyNk9BSFF4NWlFVjFDdWFJWi12QnNhbi1tSWV5RlNVOWlQMFJOYWZJNVF3ZWM1anVTaHF3RlJqSHZLdjZ6NUEzWk5DZ1BYY0llUHBnTy01b3YyTERpZkZXUGRfSjJZUjA5N0lMNmEwa1NPTlpCYVE3Mmk0VHE2cDVudi1OMFJtU09KaHkzUG44MWljcXpLTkpLS2NMWjFIU0FxU0NrU01pZGE3ZC1qN2xQbEFmZ0JBSG0tWFFvemp5WXhIVTY?oc=5"
+            },
+            {
+              "source": "Oskaloosa Herald",
+              "title": "Canada confirms government data stolen in cyberattack as Carney warns of AI threat",
+              "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQMmRsR0c2SHdxZmdmdFliQWdiVGtLZlpTOGJld0hWczBHN2pYVTFkeXZlS0NHRnZvSW5ld0RQdjdZdDVzN3Y2Y29hb0dabnhZbzBzOHQ5MHlub0s1OF9MM1loZnkyZTd2T19kMUJVeF9naFZ6UkUtYWFCbkpPQUpDRXJzME01QmltcVZMOEJyVHJlaTF0SVpxNXRDSXEwN2M0Q3F4MTNPbjVzQnRBVXpwUGdPTGlzc3g1ZU5UQk5JNGdldzVyT1BRdnB1YmozUjJxSFZUTHdaWFhSTW5pMGdhWUZDandmNHktcGZ2Z0FSbVhCTzZSeGR4ZVpyYmZyWnVXaTRJaFM1b1U?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Canada warns some public websites may go offline after AI cyber threats",
+          "summary": "Ottawa says unauthorised activity was detected on one of its web-based systems last week, prompting fresh precautions.",
+          "tr": "Kanada hükümeti, yapay zeka kaynaklı siber tehditler nedeniyle bazı kamu web sitelerinin geçici olarak kapanabileceğini bildirdi. Yetkisiz erişim tespit edilmesi üzerine ek önlemler hayata geçirildi.",
+          "url": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-01T19:35:47+00:00",
+          "topic": "security",
+          "coverage": 3,
+          "score": 15.3,
+          "related": [
+            {
+              "source": "AP News",
+              "title": "Canadian government detects suspected AI-assisted cyberattack, warns some services may go offline",
+              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOS1GRWl2NkZZbDJoUzNodTNoSnFXLUtSTkJueUJqbE4xdmFPdkFZa0FVYjJOd3NQSlJoZ3pYQzVVTm16c2V1RWxTMFd3VTlLTHB6cTRYdFJDTi14U19melAwQkp2ZFlqaUFaQ3psRnRPMEwwMmtvMVY4d1gzV2hyNnI2T25reUph?oc=5"
+            },
+            {
+              "source": "WCAX",
+              "title": "Canadian government detects suspected AI-assisted cyberattack, warns some services may go offline",
+              "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSWZlS1ZWek1BdzRCNW8xam45Y1VmVVJBZ0dVQzVtcUk2aTAySXFrSmJ1ME5Lb0pMU2FPbGU0RlpoRW1tQjdqVEJPUUVVazh1aE9CV2cyR082MjlsREpwZ0VFX2xQekRsbTVkN2JkQ0U3aWdkY0FaOGotanl0bEhGV1YyejgydW5QbFQwSnZMUEIzaEFOUXhYbzA2em1RSGFfNVVCdDAtbXBwWUZqWXo5VVR1c2FMMHBGUzFtZG1nanFaR1RqSnpObURka3JEemZ1MkpSei1WRWd2UEYx0gHcAUFVX3lxTE9JZmVLVlZ6TUF3NEI1bzFqbjljVWZVUkFnR1VDNW1xSTZpMDJJcWtKYnUwTktvSkxTYU9sZTRGWmhFbW1CN2pUQk9RRVVrOHVoT0JXZzJHTzYyOWxESnBnRUVfbFB6RGxtNWQ3YmRDRTdpZ2RjQVo4ai1qeXRsSEZXVjJ6ODJ1blBsVDBKdkxQQjNoQU5ReFhvMDZ6bVFIYV81VUJ0MC1tcHBZRmpZejlVVHVzYUwwcEZTMW1kbWdqcVpHVGpKek5tRGRrckR6ZnUySlJ6LVZFZ3ZQRjE?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Gibson Area Hospital Data Breach Exposes Health Records",
+          "tr": "Gibson Area Hospital'da gerçekleşen veri ihlali, hastaların sağlık kayıtlarını açığa çıkardı. Sağlık sektöründeki siber güvenlik açıkları hasta gizliliği açısından risk oluşturmaya devam ediyor.",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBDRWxhOVRWMU1uZzloYzVsb1pTTkpVamVTVUJRaFRTd2JGbXkyNkxZZTlydVFMVHBqdHIzbVFvSmtsZ0ZVTTNZYjlTZURucEg3aWxXR01YbDRjdW51TlYtWUFJeGp2a3VPSV9JeWk3a2tmdk9CbUE?oc=5",
+          "source": "Claim Depot",
+          "published": "2026-12-01T20:06:10+00:00",
+          "topic": "security",
+          "coverage": 3,
+          "score": 14.3,
+          "related": [
+            {
+              "source": "Claim Depot",
+              "title": "Gibson Area Hospital Data Breach Lawsuit Investigation",
+              "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPb1ZZcXhQT3hDTVd2bUJDc2x4SHg2a2xMM3hjTkJWckdzdTRydHJHWlRmeDE0d3FnLW5ISEtWUG40VmhSRnZyMExXNzBkQ24wUWhzblRKRXpvUE1CS1JJM0d5YXkybnByaGpoUEt3OU9BSVctTFpIc21BVzMxWlVtcFlRWlRwQQ?oc=5"
+            },
+            {
+              "source": "rocketcitynow",
+              "title": "Huntsville Hospital now seeks shorter pause in data breach lawsuit amid related federal case settlement talks",
+              "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQa2Qtb1B4MU1ESi1QeWFqcVpNamE5clpscm50bDRSNWFsOVgxLXkydmR0dnhwVE52Nl96VzlWWm9hbkhmM19OdkJaZWoydElNeHdYWUZtSUJLTDFyaXV5b1FKbDBGSWtVOGhxTmpyTWRqd0xfbjhTVU5paDdoUXdlWk9XUU1XUjUwc0NJR0F0bWF1SldXUXowYTBOWjNfcWR2cWExY3pMX1NiQTJlbXhMcjRHS1NOQURBenBtNDZZVm13VEgza3ZjdWtXZmV2b3ZpN2RaTExoeS1uN25ZTWJ1eDU4LWxrZzhjUENUOXJzWERJZ0FvNlNPbGg1cy0za3pJd0NLNDZBWEUzSlNDdlZ4LVNEdUZtajFHbTlfY2thUmdrQVRWRUE?oc=5"
+            },
+            {
+              "source": "WZZM13",
+              "title": "Hackers renew claims of massive MSU data breach as three federal lawsuits are dropped",
+              "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOZjVpUnVOMkJjWHN3OHAtLUpYLVZqdmhRZ3BSaElUSkNzTVh0OGg5TkNRQ1dlZkpNNDJZRktvaFF0RUVmWHV0SFFoT05KSzJyMUhQNlh4MTF1Y2U1TjZ3M1pPR0xtSmJxWF9YcFFwVEszWXgxdkdHX1NDd19BSXhFT0hBSnBSRlhHRXRXZU1URVJ3RVNkT1M4Tm1qYnc2YkZkMzVqR1MxUEt1QkRNbE9NSmphNERDUWxWSTJPalNBbnFFLTBwU3Y0Q1dBMEFkMlgtbFpXNHc4R2ZhbHZPaW9ZeFFBOE55dVh0Q216Q2xQM3k5SW5CZVFXUWNhSQ?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "College Board data breach leaves local students worried",
+          "tr": "College Board veri ihlali, öğrencilerin kişisel verileri hakkında endişe yarattı. Eğitim kurumları ve sınav platformlarındaki veri güvenliği açıkları öğrencilerin gizliliğini tehdit ediyor.",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRW1qQlpGZm14MTlYSzB2ZTQ5cWZxdzJUbkVSNjIzOFRydXVISERDNHBrdzRhZE1jMUNKRms2UFAxa2M4MmtRNjFiRTF1R0pBaFBtSkxNRzczaFRJbkxFNDhFb1p6YWJsZnZrai0wVlVqN3l4TG5hWHY0X0FIc0JZTDJB?oc=5",
+          "source": "AOL",
+          "published": "2026-12-01T21:28:59+00:00",
+          "topic": "security",
+          "coverage": 4,
+          "score": 13,
+          "related": [
+            {
+              "source": "FOX 5 DC",
+              "title": "College Board investigates AI cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBsMUQ3RThBRkE2Sm5JcjZ1LWRNdkdoVzhfUmg3aWRJLTRZaUtLTVFxS05GSVhYSHozWWJRVTUxbzNxREFneUdZTlpqUDUtNzAyTEdiN3QyTFlQZWw4blHSAWNBVV95cUxQUmNpZ3JVd0FKZjdKdzNDYnRaZlpBTkJnWjR2SUoyNlZNNjNzaTl0alZvYkQ4d1JtTlUxR2RKaDRSZ0VwN2pDcDlnMVRSOV81ZnJWaDVFenNrSHI1NW53aXVrZ3M?oc=5"
+            },
+            {
+              "source": "KXLY",
+              "title": "College board hit with possible AI cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNR3hFWGJhTHVGNlJ4ZXB4R2NSazdldVNFTTR2U19jSWowTXppSWlxU0xwX2FGbVFBNl9SZ2NaTE5EcGI1Ry1hbWEwcGJERkl3MDJzYUhpb0NCSk4wcHpfVE5ZZmNkeXRqc3EyN3BRQWUzUzI1VnZ1eEhLQkxLUW1ZSUdOZ3hJM3pLa0R4TFlkQmlReUFxTGNVb1BfRVNqckJFX0Y4TEV6dGcwM1NmbWFBVnduaHFORkVvRDgyV0Nn?oc=5"
+            },
+            {
+              "source": "WGME",
+              "title": "Still unknown if Maine students were affected by College Board cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYzFCdFdudW5GZzFwVVRpSmpDa1VBSHU2X3dZSGJ0S1E0X0lSZGtxZlpfNEpwVE9HVV8weV9ZeUJZNy1ZZlpSXzBmbUZXdDBmaXZVLUlNckJJUUljSV8wWEFMNkJNSEdhUG9IQzZsMWdDaGM1SUgyeVlIbml3MTBLODdrdjdKanFjdVAzZ1hUNHpoQU85bk1zbWRPd2t2UFFreFZQa1Bn?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "policy",
+      "name": "Regulation & Policy",
+      "color": "#d97706",
+      "stories": [
+        {
+          "title": "Anthropic doubles down on calls for federal regulation of AI",
+          "tr": "Anthropic, yapay zekanın federal düzeyde düzenlenmesi yönündeki çağrılarını yineledi. Şirket, sorumlu yapay zeka gelişimi için yasal denetim mekanizmalarının şart olduğunu savunuyor.",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE50MTB1NGVESDRQY3NYSjVWU05MSjkyYmJDa1dWaUtNV3c0UUFSMDNLY2s2a25MRHJCWDFpN1lVYTJmRFpNYXFab2l4WUFBWHN2UWx6aEdnel9Ga3loTXZaeDIxcGM2S2hzMDVtSlJMQjQ5aDJOQll2c0R0b0l0Tzg?oc=5",
+          "source": "CIO Dive",
+          "published": "2026-12-01T21:56:51+00:00",
+          "topic": "policy",
+          "coverage": 2,
+          "score": 12,
+          "related": [
+            {
+              "source": "WCIV",
+              "title": "Anthropic CEO calls for limits on AI development as Congress weighs new regulations",
+              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVWxxWG1nbGZsUFl6SVdDN3p0T0RIZEhhU3B3LURubGRRXzRKTGF6VGo0UkFlaWt0RHV5cndfX0UwMXAtYzZLNE1ZMEplTkRfR21iU3AxbURKYkFrWllhaHprelpveFFOQmkxdl9EZnNpVkUzbW15akdUY3l0OTZ3QW1RMUk4NHN0MG5rdzJMbnVPZ0FkVU02eGFsZGpUdGRzbGNLZjVrQ1RrVk91b1N6QWs2TWN6Wm8wOFh2c1REZw?oc=5"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "scrutiny",
+      "partOfSpeech": "noun",
+      "meaningEn": "critical observation, examination, or close surveillance",
+      "meaningTr": "yakın inceleme, denetim",
+      "example": "Nvidia debuts supercomputer for space data centers amid lawmakers' scrutiny of CEO",
+      "storyUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNaEUxTmVJV21VVlFHZUE0QjJvb2FJbEpLajROa2ZKWFdSRndqamNONEVnYUctTHJnMGRaWlNtMklQTVFRN0hDcWNvdWhDWU0zNTdKbEVtZ3h5cGpiSXl6MVY0WVI2NlBTWWlqbWtHS3NkRlFwY0JmcHVZX0FxalhQNFd3NXdOazNyLWdNZmZvUmVGdUNhX2VuV1lQbEhpeVRNT0UtdXFaZXRyWC1nTDF1ZVZFRDhPdV9rZ3ptZmtBbmFnQ2RQMlJTdXNxeGlFZw?oc=5"
+    },
+    {
+      "word": "stymie",
+      "partOfSpeech": "verb",
+      "meaningEn": "to prevent or hinder the progress of something",
+      "meaningTr": "engellemek, köstek olmak",
+      "example": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
+      "storyUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNaEUxTmVJV21VVlFHZUE0QjJvb2FJbEpLajROa2ZKWFdSRndqamNONEVnYUctTHJnMGRaWlNtMklQTVFRN0hDcWNvdWhDWU0zNTdKbEVtZ3h5cGpiSXl6MVY0WVI2NlBTWWlqbWtHS3NkRlFwY0JmcHVZX0FxalhQNFd3NXdOazNyLWdNZmZvUmVGdUNhX2VuV1lQbEhpeVRNT0UtdXFaZXRyWC1nTDF1ZVZFRDhPdV9rZ3ptZmtBbmFnQ2RQMlJTdXNxeGlFZw?oc=5"
+    },
+    {
+      "word": "embroiled",
+      "partOfSpeech": "adjective",
+      "meaningEn": "deeply involved in an argument, conflict, or difficult situation",
+      "meaningTr": "karışmış, dahil olmuş (karmaşık bir duruma)",
+      "example": "Lutnick has come under scrutiny over his handling of Nvidia, which is embroiled in controversy over CEO Jensen Huang's relations with a Megaspeed executive.",
+      "storyUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeVNIRFlsU0I5TkNJUVFJa1ZQUGgxeENybnJMXzNXWEVRUTBDM1AzejJLU3Y3Q2FjWE5rMXBYQUtfX3VVNmQxZlhLam1TSDJGeE1WdGlQeGx2aHZabTlQY0VRUE1LTXZmMl9ZbFZ3OEhjbjhnNVc1VldLNXVJaUVqczhFSEpfMnp2c2ZRNUd4bkpEMnZkQVE3NkZxRGtNOW8y?oc=5"
+    },
+    {
+      "word": "prone to",
+      "partOfSpeech": "adjective",
+      "meaningEn": "likely to do, experience, or suffer from something undesirable",
+      "meaningTr": "yatkın, meyilli",
+      "example": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
+      "storyUrl": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/"
+    },
+    {
+      "word": "admonishes",
+      "partOfSpeech": "verb",
+      "meaningEn": "warns or reprimands someone firmly",
+      "meaningTr": "azarlamak, sertçe uyarmak",
+      "example": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
+      "storyUrl": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/"
+    }
+  ]
+}
