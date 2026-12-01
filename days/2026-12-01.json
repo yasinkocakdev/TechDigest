@@ -1,0 +1,604 @@
+{
+  "version": 1,
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T04:01:20.2446815+00:00",
+  "model": "gemini-3.7-flash",
+  "stats": {
+    "fetched": 374,
+    "stories": 20,
+    "sources": 69,
+    "feeds": 13,
+    "feedsFailed": 1
+  },
+  "headline": {
+    "title": "Anthropic delays the training of its latest AI model over safety concerns",
+    "summary": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\"",
+    "tr": "Anthropic, güvenlik endişeleri sebebiyle en son yapay zeka modelinin eğitimini erteledi. Yeni getirilen 14 günlük bekleme süresi, modellerin denetimsiz kendi kendini geliştirmesine hız sınırı koymayı amaçlıyor.",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVWszUVRSZWo0cFpKQ3J2a2JsQ2VydmRhSmoxd2J0WnRjcHpyRHR4TWJoYktWd01uNHNlOE4weGYxaEdwQjEzVlBndHNnd0ZyM2NhTnR3RjRkOWJpQ0JlelgwVGlZVmxxWWYyLVQtdXdUbDhIa1VZZ3haSGRYQlRoQmNZN1VkYWphVjNGdUR5VTZZUQ?oc=5",
+    "source": "AP News",
+    "published": "2026-11-30T22:00:00+00:00",
+    "topic": "ai",
+    "coverage": 12,
+    "score": 28.3,
+    "related": [
+      {
+        "source": "Ars Technica",
+        "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+        "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/"
+      },
+      {
+        "source": "Axios",
+        "title": "Anthropic CEO delays model training, urges AI guardrails",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBoNlJPWkRRTGI4RHEwZ2VNNEtnNjQ3TzlaTU5LODUzVC04NzJhbVR1RXJRQ0otaHRuUWNZc2NsbTkydzgzNExWRjI2YXp3aUtMcmFVLTJOT1BrUkt1Mmt0MWVaX2ZVSHp4NVE?oc=5"
+      },
+      {
+        "source": "SFist",
+        "title": "Day Around the Bay: Anthropic Delaying the Training of New Model Out of Safety Concern",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQREF4YmlONHRwbC1nYW9XM2xPUWYzTG9uanRoRkk4WDJRYUJrajBlWUlhSmZOVk5fUGJtRVRyX1JOWGEzME9ERUgzTUk3MFh5SzFqQUxma1JXUkxJNGdqazNyeHAzWXFSUF9maV84dll3QmFueGlaal8yVGxCaEJFNGdLWmRaSlNYRE43X2ZKc29GWHRmR2RoVW1kYXA?oc=5"
+      },
+      {
+        "source": "KTVU",
+        "title": "Anthropic CEO announces delay in training company's latest AI model over concerns for safety",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQWxjMlN5R3VSY29sM3dfdHV1dXRvWVQ0YXVvS28zUE5mRGhtOFdEU1lVbmwySVUzNEx2TzFjRVh0a2xDVENWNWMtNWRScnllY2duVFM2SjJXN0Mxc2NWWjhEZHUwZlhHTUtNa1U5Z0ZVSnUyVlBxV2lRZExyazREMmFLX01mOW13RkpmdTZiZVNIcFo1VHVKNFNISTJyTjJsdElKN3NzLVBZSHRDMk93?oc=5"
+      },
+      {
+        "source": "CASRAI",
+        "title": "Anthropic Delays Next AI Model 6 Weeks for Safety",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWndHdDd0VFk3M2JXUG5Lb2t5Wi1EWkRjZG54RTV3dmEtWDVpdC15bmZsMXRWMUhVd2VUUlNtUXk3N0YxNzhxVnl1LVFkMVFKbmtBM2daTHYtRzR3YWFuQTRnaXNOc1E5clFocVVPUGNmSF9pd0dEVklqZ0wyNVdpVFBQYXBKZFo4SXJBeFZKN2VpS0R2aGE1MXVB?oc=5"
+      },
+      {
+        "source": "CBS News",
+        "title": "Anthropic delays next AI model for safety reasons",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNck91a0Z2cXhLQ3JQU1VFemM3QTNRUXBzUkpzWGtXWGJLYVVXYmNsVWZuYkRvdmZjQVYyNk52dFhobDY2ODRSeWlrMkZHNkRtcHBuazBFTjdDVmVZTGtGU3BhT1VNRF9MRV95dUZBckhlQW9VUzNMLXQ2TVpTLTNZc3gtbl8zZm8?oc=5"
+      },
+      {
+        "source": "TechCrunch",
+        "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+        "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+      },
+      {
+        "source": "CNN",
+        "title": "Anthropic is pausing the release of advanced AI models to improve safety",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObEhXU0xtYXBLWWdOLVlSbjVLdDFMNGljNDNISVhtNlhNcHhqRXVQa2Rpd1oyUmlpVG5HY1hyOWVleDdoZlMxdnlObFRfMjZvLTFSMERaOU96UVdiNVpycmhuOVlXRnBwbnQxajNvanlTUGZ4VkNaZFBBbUxPY1JYUnR3UQ?oc=5"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "ai",
+      "name": "AI Companies & Models",
+      "color": "#7c3aed",
+      "stories": [
+        {
+          "title": "Anthropic begins trading in the biggest IPO on record despite fears surrounding AI",
+          "tr": "Anthropic, yapay zekaya yönelik endişelere rağmen tarihin en büyük halka arzıyla borsada işlem görmeye başladı. Şirketin bu adımı, sektördeki yoğun yatırımcı ilgisini yansıtıyor.",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZUVkcFVWT2tFbHBqaUUwcG9wTjJPSmNKbHhUYm5YbHhRLWJzd09zTE14M0Z0NEpBY0tSZUw1b2VSaDVzQUtjdE91OGtwTWJVd1ZGMzh2R2ZmMk56dWtqNVVhVXV0a2NSWGg0aXFQYTBBMERMQ1BYaUVDUUhGc082OW1FMkxKelVlZlBmUDNreEVhOFBVNmwyNzdQQ2xrLXltTllCcS1GV0w0Y1poMkh6Uw?oc=5",
+          "source": "WBKO",
+          "published": "2026-12-01T01:52:33+00:00",
+          "topic": "ai",
+          "coverage": 20,
+          "score": 24.3,
+          "related": [
+            {
+              "source": "WIBW",
+              "title": "Anthropic begins trading in the biggest IPO on record despite fears surrounding AI",
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSWZnSW5CYk16NDJJbDNfa0E5NUJSdGVOck4wRE5hS0FGQk5sbEtISWszdEVlRk5DbGhTLVpDSmZrLW1uZ2FjclkxczJmVHAtOHM3bmpLSThuYk5IejJHUHFoQWI5MnJ6Tl9kOTdOaTB5bVNlNnM2Nmd6d1FJLVdYWHZzUEljRUxkdzJyc3FRZ19XaE1vWnIzNXVnbkRIa1BqZDN2MlhZZU5YTjZWUHZITg?oc=5"
+            },
+            {
+              "source": "WBRC 6 News",
+              "title": "Anthropic begins trading in the biggest IPO on record despite fears surrounding AI",
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVmtOa3FTVzlWUERnSm1KSW9kQndVMWN5SFpkMjRaRWUxSHltZ3M5Y1FJUndBZGxxLUwtX0R3WTBHRm50UkYtWjQ4MGFvNEpSdVNGM2ZqRUsybEU3WUU5MnBpOGF1ZEhjOTlueS0zcjBuWlhnNjN5cEZFNjlzbnNtdVRndFBfb0tKR3ZkaHA2S1hYQUlpbWwzUnVxNXUtekJJVFV5b1ZLWXJvUkdMXzZXUw?oc=5"
+            },
+            {
+              "source": "Upper Michigan's Source",
+              "title": "Anthropic begins trading in the biggest IPO on record despite fears surrounding AI",
+              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNV2pKRGNmcFR5YkoyMk54NnpnV1hvek1QNmVLZmJlUXp6UnJmNE9rQzd6YXJuUnRnWmFHX3FsLUJmTDB1SFN3SmlWZTIySjFxcEF1aWZ4WW8xbnhQbHg5aFpYTXgwQ3NSa1JubWw1SWRaRlh5dmg3Q1Zuam5VRjM5Q2tCZC1laXd2amV6Z2xQZFQ0aVRtVFpkTmZQTUlpVHA1ak1yTjIzTlVzNk9OSGV3TGhnVzd3dmZMWVJGVkJTRUM2cWVYenc?oc=5"
+            },
+            {
+              "source": "ABC7 WWSB",
+              "title": "Anthropic begins trading in the biggest IPO on record despite fears surrounding AI",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNR3d1UEJPRHdielN6ZWI1UmRUcTU0TU9fMjhHVXNTNDFwVFc0dXRvNDF3TWVRTm5iRkdkYWxULUhwNmN3c3FIQkdTQXRBUGxzeFNuYmVXbFNqMldLTTEtV0FCYU5uYnREVG1mZEk5UEdsLVR6RFotRVc0RzNfRDYtTHJXZTl0Y0F0Y29iZWo0VVItUndBUV9NSTA4SXdJMFF0blpkelpQa2ZVcXpFb29Rdkc0VkpEbmtQ?oc=5"
+            },
+            {
+              "source": "WSMV",
+              "title": "Anthropic begins trading in the biggest IPO on record despite fears surrounding AI",
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVEd2T0dlNlNsd2Q2SW9yWlF3TlJldXRhMWl6aGxHTDhoQ0VDZFZ2a0ZlRzBuZFhNUks4WExRTHdHaTV5MkRJX0dPTkNtV1NmVDlDcmhRZ1FSRXVVQnpqcHRHeEp3cTVVU1J1bFNTNUxpQXF0UkEzRlpNMFVKYzNpMHRIUzlWUElZeUkzZ0UzRFlDVmhGbnVOYmx2Z2k0TTFseWV6Yl9YN0V6TmtfZ2ExWg?oc=5"
+            },
+            {
+              "source": "WSAW",
+              "title": "Anthropic begins trading in the biggest IPO on record despite fears surrounding AI",
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMHVaSlFsSjJmS1RSQmt1alZ6Nkw5bDc2QmViVUtXck5IaDd6QkxnY2t5WGxRaEdXdVJRR0tfV0xjcUE2cElBOWdFSE5PeXhxLV9FV1RtaTgyMlFuWUs5LWE0aG9HMXJSQkg1ZHhjZVI2elFWMFVtTVVCMU5NWS1uZTNtQklEVTNWSkJtTjR6YWdkYXZOckE3VldWdWZTWEZ4dTdoTHNsbG13MHY4UU5yLQ?oc=5"
+            },
+            {
+              "source": "WBAY",
+              "title": "Anthropic begins trading in the biggest IPO on record despite fears surrounding AI",
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQb1hic2xXa1NraldtT19JdGlVTVRGWFZLZjFBWUtqOFpyWHRaUmZxaDYyeUU4dW1hMWppU1VDZE9xamU0QmUxMWFJVWdUX1dVOFU3dzVhcF8wYU9mek5nRG13RFhRb0QtNVp0TllSODlNejVjNkNTdllsejFrM19DVzU4V040RkpfeWRjUUNmZTdyaTZpdndFSzdLMUpNOUYweG5jN2JFVnVidjM0N3U3Ug?oc=5"
+            },
+            {
+              "source": "KGNS",
+              "title": "Anthropic begins trading in the biggest IPO on record despite fears surrounding AI",
+              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWmlENXJRYk1YTENDWUdSNHppMWFCZ0FYbXBhMk1vMEJmZHc1V1JKQzRaSXJkZjZYYWtCZkRPWHI3UXBJTHBXWXVMZFBOOHU0Q29FS3lkWjJ6NjhBSzc1MlpGWDRiX0NMTUdXdzRWX3gtenNCQU9Ub2NZXzZaZTd6UDYwNnU5X051Q2V2cnppaTB0cjhFWUtGMVY3RHhTOW03N1BoWWxXcWkwMzhjaG9n?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Anthropic sends ‘warning shot’ of cracks in advanced encryption",
+          "tr": "Anthropic, gelişmiş şifreleme yöntemlerindeki güvenlik açıklarına dikkat çekerek uyarıda bulundu. Bu açıklar mevcut kriptografik sistemlerin güvenliği konusunda soru işaretleri yaratıyor.",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZlFTcVRYaXJtTkl5YVJNNFNfVncyUmxhVVpzNE8wbk5NejVlTzZ2QWZjV1hlUnJlWHEwSW01ekRidkluSHZ5WFJoUTRHSXh4VXdLQ2p1R2NqMV9LZU5DLWhxbUpfb2RMaEpoS3hiVi1rWWpKTk9QNHMxNmFrXzJyak1IeE5uYzhwRTVr?oc=5",
+          "source": "Politico",
+          "published": "2026-12-01T01:32:00+00:00",
+          "topic": "ai",
+          "coverage": 7,
+          "score": 22.2,
+          "related": [
+            {
+              "source": "NPR",
+              "title": "Anthropic has found a theoretical way to crack advanced encryption",
+              "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOEZ3UXo2MFdMQU5Ddk9LNlpSQmhmdHBCcndWSUtiaFhyWEN2bU9odlR1Vk5SblhwdnFFQnFLd3l5amlJbFFOZko1V1M2U0diRUl3Z3F2Q1Jkb3g4ZE0xMzBCTzNnaVhmemZQSENNX3ZVRkg4anRFMXhUb2NuZWFHZ0NRZ1NPZnA2Um9QTDd3?oc=5"
+            },
+            {
+              "source": "CBS News",
+              "title": "Anthropic says unreleased Claude models found theoretical way to crack internet encryption",
+              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPX1RfZGJHY0djc2ZXYnJzemxadzVYZGdhMGlYbEtBTjBnUlFTcFJyZGZ0Qm9BVG5JcTVTS2VRQ19JaHkwTWNHbUlxelBULU1MUlN5aXJSUHdDNHBYY08yVlY2MVE5TmEwLWpDZXhlNXNkMjlPMHI2WlQ5TGV4WWpqeGliRHFUT1BUYWZkLTlhaVlEUlBwbHVZQg?oc=5"
+            },
+            {
+              "source": "KCTV",
+              "title": "Anthropic says it found theoretical way to crack encryption that protects the internet",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOem5GdU1TbFpxSFk4YmJDWUJXY0hNczZUVFRrTVJDN0FRcVlsVDA1dmRuWlBlbXZsbjJiWXJTdjl1MUJEQTBwUWpkcGxNNzhwSmVIak1fTDA1NUs5M0RZNXVBY0ZQRHVHX3ZMd1FxY0x6UnQwcmI3U2hLVmt1eWMtek1rT1pic2tNTlV3cldsZTlXZktFcWpncnA5ZmZVeHBMSlFseFNuVHdrWjd4cUhtZkNzQdIBxwFBVV95cUxOOHRBQ0llb0ptd29nTmtfcFAwanZiUExxdndyUWR6Sl9VZUsyUlF3NV9vRVZxSDVPaEl2RmE2MnphREg4LVdjZ3QxTFpNRV83UGRHSHFrUk16bVhld0dPbGR3dUIzaXJ6SXI3enlndk82YTRPMTNxV1VZUk5JVEpNNXQzdkJQU2VKcURxb0V2ZV9BR3ljbzNUUDdJTVpsS1gwcU9oRUp3bEFBOUxmb19nY1NmY3RaQUNKbmJtcncyYjctb24wVWtZ?oc=5"
+            },
+            {
+              "source": "Bloomberg",
+              "title": "Anthropic Finds Cryptography Flaws, Says No Immediate Threat",
+              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeG1wbER1NkpHeHpqR25WQ2tHWVRaN1NKbnE4UkI1ZVY5WVdJYnZRNDFpRVk3RkJnWDJqdFdvQUlvSEg4TDdjYzN5UzJnUXhZNllNaUlDekNFR19MWU5kSXBqay1DbW12NDRGV05WcnhrUkpVX0M3OE0za1o3OXVNTThud2ltcEtocG9VX2FXSFlubnlBb1IteThtYWZvNFR2eU5TQnFNU2tuZDZjWGlV?oc=5"
+            },
+            {
+              "source": "Yahoo Finance",
+              "title": "Anthropic Finds Cryptography Weaknesses With No Immediate Threat",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWlg0TXVCZjB6VWNaYXo1a0dlMDU1YzVSbHVZUVU2a3NncXV4UEEtR2F3VzNFT1F2dG5BYkJiMkU1d2dRSnFrNldUbWVVUmdkLThxTm9yaEd2dVlDdHZJSDdyLXNnWnBtWXJhZ2ExZUlWTHItd3c0eUw4d3NwRkw2TGVPTXVmSVhVdG5OamNPaE55X3RtTEpqaTFGZzBpSHFJUUdPSzBoNU9VUQ?oc=5"
+            },
+            {
+              "source": "CoinDesk",
+              "title": "Anthropic confirms major cryptography advance, dismisses fears of immediate security threat",
+              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMjFqdl9sZ1ZWRnRZZ2dCX3Z6SmVFZHE4T01mRU96eTFIZlgzXzlmZ0Z0aS0yOXUwaHBMTG1EUkVTWm9kZnl3WmZRMDhYcjFZY0ZZLXBKLTRwY3ljQmxPMmM4QmJPeEZFa2cxV0pQR2hPNzVlZU9XcHA4c00taVlhSEdFc3dZRUtPSm51a0xKTklPSjM3MnhOYzREWEg5TmZ2X2VoQ0o1d3FYZnFEODVZdUdCQmk2bGhYa3l0d1NUV1JUNnZveEE?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Apple Alleges 481 Secrets Stolen by OpenAI Are ‘Tip’ of Iceberg",
+          "tr": "Apple, OpenAI tarafından çalındığı öne sürülen 481 ticari sırrın yalnızca buzdağının görünen kısmı olduğunu iddia etti. Bu durum, iki şirket arasındaki fikri mülkiyet gerilimini tırmandırıyor.",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOE9WRnNvT1hjWFVYZnYtOGhnLTdHLWpvTUNacC1kWkhPV0Q1bGdvRDRMcDRNdWhldmFoTGVNNXBRNVhwVllaTTVHcktDcXhoMXQ2eXVTVjJxaTlhMHpGVHFIYXkyTHZqZjJMMlVsd3k0QjdfSkkzeWdadlQ0UDQ2UmhHTWtMQlVQWjd2bEFGYkhyNmUyczV4Ym5NTVFEWFk5LVNMTkM2S1dUdkFTTUI4aWhR?oc=5",
+          "source": "Bloomberg",
+          "published": "2026-12-01T00:51:00+00:00",
+          "topic": "ai",
+          "coverage": 2,
+          "score": 13,
+          "related": [
+            {
+              "source": "Business Standard",
+              "title": "Apple alleges OpenAI stole 481 trade secrets, flags hardware chief's role",
+              "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWWNmZFA5d1E1Z0JPM1NRQnVlRzBvQ21MTTkyVmtUbXFfUWt0aWN0cVYwOG1xWmJ4bjVuLVVCNjB1dkNFeGNXVHpOWVY1MWhZQ19qMXNYUUpma204a3BFdjFidFhRVzJkemY3MlBVY1BFTlJRRGRha20xTmgxcUxtWkhKUm4tN0VRdmhyYUdWWFNVcGh5LVJtNG1Xb05xOUtSY09iUnlwMHdHN1pHVkt5YzByRklHOEFDbVVHOTlCUFp6Ym00cTI3MFlTMlFLLURxLUtWOG42OW5XZHgtNUUtQ9IB5gFBVV95cUxQM1haQnBTRERhLVl1eGloQnZTYzA5bTJMZ1hhMXlLcEtOWVBTTExacTVGZTNfbC05UldiWUo0X1p2b0pRRmVQendNWlBnMUk1a1gzSXloMnRYRDBENkpaWjRvRXhCWFBuc3Y4Nm5CSlJ3TnZ2cFdEZUdramlCZUxEanFOT3ZHbk1zdmRfX2NkYjVpX0dWa0JXMmVnTVFhaUNCZTZ3MlV2Q29NdHlSRjl0R0w2ZXFnSDVrZkQ5N2NOeDRmdUV2MUhzUVhrbkRlRzNfb3FyYzRsek5Tdi1nV290RUU3QW1oZw?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Anthropic, OpenAI CEOs Call for Reining in Advanced AI Systems",
+          "tr": "Anthropic ve OpenAI CEO'ları, gelişmiş yapay zeka sistemlerinin risklerini önlemek adına dizginlenmesi ve sınırlandırılması çağrısında bulundu.",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVi1aMGdUdWc2TE9WMGQ5VW5GMHVrQnpld1NTWk5zelBmZjV5T053MDkyWjAzZHpiU2UtVjFFSGRKVkVZdzhpSUVzbVhwUUZVWGZnVWxXRUxUTjBYeFE0TzFxYW5tQWRNRWp4c0hjdjlOVzdMNU9wa0NqRUZZbFZHdXpjVGZUbkdDemp6eTNmdnFrcG5hNXBCYUVfZ0RGRWFHcEtQaHRCekFka09ueFVfOVRB?oc=5",
+          "source": "Bloomberg",
+          "published": "2026-11-30T19:32:22+00:00",
+          "topic": "ai",
+          "coverage": 1,
+          "score": 12,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "chips",
+      "name": "Chips & US–China",
+      "color": "#0891b2",
+      "stories": [
+        {
+          "title": "Watch Nvidia's Huang to Face Congress This Week",
+          "summary": "Now that Jensen Huang has been reinstated as Nvidia CEO at President Donald Trump's urging, he likely faces an even more hostile Congress.",
+          "tr": "Nvidia CEO'su Jensen Huang, Donald Trump'ın talebiyle görevine iade edilmesinin ardından bu hafta sert geçmesi beklenen Kongre oturumunda ifade verecek.",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdGJ5SC1EX1RHbXJYQzIzSUNkOHZxVWJPRkdCR1lNUUlqTm1wVTh0YW1MUDFTNmRDdEszSW1ILUJHUWpRcEhtMHJsbWM5bHhRWUQ4aWg0MzBaRF9JdGxsVy15ZnBwMzUwQUo2VkNxVUdZR0pFcmYyZjhRSGhKZWZUUWUzRTRqclBZVThIVW9XbGMwdUJLYkN0UHVFSQ?oc=5",
+          "source": "Bloomberg",
+          "published": "2026-12-01T00:27:17+00:00",
+          "topic": "chips",
+          "coverage": 10,
+          "score": 28.3,
+          "related": [
+            {
+              "source": "CNBC",
+              "title": "Jensen Huang faces Congress this week. The embattled CEO is in for a rough ride",
+              "url": "https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html"
+            },
+            {
+              "source": "CBS News",
+              "title": "Nvidia expands chip export controls and tracking as Jensen Huang faces lawmakers this week",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE52WjVjZm1kU29KdUNtLUZrbWFmZG1UemxGTERvb3lVSVdWS1BCYVZpZlNoSi14aG9EZU5qRzVzR2Z6YUlCYndqWXg2bUdfSC1rRWJlLXhUNlV5eDRiUzBYdEdGa3dzWEVaUWNQOXBrVmhVaUVLWC1adGtMTG1weXM?oc=5"
+            },
+            {
+              "source": "Forbes",
+              "title": "Nvidia Announces New Chip Export Controls Ahead Of Huang’s Congressional Hearings This Week",
+              "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWG1UWndGRk12WjlEb0YyWDZNN2d1Z3J0T2xvNG5LVVl0QzFHdHRaS3VodFpsZUxZeTVReUpQNS1TWkRIVWtQYkg3NlBEaWFOV3ZROTltVHhNLVVNTkUyMlcwT0VaYy1qUzFGeDVXeHNKUzdZZUNLTFI3cFV4YUpyT0pqNjFHRkwzUTltOTlfUDdIOS05S0JBckh3V0FoWk44Q3NFU3QwNFZWNVhxMjBtM3VnSTIycEQwVlNtdml4bkpLWXgydVh5dGhfQmNCRGxkbzYzZkdtYw?oc=5"
+            },
+            {
+              "source": "Al Jazeera",
+              "title": "Nvidia touts new export control as Huang readies for US Congress hearings",
+              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZnBBd21qRnhvY2VzM2pvRjlCY0dObW1JbFpLV1Y2VWRmaGVUM2Vwd1RkMzQ0Z2VVTGN0NkZRMHF3MFlBMk0zTjllSEhGRXlZMHdFMGxOeW1GQ2VIdlJZeVRmR29NRVRnR0lFWGVmRERxMDIwQXgtTzNLcVR0Mm1FVzJyRXp0eFpLS0hrNkNSN1Z0RG9pSE1PT3MzdnRLUGhzdEY0eDN6aEktWTR2WE1wdWkzY3R2QdIBuwFBVV95cUxPNzlmcG83Y3VLeUJnekVBQWtCc0l0aHFsWDFlcW5DZ3M2WFRLejRDNU9IRVJveHRWVGVVNWIyM1h3Q21PZ1NMeGRfdkZQTGFrY0E2cFpHZGlmcFotUElNQkVIV0NkSzhOM0YxUWxjYmt3RGxxa1hQV0lSWXRveDc2S2ZSYzhIdC00MXNNRWdaQ0VMaTVSeGNGZzBOM0pGcHNpa3J1TU9oZ2dWLVlDZnJrbEx2SURGOUdVNGIw?oc=5"
+            },
+            {
+              "source": "WSAW",
+              "title": "Congressional lawmakers to grill Nvidia’s Huang",
+              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPelVMRTBMcXRPTjhNeWhmQ2F4SzU3SGdvYzNZLTQ2MEROOG5NTGxZeGRYeDlrXy1CVmMyNllMLVZkbmN6cDJ4TE5ab2hidktnMG1OSzZKR214dEVpQ2tUbV9pamZITjdsd0RJV1JQNnNfV0lvSjVKSmxZemlKS1dFSTJn0gGWAUFVX3lxTFBpZUg3b0c0cC1WT1pKblBkMjI0V1dwcjNRcUExR0d0T3lwbVRTQVFrLWw4Tm1IRm5HSWlIc2ZVOGZ6ak01STVwVnBKOWxOdEN2dl9GVmF5QlpfandMbFhHdV9zaWdSaGFoUllLU1lhSTZZNFppS2NqSGZKTFp4Z3dfVnlVV29ZNjNtTW5UbDI3Nl9IdGkydw?oc=5"
+            },
+            {
+              "source": "Investor's Business Daily",
+              "title": "Nvidia Strengthens Export Controls Before Congressional Grilling",
+              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdHhhRzdqVUN6ci0tTzRneWZnNWlFN1AxNmctMmhXcFZ6Z1BkMUlBYTYwQThYdEI4N3RLNEVuamZCUGRtVWVfMVprWlZoRW9vS19hVDJtVnF6MlFLd1lnSExOQUtuVWJTaGlNeXlCc2tIeExQOWkzTDNHWXFWTUo5OU1kaFRwM245RFpGaFNwNGdYdEZNa2QwRQ?oc=5"
+            },
+            {
+              "source": "Yahoo Finance",
+              "title": "Memory chip stocks Micron, SK Hynix, and Sandisk extend gains ahead of Nvidia's Huang hearings",
+              "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNcGdKaDhXcENXUUVoT20yT05OZmhreVlkcTFqSFpzeFRpenI2WkFzaGIzYXZIVUw5SUptemFlOVU3ZVYxYm10eXpVbTE1ZW9Cb1hVMGh6M21tLUItVlliSnNKRThOdi16RE1tSE94RF9IWkhhc29uVjhEd0ROVnJUMEdPVElYa3hsYmxzYVhKSVpTSllQTmNlaHBUQmR5M3JsSjBFWVNjcTllcGJlQk9XSDhyLTV0eTlmZ2VSbF9XWEFCRVdwWnpNUEp3b3IxTVFzRXd6NVRhTTBNaWJWd2cwdHJEX0V2cU1GUnc?oc=5"
+            },
+            {
+              "source": "Ars Technica",
+              "title": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang",
+              "url": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/"
+            }
+          ]
+        },
+        {
+          "title": "Nvidia says more than 200,000 GPUs to be deployed at AI sites in Israel by 2030",
+          "tr": "Nvidia, 2030 yılına kadar İsrail'deki yapay zeka merkezlerinde 200.000'den fazla GPU'nun devreye alınacağını duyurdu. Bu adım, şirketin bölgedeki yapay zeka altyapısını ciddi ölçüde genişletecek.",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOW9TT1l0VFZlTlRZb3JObWJrSXR4QlVLcDJleVBTMXJtSGJqekFVazlNSkdMR3ZpMjdaMWs2eWFwczF1TDBTb2dRM0xGV3gzbnpuYk0yV3o3REplVVVyWTZ0Zk9zV1BfdEZNWGZ5MWx5Yll1SXlCNExiU285ZTA1MW1BQ1VkY0txWV9UbXIwWVlLWnBVT0FuSWV3ZmY1OVVDTlVYa1hNV2UzenNQcHdFT01fSFVFVHpmbDNMalpMbjM?oc=5",
+          "source": "Reuters",
+          "published": "2026-11-30T17:01:28+00:00",
+          "topic": "chips",
+          "coverage": 4,
+          "score": 20,
+          "related": [
+            {
+              "source": "shattered.io",
+              "title": "Nvidia Plans 200,000+ GPUs for Israel AI Sites by 2030",
+              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYjBwbm1TX3pZMXo5cHpKUGhZRUJfQnJqS3B2SHJQQnMyRnZ6NnhFVGliVHFTeW93WmdjTXZldVl2a1NJUWlZQklWa0szaHFVcjJxVFpQdFJBQ0pVa0J6OTdZX2pfd2g5SEF3X09vQmNINFlJXzJmNFdfVEJXVm1qaDZHSkI0Y0VYYXpr?oc=5"
+            },
+            {
+              "source": "The Jerusalem Post",
+              "title": "New Nvidia 'AI factory' announced in Israel with 200,000 AI GPUs",
+              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBNR04yVWdUMzNiQnBweDUtX19ha0NNTDc5QjhHajc1NE9wQ1h2T0RoT0JDR1JLMmloMTVyVEt3amwtT05jMnd2aGdDN3pESVBCbWthS1U3RWlYS1Z1Q2lFQTNYM2N4YmVXUktfRg?oc=5"
+            },
+            {
+              "source": "Al-Monitor",
+              "title": "Nvidia announces 200,000-chip plan for Israel a week after Huang’s return",
+              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaFlBa2dsYzd6RWxUaDVZQ0pzOGpZeHhSSnotbm5aakJ2aTVZNzhtVzdPTFVYb1JGT282ZEc0Z1RNQkpKOVVnUldpbndpY1ZVUFlXWEtHQUhyamViLTl1RXdaSWw2MXZQZHQydWh2bEI4RUxhMFl5RGExUU03UDRRbXc4R2hqanc3RnF4R2k2blhWN1I0SEU4Y2x5QTRxRjN3aXBxTzBRclppUnRHWUhF?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Nvidia Expands National Security, Export Controls Compliance Programs",
+          "summary": "Nvidia announces new measures on national security, export control compliance ABC News - Breaking News, Latest News and Videos",
+          "tr": "Nvidia, ulusal güvenlik ve ihracat denetimi uyumluluk programlarını genişlettiğini duyurdu. Şirket, küresel kısıtlamalara uyum sağlamak için yeni önlemler alıyor.",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaG02cnd5X3FDSkZTbXBVME80WldneFRMSnJkOUNuRkc4dnFHUFdsZWpranRCSWptNnRKdzdpeXhZVTJzUERrV2hjcjlJcU1ORGVZSkNEejV5djM3bUJaemFwb0pOZVNkbnU5LVQ2eW01c2RnSlFqR2l0NVd2YjJqRXcwUmhQNVFDZ09SSkgzTlJ3Zm8zN1RwWkJSTHAxems0d1ZlWVNHRGVDUQ?oc=5",
+          "source": "WSJ",
+          "published": "2026-11-30T15:00:00+00:00",
+          "topic": "chips",
+          "coverage": 4,
+          "score": 20,
+          "related": [
+            {
+              "source": "Breaking News, Latest News and Videos",
+              "title": "Nvidia announces new measures on national security, export control compliance - ABC News",
+              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZ3JLcWJiN1dGTkQzZzJkaVY1V2J0WXpsc2xPM04ta1VGUkRDci1IX0JZeHdMRUFXcVFSOE12WWdCZ1p0QmhrR1NMQTQ3S0xNelA5ZmtoekRZMWVFYWZxdktIVHljcms3NFZLWWlCeE5NbnhLaW5rbkVDNV9LdHc4SGpXN3A2OHZNSzJsaHBxNHYtTVpRa3NVVVBoTVR0SjYyUTludVJtV3BHWUprQW9J0gG0AUFVX3lxTE45aTU5SEl6M2R6dHoydEJpampwbTE1bEZmOG1xTkZDSDRScFlnTnI0Tkx1TVBJSmJmbHJZUjJNbnEyZm0wRmNmRk1odEFXRDY5aUxmVmxfcFlVVHhDRWpET1NuaDVnU1AwenpHVWpSV2RRUFJhS0NJQ3FreEJfUEhkQk5OVnRfN1hDX3MzaVhyVUIyTXp4R2p4aldkRG56VG1WRnlGNFNyUk5fZnh3bFk0WlFBMA?oc=5"
+            },
+            {
+              "source": "Santa Clarita Valley Signal",
+              "title": "Nvidia to introduce stricter national security and export control programs",
+              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeHJGeVpTU3hrMlh4RWJjSmdLVjJ3Rmp3QzJscjM2eEtTaUhUQW1wUTRELUo3SVNWRnM3ZWJ0emZLM3ppaGNSa3VTWVJQS0F2a29fUHNuS1hYcFNINjZuSWZxb2Fod05qbm9aYXhqSTYyTFBlSERtTHFkZ29iNkFFd3hnTWFIaWhqaTEyMnJFVTRzMGtTQldUNDZkdF9Ca1YzWWFLN25zTU8?oc=5"
+            },
+            {
+              "source": "NVIDIA Newsroom",
+              "title": "NVIDIA Announces Expanded National Security and Export Controls Compliance Programs",
+              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaUxTdnl2TEVGMFNzU3hTQjg5YXl3X182aGpYUE1lMVg5WUJxZUw5cGdEM1R5ckFjaUJlc3ItaWVsbjN4VWg3UnRTVUZLWnVfaDh2dkF2Z2ZtRFZKQUJhQkR2Z0FBUzlwOFdKX252NXJEVjBjSGF2cTNBcTVXY1lHdFFwTXlZa01xZkE4WTJyMTBwdjNhZHlKWk91U1FDb2paTXdTbmY2SjRZbVpySy1YdzE4dkJjUFdBc0E?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Trump Family’s Ties to Nvidia Draw Questions and Criticism",
+          "tr": "Trump ailesinin Nvidia ile olan yakın bağları kamuoyunda soru işaretlerine ve eleştirilere yol açtı. Şirket ve siyaset ilişkisi, olası çıkar çatışmaları açısından tartışılıyor.",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWWNzd29NMGh0dXY2TDN1SGpad1NpdlgxYWJ6NVRWWHhUOEtHZTBRWTM1NGZMdDJTOGNHbG04LUlTdi1ORjJuYXcyRW0tR0lxM285dVlzUmlsYTJLN2huZm1BU28wRVE5SWdabDZuR0syMEVlZEw5bVFGTkJPRThfcFJXNzdUUW9pN3hxZ1hORzRUWjRVTEtXYQ?oc=5",
+          "source": "The New York Times",
+          "published": "2026-11-30T16:00:22+00:00",
+          "topic": "chips",
+          "coverage": 3,
+          "score": 15.3,
+          "related": [
+            {
+              "source": "CNN",
+              "title": "NY Times: Trump family’s ties to Nvidia draw questions and criticism",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE82OU50Nkt6SndzYzhwaVZjTjUzd0JxcTlZLWdERzBFMGUydndSWXI2aHVZNWFsSmN3Ml9LYUtlYnlCMkxzcHVmejZ6cDg0akcwQ0FEQXlkclBFc0Racm9mcG9FQS1fbXNVaXZRYmlZLW0?oc=5"
+            },
+            {
+              "source": "The Seattle Times",
+              "title": "Trump family’s ties to Nvidia draw questions and criticism",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZ2ZPa0lsZm54eTVfSXFhZDE1MmF1c0NjcmJ4SWZoeVJPdUJ4MGpudHhXRHZSOWtFUEtodU5oZ0RNVGp0RnN5aGpaUUJaSTN4cy1aU253ZmVsQ1BSc09xY0RHenpkM09kQnhFTnY2MFZvTXUwR2M1cnZQbmUyZEN3ZlNtMk5NZVg1N095aGs4QXZKWEhzNnJPN19fSlpCVHQ0T0E?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "Markets & Big Tech",
+      "color": "#16a34a",
+      "stories": [
+        {
+          "title": "U.S. Stock Market Today, November 30, 2026: Nasdaq Leads as Tech Rally Rolls On, Oil at $84 and Gold at $ 3,665",
+          "tr": "30 Kasım 2026'da ABD borsalarında teknoloji hisselerinin rallisiyle Nasdaq yükselişe öncülük etti; petrol 84 dolara, altın ise 3.665 dolara ulaştı.",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPU2duajgyam05ZlRtaWJxZi1fdF9mSlY5YWs0Um5NYnlWdGFWNkgyWE1GN3V2cXBhNWk0TW0xZDZIQ3VtaW84T29BeGRjRXpHRmUycnVuQ3ZQUllBdGpWMTVnazJpUnJnb0JKUjZ2Y3VpaGxNMnJKVmJHWGFZeWhQQWhHZXVhN0NfM0NLRHFMWmFmajg4c0YyNE9fLWpoNG5VdnJyQUVmN3B5ZDhQYVBxM200bWZmYmJEVkhNeTFCVGYzQ2lvYmJLM3NpRVNXWXZiUzByLXIyZVptUzlPWEd3?oc=5",
+          "source": "Eurasia Business News",
+          "published": "2026-11-30T23:55:07+00:00",
+          "topic": "markets",
+          "coverage": 6,
+          "score": 21.3,
+          "related": [
+            {
+              "source": "Schaeffer's Investment Research",
+              "title": "Nasdaq Leads as Tech Stocks Fuel Monday Rally",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONXpiYTVuZUN3dktzRFNrLVNFRTF5UmVKM2NNMHFTMEFiMkVVbzBpemtFWEhRdUhzWldrRDUyOGV3cXhhbE5EVEdfcTl4cllHcUFEN3ZlLTdWejYxUklseW1mRFZxMWRDWFY5WkpqVEUyQTlNY2x6Y3NPVnBnSncxcXhvOVdjVFAwendBNy1NVDZaQlhEX3NHejVINDVTU0xwNTF3ZUZMTXVvZw?oc=5"
+            },
+            {
+              "source": "Briefs Finance",
+              "title": "Tech Rally Boosts Nasdaq Despite November Drop",
+              "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOb0dXVk5EdnluZXhTck5VMnZ2NEp3bFRDbkVIY3R2Qml5ZVNueHF2NFNGeW9hUmRPVnZ1ZFNmZ1ZHQ2hqY3hZdGx2WHBnZnQzYjFBalBrM1lJdU01Zml0VW1odi1rbXJ5cUZNb21jVnlNV3RpaXpHRmlYbXN0VF8yMWlVNkE2cHV2anBSeEpjeTkwZw?oc=5"
+            },
+            {
+              "source": "Yahoo Finance",
+              "title": "Why Anthropic Stock Is Up Today",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQczhUZTZvWm9kYUZaWmQySlhkRWxQR2NqMmRpZjVMSzIxMXRzRl9UbEVIcVAxdjY4LXY5YWdMYlVSeW9aclhpV19Hc1hlMDNSUlJYaXlFMS1zRU5wMHU3bTNWajNiOXZEczdFSUp5c1BpSzVvc0wzMEZWSnFaZWtvMmhmM1pVbUNQdGJndlROYkV6aEx1?oc=5"
+            },
+            {
+              "source": "Benzinga",
+              "title": "Stock Market Today: Dow, S&P 500, Nasdaq 100 Futures Rise as Tech Stocks Gain Ground — SNDK, TSLA, SPCX i",
+              "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNb0ZwV0UwRzFCbzcydEZ6LU5FeFJKYVJ6MjNSRng4MHZPb3owUU1xeW1tdTBrdFRtVUE3bU1hVzRCRF94UUNCUjZCYjQwVkVfSmtwRDFhMWpJTjVvRER4blFrWEZRamFPSy1YR0NYclhYVl9CN3RIczd6LTF0dndaSmJzUHNyVWFvRkRfYzNjZy1jTDN5NVpBZS15TmowWFFaU0t5c1BhdGtSSnFicWc1alh4cTdIbldNZFZHakJ4amF2a2xNQ2tZemhxZWhjal9WTW9DSk56VEh6NDlGOFg1YVp5czkzd3dxckNDdGJmTUozX28?oc=5"
+            },
+            {
+              "source": "Barron's",
+              "title": "Anthropic, Sandisk, Tesla, Bloom Energy, Palo Alto, and More Stocks That Explain Today’s Market",
+              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9FSjlTZzJZVXFWdmwwM3k0aWJkb2ZTVU8zSUhIWDRwLXFSOFhjejhOblVuQ3h3OEdfYnBMbVBwckFNUm1WUGw1OXp5MDhkZXpoZ2txVk1vUzRiaVdmMEYxeFZjVGo?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs",
+          "summary": "Anthropic CEO Dario Amodei published an essay outlining five principles that could serve as a basis for potential AI legislation.",
+          "tr": "Anthropic hisseleri ilk kez 100 doları aşarken, CEO Dario Amodei yapay zeka mevzuatına temel oluşturabilecek beş ilke yayımlayarak yasal sınırlama çağrısında bulundu.",
+          "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
+          "source": "CNBC",
+          "published": "2026-11-30T21:16:20+00:00",
+          "topic": "markets",
+          "coverage": 6,
+          "score": 20.3,
+          "related": [
+            {
+              "source": "CNBC",
+              "title": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs",
+              "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVWpFNzYzRW83NkRjOUtMbG9LcVREZFE5d3Z5UEdoaHZScHJvQUNPU1d4d1FNV2xmdFk0ejgtczFnallJb2dYMThLQVBUcnU1MHVreEREQTZseGwwdVo2SC1veTQ3RVoySk1nZTV1cnl6M2M4NUxnR2tUQkdQb3hhcXNMLWo1UWV6S0HSAY8BQVVfeXFMT2N2LWJReUNJcjVuQkdLcXlmREcybW1fbEdNNjBxWkoydlhvSENqa1RoVjRCek9ndnZQT0d5VVAwT213MVU0LVNnd0NsbEVlVW44N2Q3SUU3U1o3LUFPSmRaV2huRU81eUxjbEdBU0loRDFLcnd6R2lXWWF4RjBpSWMyUHdtR0dYNFAwMGlGSDg?oc=5"
+            },
+            {
+              "source": "New York Post",
+              "title": "Anthropic jumps above $100 a share for first time since IPO",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQd1hLdFhQMW5XbHVTdDlrbDZ2d01zd1dMNTdPbF9HYjlhMFJKeXgtbmdRaEVnNExPU2lWa2xRa09VRmh6am9nSncxTEFicjFsdWJ4LWYzLTRMY043UEozdkwySU83QTg3NjZuMFU4cUZWdmxLcGpIRkw0RjFOUTBXQ05iWmREeDVWb0xER2JIQnU1UkVnNzhDZktoaUVfNlk?oc=5"
+            },
+            {
+              "source": "Yahoo Finance",
+              "title": "Anthropic Soars 16%—Hitting $100 For First Time Since IPO",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPLVEwZ01iYnNnRHdJODBTWF9VclVENHhrZ0YwODNMV052dDl4VTFicENUSXQtM2ozQnAxMjNzdUctSEtpSGluSlp2R2Rxcm4wcmVMWmEtdFlFSUQyYUE3blhWQi1UZUNwY2xtOURtZUI4RnZDNFk2MlhtZldQUFd5MnJyZXpHd0piMmNjejh0YWlDNEs3SzNpM1A1Wk0?oc=5"
+            },
+            {
+              "source": "TradingKey",
+              "title": "Nasdaq Rises 1.45% as Tech Stocks Extend Last Week’s Rebound, Anthropic Surges 16%",
+              "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMW1lUW1KVE1QWndMaE50QTlnTVVpUHJVYUpPZWRLQlVkcm14THZYSWdBSnFQczZaWDlvQVVGWW5WbnJsZURVbUh0bHJCSm5PNmRRNmZ0XzNfMGZ5Y2c0aWNISV9IakxTRXdkWERGSnVyc1ZOWVVXUEpadUVBS0xxUHV4QVA3SUZUMW95Tk5nN3FpNXBlSFpGYUVuRzdLQnBDY2lNc0F0SVZlbnNNTWlrOVJVYzVEb0hMaFZ4V1N5bE9aSDBRU19DSnRLUTJMR1VWMVJMb1JkUDRqSFVUMnFYRDVwMFZmUQ?oc=5"
+            },
+            {
+              "source": "Forbes",
+              "title": "Anthropic’s Stock Soars 16% In Tech Rally",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbm9VRERVZjRtbHYwUTVIVU4yazZvOGF6bktQMjNRdG9xUHAwSjh0NnRHUVpOVE94bzVoQmxNVlI3ZC1naDhzMzVrV3BfQldhdk1qUmJHMlUxMXZaSEwzalRzbk5ldXNlTGpvcC0wMm5ZOUtwV3I4T2F1a21TVHZmOFBJdVBsSlkwYlFBUDF2alVvMXh1YllqZDFYN0hVYTUzc1Rsd1JMTWpzaUxI?oc=5"
+            },
+            {
+              "source": "Fox Business",
+              "title": "Anthropic stock soars Monday as CEO pushes for federal regulations on artificial intelligence industry",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcWZ0Yk9pYVkwcEtkdmluR3E4NTZqWlE1Y0RoQ21fUWdxSnhaeHNMbFViNlozY1hJVjBsbDR3NFdXSGhRYXJOQUlHbmVxM0RyQ3dZd19UT2JTb2xTSDZ5ckFHNzRUZWJqZm9Bb1R2WnVYTVU1UFlQVk5KWjhGVDdSWEItblZ5LU03NmFka0RoUHBMYXPSAZgBQVVfeXFMT3NxQTZXeHpwNUVnbUdGdFN6am9zTGE5U0dXb1pIUmRvZ1gxclFEbGkybVZsS1F5djZTbXFUTEl0bEhVOEdKUld4cWFNLTNYSEE5dFlvdkJOU2R0X3BpbXRxRjl3aEFqYVltQmpib0hXUTExSG13RGc2WFlZb29KaEluR3F1eVJFWFlTM0FfQUotVDVORU1tcU0?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Anthropic’s record IPO puts Amazon, Alphabet, Nvidia and Microsoft in the spotlight",
+          "tr": "Anthropic'in rekor kıran halka arzı, hissedarları olan Amazon, Alphabet, Nvidia ve Microsoft'u ilgi odağı haline getirdi. Gelişme, büyük teknoloji devlerinin yapay zeka yatırımlarını öne çıkarıyor.",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB4TElPeUFRUXNNSHJwWDNkUEt4YW10NlFtLXE1UG5ncjVWLU0wRF9yZXd1VzlVWGRLSDJ3UExIeEN5TG0xdWRua00wblh4LXQ5TEFqazZBaFpTMVNVVm1lRUlSWV9TMjZIS1pXSWxPY01nSEhhSXM5aWtVZTBkc2s?oc=5",
+          "source": "Crypto Briefing",
+          "published": "2026-12-01T03:07:19+00:00",
+          "topic": "markets",
+          "coverage": 2,
+          "score": 13,
+          "related": [
+            {
+              "source": "Yahoo Finance",
+              "title": "How Amazon, Alphabet, Microsoft, and Nvidia Stock Has Moved Since the Anthropic IPO",
+              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOXJXVWZZWG5jZ0MtUTBPV2d6S19teVB4LXNWNnZhTVhHNEZTckZEZzRzdEtVMzJYcVdYSFItRG91Tm8wRUhVcHB6cWhVVkVhV0pCeDlhV0JxRTZpOGFLTGZiT3E2MGRJSUhHaEZleDBFQldYbVlibndLQTRnMHI4WURWekJ6Z056dnA0a2FDTk1yUmtuMGNZQ1AwUi1xSVNRWFBXQmhn?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Update: Nasdaq Composite Rises as Tech Stocks Advance at End of Losing Month",
+          "tr": "Kayıpla geçen bir ayın sonunda teknoloji hisselerinin toparlanmasıyla Nasdaq Bileşik Endeksi yükselişe geçti. Bu hareketlilik, piyasalarda teknoloji sektörüne güvenin sürdüğünü gösteriyor.",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcmVUNzNMU1FITjlsQXAtbEFnY3hmQ0ZWNWpkdXk3bUxCVlpkMFMzMlUwQzRYMV9iRFZSRjRIdVNNdHlCVllqUlZ3NjJVYXVZQWk0bi1OaG4wMUdiZ0FIMVZZNDFXOEVDaXBQSWhqb3Iwb1NXcVFyT2ZuMmpFTml0VlpPeW5rRl82M0Y4dmxwTjgwSDNrQ3JudmtvM2djREtLMVladkVB?oc=5",
+          "source": "Moomoo",
+          "published": "2026-11-30T22:09:29+00:00",
+          "topic": "markets",
+          "coverage": 2,
+          "score": 12,
+          "related": [
+            {
+              "source": "marketscreener",
+              "title": "Nasdaq Composite Rises as Tech Stocks Advance at End of Losing Month",
+              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcDROSGxZWDdnZFVBU0RJeVFJa0dacS1Udjl5Z3AyZ3kzUlppY0poNkRUemJPQTRKSGdLVkRSbXppekRGWHpMLWE3cnQ1Z3BIMC15dzhtTVZ4UkhUanFmOExxQldZLTJkcWpuQWtYenhyNHRPSVhTdndfNGhabWMyVmJ5TFNaa01VbDdDaTBjTWl3WjVsV3YyOUdMeWV2S0wtQ1lXLVUyWDlPVEI1ZGNpbmY5OHNOaE5jbXkzNmxB?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "software",
+      "name": "Software & Developers",
+      "color": "#2563eb",
+      "stories": [
+        {
+          "title": "Open-source Rust driver for Nvidia GPUs claims to lift software locks and V100 speed",
+          "tr": "Nvidia GPU'ları için geliştirilen açık kaynaklı Rust sürücüsü, yazılım kilitlerini kaldırdığını ve V100 hızını artırdığını iddia ediyor.",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTWhYZTdNcGpCenQ5eDRrSzkzaEZTbEg5bERzRjVNYW5LY3lkcW93dm5jT2F6WWk1NWs2YmVzbGNrdzVSNExMeF85SzIxTWlxaDBheWU0QTY3YXVVWXN0WEFUdjBZVzhLT3hfTGJIT2k0amthbU9pN0Y3N3lzTHo1U3hvaVFWSWtjTzMwVnV2Q1dqb0ptSUxISHlOcVlnelF5ekc4NlRBVWQ?oc=5",
+          "source": "MLQ.ai",
+          "published": "2026-11-30T14:12:09+00:00",
+          "topic": "software",
+          "coverage": 1,
+          "score": 7,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "name": "Security",
+      "color": "#dc2626",
+      "stories": [
+        {
+          "title": "College Board Says Hackers Used A.I. Tool to Access Student Accounts",
+          "summary": "The nonprofit that administers the SAT and Advanced Placement tests said the breach involved a system that students use to register for tests and seek financial aid.",
+          "tr": "College Board, bilgisayar korsanlarının öğrenci hesaplarına sızmak için bir yapay zeka aracı kullandığını duyurdu. İhlal, test kayıtları ve mali yardım sistemini etkiledi.",
+          "url": "https://www.nytimes.com/2026/11/30/us/college-board-hacked-data-ai.html",
+          "source": "The New York Times",
+          "published": "2026-11-30T22:12:39+00:00",
+          "topic": "security",
+          "coverage": 1,
+          "score": 10,
+          "related": []
+        },
+        {
+          "title": "DWP cyber attack likely carried out using AI, says Burnham",
+          "summary": "Online pensions and benefits systems are still offline following an attack which began on Thursday.",
+          "tr": "İngiltere DWP'ye yönelik siber saldırının yapay zeka ile yapıldığı düşünülürken, çevrim içi emeklilik ve yardım sistemleri günlerdir kapalı kalmaya devam ediyor.",
+          "url": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-11-30T18:23:03+00:00",
+          "topic": "security",
+          "coverage": 1,
+          "score": 8,
+          "related": []
+        },
+        {
+          "title": "Finding and fixing an 18-year-old vulnerability in server firmware",
+          "tr": "Anthropic, sunucu donanım yazılımlarında 18 yıldır gizli kalan kritik bir güvenlik açığını tespit edip yamaladığını duyurdu.",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5SR29fMi11UzZFdUpsMW9VNFBlNnQ0MUpEMUNYZzhWSlFjN0ViTVAyeEVjbHFhV005QjM0VzNvTTNNMGkwYzNwc0M0c2d1UmNCdG5zRFVFUWVUZDE1U1piNUpyWWllUjlPWTd1UVp1VXp3QQ?oc=5",
+          "source": "Anthropic",
+          "published": "2026-11-30T17:22:46+00:00",
+          "topic": "security",
+          "coverage": 1,
+          "score": 6,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "policy",
+      "name": "Regulation & Policy",
+      "color": "#d97706",
+      "stories": [
+        {
+          "title": "Trump FCC chair shrugs off ABC's court win, vows to keep punishing TV networks",
+          "summary": "FCC targeting TV broadcasters \"on dozens of different fronts,\" Brendan Carr says.",
+          "tr": "Trump'ın FCC Başkanı, ABC'nin mahkeme zaferini önemsemeyerek televizyon kanallarını cezalandırmaya devam edeceğini ve yayıncıları birçok cephede hedef aldıklarını belirtti.",
+          "url": "https://arstechnica.com/tech-policy/2026/11/trump-fcc-chair-shrugs-off-abcs-court-win-vows-to-keep-punishing-tv-networks/",
+          "source": "Ars Technica",
+          "published": "2026-11-30T19:38:05+00:00",
+          "topic": "policy",
+          "coverage": 1,
+          "score": 10,
+          "related": []
+        },
+        {
+          "title": "Tech giant Meta fends off lawsuit by Canadian authors over the use of books in AI training",
+          "tr": "Meta, yapay zeka eğitiminde kitaplarının izinsiz kullanıldığını öne süren Kanadalı yazarların açtığı davayı bertaraf etmeyi başardı.",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5JMUZUX0RtZF9QZFEzTXBWSEFfY0JCR1F6TkVyenpuNmJMYmh5RDRUZjhRaHk1TDctczJuc25NZk1VWF9tREpXSE1jSEEwZGN4Z1FSMUdtbVZ2MHNMQWotaC1YNU5mSGhWcFd6MTlIeTZJc09U?oc=5",
+          "source": "Yahoo News Canada",
+          "published": "2026-11-30T22:17:02+00:00",
+          "topic": "policy",
+          "coverage": 2,
+          "score": 9,
+          "related": [
+            {
+              "source": "National Post",
+              "title": "Tech giant Meta fends off lawsuit by Canadian authors over the use of books in AI training",
+              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZFBMSGJoS21oN3BtOHA3WUdtMlh2UzAyd00tUXdodVhIdFQ4UDdVcVZ6VWM1Z2VZODBRdExyaGVpN084eElTeFJRTDN6Y1FZaXNhbUJ3OW1YZW9WS2g4ZDlLSjRXSklmSW5ueThZNDhELXFTTXAxYkMwaFE2YTBLVW85UGlTZUdsMjRj?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "DOJ Says No Evidence of Nvidia Wrongdoing Amid GOP Doubts, Trump Backing",
+          "tr": "ABD Adalet Bakanlığı, Cumhuriyetçilerin şüphelerine rağmen Nvidia'nın usulsüzlük yaptığına dair bir kanıt bulunmadığını belirtti.",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNENNa0l6bjExaUpRdm1KeDc2YS1USE5ZVHlhWHIzaDVOVG9uQlQ5RElqTlZnNzBreXduNk5YZkJiaDBaODNHOHJTa2NXZ1BmTmY4WnAxU2JlaW1LX1lDQTBNWmI2TWxaNjI2aUE5djJTaEFkMGVtXzFIdkxZU2tZWWxOX0wwV1E?oc=5",
+          "source": "Newsweek",
+          "published": "2026-11-30T23:56:00+00:00",
+          "topic": "policy",
+          "coverage": 1,
+          "score": 6,
+          "related": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "impose",
+      "partOfSpeech": "verb",
+      "meaningEn": "to officially force a rule, tax, or limitation to be obeyed or put in place",
+      "meaningTr": "yürürlüğe koymak, dayatmak, uygulamak",
+      "example": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\"",
+      "storyUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVWszUVRSZWo0cFpKQ3J2a2JsQ2VydmRhSmoxd2J0WnRjcHpyRHR4TWJoYktWd01uNHNlOE4weGYxaEdwQjEzVlBndHNnd0ZyM2NhTnR3RjRkOWJpQ0JlelgwVGlZVmxxWWYyLVQtdXdUbDhIa1VZZ3haSGRYQlRoQmNZN1VkYWphVjNGdUR5VTZZUQ?oc=5"
+    },
+    {
+      "word": "reinstated",
+      "partOfSpeech": "verb",
+      "meaningEn": "restored to a former position, rank, or condition",
+      "meaningTr": "eski görevine iade edilmiş, yeniden atanmış",
+      "example": "Now that Jensen Huang has been reinstated as Nvidia CEO at President Donald Trump's urging, he likely faces an even more hostile Congress.",
+      "storyUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdGJ5SC1EX1RHbXJYQzIzSUNkOHZxVWJPRkdCR1lNUUlqTm1wVTh0YW1MUDFTNmRDdEszSW1ILUJHUWpRcEhtMHJsbWM5bHhRWUQ4aWg0MzBaRF9JdGxsVy15ZnBwMzUwQUo2VkNxVUdZR0pFcmYyZjhRSGhKZWZUUWUzRTRqclBZVThIVW9XbGMwdUJLYkN0UHVFSQ?oc=5"
+    },
+    {
+      "word": "reining in",
+      "partOfSpeech": "verb",
+      "meaningEn": "controlling, limiting, or stopping something from increasing or developing uncontrollably",
+      "meaningTr": "dizginlemek, denetim altına almak, sınırlandırmak",
+      "example": "Anthropic, OpenAI CEOs Call for Reining in Advanced AI Systems",
+      "storyUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVi1aMGdUdWc2TE9WMGQ5VW5GMHVrQnpld1NTWk5zelBmZjV5T053MDkyWjAzZHpiU2UtVjFFSGRKVkVZdzhpSUVzbVhwUUZVWGZnVWxXRUxUTjBYeFE0TzFxYW5tQWRNRWp4c0hjdjlOVzdMNU9wa0NqRUZZbFZHdXpjVGZUbkdDemp6eTNmdnFrcG5hNXBCYUVfZ0RGRWFHcEtQaHRCekFka09ueFVfOVRB?oc=5"
+    },
+    {
+      "word": "overreach",
+      "partOfSpeech": "noun",
+      "meaningEn": "an act of going beyond proper, legal, or normal limits, especially in exercising power",
+      "meaningTr": "yetki aşımı, haddini aşma",
+      "example": "Trump’s executive overreach defies free-market principles",
+      "storyUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcHZUbk9HeFVjdDc2T2FldTRTVF9aX1l0QlRzeWVIQ0JGNHlSdHUyMy04MTI4TkpCaGNTUWFjY0x3ajdLM3l5QUxiSFk3VWVfQWl2MGgzWDROeHdKRmVIVkFkMi1LQk01czM4dXNHY0VObVFYODc3YVU1bDFWQUtRVGZhN2NVYUQ2VWx5QjZWeUlZaGI0aFhuMGxOYVB3bVE3MUxRM1pZeTBmNzRXZV9UakJvZlJHUFN6TzBxcWl3eWpSWndrX003QjAxVmc?oc=5"
+    },
+    {
+      "word": "hinders",
+      "partOfSpeech": "verb",
+      "meaningEn": "makes it difficult for someone to do something or for something to develop",
+      "meaningTr": "engellemek, aksatmak, güçleştirmek",
+      "example": "Malware developers test tool that hinders AI-assisted reverse engineering",
+      "storyUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcmRwQW5TcUJnM3N1c3o3N3A2cVdLY1c3VHJLTXNsczJPSHd4ckFiX2Q0M2JiTktSUnBuUzRUNnFyMDZPR3ctVk9fbGx2UGt3TXlIa0tDbXN1TmkwT0pxM3pnQm1TMVVpeFIzcW9NTWYwd3JwQmU4N1V5dkxQcU9nWV9ybzc5SGpqS1o0bUxOV2pBRGtTSFptYkhTX0N5ZUgwYkdydw?oc=5"
+    }
+  ]
+}
