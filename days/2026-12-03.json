@@ -1,0 +1,431 @@
+{
+  "version": 1,
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T04:01:20.8390767+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "stats": {
+    "fetched": 175,
+    "stories": 20,
+    "sources": 29,
+    "feeds": 10,
+    "feedsFailed": 4
+  },
+  "headline": {
+    "title": "Jensen Huang and Nvidia Lawyer Tim Teter Gave Contradicting Information, Lawmakers Say",
+    "summary": "Mr. Huang, the company’s chief executive, and Tim Teter, its general counsel, were grilled by two House committees for hours this week.",
+    "tr": "Nvidia CEO'su Jensen Huang ve baş hukuk müşaviri Tim Teter, iki Temsilciler Meclisi komitesi tarafından saatlerce sorgulandı ve çelişkili bilgiler verdikleri belirtildi. Bu durum, şirketin yasal süreçleri ve denetimleri açısından önem taşıyor.",
+    "url": "https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html",
+    "source": "The New York Times",
+    "published": "2026-12-03T02:36:17+00:00",
+    "topic": "chips",
+    "coverage": 15,
+    "score": 27.6,
+    "related": [
+      {
+        "source": "The New York Times",
+        "title": "Jensen Huang and Nvidia Lawyer Tim Teter Gave Contradicting Information, Lawmakers Say",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMTlXZ0Rna010NDdrSldwb1UtcFRueVlYTHAzZWtPZEw5VmN3TFlvMTFwMnV4S3d6RjU2bzdHc2R1NTAyUDc4UkFKNjBKRHptbVNQaVJPd2R6RGtGX0JoU3lhNFpsWHFHQW40T0NHUXVlbWx6blFvZDlxMWdaQjVDcWZB?oc=5"
+      },
+      {
+        "source": "Politico",
+        "title": "Top Nvidia lawyer’s account diverged from Huang’s, lawmakers say",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVWw3ajZSRWY2d3p1cm5LbXQ2RWhiRTc1aVhHVGtWdXlVbDZ0aW1abllNendGUl9HVXpEdG5taEg3cXF4Q3BGMFMtOHNYYU1hOC1oeGdITE5rNENucXRJYWZVaFhTSXJJT2ZmbmZHSVdVRXRLTE1iYnE1SllEMmRwcXhGZ0FUdVVYSWVoaW1SSG5uOG9vMWY4Wk5hdFhFczNkd2x1dUdlMFI5bnM?oc=5"
+      },
+      {
+        "source": "The Guardian",
+        "title": "US lawmakers say Nvidia’s top lawyer ‘absolutely’ contradicted Huang in closed-door testimony",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTk9mTVJaWEQ5b2ItdGN3YVJvVXJxUFNzc0dtTzJsMWc0NHRaRUdQRF95Vm1nU2JfeEJPZzZ4c3YxclpmOXMzb0pLb3E3clVsblA0ZGNvbWdMcGt1MThIOXNOZVV2b19ENUV4R0kxWVkzVVFPS0tzSjBsNXVWTFdyNHRRbnY4aWc?oc=5"
+      },
+      {
+        "source": "CNN",
+        "title": "Lawmakers say top Nvidia lawyer contradicted CEO Jensen Huang in candid testimony on Capitol Hill",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdS0xZW53M2ZMLTVSdE8tMkJZcW5yVU9tTmVodmZ4aUhENUVZZk9UNVZ0aHRIa3FaMWNaREROWXhndHlwSzhCTTJ1QjBXQkFjWjZFU1hJc1hpN2lQa19OY2wwbkdhNzRsLVZtRFhoX3UzVXlmLUFCd1JhQVA5M1lCLQ?oc=5"
+      },
+      {
+        "source": "Al Jazeera",
+        "title": "Nvidia CEO back on US Capitol Hill as company’s top lawyer is questioned",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUkItaTNySFJfME9VTFJBOGstUEZ6VXpOLXptVjVCZVB6eEl5SllEa0RYOE1fb2s0bmw0NFFfaG1HSndTdEZSS2x2dXIxV2M1b2RtT2RRc2hPTUJkQktocmdXTHJ6VGh5WW9hWk1QaHRXcC12OFhseTRIX1RlUDRiMi16TnM3b1VyQWZKckpXaUNLMVF3MmgteVlFandteTQ0Ykw3cXlpZ2lTZk9tcTR4alN0cmFaUdIBuwFBVV95cUxNNmJ1ZWN4M3NaRDhpNDFSdTVCNEVYb0s2d2xhQ3dPcEZFckR1VVhWX1JLVmxHTkJjQkJEa1JrTDMyaG43b1lSM3pUamduRF84RE9WMHY4aUhaRnQ0RndTRkJ1T3laM25BRHFkMnlMakhLajl2MGNwZlNyYmZiakliWmRTdXRfODBwYkNPUW1pdFYwSURVaHAwZGRHQ3RjWjU4N2ZRYk01TTBRQ2dPa0xMeUE0NU5LalBhV29Z?oc=5"
+      },
+      {
+        "source": "CBS News",
+        "title": "Nvidia lawyer contradicted Jensen Huang in interview, GOP chairman says",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYkNuTkljSU9jaGhNcEZVUHBrVnQ2ZVBsN2lqUGRST2ZqNXE1amEzN1k0MTdSM0dSYVloZmIzWnNnZW5Kam0yaEZ2V3lIWU9UQjB2eW5EazF1YlotTUs1YTgzMlFmTkFwTVNpUXFfbGQ5MTZNb2FkbnpYVVBOZ2w5X0J5TVdnY3dSMUlRdDlIaFZDOWs?oc=5"
+      },
+      {
+        "source": "Yahoo",
+        "title": "Nvidia's top lawyer contradicts CEO Huang in interview, US lawmakers say",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOHBZWFMtbFk2OU5TZzBMY0xZR1c3T1F6NWJGX3E2aERscHNJWnppcjl1d09WYkNrVFRFTkhZTWREeWsxUnZNekFuczhtWWFqVGtZTVJldElvOGZwU2F4YjVsRjdqUDJGV25UTlBKYXhxbWsweXdvRHRvRGdnNHkwWnQzX3g0UmxaWU9hNkhqbFFpcTFHUGxhQS1B?oc=5"
+      },
+      {
+        "source": "Honolulu Star-Advertiser",
+        "title": "Nvidia CEO Jensen Huang returns to Capitol Hill, attends GTC conference",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOa2toQXBGOTB1clBLU3doTU5qYUxzYUlCRHpwY2xjaWh3anRpQmxPMW94YmRzSnA3eF9LVDQxX1pFLUVpcDhTd1psY2JBakZjZy1jWmUySlQ5UzR2SmMtY2t5RldTd1ZvTXh2T3VIelBWU0pYTGdKZTNYSVJSNlJBamVKTzF3T2FENndYWFJEeHE0VUx3SGwybXNCbUpKeHFpT3c4ZW5HZUtiOUhONUhPTEktOU5udjc3d2NFZVpEbWtrdExzekE?oc=5"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "ai",
+      "name": "AI Companies & Models",
+      "color": "#7c3aed",
+      "stories": [
+        {
+          "title": "Chinese AI experts reject Anthropic and OpenAI calls to ‘pace’ frontier research",
+          "summary": "Several prominent Chinese figures in artificial intelligence have cautioned against China slowing down its AI industry unnecessarily, in a rebuke to calls from the heads of OpenAI and Anthropic to “pace” frontier AI development. The comments – made at the International AI Cooperation and Governance Forum in Hong Kong on Wednesday – came days after OpenAI’s Sam Altman and Anthropic’s Dario Amodei again called for AI development to be slowed amid rising concerns over humans losing control of the...",
+          "tr": "Önde gelen Çinli yapay zeka uzmanları, OpenAI ve Anthropic liderlerinin öncü araştırmaları yavaşlatma çağrılarını reddetti. Bu tartışma, küresel yapay zeka gelişim hızı konusundaki ayrılıkları gösteriyor.",
+          "url": "https://www.scmp.com/tech/tech-war/article/3376612/chinese-ai-experts-reject-anthropic-and-openai-calls-pace-frontier-research",
+          "source": "South China Morning Post",
+          "published": "2026-12-03T01:30:15+00:00",
+          "topic": "ai",
+          "coverage": 1,
+          "score": 13,
+          "related": []
+        },
+        {
+          "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+          "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic, and OpenAI on AI agent research.",
+          "tr": "Ora, web'i yapay zeka ajanlarına hazırlamak için 75 milyon dolarlık yatırım aldı. Şirket, önde gelen yapay zeka laboratuvarlarıyla birlikte araştırmalar yürütüyor.",
+          "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+          "source": "TechCrunch",
+          "published": "2026-12-02T13:00:00+00:00",
+          "topic": "ai",
+          "coverage": 1,
+          "score": 9,
+          "related": []
+        },
+        {
+          "title": "OpenAI’s Nonprofit Becomes Largest U.S. Charity, With $167 Billion",
+          "summary": "A tax filing revealed the most recent value of the OpenAI Foundation’s assets, including its stake in the artificial intelligence lab.",
+          "tr": "Vergi beyannamelerine göre OpenAI Vakfı'nın varlıkları 167 milyar dolara ulaşarak en büyük ABD hayır kurumu haline geldi. Bu durum, yapay zeka laboratuvarının devasa finansal büyüklüğünü gösteriyor.",
+          "url": "https://www.nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html",
+          "source": "The New York Times",
+          "published": "2026-12-02T05:22:51+00:00",
+          "topic": "ai",
+          "coverage": 1,
+          "score": 8,
+          "related": []
+        },
+        {
+          "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+          "summary": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera feed or screen […]",
+          "tr": "Google, eskisinden üç kat daha hızlı yanıt veren ve kullanıcıdan önce konuşabilen yeni Gemini 4 ses modelini duyurdu. Bu yenilik, ses tabanlı yapay zeka teknolojilerinde önemli bir ilerleme kaydedildiğini gösteriyor.",
+          "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+          "source": "The Verge",
+          "published": "2026-12-02T14:01:43-05:00",
+          "topic": "ai",
+          "coverage": 1,
+          "score": 8,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "chips",
+      "name": "Chips & US–China",
+      "color": "#0891b2",
+      "stories": [
+        {
+          "title": "Alleged Chinese Spy Asked Huang for an Nvidia Job, Lawmaker Says",
+          "summary": "Huang, the embattled CEO of the company at the forefront of the global AI race, is scheduled to publicly testify before the Senate banking committee Thursday.",
+          "tr": "Yasa koyuculara göre Çinli olduğu iddia edilen bir casus, Huang'dan Nvidia'da iş istedi. Bu olay, küresel yapay zeka yarışının merkezindeki şirketin güvenliği ve olası sızıntılar açısından önem arz ediyor.",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRUp4Z09GbDRlaTlWa29SMl8yTS0xa3FZbEpVVndpck5GeUdlai1wY3Fxbi1aQnNqTnFsbFo4VlpCNnh0SDFMSTFULU1wQWhPcEdZN1VUM1dwTXVEQlQxeERFMkIzcEo3OHozVzY3blNsTVNqYzhMQUVxdExURTVUbXRwRXZiYlM3OHk5R2Zuak42QkgwQnY1VVNucHF3Mjh5Q1BmZXF5RExGWWhKM0VtaTUxNzE?oc=5",
+          "source": "Bloomberg",
+          "published": "2026-12-03T00:55:00+00:00",
+          "topic": "chips",
+          "coverage": 6,
+          "score": 23.3,
+          "related": [
+            {
+              "source": "CNBC",
+              "title": "Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks",
+              "url": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html"
+            },
+            {
+              "source": "The Hill",
+              "title": "Alice Huang asked Jensen Huang for job at Nvidia, says counsel",
+              "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOR2FtNGROTjlPMzhqWGlubEZ3QW1iZnN0RWhNT0RCUFUtTmMtSi1wSU9xQVlBMUxVNDI5RzNwdmhEQlJOc2dPRkd2MmxjX0NBMmtGQW5rV0V5Y2p2S3ZqZFczVi1SenMxUi10aTdGYTlKZnFCTGtLZHFxTURUcXY0MjVtODRvYk1td3fSAY8BQVVfeXFMUFhKWWcxVkx2QU1uM0NSQkZ5VF9NOEZEWkFCNElDb3Qxa2NJeEhYN3AwLVdnMjJnTm4ybThwOWczVERqWkRLdXY5T3UyOF9EZFlSWXU4SzZXYTFPY0xGNUlXbnFSOWpzRTVCaEh3UzVRM0V2d3RKODJDOHNqeS1FNHRMVEJFWTE3YXg5MVJ4Mkk?oc=5"
+            },
+            {
+              "source": "Benzinga",
+              "title": "Nvidia Lawyer Says Suspected Spy Alice Huang Asked Jensen Huang for Job During Trump’s China Visit — ‘I F",
+              "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPT2ROQUJUaVBWeXNiSFZvOFFPWmRmemNPWEw3Z2ZvaC1OVHd4T3VqYUtHNU5XTzFhd05mRUd6cWd4MXVwdU9fREJQTXFTcnJfUW9VT05JYnRXNDg4WHJKTGZqdzFfYTVwdWRseUNYTzNmZzRJdzF3OFlnN21BcW5ScUFXR0RUeWZGUEhNMXdKc1dBUQ?oc=5"
+            },
+            {
+              "source": "Le Monde.fr",
+              "title": "US lawmaker says Nvidia chief explored job for Alice Huang",
+              "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSnlKUmhqeXM2OUhoaGxnUnFuU2pTUFZTZHhSaVVoSm1SQlVFWVJ6TU5oZHhFUWN5aV9KNlJqaGpraHd4SjgxSFJfc0pfb0E3MWZiWHFXbDh2alNfdC1ybVBOOElWN2dsbWZFZkt0THpPUmJTN3JYd0cyclQ1NTdleFVRSWpGemZ5SlMwTzI1c0hUd01qYzBFMDRyYUdKSS1GYmw1dG9xdEE2aml5UGpSUkgwc0ltc0JxLVNIWURXalNUTWg1QXJoNnptX04?oc=5"
+            },
+            {
+              "source": "Fox Business",
+              "title": "DOJ serves Nvidia subpoenas related to alleged Chinese spy's data center company",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONUtYZkhPd2tfZkE3MHBnNEFOYUV6TTZvMWlJZjNoNDJIRmVubTZId0p3SHY1Vm1IajN6aGkydHJrd0RhWERGaXRKa3RoWlE2SmJmQkVFV0dYNkxSMUhqUmRpTUFraXNnVnEtdzVSWjFVRnMzRHVhcGlJZFR4MlBMVEw2eFZmME0yempvUFIxcEhON18wWi1MTnU5NVJlOEVFamhqUXJQcXpoZnJRVmdNYnJac9IBuAFBVV95cUxOOGdZQkNPYU9oY0dxdzh2WmdBOWVvY1JvaWZxN1BqZG9tWnhJNGwxbkZtZEtRVWoxdmZvWlFYLTRVQnFiWnlYZ1Z4TDZSUVpMSzJjazIydUo2TlhTVXFtOFdQTFEyQ21WdTdlMEkydnNwdGd0U19OaFRPY3UtZ3YwRFFsdGgwMl9HLXc0eFBnVWtsMnlUVzVzQXBDczRyQW9zQ1NvazRZQkUwQmZEUWR5UXZrSHRDc0Va?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Justice Department intensifies criminal probe of companies connected to alleged Nvidia chip smuggling",
+          "summary": "Nvidia subpoenaed by Justice Department in alleged AI chip smuggling probe: Sources ABC News - Breaking News, Latest News and Videos",
+          "tr": "Adalet Bakanlığı, iddia edilen Nvidia çip kaçakçılığıyla bağlantılı şirketlere yönelik cezai soruşturmasını yoğunlaştırdı. Bu hamle, yarı iletken ticaretindeki yasa dışı faaliyetlerin sıkı bir şekilde denetlendiğini gösteriyor.",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSlhyTW44czhNMUx0VnZUcEt5S1E1ZEQ1bDcxQ0dBVlN6VlpvdlE4THB6MU9wa2RDMUxwTHYzTmZneWZacVdueTdxdlQ5WVNYZUIzZFM5S2lsZXlpR3BDLVRMV1VHemlpa0oxdU8ycERGNFZyR1MyNFhWUDg3QUpoZEdGLTlTQjVM?oc=5",
+          "source": "CNN",
+          "published": "2026-12-02T18:13:21+00:00",
+          "topic": "chips",
+          "coverage": 3,
+          "score": 16.3,
+          "related": [
+            {
+              "source": "Breaking News, Latest News and Videos",
+              "title": "Nvidia subpoenaed by Justice Department in alleged AI chip smuggling probe: Sources - ABC News",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPc1p3Y2Q3UUxyN0Z6MmpHUmdwMzFpaG5GZ0N1T2F1QURzOWlKSVJEQkN5NjI2WlNaaEhGcWw4SVFSZXN0VmVNUDY1ZGtGTklaOEZwemtvcE1Dd3VGZnd4SG9Bc2FwaGgxeTctUWlmQW0tME0wYjhaaFQtdWQ3dnRLOWVaUVZDRW5IMDdORUM1NHdMZmtjUnNqTmMxZlJkblZUcjBQRWM3a3R3VXlzLWRnQTA1SVkzX2xV0gG-AUFVX3lxTE5yN3hWa0NmR2pLLW55U1BKZThiUHN3Wjk5Y3hMMHdkT1VscExCUjNJYUZ3VVB5Mmtnc3VWc0FZelcySWp5MEZpSFpfejRlT0U2bGJJOE5qODQ2SThCX2djdXcteExSLWcwYU5SYmJzZHVwTl90UHZLZXlkRmthQjhGMUx5ZGotYjJUOUpyaEZHc1AwN3FfeGRuZkhTTllvTHdQakJabGNscm01VDZkb296R1RwM0dydzdINnZwQ0E?oc=5"
+            },
+            {
+              "source": "Rural Radio Network",
+              "title": "Nvidia subpoenaed by Justice Department in alleged AI chip smuggling probe: Sources",
+              "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQUlaYkQxcTJWN3NxNHlQRndVQWduVW9yd2wwWTJ4WlBROWdKelg3SDFtWC13N1B2S1pnZ3Y1aHJjS3FaQzhFYWdZckVYM1ZuNDdNVlkxbXh0Y1BYOUxIT1g0TksxSmZOVmdVMGNSVkJpTGw5OUlkWGJwV3l1VTNSX0RCa2trd09iOGlPWGpwTDNsb2p4VURjNnkxVS1Td2pOdUo5aFJhcElNcE5pUEVFLVNWT09aSWJscDlTdlRON0tHdy1UaFlUeld5QVhCZGM?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Nvidia’s Teter Pressed Over Compliance With Chip-Export Controls",
+          "tr": "Nvidia'nın baş hukuk müşaviri Teter, çip ihracat kontrollerine uyum konusunda milletvekilleri tarafından sıkıştırıldı. Bu gelişme, teknoloji şirketlerinin ihracat yasalarına uymasının önemini vurguluyor.",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdzVQVUUwb2gxSzU0dzJWMk5ma2JqYWtrVzV0dnVYOU5DaFB3RHZQUnhLQ3ZhMVI3X055Q1ZPR2Q2aTFvSV9nUDdCYXVKLVhJQVdpcWo5NUh0dkxpcGN5X0ZvdkJ1Y0l6R0o5ZkpVS2JOdTFDU2lNMEJWWUJaVHZCT2RaQy05MzZJWm8xc3FMdjRheVQ0d3hnZFpMT05iWi1HM2VNQ1J1NHphZ1dBNU5maGlIR2c?oc=5",
+          "source": "Bloomberg",
+          "published": "2026-12-03T01:49:00+00:00",
+          "topic": "chips",
+          "coverage": 1,
+          "score": 15,
+          "related": []
+        },
+        {
+          "title": "China’s tech giants look to ditch Nvidia chips in wake of US restrictions: report",
+          "tr": "Çinli teknoloji devleri, ABD kısıtlamalarının ardından Nvidia çiplerinden vazgeçmenin yollarını arıyor. Bu durum, küresel çip tedarik zincirindeki ayrışmayı gözler önüne seriyor.",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTnBwdGYzc1hvYWxMX0hhMkh5b2VvUlM5LW5fcjcyV1BBUHZHUVU5cnhwMUZFc29keVhXWFVrVHFyTlBMVnZsbTlPVVpyUkJ4WGRreWIwdXhmWjg5UUllbVhOUEN2Qmp3NEJoUElRVkxSdDY5SFVraXJQOWs1ck1Relg1elJyQnRTMlFkcE5oSjJMVTJRY01lTkpJNTRrME5qUEQ1MXJrLTMtQThlOU00UG1zRDRWRFNodEJV?oc=5",
+          "source": "New York Post",
+          "published": "2026-12-02T23:06:00+00:00",
+          "topic": "chips",
+          "coverage": 2,
+          "score": 13,
+          "related": [
+            {
+              "source": "Yahoo Finance",
+              "title": "China’s tech giants look to ditch Nvidia chips in wake of US restrictions: report",
+              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZVloNDViSmV6Qm11X0JQQXVMdVZUbnZKUTdrNDRHUE9yMWI2MmpYVGo1TUNrNjlRakVCVjJnemxlXy0wTHVJNE5OaUNvaG1RbGZKZ0xKNHRlblY0UzBWY3podTFLTzFUR2ZGNmtuZ05CTkdocEc1MHJiaUl4M1hhekdGbi10dHNKTzBTZWdPampNcVM3VlI0?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "Markets & Big Tech",
+      "color": "#16a34a",
+      "stories": [
+        {
+          "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
+          "summary": "Salesforce beat on the top and bottom lines but issued a disappointing forecast for the current quarter.",
+          "tr": "Salesforce hisseleri, zayıf kazançlar ve gelir tahmini nedeniyle yüzde 10 düştü. Bu düşüş, şirketin finansal performansı konusundaki yatırımcı endişelerini yansıtıyor.",
+          "url": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
+          "source": "CNBC",
+          "published": "2026-12-02T23:09:21+00:00",
+          "topic": "markets",
+          "coverage": 1,
+          "score": 11,
+          "related": []
+        },
+        {
+          "title": "Tech Stocks Pare Losses After Huang’s Surprise Appearance",
+          "tr": "Teknoloji hisseleri, Jensen Huang'ın sürpriz görünümünün ardından kayıplarını telafi etti. Bu toparlanma, piyasaların Huang'ın açıklamalarından olumlu etkilendiğini gösteriyor.",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVW5aekRMUENMWUlmdEhReTRoLUpJSjJSb0VRN0lXNW1yUnVYSWJnZlo2NXBQVTZ6bDVSNmw3b1lOWURDZDdieVZFZ3VhcHVFb3N0SWNwWnpwTDJxN1RUZVZRT19kbVZlaEQ1VVRSVFBXOURCaExhX1FFVmRDVE85U1V5VHY3SlEtRVpFUUJkQ09ZbXpKRkxvMlY0b0xQM2UtM0JHQkNSMWstQQ?oc=5",
+          "source": "WSJ",
+          "published": "2026-12-02T19:42:00+00:00",
+          "topic": "markets",
+          "coverage": 1,
+          "score": 8,
+          "related": []
+        },
+        {
+          "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+          "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+          "tr": "Leave a Nest CIO'su George Yoshida, yapay zeka aracı sayesinde sunumundaki güncel olmayan bir slaydı fark etti. Bu örnek, yapay zekanın iş süreçlerindeki pratik faydasını gösteriyor.",
+          "url": "https://openai.com/business/customer-stories/leave-a-nest",
+          "source": "OpenAI",
+          "published": "2026-12-02T20:00:00+00:00",
+          "topic": "markets",
+          "coverage": 1,
+          "score": 4,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "software",
+      "name": "Software & Developers",
+      "color": "#2563eb",
+      "stories": [
+        {
+          "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+          "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
+          "tr": "Sonar CEO'su Tariq Shaukat, yapay zeka yazılım fabrikalarının hâlâ insan yardımlarına ihtiyaç duyduğunu söyledi. Bu durum, insan denetiminin gelecekte de kritik kalacağını gösteriyor.",
+          "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+          "source": "TechCrunch",
+          "published": "2026-12-02T17:02:00+00:00",
+          "topic": "software",
+          "coverage": 1,
+          "score": 5,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "name": "Security",
+      "color": "#dc2626",
+      "stories": [
+        {
+          "title": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
+          "summary": "Publicly funded organisations and firms behind national infrastructure could be fined if they pay hackers.",
+          "tr": "Hastaneler, okullar ve santrallerin hacker fidyesi ödemesi yasaklanacak ve bu kurala uymayanlar para cezası alabilecek. Bu karar, kritik altyapının siber saldırılara karşı korunması açısından önem taşıyor.",
+          "url": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-03T00:52:38+00:00",
+          "topic": "security",
+          "coverage": 1,
+          "score": 10,
+          "related": []
+        },
+        {
+          "title": "Universal Credit back online six days after cyber attack hit DWP",
+          "summary": "Millions of people lost access to online services following the cyber attack.",
+          "tr": "Siber saldırıya uğrayan DWP'ye ait Universal Credit hizmeti altı gün sonra yeniden çevrimiçi oldu. Bu durum, milyonlarca kişinin kamu hizmetlerine erişiminin kesintiye uğradığını gösteriyor.",
+          "url": "https://www.bbc.co.uk/news/articles/crp3e92v4z43o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-02T13:10:16+00:00",
+          "topic": "security",
+          "coverage": 1,
+          "score": 7,
+          "related": []
+        },
+        {
+          "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+          "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
+          "tr": "Perplexity, token çalmaya çalışan otonom bir yapay zeka korsanını yakaladı. Bu olay, yapay zeka sistemlerine yönelik siber tehditlerin arttığını gösteriyor.",
+          "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+          "source": "TechCrunch",
+          "published": "2026-12-02T19:29:16+00:00",
+          "topic": "security",
+          "coverage": 1,
+          "score": 7,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "policy",
+      "name": "Regulation & Policy",
+      "color": "#d97706",
+      "stories": [
+        {
+          "title": "Lutnick says he’s OK with public Senate hearing on Dec. 17: ‘I have nothing to hide’",
+          "summary": "Commerce Secretary Howard Lutnick is scheduled to appear before the Senate banking committee Dec. 17 about Nvidia chip exports and potential diversion to China.",
+          "tr": "Ticaret Bakanı Howard Lutnick, 17 Aralık'taki halka açık Senato duruşmasında Nvidia çip ihracatı hakkında ifade vermekte sakınca görmediğini belirtti. Bu durum, bakanlığın şeffaflık mesajı açısından önem taşıyor.",
+          "url": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html",
+          "source": "CNBC",
+          "published": "2026-12-02T23:16:08+00:00",
+          "topic": "policy",
+          "coverage": 2,
+          "score": 11,
+          "related": [
+            {
+              "source": "CNBC",
+              "title": "Lutnick says he’s OK with public Senate hearing on Dec. 17: ‘I have nothing to hide’",
+              "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMzlIM2p6NTJhczJxSVI1dl9sY0ZjU2pMY0xoWGNRMV82c0FNVURoWktpSVNoM1VlaklhZmlxT3dRU0hwam5BNTlrZDc1aXlRYUlZcTNIS0FickNkWGd4UnUtM0ZoLVNQaHhSQVdkM1duRE9JN2VUM0ljZnhtNWVmWjVINFN6QQ?oc=5"
+            },
+            {
+              "source": "CBS News",
+              "title": "Howard Lutnick to testify about Nvidia before Senate committee, White House official says",
+              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeEFaZ01GeGYyS210azJJVjBpMlg5RU00Wi0tZGpqaEFGUkhQOHRQX0FTT0FaNG1lWXZZUG9FaWpsYW9EaGc5MlJZNW5lNDJXVHczUlJ5a1dWdTFLNDhNa1Y5Mk53eldmTkRycU5wU3J5VWxhY1NZQUF3MS1LLWNfQU5qOE95T0NGZDVQQVpOOTQ?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "California Judge Likely to Rule Against Tesla in Racism Case",
+          "summary": "A judge indicated he was likely to find that the company tolerated abusive behavior and discrimination at its factory in the San Francisco Bay Area.",
+          "tr": "Kaliforniya'daki bir yargıcın, fabrikasındaki taciz ve ayrımcılığa göz yumduğu gerekçesiyle Tesla aleyhine karar vermesi bekleniyor. Bu dava, şirketin iş yeri kültürünün yasal sonuçlarını gözler önüne seriyor.",
+          "url": "https://www.nytimes.com/2026/12/02/business/tesla-california-racism-verdict.html",
+          "source": "The New York Times",
+          "published": "2026-12-02T18:17:49+00:00",
+          "topic": "policy",
+          "coverage": 1,
+          "score": 8,
+          "related": []
+        },
+        {
+          "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+          "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+          "tr": "Senatör Bernie Sanders, yapay zekayı ulusal bir acil durum ilan ederek Kongre'yi insanlık için bir felaketi önlemeye çağırdı. Bu uyarı, yapay zekanın potansiyel riskleri konusundaki siyasi kaygıları artırıyor.",
+          "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+          "source": "TechCrunch",
+          "published": "2026-12-02T20:46:53+00:00",
+          "topic": "policy",
+          "coverage": 1,
+          "score": 6,
+          "related": []
+        },
+        {
+          "title": "Court forces Kalshi to stop offering underage sports gambling in New York",
+          "summary": "NYC residents ages 18 to 20 reportedly lost about $9 million on Kalshi this year.",
+          "tr": "Mahkeme, Kalshi'nin New York'ta reşit olmayanlara spor kumarı oynatmayı durdurmaya zorladı. Bu karar, yerel düzenlemelerin reşit olmayanları koruma çabasını gösteriyor.",
+          "url": "https://arstechnica.com/tech-policy/2026/12/court-forces-kalshi-to-stop-offering-underage-sports-gambling-in-new-york/",
+          "source": "Ars Technica",
+          "published": "2026-12-02T20:35:19+00:00",
+          "topic": "policy",
+          "coverage": 1,
+          "score": 6,
+          "related": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "embattled",
+      "partOfSpeech": "adjective",
+      "meaningEn": "surrounded by difficulties, arguments, or unpleasant situations",
+      "meaningTr": "zorluklarla çevrili, baskı altında",
+      "example": "Huang, the embattled CEO of the company at the forefront of the global AI race, is scheduled to publicly testify before the Senate banking committee Thursday.",
+      "storyUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRUp4Z09GbDRlaTlWa29SMl8yTS0xa3FZbEpVVndpck5GeUdlai1wY3Fxbi1aQnNqTnFsbFo4VlpCNnh0SDFMSTFULU1wQWhPcEdZN1VUM1dwTXVEQlQxeERFMkIzcEo3OHozVzY3blNsTVNqYzhMQUVxdExURTVUbXRwRXZiYlM3OHk5R2Zuak42QkgwQnY1VVNucHF3Mjh5Q1BmZXF5RExGWWhKM0VtaTUxNzE?oc=5"
+    },
+    {
+      "word": "subpoenaed",
+      "partOfSpeech": "verb",
+      "meaningEn": "ordered someone to attend court or produce documents through a writ",
+      "meaningTr": "mahkemeye veya ifadeye çağrılmak (tebligat yapılmak)",
+      "example": "Nvidia subpoenaed by Justice Department in alleged AI chip smuggling probe: Sources ABC News - Breaking News, Latest News and Videos",
+      "storyUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSlhyTW44czhNMUx0VnZUcEt5S1E1ZEQ1bDcxQ0dBVlN6VlpvdlE4THB6MU9wa2RDMUxwTHYzTmZneWZacVdueTdxdlQ5WVNYZUIzZFM5S2lsZXlpR3BDLVRMV1VHemlpa0oxdU8ycERGNFZyR1MyNFhWUDg3QUpoZEdGLTlTQjVM?oc=5"
+    },
+    {
+      "word": "rebuke",
+      "partOfSpeech": "noun",
+      "meaningEn": "an expression of sharp disapproval or criticism",
+      "meaningTr": "azarlama, tepki, eleştiri",
+      "example": "Several prominent Chinese figures in artificial intelligence have cautioned against China slowing down its AI industry unnecessarily, in a rebuke to calls from the heads of OpenAI and Anthropic to “pace” frontier AI development.",
+      "storyUrl": "https://www.scmp.com/tech/tech-war/article/3376612/chinese-ai-experts-reject-anthropic-and-openai-calls-pace-frontier-research"
+    },
+    {
+      "word": "foreseeable",
+      "partOfSpeech": "adjective",
+      "meaningEn": "able to be foreseen or predicted",
+      "meaningTr": "öngörülebilir",
+      "example": "At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.",
+      "storyUrl": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/"
+    },
+    {
+      "word": "tamp down",
+      "partOfSpeech": "phrasal verb",
+      "meaningEn": "to reduce, control, or prevent something from increasing",
+      "meaningTr": "baskılamak, azaltmak, kontrol altına almak",
+      "example": "Xbox is announcing several changes today that are largely geared toward developers, with one update intended to tamp down on giving players a way to get duplicate achievements from different versions of the same game.",
+      "storyUrl": "https://www.theverge.com/games/1048934/xbox-achievement-stacking-playtest-review"
+    }
+  ]
+}

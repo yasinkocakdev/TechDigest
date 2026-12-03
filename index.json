@@ -1,7 +1,21 @@
 {
   "version": 1,
-  "updated": "2026-12-02T04:04:53.7135064+00:00",
+  "updated": "2026-12-03T04:03:54.3540187+00:00",
   "days": [
+    {
+      "date": "2026-12-03",
+      "stories": 20,
+      "headline": "Jensen Huang and Nvidia Lawyer Tim Teter Gave Contradicting Information, Lawmakers Say",
+      "topic": "chips",
+      "topics": [
+        "ai",
+        "chips",
+        "markets",
+        "software",
+        "security",
+        "policy"
+      ]
+    },
     {
       "date": "2026-12-02",
       "stories": 20,
