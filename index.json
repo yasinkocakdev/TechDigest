@@ -1,7 +1,21 @@
 {
   "version": 1,
-  "updated": "2026-12-03T04:03:54.3540187+00:00",
+  "updated": "2026-12-04T04:02:58.2377739+00:00",
   "days": [
+    {
+      "date": "2026-12-04",
+      "stories": 20,
+      "headline": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "topic": "chips",
+      "topics": [
+        "ai",
+        "chips",
+        "markets",
+        "software",
+        "security",
+        "policy"
+      ]
+    },
     {
       "date": "2026-12-03",
       "stories": 20,

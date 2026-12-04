@@ -1,0 +1,522 @@
+{
+  "version": 1,
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T04:01:33.4642511+00:00",
+  "model": "gemini-3.8-flash",
+  "stats": {
+    "fetched": 338,
+    "stories": 20,
+    "sources": 57,
+    "feeds": 12,
+    "feedsFailed": 2
+  },
+  "headline": {
+    "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+    "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+    "tr": "Nvidia CEO'su Jensen Huang, Senato oturumunda yapay zeka çiplerinin Çin'e kaçırıldığını kabul etti. Oturumda ulusal güvenlik ve casusluk iddialarına ilişkin sert sorular yöneltildi.",
+    "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "published": "2026-12-03T23:02:31+00:00",
+    "topic": "chips",
+    "coverage": 26,
+    "score": 33.8,
+    "related": [
+      {
+        "source": "AP News",
+        "title": "Jensen Huang faces bruising questions over affairs, chip smuggling at contentious Senate hearing",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQUswS1BlVmI1WnY2UnM4ajY2eFhlZEhNRFliZ21veUc1bGpGcUpCSzRvOUdCcHhfb0VTTlhqQjRfUjZka3N6S3o3Rl9PelgydExLZGROQ19UdlhFWjZWcUphMnU1WU41V1hrUDNObjVmOVpMZFFWNjBpaHY3NUwzUXFMYlRkRVVMazVheWhyYnpLdw?oc=5"
+      },
+      {
+        "source": "BBC",
+        "title": "Nvidia's Huang says chips were smuggled to China in Senate committee grilling",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00NzBTaUZYVzhiT2tCWFlRck9QUDNDRWh5OEt6X1hrWktBSU4yQmpEQ2V3MWF2SUhKalNKb0stRHNyQUNtbTNBbXZyaE1rbGZEaUpPb0oyVFEtZjg?oc=5"
+      },
+      {
+        "source": "Fox Business",
+        "title": "Huang believes computers with Nvidia chips are being smuggled into China",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTDVlWXFmaEJDcHM3ckE1OEtCSGVRazBfN1RMTzVuWTV2c1d6cU9DYVljeVZ5NWJrR2FiNDZUOFNxOF9RRnFEa2VyQVNlaTg5Q2N6RTl2THBaSlRFd0NyZ3RoWXNmdlVpbVNkajdUcjlTOVhCYmNoVi1PNmRFWjRqWFRCMFdoVVNjejdlcXJiT1o5SnpaeGJRVjVNQdIBoAFBVV95cUxPcHhiX0VZVV9SRXpfSzNINW9zSi1NR1VIQWJNclYtRng0VW53RW5RU3dQTVFUQVltWTBjWnY0SE9NVHBQa0Q5T1dVN3lkc0xIWWNjQWRSelN5cTgteHlTajJLOHJPeVNJMUpGT2Q1aGxKbnRBUGZpSUZkV2lRbDBIUjVUT2pyNk5POXZ2OUh2WHp4ak9LN3g2TWRZbGUzbFBz?oc=5"
+      },
+      {
+        "source": "PBS",
+        "title": "WATCH: Jensen Huang admits he now believes computers with Nvidia chips are being smuggled",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVE5qSi1uYXBUTUVFZVNCb3RtQmtnalV6bUM4cnR3ZHF0SUc2a2I1ZkFBWDFsVXo0QUl0MC1EdkJ5SXlFQVVJbXJMc1lETWhtMW5SSi1UY3dQSkd1Y0lZdGE3bVA1TUUyeXdSNGtzR3BQY3EyVDNodGhRQ1R6MjN6eXctVEh4VzhvRDZ1MW9qTUItYl9jcm8zZDlRcWF6MjhaY3ZfdnBmXy14Z1h2SVcyTUh1VWI5V3g1NHRHVXZSUmVrZ3VX0gHKAUFVX3lxTE1YQVZTV3pSbENlempNTlU2cTk2RmVzMXBodnV1ZVREek1vaHgzNTdBVmczSWxFUEZhM2NXQy1lOGhZcndSSmpKTkZORmVFVFBQaWlTSHoybmtnbTVOTmR2QmVKMHlYU3huZnA1cmNreWFzSGNkT0NwR1ZmS2REeHBJZmdnVHZSUGs0YXNaSGRfZ1kyY0tFMHhrX19Td0xWWlBXU2N4Y1Bsa3V1MmZ5Z1VHdUx3TlJ6NGp2c0dEa1dmTU15WTM4cnFpREE?oc=5"
+      },
+      {
+        "source": "The New York Times",
+        "title": "Senators Rebuke Nvidia CEO Jensen Huang in Combative 3-Hour Hearing",
+        "url": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate-hearing.html"
+      },
+      {
+        "source": "TechCrunch",
+        "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+        "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
+      },
+      {
+        "source": "CNBC",
+        "title": "‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing",
+        "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html"
+      },
+      {
+        "source": "Al Jazeera",
+        "title": "Nvidia CEO Jensen Huang testifies before US Senate: Key takeaways",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS0w4dkdtWDVGeV9YU0pkZVV1YmhveGJHMjgyM0FndUNJbEdYYUd3bFlDQXRYcnJpR1pUQTViSjdTME1TbWg3TFhtZVk1Z1AwTzg0cXNDQ2UxYjJkclVvSEptS1ZVUTVWTTZWRUpDNUtOYW5VN1FTcVNCcE9oU3c1Q2phdnJ5MS1uUlNvck5ZUi13UnNvQnRFQnNDbE5BUzlUM25UaUVhUlfSAa4BQVVfeXFMTk5NOVpKT1BpMFhobnBIeXltYTl3dnVxRzNCZXQySWZBMk5HSlpiSDQwZWpvZmtfelBPNloxeVVyNThPcEdJT2dVVk5OWlRJUkRKOGlBc195Ums0U2tRSkc4QUpWd1lTZjduTmFsb24tMkU3aWMwUlNzZkxOa0JWWGRSWjU3LWIyWmljRmpPLVp0VUxRa3ZSVXVVUjZDWG15c1BnTXJJQmg3NHJweFJ3?oc=5"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "ai",
+      "name": "AI Companies & Models",
+      "color": "#7c3aed",
+      "stories": [
+        {
+          "title": "The NSA's six steps to prepare for post-quantum cryptography",
+          "summary": "Preparing for quantum-safe encryption means securing today's systems.",
+          "tr": "NSA, kuantum sonrası kriptografiye hazırlanmak için altı adımlı bir rehber yayımladı. Kurum, gelecekteki kuantuma dayanıklı şifreleme için bugünün sistemlerinin güvenceye alınmasını öneriyor.",
+          "url": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/",
+          "source": "Ars Technica",
+          "published": "2026-12-03T22:46:16+00:00",
+          "topic": "ai",
+          "coverage": 9,
+          "score": 22.7,
+          "related": [
+            {
+              "source": "GitGuardian Blog",
+              "title": "Post-Quantum Cryptography After Anthropic and the NSA",
+              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5FdkhLLWZKeGpteEVYRmdoX3lNY0ZOVjl5MXFibjNPUURxS1dHWlBWU21oNjJ3M0dubGJ6S2Y2VVpGdzhTODFXcVZPbC1nVy1SV3NVeDljSXQ5ZllnQnI3VVRmUUNiZ0dROG84Ni1KQ2tMMGdBWHBPRQ?oc=5"
+            },
+            {
+              "source": "CNBC",
+              "title": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
+              "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html"
+            },
+            {
+              "source": "Al Jazeera",
+              "title": "Tech giants urge shift to post-quantum encryption after US gov’t warning",
+              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSlNOVmRBamFLTno1bUJZalB5enNMQlJ0MGtOaVVaNEZ6bC1oakFJUFRZRnN4OURncS1lTnpRV1ppeHZSR0ZmUmNlWHIzYzc5SXVQM1Z2emRlNk1LYWYxZi1iVVF4SHNsNUtaVlJzejVsNUZrbEQyNmdiYVEwOWxBS3JiRFJhNUpDcUNKRUFkWXg5bGN1MXdCdkJyd1BEYlZGbV8xNll0U0ZINHdRR2swRTlfRG8tUdIBuwFBVV95cUxNV3Y0SHl4RGhiUjlRWnZrY3dYVDNrQl9CQTktREVhMjJEWWMtR01xeDNKNUJWc1g4Nml6YmQzenNqOE1lQWRTaUdtd2ZxSEliQmM1WF9ONTRXbkVzMHFBU0VhWGpna09RRmtYV2tOcWlhb2pyVVoybEZBSGdWMzNYYUxDYUlSbS1hbXh5NV9FVUNKMWNOWVpramVrZ1FZTmxpRXI4ZGw4VENvY2M0Wkg1blpFODFVME8wSGg4?oc=5"
+            },
+            {
+              "source": "MacDailyNews",
+              "title": "Apple, other tech giants urge post-quantum encryption after NSA cybersecurity warning",
+              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZHgxQU5IREMwb1RwODdIa05neFBTQm9rUzdxaVZ2MU8xX3pDaFREalNQVG5McExndWhuVkxxWkQ3YThnOHc3TjBkZ2pIdVFjaVNlMDBQZ0d0QTRUeDJpVGpBSUxxWmowZzBKSm1lTXE3cmRMeXpDcWlYZWI1LU9WYkFLdWVLMXE5bS05b3QwOE1SUHNRd2NqdGZNZEgwYllOdXRRMlotTXNRcUppcnJnNzhGNjQtMGFpekI2eHln0gHDAUFVX3lxTE5HcjNRZVdoRUwyT0pqOWJPU0pjTi02QVhXTzVvTGlvZlpoS1hMWDh6VW5ndUhWREc5U3c3RU9YQUZXekhFbjFmbWFiVnA3U0oyVXVVLW51cXJfWXA1ekE4UXgtcjBNdEdJbXdxVzA3dlhyaWZFTWxGSl9sZjBhVGYySmptMTN5X3Z3alp1clZYRkt0TkY2Qy1ZU3dBcEZINnB1OEp1QVFHdVNqSHVCYW01TjdrdzJ4WnBwX3duaUtrSldfUQ?oc=5"
+            },
+            {
+              "source": "The Information",
+              "title": "Private OpenAI, Anthropic Findings Sparked NSA’s Cryptography Alarm, Report Says",
+              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRlh3cUJ3VWItVzIwazJSTVRNclJ5aUpJREhLTGpGcmN2Nl9Xd2NhYV9CQ05zVDlDSm9NbGtZcVRvWVl6SHZFRkxNUGN5X1dkMXFhc2R3SjY4TXRydzZzZDFHcjZXU094UlZkMVpHOUFmSnB3bnRCaF8xZFhyVEF5T2d0bDdEeFJjNC1YMDB5cnZIcmFCWE9pbmR6VEtmckt5SHFPazFiRUJjQXhrR05jLUZwOXcybEY5ZXc?oc=5"
+            },
+            {
+              "source": "Fortune",
+              "title": "Bitcoin tumbles to $51,000 after Anthropic and tech giants back NSA call to prepare for quantum computing",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVE9LNmhyakNtRURxSEo1VU1xai1iVVFvZUZlakdSYU56WWdOY1BFQll4emJucW9IdDViZFE0OXZiVXFrODlmVklOaEdLOHNxMDEzbGNzS1RCRlBJU0w5RjhpLUM2bWpWUFkyNkJJdGZGdnAwQnczVkJsdmEwb2xSQVdJV3FoMnl4V3lfaEh3S2xoVFRULUlNY1FEMnQ?oc=5"
+            },
+            {
+              "source": "Bitcoin Magazine",
+              "title": "NSA Asked OpenAI and Anthropic to Pause Cryptography Research: Report",
+              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOb0NGcE9Dd3hwbFpEdU85VjVqWXlIc3lQTnJkMDg2VGFDTDZNNFZWRTU5QTdzb3dHdzFXV0VJc0RPMHZfUm5jM2JhaHRPQUk4dFdBcC1rZThkalFwTXotWVp4OC1WbnZjT2JOS1B5Zjk5QUJ5SHVDQUdMOEg1eHFGbFF4ZXYyQlZm?oc=5"
+            },
+            {
+              "source": "9to5Mac",
+              "title": "Apple and other tech giants back US government’s new encryption guidance",
+              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPa0h5ZElRVE90eS1LeDc2cjJDaFNVakF3UHpSOUd3RHkwYk41Z2tkeFAyVjdXQ1N5NWN3NnZfZXd6WDMxQXdueGFXMzU2SjJ0OW9KUk9qQVZ1UU9ZVnVCWmhjOEJ5UVNLMjBXTkI4ZWVHSWl1SHFqc21GVlJHMzJzYUhrcXFTZHJJRTYybm1CSFZFRm83WXRKOHBkQXNnSXVWdUk1Nl93?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns",
+          "summary": "Even as some leading experts sought to temper the rising concern, the warnings prompted a slide in Bitcoin and other cryptocurrencies.",
+          "tr": "Amazon, Anthropic ve Google, yapay zeka kaynaklı endişeler nedeniyle şifreleme sistemlerinin güncellenmesi çağrısında bulundu. Bu uyarılar Bitcoin ve kripto para piyasalarında düşüşü tetikledi.",
+          "url": "https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html",
+          "source": "The New York Times",
+          "published": "2026-12-03T20:29:08+00:00",
+          "topic": "ai",
+          "coverage": 2,
+          "score": 16,
+          "related": [
+            {
+              "source": "The New York Times",
+              "title": "Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pM1ZjU1A4NVU5ZTdzalVqMjREWFp3SGxIdktLZ3VLYjRrQWFjVjdZYnF2M2h5eHY3VnI5M3JYZ0xrcUwzRE5lQnpSV3NKbVhYSWVhY0ZXMnJfc0d5Q005QXpNMmE0SDZCYjgwV3g2a2R1TVR3aXpYazM5RGtBTVE?oc=5"
+            },
+            {
+              "source": "Fortune",
+              "title": "Amazon, Apple, OpenAI, Anthropic, and other top AI, tech companies urge move to stronger encryption",
+              "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOejlJVmYtSVcycm5yNWt4QjRaNTJ5UWdBTWZZd2hsY3ZtWVc0d1JwZk1TQWFYR3Jzd3VBMFRVaWxCOTROVks1UkJpR3FLdTJYdGw3bXNWRFpXZnJRTW5GbVJpaXNHRlpySWwwcFZIM2I4ZmVwRkNEYXBFaGNLRmZrdGJqc2NDbjFMOGFEaHZ4c2NiTXBEUlR3aUg2cWdZQm9fNHNiRENTaGpUZ2dTbjZYS2gxbktSZnpIcW1wVklkOGhyUFFZb2xIWl94MDJTb005TWZaay1mMUVVNGgxelJhRWdpQTRmN0xkdHZJX1dDYkU3SV9WUGh5cnp1RzVtS3hyYWRpVjhQZw?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Anthropic IPO Delivers $1 Billion Income Tax Boost to California",
+          "tr": "Anthropic'in halka arzı, California eyaletine 1 milyar dolarlık gelir vergisi katkısı sağladı.",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeWE5d19CMkxrMWczU1NsWUVPM2FCcGZsX2lCLVdpZXlreF9TSkhpYTdUb0NqYUU4TnhGZmRZQm5HSk1zSEU3d3M1TlhFRlk2QmFEVjFvaVhjRzZQXzlzS2lLX1R6cTViSFA0MnBkMi1ZUVpsekNVdmE4NmZxVVpRMUM0M0YzRlRsY1lTUHBZaFd3RnlUMFlKemVkUnBLMmpWS1Q1cC1qMHV5dE9BTURSMW9aTVE?oc=5",
+          "source": "Bloomberg",
+          "published": "2026-12-03T23:22:19+00:00",
+          "topic": "ai",
+          "coverage": 2,
+          "score": 14,
+          "related": [
+            {
+              "source": "marketscreener",
+              "title": "Anthropic IPO Generates $1 Billion in California Tax Revenue",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWThhc2s1THRmMnR2SDQzekZPU29lSTlLSHBYdzVzS3RwZmY4SldFNU1saXEwM1l2RTFaWjF3eTlXQVJLSEJNV1hma0J3bXdRRzdhLVlvcWRHTFFlZF9nQ0ZLLU5zUXNJMDRYMnQ1cC1VLXdDV2ZYQXBCcHNVd3JrdC1ndGNXQk1TY29JVUZIMF9qanBwYTdpcjFMVHFhRTJRNFdTYzI0ZlIyU0F6dXgxUWNn?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Exclusive | OpenAI Trails Internal Targets in Year-End Push to Increase Revenue",
+          "tr": "OpenAI'ın yıl sonunda gelirlerini artırma hedefi doğrultusunda kendi iç hedeflerinin gerisinde kaldığı bildirildi.",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qM2NXM2ZHTTNuN0c1cmdLMkxSN3JuZF9IX2hUc0dZNTgyNFhUSFFDRDhzdG1UVEFyQTV5TlkxMVNQdlJsN2JkdjdSaFpycVQwckFmbkdRQlQ5eGZvcGtwU1Q1N2ZrVzczRENFYV9MSGxRZE0?oc=5",
+          "source": "WSJ",
+          "published": "2026-12-04T01:58:00+00:00",
+          "topic": "ai",
+          "coverage": 2,
+          "score": 13,
+          "related": [
+            {
+              "source": "TradingView",
+              "title": "OpenAI trails internal targets in year-end push to increase revenue - WSJ",
+              "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORTh2a3pZSkpiTUNmcWdpQnR1LWdIX29wcjJFblZhT2NkSTk3ZXA5Qm1kUTVVT01vaWR3VFBnWGlTbWdQZkR0Z2Z5MVo1UjFISDg0ZTY2Ry1wblAxaTVldFNHWk1jZWhtTUJhMXdsMlF0UXJTQ0toMUlOWV9IWFZ0YUZlWGtkVW5Ra0kycDBYWTVSc3B1Mndxc2g4YVYtanJVd0tjSFJsM0dJeHBGcFFUZG9XUEVHd25rZGtPaEZHRmgyUmpyclQ3aFhZOEppcmJhT1dkNUtjdG8?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chips",
+      "name": "Chips & US–China",
+      "color": "#0891b2",
+      "stories": [
+        {
+          "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+          "summary": "Sen. Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
+          "tr": "Senatör Elizabeth Warren, Çin'e çip satışı ve Trump yönetimiyle ilişkileri nedeniyle Jensen Huang'a sert eleştiriler yöneltti. Warren konuyu ulusal güvenlik ve siyasi yozlaşma olarak niteledi.",
+          "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+          "source": "TechCrunch",
+          "published": "2026-12-03T15:48:02+00:00",
+          "topic": "chips",
+          "coverage": 4,
+          "score": 21,
+          "related": [
+            {
+              "source": "WPDE",
+              "title": "Fact Check Team: Nvidia CEO Jensen Huang faces questions over China ties, AI chip sales",
+              "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVzh4cHlWclNoZE5MdE9mdG5uSEdWLXZrQTltLVRrR0czWl96T3ZRcDBmWldBWTlhU19IR2dCWjgtNmUybkx0ZGF6eWFzQWtjRkxyYjFhZ3JzZldPTWtKSzFOTXY5QTdEQ2dBUEFoM0RpeUpVTXpuVlAzU2sxTVBCT3AxdUcybVVlMWdMMmNTcHprbFF0R3JZQU12LTQybWlzV0pQRW01eVBBXzY2ZU5YNnVEVlRRc1pUc1M5dnQ4MURzSDhhbkdCaGJkUHFwYTNMSk9vTXh5MlpMWGxLM3c?oc=5"
+            },
+            {
+              "source": "AZ Family",
+              "title": "Nvidia CEO questioned by senators on AI chips in China",
+              "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNekQwTzE2a0F6dVJHTnRQN1RFQ25DVjkyUDlMZGQ1bDBpUVczdHdGU0RPUjR1aE56blVUUl9iUmppY3lTa295NTFtOFdzQ3FfeHNrOG93dTNFUkp0SGFibEt1YUhfSEc1aE9LVUhtVUliczdUSURBOXpETDJjNV9wa3RTdVBUSXlSYVg3aUh30gGiAUFVX3lxTE84TWdFTkszeE5Lemdfcm96ZjJHREdvaTF6VndjZXBCN0p5V1pocDBYTzJ6Uk56YVFudTMyUFIyeWFqaE9kTHRwVUIyN1IzUGlMMk5lWjdPbmU0X0twSGcwMGVxcmZZWHBLUXh3UzB3VG11TUdoclZGUXFhZDE0aGpwcWxQX3VJeElTTHRMcUExZFVsNlhmMnNGSWgtTzhqblpQZw?oc=5"
+            },
+            {
+              "source": "The Mercury News",
+              "title": "‘Willful blindness’ or ‘plain incompetence’? Senator presses Nvidia CEO on China chips",
+              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNb21VMzZxTjBUT2VQNktDckZ0WElja0RXTG1IYlBpVEdubmRpdWo1Z0pDZGYybEY4alZVSTEtbDQwa3NTV29PeUd3Qk9WYTBRc1djeVNHWnEydUlyR0JkbzBuN2NCdjJuaG50UWZHMkV4NkNoSjZndEhKN0FBYUt4dTBxVi0xdENKX1ZZ?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "MiniMax Unveils New AI Model Built to Run on Chinese Chips",
+          "summary": "Shares of Chinese artificial intelligence firm MiniMax surged as much as 42 per cent on Friday after the debut of its M4 model, which it says offers full compatibility and high efficiency on domestic chips, including Huawei Technologies’ Ascend 950DT. The release underscores how Chinese AI developers are re-engineering frontier models around home-grown infrastructure as the US tightens restrictions on semiconductor exports and access to advanced computing power. Built with 2.74 trillion...",
+          "tr": "Çinli yapay zeka şirketi MiniMax, yerli çiplere tam uyumlu M4 modelini tanıtmasının ardından hisselerinde yüzde 42'ye varan artış yaşadı. Gelişme, Çin'in yerli çip ekosisteminin gücünü gösteriyor.",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLV91MkUweTlUbW9OVTB4em1HTTBJdFJ1R1paaFlrS05vd2VaektBd1ZJMG4wanl0Sk4yV0dOdDZCaHA0T2VIWmh4eERVTmpqVG9OdWJBaGVUN3oyMWhxWTVsUV9pUUhnNk5CTFQ0SnJiMjVYRHRqTVBOcnM5SlFpYWJsckIwTUpaTFFDcDVqdjhCN1pVTjVISkFkd2x1cFZ5NEQ3Z2lxaXJhQUx6c0E?oc=5",
+          "source": "Bloomberg",
+          "published": "2026-12-04T02:10:00+00:00",
+          "topic": "chips",
+          "coverage": 2,
+          "score": 18,
+          "related": [
+            {
+              "source": "South China Morning Post",
+              "title": "MiniMax shares soar after debut of AI model built for Huawei, Alibaba, other Chinese chips",
+              "url": "https://www.scmp.com/tech/big-tech/article/3376802/minimax-shares-soar-after-debut-ai-model-built-huawei-alibaba-other-chinese-chips"
+            }
+          ]
+        },
+        {
+          "title": "Nvidia Fallout Hastens Global Investor Exodus From TSMC Shares",
+          "tr": "Nvidia etrafındaki çalkantılar, küresel yatırımcıların TSMC hisselerinden hızla çıkış yapmasına yol açıyor.",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOEFXUkVLSy12blhfQ0k2dHZ0YmdCbi1QRm5PTUxPUHhmNHVYMEJRZDdEalM0WjBldUM1OThRNWxVbVNhR0hmTVVybjZjdGFGcVR1bmxYMWNWcUkxTlZXdEdzSGFTNFpLYWNDc0ItczNySk1IbFJKdDdRb1VZbjJvQ3VESjlIcXFHcnpkYVRsR3d2bmplS2VNT1B3emhSU2tCUmNRRzV4QUdGNlU1N2RIaTRrUQ?oc=5",
+          "source": "Bloomberg",
+          "published": "2026-12-03T23:30:36+00:00",
+          "topic": "chips",
+          "coverage": 2,
+          "score": 16,
+          "related": [
+            {
+              "source": "The Japan Times",
+              "title": "Global investors cool on TSMC shares amid fallout of Nvidia scandal",
+              "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE52OUludzE5VDV0bWloeXZ2MTFya2JKMkgzOWtfUnFWQlRtbzdqNDNINDEwS3ZaTGpodHlqdElldExuYmlSZS04V0hzOWltLUtBZHdJbHJ4RUJrTGNFTjBCQ1c4NDVPX0dSVUpnaWZwS3FzSjB6aENxZUlVVQ?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Jensen Huang testimony shows national security commitment, Nvidia says",
+          "summary": "Nvidia said Jensen Huang's Senate testimony underscored the company's commitment to national security and U.S. technology leadership.",
+          "tr": "Nvidia, Jensen Huang'ın Senato'daki ifadesinin şirketin ABD'nin teknoloji liderliğine ve ulusal güvenliğe olan bağlılığını gösterdiğini açıkladı.",
+          "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html",
+          "source": "CNBC",
+          "published": "2026-12-04T01:57:58+00:00",
+          "topic": "chips",
+          "coverage": 2,
+          "score": 14,
+          "related": [
+            {
+              "source": "CNBC",
+              "title": "Jensen Huang testimony shows national security commitment, Nvidia says",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBVMzdUMHhKOF9pVnZ6aFo0OHNyS05ndU5UcmtMNEdDTUo4aHlRWnlfcF9rZXp4YURfcEdQdVZWdzVIcUJ4MFJiOUEzVGRPQkdQN3VkMkFQaXYxZ1dySjNMM2Qya3Vxb20tdkpsVTJEZlZWaWVaQWRVUmlEYXUzajDSAYQBQVVfeXFMTjUyMU5mX0dBdFNKNUlKTkYyWExKOGhMYmhJdkQyQ0JRd1NOY1IybVJsOFFQTzlzaUxNdGVMeFpVUGpsaXZjMUJDNWg0QVlqTktmY2NsNUZkTHhtaXNUd3dPVktLYjNlZGx5bXNHUXdvZzN3T2U5QlhtSFpfZ0tUTlJES3pv?oc=5"
+            },
+            {
+              "source": "U.S. Senate (.gov)",
+              "title": "Senator Kim Presses Jensen Huang on How Nvidia’s Failures Risk Americans’ National and Economic Security",
+              "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTlU0UlRZTlV5SndPTHFld3NFaHZWUHRPVzVrYkd5cXRyVUdYVnlqZHVvdU00ZW52SEl1OUVtLXZ6Rkozell0YkllbHdkdjVZVWFjaldUOHlQREd5X3ZNZmFlcWRYQzNOcWVscUNWdnZHLUcwS0ZVWWZCOEwwbE5nNnBzWUhiMUFRQVlkRy1mN2I0ck5uRm1zTWp0QmdVcmc5SGpUSHFLX2JqbFBuX2tfMjgwOFhYNnBRT29pQlhkNTA4c1FuTWR5MlFjMThvb0l2aWtpOURURFFYdXdM?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "Markets & Big Tech",
+      "color": "#16a34a",
+      "stories": [
+        {
+          "title": "Anthropic to Join Nasdaq 100 at Annual Index Review",
+          "summary": "Anthropic will join the Nasdaq-100 Index in December under an accelerated inclusion process for newly listed companies, Nasdaq said.",
+          "tr": "Anthropic, yeni halka arz edilen şirketlere uygulanan hızlandırılmış süreç kapsamında Aralık ayında Nasdaq-100 Endeksi'ne katılacak. Bu gelişme şirketin finansal ağırlığını artırıyor.",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVzI0OGJmQjg1ZzFPLTNvTms1b0ZLbjRfTGpWZGE4alBkYVFkczFydFBwWHVtY3R6Tlh4N2VaY3BVZVdKb1k1YkVaUUtRbTVOZ0NtU1JWaG5idUoxQzhRNm93T0dCd3J5dWFRNnpadVc5NjdEUC1Edk5idC1SSnVLZ3E2cVNzbHl1aWpzTEJSZmhuNVlkVk9pR3NUVndTckpyVkpVSw?oc=5",
+          "source": "Bloomberg",
+          "published": "2026-12-04T03:02:00+00:00",
+          "topic": "markets",
+          "coverage": 21,
+          "score": 29.6,
+          "related": [
+            {
+              "source": "CNBC",
+              "title": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
+              "url": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html"
+            },
+            {
+              "source": "Ticker News",
+              "title": "Anthropic joins Nasdaq 100, adding new test for AI stocks",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPa1FmSFp5UjhOY1hzbVFkZ0hLU05HZEk1dDhybXBWdEt0UEdFVldHNzRMWk5kTFNJdEpUQV9oNHdQZUNNREt6NHZPRlk4VXBWNmdNcVQ5NU1COVk0MlU1OTEtVnFDV0ZEQ2lhZE9jbkhjWWVQd3ZiWkdPeXFyaTJGbnhEaWNwdDJRR0NJTw?oc=5"
+            },
+            {
+              "source": "kaohoon international",
+              "title": "Anthropic Fasts Track Into Nasdaq-100 on December 21 Reconstitution",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9yVGQ4U2tOb3h0dzJQNm8xRXhpdV9nR0dLdjVwamxDMU50clpJblJycHBSUXFmTElmbmM2aHAtTkxsMjFPUXIyT1l6RHpzcGV1NjdKRlFVcHQxdXpvS0x6Rw?oc=5"
+            },
+            {
+              "source": "BigGo Finance",
+              "title": "Anthropic Surges 47% in Six Days, Recoups $500 Billion in Lost Value; Set to Join Nasdaq-100 Index on December 21",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5YeUtxMGVBcDlpRk9JMC1kLUhOS0xqR3gyWnY5VjI3RUU2eC1KS2pqUGJqeDRCX0VVUEVmeVhIdEd2LXhSZXA5N3dpVG5RMnJfZkVTNmhpVEJ0dTlyak00Y29XS3lpMGdZYU5OTkNkaDZSc0NFbmc?oc=5"
+            },
+            {
+              "source": "bloomingbit",
+              "title": "Anthropic Poised for Nasdaq-100 Entry on Dec. 21, With $12.7 Billion of Buying Demand Seen",
+              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB4czNWRUdkZzhmS01wTHNsNVo3ZUg0Z1BxUjVFMXdhd2JSc0ZRa1hWaEM4LUNXbGNzQ05Sa1IwMnJwXzh2ejhxR0x1WHl4NWYzd0hlNQ?oc=5"
+            },
+            {
+              "source": "شبكة تواصل الإخبارية",
+              "title": "Anthropic to join Nasdaq 100, triggering billions of dollars in potential stock buying",
+              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE93bG50Qm5ScG5zS0RfU2ItcE5Vb3h3VGdXY0Q0ZlpWTE1JUnAwMXdRcXNZYWVvZG5lTEpKSTlSRUcyYzI2b2l0SmFnc0I3MjRDRm1B?oc=5"
+            },
+            {
+              "source": "Breakingthenews.net",
+              "title": "Anthropic to join Nasdaq-100 index on December 21",
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNnI3aUpybE9oaFNuUFoteVY3VTl0X3h4SWNkaEFyVkNkOTFQbjJGUENNWXFXb2RDU2E2UTVmc2F4Z3BjdnU0QzlVV250djdzaHpQakJZYlR2V2o0NDNXQVhzbENpTGJTN0lpSnIzMUp1X1lvaHBtMzBpT1p5QTJfcXhYS3RPb0FfUnE2T1JPM1hWTzJFRi1MWG9B?oc=5"
+            },
+            {
+              "source": "Crypto Briefing",
+              "title": "Anthropic set to join Nasdaq-100 index around December 21, 2026",
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5MU09sTW5MRDhBQ25yNnVTUzdyczRrY2ZkWFVkLVdhaTc5RkxadkhkRmtwdXBHM2hkY1NGbkF6NVlQc1QtR2x2eWJrb1FtbEtRZXdlVzNtb2FiQXRMdE5JbjJ4Y0UtLTFoazVET3Q0bVRIU2h3dTI4?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Asian Stocks Fall as Investors Weigh Nvidia Testimony",
+          "tr": "Yatırımcıların Jensen Huang'ın Senato oturumundaki açıklamalarını değerlendirmesiyle Asya borsalarında düşüş kaydedildi.",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNWNObzZJMTluRTBqM0hueUNScWRfaWxxY2VTeWhvWFNGcTJ6NEZEN25Qc2Vvd0x1S012QXBwM3liaENEWnd0VEhKal9NUGxjWlUwTHVuQUVtZWlRQ0E4OVB0Rk8wS2VFcFY1dUczOW9sMXNEY25oZHZLZXIySDNZV05jZUtzOE54eFpIWU16cmVaTl9fQ19ENWdCSENuUQ?oc=5",
+          "source": "WSJ",
+          "published": "2026-12-04T03:28:00+00:00",
+          "topic": "markets",
+          "coverage": 1,
+          "score": 12,
+          "related": []
+        },
+        {
+          "title": "Nvidia Investors Ignore Huang Senate Drama With Earnings Booming",
+          "tr": "Nvidia yatırımcıları, güçlü şirket kârlarının etkisiyle Jensen Huang'ın Senato'da yaşadığı gerilimi göz ardı etmeyi sürdürüyor.",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdjdpMGtzYzQzZzJRR2lYa0hGNHpwRGktN2hkZElXVTU5WVBsWWdzOVc2N3M0M2J2WmgzbDRzS3lKOG40MEFGb2x5UzRDek1idUZfSjVmYmxGcldnYUVMMjh4eTd1Qnl6ZDRPX3dwNkd0LU42aTJvN0RacTlyNmdDNDBTN19Mc1JwaWZacWpZUzZrMTVCdnlPMUlWcExnZllpb0lNcGpYc1lGMTJEY0hDXzctSG5Pdw?oc=5",
+          "source": "Bloomberg",
+          "published": "2026-12-04T02:18:00+00:00",
+          "topic": "markets",
+          "coverage": 1,
+          "score": 12,
+          "related": []
+        },
+        {
+          "title": "Anthropic Stock Hits All Time High—Approaches Meta’s Market Cap",
+          "tr": "Anthropic hisseleri tüm zamanların en yüksek seviyesine ulaşarak piyasa değeri bakımından Meta'ya yaklaştı.",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbVlSZm5ZU05oN3pBaWdiQWdaakk5THRmU3lWYkxJLUxBYzhuZzdnQjZzLWVPdzFzeW01bjkxNlVmSms5Q1Bvbng5Sm05b0t0ekh3Y2ZKTXN5U3dOMlBZZG9IT29kaU1iNG9wUnlPT1BDSnFFWmRBa3NVSFh3UDF1NWtaa1VCSkVSVndoRW50eUs?oc=5",
+          "source": "Forbes",
+          "published": "2026-12-03T20:02:51+00:00",
+          "topic": "markets",
+          "coverage": 2,
+          "score": 12,
+          "related": [
+            {
+              "source": "Yahoo Finance",
+              "title": "Anthropic stock eyes an all-time high",
+              "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNnNNVmFCNzVDUmVXRnpvSFNhNjgxV29nUGc1dWNGVS1BaEZZMzRlWU0xTldYcGNnS0RHVGs3QUxTU2V1MmhUSXpxZ2w5R0VZd2prTzR3MFdzc3VES0dDT1BBaUVvbG1qT0JwSFQxbTFWalVKaGRlU0JrY0dOcV9hWnhQeGE4TTYwMzY1ZDVRMFFkRHEzWGpscEVod2pXUURDeXM0?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "software",
+      "name": "Software & Developers",
+      "color": "#2563eb",
+      "stories": [
+        {
+          "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+          "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+          "tr": "Emergent ve Replit, kullanıcıların müşteri çekmesini sağlamak için kodlama platformlarına Google Ads entegre ediyor; ancak spam riski endişe yaratıyor.",
+          "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+          "source": "TechCrunch",
+          "published": "2026-12-03T22:22:38+00:00",
+          "topic": "software",
+          "coverage": 1,
+          "score": 7,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "name": "Security",
+      "color": "#dc2626",
+      "stories": [
+        {
+          "title": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
+          "summary": "Cybersecurity teams are facing rising AI-assisted attacks as Anthropic’s research has added urgency to post-quantum migration",
+          "tr": "Anthropic'in kriptografi araştırması ve artan yapay zeka destekli siber saldırılar, kuantum sonrası sistemlere geçişin aciliyetini artırdı.",
+          "url": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
+          "source": "CNBC",
+          "published": "2026-12-03T23:47:56+00:00",
+          "topic": "security",
+          "coverage": 1,
+          "score": 8,
+          "related": []
+        },
+        {
+          "title": "What is the threat to online security and how worried should we be?",
+          "summary": "The US government warns firms should upgrade their cyber-security in response to advances in technology.",
+          "tr": "ABD hükümeti, hızla ilerleyen teknolojilere karşı şirketlerin siber güvenlik sistemlerini acilen güçlendirmeleri gerektiği konusunda uyarıda bulundu.",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy4gxvxnj1o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-03T17:33:59+00:00",
+          "topic": "security",
+          "coverage": 1,
+          "score": 7,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "policy",
+      "name": "Regulation & Policy",
+      "color": "#d97706",
+      "stories": [
+        {
+          "title": "Congress embraces oversight of Nvidia after years of deference to Trump",
+          "tr": "ABD Kongresi, Trump döneminde sergilenen esnek yaklaşımın ardından Nvidia üzerindeki denetimini artırma yoluna gidiyor.",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcWRwc3RUaXpta1F4TE1zN3lwNWZxUVdHTTZVTnNXWWYxcElFakJLYnQxeWhUSXItdlJkUTRrZzhhbDliY0h4b0M5X2NYcFJQNDFOc1UzeDJWOUlwZGltWVc1QnI4ZkphOWg1bEtQUTJ5SUZZZng0VzNTVXNSN0RqTkNiaFdlVnBKQkZpVFBnR1dhbk10X1pvWmRmc2VaaDN0bzVJRmxsU19mRE9jQ2l3a0dnTGFPUQ?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-04T01:58:51+00:00",
+          "topic": "policy",
+          "coverage": 1,
+          "score": 10,
+          "related": []
+        },
+        {
+          "title": "School Phone Ban Benefits Extend Well Beyond Test Scores, New Data Shows",
+          "summary": "An updated study suggests the bans improve a school’s environment, attendance, teacher retention and student focus.",
+          "tr": "Yeni araştırmalar, okullardaki telefon yasaklarının sınav puanlarının yanı sıra okul ortamı, devamlılık ve öğretmen kalıcılığına da olumlu katkı sağladığını gösteriyor.",
+          "url": "https://www.nytimes.com/2026/12/03/upshot/school-phone-bans-results.html",
+          "source": "The New York Times",
+          "published": "2026-12-03T10:04:38+00:00",
+          "topic": "policy",
+          "coverage": 1,
+          "score": 8,
+          "related": []
+        },
+        {
+          "title": "Trump wants the Nvidia scandal to go away. Senate Republicans won’t let it.",
+          "tr": "Donald Trump'ın Nvidia skandalını kapatma isteğine karşın Senato'daki Cumhuriyetçiler konunun peşini bırakmıyor.",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMFlwc256UWduRG90ZnMxQmczR3JVS1h4d1FSeDBxNmF5Z3pGQlBpY3NYY0NHQWVGM1JzMzJnT3FUWWc2eXMzS1A2amVGWFo2YTZ3dXdJakdVSm1uRmxKdWZOY1cxeThTUHp4LXFzeXlDMktmdmo5MXNrOWdad0EtaGdsYkFkcmVzTlJxcUx2eGpFdEJ0eWxkRlFNNlFLUndM?oc=5",
+          "source": "Politico",
+          "published": "2026-12-03T22:53:00+00:00",
+          "topic": "policy",
+          "coverage": 1,
+          "score": 8,
+          "related": []
+        },
+        {
+          "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
+          "summary": "Microsoft-linked New Jersey data center is destroying kids’ lives, lawsuit says.",
+          "tr": "New Jersey'deki aileler, veri merkezinin 7/24 süren tiz gürültüsü ve hayatlarını olumsuz etkilemesi gerekçesiyle Microsoft'a dava açtı.",
+          "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
+          "source": "Ars Technica",
+          "published": "2026-12-03T18:39:06+00:00",
+          "topic": "policy",
+          "coverage": 1,
+          "score": 7,
+          "related": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "bruising",
+      "partOfSpeech": "adjective",
+      "meaningEn": "stressful, harsh, or physically and emotionally exhausting",
+      "meaningTr": "yıpratıcı, sert",
+      "example": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "storyUrl": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "word": "deception",
+      "partOfSpeech": "noun",
+      "meaningEn": "the act of deliberately misleading or tricking someone",
+      "meaningTr": "aldatma, yanıltma",
+      "example": "Sen. Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration",
+      "storyUrl": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/"
+    },
+    {
+      "word": "linchpin",
+      "partOfSpeech": "noun",
+      "meaningEn": "a person or thing vital to an enterprise or organization",
+      "meaningTr": "kilit taşı, en önemli unsur",
+      "example": "has made himself the linchpin of the tech industry’s artificial intelligence boom.",
+      "storyUrl": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia.html"
+    },
+    {
+      "word": "retention",
+      "partOfSpeech": "noun",
+      "meaningEn": "the continued possession, use, or keeping of employees or things",
+      "meaningTr": "elde tutma, muhafaza etme",
+      "example": "An updated study suggests the bans improve a school’s environment, attendance, teacher retention and student focus.",
+      "storyUrl": "https://www.nytimes.com/2026/12/03/upshot/school-phone-bans-results.html"
+    },
+    {
+      "word": "thwarts",
+      "partOfSpeech": "verb",
+      "meaningEn": "prevents someone from accomplishing something; frustrates a plan",
+      "meaningTr": "engellemek, boşa çıkarmak",
+      "example": "Sen. Tillis thwarts plan to confirm FCC candidate in package of 100 nominations.",
+      "storyUrl": "https://arstechnica.com/tech-policy/2026/12/republican-senator-disrupts-ted-cruz-attempt-to-stack-fcc-with-republicans/"
+    }
+  ]
+}
