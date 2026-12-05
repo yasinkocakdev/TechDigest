@@ -1,7 +1,21 @@
 {
   "version": 1,
-  "updated": "2026-12-04T04:02:58.2377739+00:00",
+  "updated": "2026-12-05T04:04:40.3188137+00:00",
   "days": [
+    {
+      "date": "2026-12-05",
+      "stories": 20,
+      "headline": "Watch US Stocks Tumble as OpenAI Tells Staff to Target Revenue",
+      "topic": "markets",
+      "topics": [
+        "ai",
+        "chips",
+        "markets",
+        "software",
+        "security",
+        "policy"
+      ]
+    },
     {
       "date": "2026-12-04",
       "stories": 20,
