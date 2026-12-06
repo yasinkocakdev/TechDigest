@@ -1,0 +1,484 @@
+{
+  "version": 1,
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T04:01:19.563573+00:00",
+  "model": "gemini-3.8-flash",
+  "stats": {
+    "fetched": 346,
+    "stories": 19,
+    "sources": 83,
+    "feeds": 13,
+    "feedsFailed": 1
+  },
+  "headline": {
+    "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+    "summary": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
+    "tr": "OpenAI ve Anthropic, güvenlik sistemlerinde keşfettikleri zafiyetleri Ulusal Güvenlik Ajansı'na bildirerek ABD'nin şifreleme uyarısı yayımlamasını sağladıklarını duyurdu.",
+    "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "published": "2026-12-05T20:56:26+00:00",
+    "topic": "ai",
+    "coverage": 52,
+    "score": 37.8,
+    "related": [
+      {
+        "source": "BBC",
+        "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuSGVaOVdMQ1JabnRLU2xWUmNUWnprb0ZXV1E5XzBsSjktTHgxZ0MxRjhFZEpPUTl3QklUS25rNXhFMXF1MjZLNldUMTF0cXpzRGtKMjNRTlhWVlE?oc=5"
+      },
+      {
+        "source": "TechCrunch",
+        "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+        "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+      },
+      {
+        "source": "Nacionale",
+        "title": "What did OpenAI and Anthropic say about cryptography? Their AI found old flaws, not an immediate threat",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRFNlcm5EWkc4RUJZTUY3bjZCSlUwZEcxajJxbmJUTVNMUnRkcGE0OWVCemhUQkFXWHU0U0ZZWFQtN1RoNzBSNDJaeXRKNzBsN2dIWE9vS3Z1Wm9EalNyQVZ3Vmh4M2hxX09CTE9XdjFLR2dCMWVzaDZhbldjMHE4VTE2VHpocXpiOE1Ha09kR2UxUTRseDF4cDA1VGRFVGIxUmZzVHFoTWhfS1FGakVya1V4N09vdExreHc?oc=5"
+      },
+      {
+        "source": "AI Weekly",
+        "title": "OpenAI, Anthropic say unreleased models found crypto flaws",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTUwzTGdhSWNYaDRfektoRm4zSFZoaDZpUHRmQjl3R0VZT2tIcG9XTnVzajNYRE4wNkYwcE5aTWo4WVFCMEREVXcycTV2aWI1QlpLTXJGVkdiODdjWHV0MVNlMXRTSVZmOU9Vb1RFc3VkYWN5Vl9rRU5neFNqY1FBZ3o1YkoxZUFEVTNXVg?oc=5"
+      },
+      {
+        "source": "The Decoder",
+        "title": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNzYxWkxlMjdKbXJQOHJSY3dYVnBpeEt0aC1tZ0Z6eGtCSTlrc2QwZ1ZTY3F1ZDFhTi1WVDloLS16QUZSUWtxTnlqdEJrU0Qwb0dUMFBjWnpoUkpKRzZpZHktSFNCd1RvU3BsUkpqdkd2bWpkWlZ3UGhVQmRDTXYtdEpEcXBuOHBKV3VVUHFxSmJrZHFGaFNzVWRDT0pYNFZCVkZ2TmxZOWZKQURKc3ljUFlzYlU5RTEzb05xdXJGWkJVbU9PTmdSTFhFQTF6RkN4WFFteVhhejlEa2c?oc=5"
+      },
+      {
+        "source": "Bitcoin Magazine",
+        "title": "Anthropic, OpenAI Say AI-Found Encryption Flaws Pose No Immediate Threat",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE95aXlVSHU5anN3cXJPdGg3SGc5V3RralZ5ZzZSVFZoVnowRW1JWnlJVE9xcWtXcmdoMEJiSXhkeGhFaXZlTkdzaUxfVmdNSDlNbl9YOGZCVTV0N0J6TzlVdzlmeXdRbWNfMHBWU3F0dkhNOWV0ZnRGVVln?oc=5"
+      },
+      {
+        "source": "The Hacker News",
+        "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1UcXBwdGFGZjJHQ3YtSTA4YlhmMUJVS1p5RHZRUUFKbDlCTmUtR1B3VkMyeU15NWRZSXBLbDRNNFpKOW15azZHQ2ZLU1ZWSG5mUVRQNm93S3NLS180T094dTk5Q2ozS2hlWHdWUldIaDRTLWlHaEE?oc=5"
+      },
+      {
+        "source": "Investing",
+        "title": "Anthropic and OpenAI say AI models found encryption flaws",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTlRaZ0x4akJfcnBWRXcxbEhRa2plVVF3Z2lQWTRwSGJBTG5CRWFvNUxPVTZuS1RQYUxnajdhSXJiQXhSRlhBLUk1am1FYVJiSUJaRk9MRGVkenlhUVFUZUUtRGYtN2Z2QzdiWEE2MU5ER2lpeXRGSlhjRkdQRlJSNjBpczgwYkVBQ0YzZGZtalRlNWkwSjg0SWpRVlBtUldCU0VQMWdLME93NmU0Yl9UbkozMUQ?oc=5"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "ai",
+      "name": "AI Companies & Models",
+      "color": "#7c3aed",
+      "stories": [
+        {
+          "title": "OpenAI, Anthropic work to prevent cryptography attacks",
+          "tr": "OpenAI ve Anthropic, kriptografi sistemlerine yönelik siber saldırıların önüne geçmek amacıyla çalışmalar yürütüyor.",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE00bDBWVy0yVXRFMkxvNS0xNl9DR2xrTTllVUdTZFBSVDdmOFhqTHdObkZHcGg3dW1ueEw3em5FRmZXajlYM21yRjRLeGlOYS02M2Fj?oc=5",
+          "source": "شبكة تواصل الإخبارية",
+          "published": "2026-12-06T02:02:37+00:00",
+          "topic": "ai",
+          "coverage": 4,
+          "score": 16,
+          "related": [
+            {
+              "source": "The Independent",
+              "title": "OpenAI and Anthropic speeding up efforts to prevent cryptography attacks after NSA warning",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOVgxZWRINnMtY1BpYnEwRmFjRkpsMGtOb0VDcEM2a0xIYXRkTWE1c2g2UkhOQk1OUFZMNFM1bG5tOUtoM0YzMTRWMF9JOER0OTZVNGU1NGZGQ2l4RGFuSVZVeTlQeGxZV2UweU5TbkJIWUdobmoxZzRqek5EU0tXaFo3M2IyanE3bmJsd0c5d2I5Q1Zu?oc=5"
+            },
+            {
+              "source": "Українські Національні Новини (УНН)",
+              "title": "OpenAI and Anthropic step up efforts to prevent cryptographic attacks",
+              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTG9wRk9SQ0FiVGZzbXpWUUtjR25QQ1lpSEdtbWR0MU8teDA4dmVUa3VyXzl3aUVzcmU1bW9nSnd2QUhwVEZpclNXZS1QWEZZR1kzSEZreXE0RDZORVhLVGpUZlNBeFR3Z0FGSHBBSzRVcElheXNIUjNOMHMxc3k2S3BueFlOVFNrUzNrS00xLTJWbVRkQ0VV0gGWAUFVX3lxTFBYT0hTWGtqZjJsNUpvcEtSS2RRODZUb2tfZFhTZ01OcVFJWnRTZmd5QVNLSjllc0FndU5ReWhJQU0wVFJvYndSQUhIUVU3cDk0MEY5ZGc5bUlrNldYR3dQdmpDeGRYV3FMVUQ2S1N4SlVuQnpQcE9iVEpEYTZGbktCNU41Q3RsajJpQVdta09GckhmVzdiUQ?oc=5"
+            },
+            {
+              "source": "Investing",
+              "title": "OpenAI, Anthropic speed up efforts to prevent cryptography attacks By Reuters",
+              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVWNSLUhBa3hSVVJvZjJ6WkpaVGttOGV1LUFreTh3U2ZqaFZDa084X1NXRWhwbkZURWhEQVFLdXpDdkpXM2ZPSmJvQzFRQWhfaFRDREZSQ1FuRmtGTGJxdlc2NjRzNklWN3E2V0NpUF9JVE81ZzBwam9WX1pVRWp4X0pGNGhfb1FBZjZIWUVkNW1VMTVOcFo5bWxGUTAwMDJfZ3l0T1hheHpzY3dhZDZqTGp1M0NCYnVIUW8yZXpVUQ?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "World in Brief: OpenAI and Anthropic restrict encryption research; US Army completes execution by firing squad",
+          "tr": "OpenAI ve Anthropic şifreleme araştırmalarına kısıtlama getirirken, ABD Ordusu kurşuna dizme yoluyla bir infaz gerçekleştirdi.",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWmh2NUV1aWdtRC1Jdk91bU53Wl9zSU00RkVxdE5hVUo4N0MwWXl2bkhkMVdSXzZCeUpUdVVVQ0l5SnlhR2EzTTlJaGNzTkVIaTJ3bzZxOVd6YXgtcGFHWXoxZEh5ZFdvM1VxMFNvUjdBUzd3b3RLdGQwN1BTZ1VxcEQ4M3Jpa2N6ZFNjbW1OMzBYb3BhNmsw?oc=5",
+          "source": "The Economist",
+          "published": "2026-12-06T01:10:19+00:00",
+          "topic": "ai",
+          "coverage": 2,
+          "score": 16,
+          "related": [
+            {
+              "source": "The Economist",
+              "title": "World in Brief: Nvidia “unable” to publish results; US Army carries out execution by firing squad",
+              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRzNpaHpCMUx1MWtnQzBaT2M2S2VZSDEzNVFjT3NKT2FCekpWVlloN2QtaTZEa3kxak1iZDhWcVZva2V4YW95S0N5SEpRcUlJb280d0FxT2UwZGs3ZEZSRGRJZDVkQ1FaQ2xRQlgta3NTXzJzSXBna0ZBWmZYTi1YQnBZNFIybHVFamVKczdENzhCc0hGZzFv?oc=5"
+            },
+            {
+              "source": "WSJ",
+              "title": "Anthropic and OpenAI Tighten Access to Research After Encryption Threat",
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMzF1OVRsZG9WV1ZZdkpJWVdyWkJ6UUtCeTRLZHdBR0ZtUnJLaTJvUE9XZURLdmxPTkxZcnBJeHNCeUZ5WTdEby1NV0FDT2cyR0NKbTl4RnVFSmpQenJEaElXVE5wVC1MYWp0UjNuQTNJNWQzNHhGSUh3OUVoR2xXcHdrZm9VOFJtbU1zaUIzd1JOZmdTY0R6ZEJvNE5jSTRIVEZqcElkbkFubVZzU1lHUA?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Bitcoin Rebounds to $44,600 After 25% Weekly Slide on Quantum Fears; OpenAI, Anthropic Say Threat Isn’t Immediate",
+          "tr": "Kuantum endişeleriyle haftalık %25 gerileyen Bitcoin, OpenAI ve Anthropic'in tehdidin acil olmadığını belirtmesiyle 44.600 dolara toparlandı.",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9VNnBIS2Fmc2l2b0l6SmJyaFozN05Eb01zOURjYlRTTEJNeS1DSjFfc2UtRG9jWUVxMDd3cGpwQWZmQ0laeE9YSlRDSHd2eDdOZGlNRQ?oc=5",
+          "source": "bloomingbit",
+          "published": "2026-12-06T00:27:38+00:00",
+          "topic": "ai",
+          "coverage": 2,
+          "score": 12,
+          "related": [
+            {
+              "source": "CoinDesk",
+              "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+              "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVTc4ZHY1RFRGcU1mWVNiQXloZVYxQS1LUV84WmdGY1o2b2hXWXNDWmJzdEZYUW1IQVR2MThtYXBuRGZaQVRMMkpOYllPZy15S184YXUxWnJJQVc2RUktN3A0WVlOYVEtMW9relBTa2JyZXdQMVF5MGpzZHMtWG84OVM1aGRPUXFIZWxTR2tuZ1Izd1R4RmZmeUhrd3hmN3Examl2RjBhODhTMXh0Uk9DU0VJUmFSaGVqb2ZhTg?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "OpenAI & Anthropic Consecutively Disclose Critical Cryptographic Vulnerabilities in New AI Models",
+          "tr": "OpenAI ve Anthropic, yeni yapay zeka modellerindeki kritik kriptografik güvenlik açıklarını art arda duyurdu.",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5kY2JHV21laFJJbTRFUzFhbWJvb3FNWVNXNUdkOXVfLS1vUXhhZXh2bF9YazBPa3YyUlJqeXZSTlBRNlBBSzFiMDN3TlRhTjNDeHdF?oc=5",
+          "source": "36Kr",
+          "published": "2026-12-06T01:51:08+00:00",
+          "topic": "ai",
+          "coverage": 1,
+          "score": 11,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "chips",
+      "name": "Chips & US–China",
+      "color": "#0891b2",
+      "stories": [
+        {
+          "title": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
+          "summary": "During his testimony, Huang told House lawmakers \"I do not recall\" nearly 140 times, and \"I don't know,\" more than 120 times, according to the transcript.",
+          "tr": "Tutanaklara göre Nvidia CEO'su Jensen Huang, Megaspeed ile ilgili kapalı oturumda Kongre üyelerine yaklaşık 140 kez hatırlamadığını ve 120'den fazla kez bilmediğini söyledi.",
+          "url": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html",
+          "source": "CNBC",
+          "published": "2026-12-05T13:52:30+00:00",
+          "topic": "chips",
+          "coverage": 5,
+          "score": 16.3,
+          "related": [
+            {
+              "source": "CNBC",
+              "title": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQThhRVlNVjZBa2xWUmtmcURoQVdwcXhhWE5STW9lTzNRR2p1c3NIUW8yS1h0Ui1TRzFFNVFnNWhUQnZ0RGNlQjVvZDNNcndjdXBJRzhtT1U5akN5c0NpaTQ3Ykc2eXFBajNoMkNxS1lPbmVoZ0JDUTEtcWZSQTBtaEREbS1HamhEb1BGanVtME1hM1lMWFJTMjdMbWExandwNVRHM0Fmc9IBrAFBVV95cUxPQzVPV2JQSlI5MHI1Skh1dUxHekR1Vmd1Qm9IN3RmUDljRjlGVDJMejBHd1ZWa09zaXEzNWk3QnFXOVB5aG1YR1NCcG1zeUZRczBwYmR5VVdvR1c1SXVjOEtqckJlNTJ1QzJxeEZsZlN5bW9JaE1uaU1GQ3lnMkRBRlNQaGRodUtfeVVRS2xWVmlFTzZWeldMa09OcTFTWkZDdWdPX1lDMkJ1MkFh?oc=5"
+            },
+            {
+              "source": "The Spokesman-Review",
+              "title": "What the Nvidia CEO told lawmakers in a private interview",
+              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQanZuSFJ3d3hsT0pfX1lEMm5KRW4xdVZ1NGJOU0JYLW84M0J0YzZ1VVJQYXF1eDJuZ0tMZHI3cXVkd1ZNWHU4bHpNbXJIeEpVeWgxM3NHMXpEWFVUV1BNQWJXSTZoRk1yaS1FdHBsVHVNQjQtWDhZUGdzdGllYjM0aDBfaTZ6VnBWTHNSc1VGc25JWGRaRHIwWjRsRFJBdw?oc=5"
+            },
+            {
+              "source": "camdenarknews",
+              "title": "Nvidia CEO Huang said he did not know or could not recall more than 200 times in private interview",
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUS1lSXc5Ul83V3AxUmFILXhqUGZrU0tyUlRhS1pOX2tRYkpOQ0lqTkg5Z2UtR3l5a01fb1MxcWFBeFBBMklvamQwMGcyQWFGUzZqaVN1R0VxQmt4U1liVGpTQWJQakFqUUhXc3NTWUtxRFNjbllsVUlMa0xIU1hQTXl5WG9QRlFkNVRjQm43ZkV1QkFvUXJqUnRR?oc=5"
+            },
+            {
+              "source": "PBS",
+              "title": "Nvidia CEO Huang said he did not know or could not recall more than 200 times in private interview",
+              "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMzFkYjhfUFBEZS1PVklsVnpsbWxuY1ZUcjI0RW9zYU5kUDM3M3MySmRydTVsMy1KN2FCaGRpVHVweUxPVzVkM2pCLVdDcE5HYjVsV21DYTF1c0xRUGQyNTlIN3IzSFBFZUZqclI4cnh0T3lFeGhaWE95QUJuUFpqOVczVnd6NzF5MTlERHNWalhtall2QjhWWkE4YnpZRk1mdm5BOVZHeFptdDJpdXZkbnZ1R2FwX0YxaURfbFRNc2RJMmN3QVFHSHgxSjdNbXNyNnfSAdcBQVVfeXFMTXZUSWlrZ1ZGSEo4cGc5RnZ3Q2g0bjh6ZnIyVDFxenBoemZQZVlXYnFJQ0lxMWtPOWpjSzBMdlVoN1JXVVdicWFmemRSNGNRRXp6dkphTDVfRzQ5cHFBRW9XclBwUmJTT1B4ay1zSXAzbHpGNl9jVDZDQXBzY2lBWUJFODZRVHE0UWc5a2xpckt3RFV6amU3cVp5RjVHTHY2Vm40a2VzVjZFeF9EUEp1RUZSUFhOX0pPVWtwdkRCT0RlX3ZsMUtBaEY3R1NhRTZDb1ZFSDFCTDQ?oc=5"
+            },
+            {
+              "source": "The Hill",
+              "title": "5 new details from Huang’s closed-door House hearing",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVzVQdzB1UE1Tc191dFc1OHRjdnFXTTFTNGZhVkR2cWU0eDhfbUNBWUQ4cWk5X2h4TEhmaklDVE1kRXNpemtFc21JWDB2UGIzbXRTR0VEZ2dWaDBBVnhDRmtPcUQ3b0F3X1VQbXBZMlRucHZTSkFVZ3dWZ1doUzhTZDd6TdIBiAFBVV95cUxQSWtWTWtBRm5pdTRtME1FMXl0R3FJTmJuYW9KdGJIMU5HN0t4U3VDcmh3cG9jSTBQVC1JT1NDT2xoZHVnT2g2aTcySjQ5c2VuSVhqd2t6N3JPdTc5T1J4bVpFTnNKeHoxVjlEQnYyU2xWQVhPcXZXMjBnd2pCTmFpQ3RVaURGcXRv?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "TSMC says it has not increased investment in Arizona factory",
+          "tr": "TSMC, Arizona'daki fabrikasına yönelik yatırım miktarını artırmadığını kamuoyuna açıkladı.",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaWZaWndQbDNHem5HaGxkUzMwd2FVcnNwcldiY0ZkM2hLVjBTVy1mS09wcEdfczFRVFdTMGtWMV9ocE1UQWlpUkNuQzVLdGNDV2p3UkE3V3U3UTRXVTU1OGxUbEM4dWRWUlFaM1hIVVRQVjkzNWRnQkhMY2JoVU9YU2xNTzBzQ3lTLXkwYWFPTkRja3V1b2d3QUdJWjhrM1FWNWdneVFjWnBNTVhaZE5Lay13?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-05T06:35:13+00:00",
+          "topic": "chips",
+          "coverage": 3,
+          "score": 15.3,
+          "related": [
+            {
+              "source": "Latin Times",
+              "title": "TSMC pledges another $100 billion for Arizona as Trump touts a historic U.S. chipmaking investment",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE96ZkxzUzlQZXJyYXZsd3ozdlZKZzUzUjE0UnNuREhMZngxYnVTMG5kbHRnSXFmX3E3UlF4QVBZU25iQlZ0U01UR0h6d2VZUDF4Y2o0dlJlZ000elhQXzFWTVJkQzExOHpRdFNBYWlBRC0yYUtOdERuallnckdLQQ?oc=5"
+            },
+            {
+              "source": "Taipei Times",
+              "title": "TSMC reiterates US$265 billion investment in US",
+              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBFTXRaaGdUemVVdENHZzhSV3BEMEdEVWYxZWVqbHlWQ1RkM0RKR3lZaUxvcElIM0IwdGJGdFdPbFNTNUxPOTdLYkNNSEhtZUYyaEdsZ013Z3E0SkRrUnZWU0s0eE1vMXdYN3drNU1TdWczMmhSUVVzQw?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Nvidia crisis deepens as ‘material weaknesses’ in financial controls emerge, delays filing",
+          "summary": "Nvidia has delayed filing its quarterly report, known as Form 10-Q, after identifying “material weaknesses” in its internal controls over financial reporting, as a board investigation into chief executive Jensen Huang’s conduct also examines potential violations of US export controls. The artificial intelligence (AI) chip giant also disclosed that it was reassessing certain shipments of controlled products in Taiwan for compliance with US regulations and their potential impact on accounting and...",
+          "tr": "Nvidia, finansal raporlamadaki iç kontrollerde ciddi zayıflıklar bulunması ve Jensen Huang hakkındaki ihracat kontrolleri soruşturması nedeniyle çeyreklik Form 10-Q raporunu erteledi.",
+          "url": "https://www.scmp.com/tech/big-tech/article/3376975/nvidia-crisis-deepens-material-weaknesses-financial-controls-emerge-delays-filing",
+          "source": "South China Morning Post",
+          "published": "2026-12-05T10:19:00+00:00",
+          "topic": "chips",
+          "coverage": 3,
+          "score": 15.3,
+          "related": [
+            {
+              "source": "Axios",
+              "title": "Nvidia acknowledges \"material weaknesses in its internal control over financial reporting\"",
+              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9FVy1HdmtvQmZETTVWemlMLWNoZ3MzRGlSdElLZVVxR3VTOHhXTFNBMmVndzlSYkhLeTFYdnZVWGlnVERrb1RoZFNiT0ttUFpjMVNDd0duWW5TWXdRY0RGVF92dnNpUlFxZDB5MklhdDViUQ?oc=5"
+            },
+            {
+              "source": "The Information",
+              "title": "Nvidia Delays Quarterly Filing, Citing ‘Material Weaknesses’ in Internal Controls",
+              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOFBaTEF3UGVIckJKMmQwZFQ1ajdJVnFPakJ4Z1RIV1hNZnBHZVluS281RGdZOGRISENzQnk0VzdHMXRjS0JOLW5DWEwxNU51akowRDlqYVFGUnZLMEk1aGlEdGxJMWlOMUJ2SGFCRUpNT19NdV9hd2xCb0t6X3ZRVDRMdVl6VDlqNHg4Ty1kUzNhbXlVOHFEUjFuR3A2cWstOWNfZjhBR1lISU9DT0owRlczWEtMQQ?oc=5"
+            },
+            {
+              "source": "South China Morning Post",
+              "title": "Nvidia crisis deepens as ‘material weaknesses’ in financial controls emerge",
+              "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZzIyZzBlNm9sQ2ZhOWdsd2RaUk5HdVdfcUYwT2dfZG5BTXh5Z0RMdnhvY2hDYVNCeUd1SGFRWUNTcTJHQWpWUE5XX2ZTS19wUlBlVUVadm1xUTZFQjZNMWV5VXFGUWRxM1ZKUlFLaDJ2TXdzWWNPSnUtX0dEb240aDgxdi1iUG1ONXFCVUpiTEpUb1N2U3RjX0twRzZxOW9uUEtUb21oaHRvWlNPaGJUcVJKTWZBS2ZfOEZjM1dScWhWY3VaWHcxUFRRTVbSAcwBQVVfeXFMUHVhZ0twWUdDUHhYSVBhVU9JU0hHYUdDa2EyWFpjdUpLcTNrNlR2SENuREN1LTZXOG93X1F5bDI1SE9kMTBXZk1STVJaWWFUekEyRW1vR2xyVEtYbUZHSkdPNy1OZFBGeXlnR2VPS3lwNmVha0paQUpub0tTQXpMeFJNX29FbTZRdVJCbkNOQ1Q3OGRPWGpJcjFVbm1odFFjQWplVVNSVHc0bjBxMjVNV1dDV1BTRnFTVUdJc3pnTDZHUXp6TzExbHkyX2Ut?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Trump comments on NVIDIA CEO's controversy",
+          "tr": "Donald Trump, NVIDIA CEO'su etrafında gelişen tartışmalar hakkında açıklamalarda bulundu.",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSm5DUmZfcERoQ25Ha2NCUjJVOEZ4ZWhwRVhhaEQ2c2NEVDF4eWlZbzdjeWVWbnBLY1ZkaWxsa0hYclFzdy1sUUdTTzJQTXpqcWdNSk5ZWXliXzlMU0tTSHIyU05iUDJIQ09TR055LUJiaXVsU2xFek5UdHlQbUw0bjVXOC05QngwSnBHVGNKTm00bUhNcTF1cE8tT0tWVTdmZ1BzbG84Tks0Y05NTXozWU5OUWZXXy03S0s2RVRoV2lrVTNYVVNQT3ZNa01kR01tYmZzUlJhYUg?oc=5",
+          "source": "THV11",
+          "published": "2026-12-06T00:17:09+00:00",
+          "topic": "chips",
+          "coverage": 2,
+          "score": 15,
+          "related": [
+            {
+              "source": "WRAL",
+              "title": "Fact-checking Nvidia CEO Jensen Huang's comments about the company’s AI chips going to China",
+              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRWVURTZfd2JSTmZLZHR1dGFfY3BCcVp0ZkUtdm04QkdrRnJoTVJDMTU3T1hHTFlvYzliQ1pab1VyM2NJMVhlZDcxbGtXN3pSWHZaUVk3cHRCei1jZV8wTG5DT0x4T2FicTl1Y0tfMFFXWnQwUWR5T1pmYnJnT0h3dTJXQnRoX005WVlvZ3ptTEZpWmIzdFRFWg?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "Markets & Big Tech",
+      "color": "#16a34a",
+      "stories": [
+        {
+          "title": "OpenAI Revenue Miss Sparks AI Stock Sell-Off",
+          "tr": "OpenAI'ın gelir beklentilerinin gerisinde kalması, yapay zeka odaklı hisse senetlerinde sert bir satış dalgasına yol açtı.",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbEw3VGt3bHhTeU5oam9aWlRWUW9BVFZYWjI0aW1HVUZ0RjVLam90RVNMd2Zvb0tMSHJydUtfVDM5RVJxYXNZeHFpZ2tDNFNLdG8yVXljbnY5NjlhYUZ5TDFnckxITXZFUHc4dXBER0tqM3NJclVuRDUzQTRkZHFuYkc2cFBHTlk2eTNBREU4Wl9NQQ?oc=5",
+          "source": "Briefs Finance",
+          "published": "2026-12-06T03:39:00+00:00",
+          "topic": "markets",
+          "coverage": 1,
+          "score": 9,
+          "related": [
+            {
+              "source": "Briefs Finance",
+              "title": "Nvidia Hits Hill, 10-Q Delay Sparks Sell-Off",
+              "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRGRPYWhFSnd5clBsQ0JuUnc1WU0tZVNoRW5HMUF4QTRRS2M0UDUzaVJQa1R3UnA5VG1MZWtQLVpsOWVKcUo2LVVuZEV2S2dqRHJ1dld5T25udGMxZnNlNGlCM2tzbk96V2tzYzFUN3lRc0FkdGRadVVfWld2cGFZVnZicjhrbXM2eG9xVmRabUpkUQ?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Nasdaq 100 Forecast: NDX rises after Nvidia earnings calm AI worries",
+          "tr": "Nvidia'nın kazanç raporunun yapay zekaya yönelik piyasa kaygılarını hafifletmesiyle Nasdaq 100 endeksi yükseliş kaydetti.",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbjNRNzA4cVZNNU1XNkE4ai1wcEdQQ1ZrbVhKcWkxV0I5S2Q1U2lJZlJfWG5HZ1FZQkdhUGhMOUdmVU9hUlV2NnIzeXoyN1BiZmh2OVFhNlVzZnlJSXNjZkp3SUNDUG5Ral9LSkkwaDBsWGR1UUN3bF8ybURRUWVzWkphRVBqRmVON3ZuM1dWdFBGV3g5Tncxd3FES25XSlA0TkZPbWdLTEFzdXlrUUZCMXZLQWQ?oc=5",
+          "source": "FOREX",
+          "published": "2026-12-05T19:24:17+00:00",
+          "topic": "markets",
+          "coverage": 1,
+          "score": 7,
+          "related": []
+        },
+        {
+          "title": "OpenAI Stock IPO: Expected Valuation, Timeline and Investment Options",
+          "tr": "OpenAI'ın olası halka arzına ilişkin değerleme tahminleri, süreç takvimi ve yatırım alternatifleri değerlendiriliyor.",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE15OEdhUlNaM0Z5cjB2VFdVbU5kYlU1VXNKcGF6YXpBbVZvTEhSTnFNbWo1LUZPdkxmbG1FcGJSRTI0bkgwTWxLNERtVFQ2S1lvaXpqaC03RWVoa1FJN1E?oc=5",
+          "source": "SmartAsset",
+          "published": "2026-12-05T10:44:58+00:00",
+          "topic": "markets",
+          "coverage": 1,
+          "score": 7,
+          "related": []
+        },
+        {
+          "title": "Dow Rises 300 Points, Nasdaq Ends Three-Day Rally; Tech Stocks Under Pressure, Nvidia Falls 3%",
+          "tr": "Dow Jones 300 puan yükselirken teknoloji hisselerinin baskı altında kalması ve Nvidia'nın %3 düşmesiyle Nasdaq'ın yükseliş serisi sona erdi.",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSGxSOE9VeHhodlRHbmQ5SVdCSEt4ZWhVS1lMNUJOMHBnZG03MFRkQmxENGQ1eVQ1MmVScmU5T3A1Z3M3NVhEQWpXaUphb3I1TGwwN0cxUUZXWUdUSjd2NUplSkVpY3N0Q1hqZUgzOTFvU0dCa295UTUydmNQeEZXRm15Z2Zma1lGZlBvNmoyT2RVN1N5ckxUY3N0RXVSX09jYXZ6bzFpbW5JblVZSXpQc2pGUmhVSlU2R0YwSDRGQm5HZjVuQkEzYi14QlFtUWc?oc=5",
+          "source": "TradingKey",
+          "published": "2026-12-05T13:29:46+00:00",
+          "topic": "markets",
+          "coverage": 1,
+          "score": 6,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "software",
+      "name": "Software & Developers",
+      "color": "#2563eb",
+      "stories": [
+        {
+          "title": "Open-Source NVIDIA Windows Driver: 100% Rust, 0 Builds",
+          "tr": "Windows için tamamen Rust dili kullanılarak geliştirilen ve harici derleme gerektirmeyen açık kaynaklı bir NVIDIA sürücüsü paylaşıldı.",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQejAwTldlVGU4UXFHUThuT05vUEVCYkR0bGFWeGVTSG1kTEtRRDhOQVIxRV8wTzlaMXhtTUNQS3c2elNVdmNVNjFud2xLcW1IUjhiNUtya0ZyTGN6amFneUE0Y010eGxCdDNrUHI2UkVJMWhreWdESFFfT0J2dlkzS0ZDNlR5UTEwZkNnbHotcTVkVjIwbWNaVk45b3hHY2JiMms4SzdjMkM2Skx1NzNpcHg1Tk51QmM?oc=5",
+          "source": "shattered.io",
+          "published": "2026-12-06T01:43:56+00:00",
+          "topic": "software",
+          "coverage": 4,
+          "score": 17,
+          "related": [
+            {
+              "source": "BigGo Finance",
+              "title": "Open-Source Nvidia Driver Effort Takes Aim at Windows With Rust Build",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55S3JKR1pzTVZ0R19lY0ZPSEZUZ2RjSFU4TGoxaXNNOGJNLU5VdDdtakJwXzRvSjRjN01hem5HTkVlaThDQXV3RkRPck1UT2pjRXR6LXpCd1BBa1ZBbGh4bTJSd0l1aXc5dnZPcTFUVVNqLWxlQlE?oc=5"
+            },
+            {
+              "source": "Notebookcheck",
+              "title": "NVDRIVER-Windows aims to bring open-source Nvidia drivers",
+              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRTI1emtLR0wydWVNWl9fbTFyVGFvNjRKRmoyVWJvOFgyRm9JVkFfWVItM0VrZ00tXzU2ZkV3VTdEQ2tvS2NObUY0YmJiS01aVlF3SkROQS0tb0JqVzdrdlJseXF5cU9rSjRGeklxbzdMNXRFUUloNlVXeXFwcUdIdW53Ykk4OTFMbnpYbVFLTVF4VmViYmlyUW9YbUFfTWhJczc4QQ?oc=5"
+            },
+            {
+              "source": "VideoCardz",
+              "title": "Open-source NVIDIA GPU driver in Rust is now in development for Windows",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQX0J0SS0yeGpOZTBXQUtDSzJSUmUxeWZtV21BYUZ3NjhteWZoN2hnX1kzLXRuTy0wTVQ1MU9xdWtXZ1FYcjlUWmhKNzV2WnF4TkFOYUl1UjFJYjY2STJuWEh2NHZzRl9CZ2lqWVN2Tmc2blhTcXZmNUw1OUNoNzNwS2oxYmlaUzJpOTBwWF9pWUtFVDg4eXRuOWJPVTFKWXpz?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "wesmar/wsa-next: Runs Android apps on Windows",
+          "tr": "wesmar/wsa-next adlı proje, Android uygulamalarının Windows işletim sistemi üzerinde doğrudan çalıştırılmasına olanak tanıyor.",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOazRpUVM2UmRJZEV6M0ZjeDBKWkN5Zk1rMW1YSFJfRDNPNm5hQkg0MktmRXBLaDdQMUowTDF0akNsMnlKc29uMGVPRmFrdVR2T3pmUmFOUUpVMi1tcEZDdUkxZGlmYkI4dDBONDZVZFdQVC1MNHdiVGNXWjhuYTk0eklXSHNrVDVlWGlQSg?oc=5",
+          "source": "news.lavx.hu",
+          "published": "2026-12-05T15:36:01+00:00",
+          "topic": "software",
+          "coverage": 3,
+          "score": 13.3,
+          "related": [
+            {
+              "source": "Wisevoter",
+              "title": "WSM 0.2.4 Runs macOS Apps on Windows",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBvUmVWVFZybWZiVXY2Vk1za0ZVOU1YVGgzS2lSYW01c29UNy14ZW5RWXQ0M3c2T1M3YS1LakhXS3hKeGwtZ1hGMUVGLTZpTk05Z3h2TTMyc0ZZajkwTmpHVFhBcmF2aXVGYWIyTVVMQzF2bV9XRHo5S1FfQm5IZw?oc=5"
+            },
+            {
+              "source": "Notebookcheck",
+              "title": "macOS 26 Tahoe runs on Windows 11 with a decade-old Nvidia GPU",
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQenRfd29mODZDZElXZnRYbWUySFVzUGpwSkxTM3lnS2tLNnVVNEpsbldBUmZPZEtyWlVULUk5Yjk0US15bFJUQnlhS0RQRG9WX011XzN0RjNvV3lJV2o0dXVHNXZBcUZVTExJTnA4c2dhNjhHRFVtZFdJXzl0R2NqN19YRTJVYjFkckZrajJZX0FzRDFiakJkUEp0cTVzQlVweVNYZ2xPLXlRWEk?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Ex-GitHub Chief Hires 14-Year-Old, as AI Natives Start Gunning for Veteran Programmers' Jobs",
+          "tr": "Eski GitHub yöneticisi 14 yaşında bir genci işe aldı; yapay zeka kuşağının deneyimli yazılımcıların pozisyonlarını zorlamaya başladığı belirtiliyor.",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5jVkpvRGo0ZWgxZkZYSGhzSTl0M29oV3hDdlZVM3ZUSy1fUUJHUW5uc3Bvd2Y0Z2tZSDdYeTJjaVB4a1FjY2lOSzgzVUUzeE5TYVYwLVYxQ0x4emIzVnZwdUR2ZEVYbFFSUUUxemlxazRjTHZOQ0E?oc=5",
+          "source": "BigGo Finance",
+          "published": "2026-12-06T02:05:00+00:00",
+          "topic": "software",
+          "coverage": 2,
+          "score": 12,
+          "related": [
+            {
+              "source": "FlipItMoney",
+              "title": "Ex-GitHub CEO hires 14-year-old, sparking debate on AI coding talent edge",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPN1dKTnFIdGtHUXlaUnVxcTZXWkp2SkljS0dkT1R4V1QzM0dhcEtJRzFGMlhDSjRTNG1pR3d1QUNtcnBxTmozdzVCemo3cUtJaklmNl9feXNtWTdGVDE5QlB2aENEbFVlbGdIdElfMXVodFZGSTVRVld0T2ExZEZZV21UTkg2cndrcXd3NzVBWDRpS29EYTJ4NUdwS0t6Skdv?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Hangzhou Developer Writes 600,000 Lines of Code Over 8 Years, Open-Source Project \"Replicates\" CUDA Ecosystem on GitHub",
+          "tr": "Hangzhou'dan bir geliştirici, 8 yılda 600 bin satır kod yazarak GitHub üzerinde CUDA ekosistemini kopyalayan açık kaynaklı bir proje geliştirdi.",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ERlZnZGFZZnB5N2YtaF8yX0JqdV9nbkdZdy1jSloxZkFZaTBBTmpoV1RfMlRWLUpyZkMzRjZYa1ZGZjhFYXJRbU84VVR5ZTgwdllWOVRVN2lVZW8xd2VxUW96VlhrNk9IZW52VWpGVEtDYjBGVEE?oc=5",
+          "source": "BigGo Finance",
+          "published": "2026-12-05T16:35:00+00:00",
+          "topic": "software",
+          "coverage": 1,
+          "score": 10,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "name": "Security",
+      "color": "#dc2626",
+      "stories": [
+        {
+          "title": "AI hackers trigger new FBI alarm over encryption flaws",
+          "tr": "Yapay zeka korsanlarının şifreleme zafiyetlerini hedef alması üzerine FBI yeni bir güvenlik alarmı verdi.",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQakRtUGt5Yk9EbUZGdmhYQk51dVFlbk5NVi1wVjRKUk9tS2FLSjVEZVJWVHRNSlkyeFFJQ3dtdnpzRDJ2aVBoUEdjRGlCNGx0cFVDbFdvWW04NlYzNzV3YXB2VkhlT2h2ZWVWUDUxN2RLajBqdU91Y0ROQTR1ZWJNTUNtMEx6TTNhSUFfRlcySmpFN2JXTUNITERyd01HVzlzZDFmddIBqgFBVV95cUxOeVRVV2xVLXJUa1FrakdiZThHeUZXeDZsSUVoY1VyN05UbnZwNHFMbTRkZHNMRzNjbHFEdUVwbE1pUTZEZElwejJpX0tYZlRNQTVGUXRRVzJLUTJnS3VxV3Q2MUdZNzVQZjk3cU8yeFVxTXFPZHdRam1ldS05UDBJT1h2eGhZRGxzMjRBM3lfMUNvUjlvUi1jdjBlSHV4MXhtOFFtcnhNUDBpUQ?oc=5",
+          "source": "NewsNation",
+          "published": "2026-12-06T02:22:09+00:00",
+          "topic": "security",
+          "coverage": 1,
+          "score": 5,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "policy",
+      "name": "Regulation & Policy",
+      "color": "#d97706",
+      "stories": [
+        {
+          "title": "Sympathy and Indignation in China After Huang’s Grilling in Congress",
+          "summary": "Some Chinese commentators saw a racial dimension during the hearings, while analysts saw a hardening bipartisan consensus for tougher controls on advanced chip exports.",
+          "tr": "Huang'ın Kongre'de sorgulanması Çin'de sempati ve infial yaratırken, çip ihracatı kontrollerinin sıkılaştırılmasına yönelik iki partili uzlaşıyı güçlendirdi.",
+          "url": "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html",
+          "source": "The New York Times",
+          "published": "2026-12-05T09:55:43+00:00",
+          "topic": "policy",
+          "coverage": 1,
+          "score": 7,
+          "related": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "prompted",
+      "partOfSpeech": "verb",
+      "meaningEn": "caused or encouraged an action, event, or feeling to happen",
+      "meaningTr": "yol açmak, tetiklemek",
+      "example": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+      "storyUrl": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "word": "tighten",
+      "partOfSpeech": "verb",
+      "meaningEn": "to make a rule, system, or access more strict and less easy to bypass",
+      "meaningTr": "sıkılaştırmak",
+      "example": "Anthropic and OpenAI Tighten Access to Research After Encryption Threat",
+      "storyUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMzF1OVRsZG9WV1ZZdkpJWVdyWkJ6UUtCeTRLZHdBR0ZtUnJLaTJvUE9XZURLdmxPTkxZcnBJeHNCeUZ5WTdEby1NV0FDT2cyR0NKbTl4RnVFSmpQenJEaElXVE5wVC1MYWp0UjNuQTNJNWQzNHhGSUh3OUVoR2xXcHdrZm9VOFJtbU1zaUIzd1JOZmdTY0R6ZEJvNE5jSTRIVEZqcElkbkFubVZzU1lHUA?oc=5"
+    },
+    {
+      "word": "drubbing",
+      "partOfSpeech": "noun",
+      "meaningEn": "a severe defeat or a harsh public criticism/rebuke",
+      "meaningTr": "ağır eleştiri, hezimet",
+      "example": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
+      "storyUrl": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html"
+    },
+    {
+      "word": "grilling",
+      "partOfSpeech": "noun",
+      "meaningEn": "a period of continuous and intense questioning or interrogation",
+      "meaningTr": "çapraz sorgu, terletici sorgulama",
+      "example": "Sympathy and Indignation in China After Huang’s Grilling in Congress",
+      "storyUrl": "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html"
+    },
+    {
+      "word": "indignation",
+      "partOfSpeech": "noun",
+      "meaningEn": "anger or annoyance provoked by what is perceived as unfair treatment",
+      "meaningTr": "haklı öfke, infial",
+      "example": "Sympathy and Indignation in China After Huang’s Grilling in Congress",
+      "storyUrl": "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html"
+    }
+  ]
+}

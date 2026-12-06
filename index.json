@@ -1,7 +1,21 @@
 {
   "version": 1,
-  "updated": "2026-12-05T04:04:40.3188137+00:00",
+  "updated": "2026-12-06T04:02:19.941352+00:00",
   "days": [
+    {
+      "date": "2026-12-06",
+      "stories": 19,
+      "headline": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+      "topic": "ai",
+      "topics": [
+        "ai",
+        "chips",
+        "markets",
+        "software",
+        "security",
+        "policy"
+      ]
+    },
     {
       "date": "2026-12-05",
       "stories": 20,
