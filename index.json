@@ -1,7 +1,21 @@
 {
   "version": 1,
-  "updated": "2026-12-06T04:02:19.941352+00:00",
+  "updated": "2026-12-07T04:09:12.6202471+00:00",
   "days": [
+    {
+      "date": "2026-12-07",
+      "stories": 20,
+      "headline": "EXCLUSIVE: US NSA weighing restrictions on AI-powered cryptography work",
+      "topic": "ai",
+      "topics": [
+        "ai",
+        "chips",
+        "markets",
+        "software",
+        "security",
+        "policy"
+      ]
+    },
     {
       "date": "2026-12-06",
       "stories": 19,
