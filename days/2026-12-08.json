@@ -1,0 +1,710 @@
+{
+  "version": 1,
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T04:01:16.174884+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "stats": {
+    "fetched": 507,
+    "stories": 20,
+    "sources": 96,
+    "feeds": 14,
+    "feedsFailed": 0
+  },
+  "headline": {
+    "title": "Nasdaq 100 Falls 2% as Nvidia Leads Tech Selloff: Markets Wrap",
+    "tr": "Nvidia öncülüğünde yaşanan teknoloji hisseleri satış dalgasıyla birlikte Nasdaq 100 endeksi yüzde 2 oranında değer kaybetti. Bu düşüş, genel piyasalardaki tedirginliği ve teknoloji sektöründeki hareketliliği yansıtmaktadır.",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUkltcHZPbzdfblRtWFl6XzlkMlNDbTJXc3hUc3VvMzFaRmR3Rko2MlZ2QjFmb3JVanFDVUZISDZKcW5zcUE1QU9XSTNVQnc5TnJWRVY5MXhlcVpTVHd4Qk5RYVJlRmthcUFXUnJNcEJkcjF5bkNlUW5XdzdvcUJfeEctU3dnOGNxclJpTFlnTXpmcE5mRVJzSXA1RVBHT2ZpNnpickFXdm5MN1JYUzRoZTEwQ1o?oc=5",
+    "source": "Bloomberg",
+    "published": "2026-12-07T21:04:39+00:00",
+    "topic": "markets",
+    "coverage": 27,
+    "score": 34,
+    "related": [
+      {
+        "source": "Bloomberg",
+        "title": "Watch Nasdaq 100 Falls as Nvidia Leads Tech Selloff",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPck80R2sxdU9xLXlhdVRFVzZKY0lUMHE3ZnYtWDllV3MtWDNpcnhoLTBkRTgtamFPVXItQjlLSkxhRU9VbkFkUDkxN0drRW9vcm03Z1lOZkZkaDBSTGptdXFteTlQc1U3a2V5N1RvZEtMX3RIalZ0UVRGdDBsLXBPSE80ZGJwRHY4RnpsUW9Md0xuc0JRQ0phNQ?oc=5"
+      },
+      {
+        "source": "TradingKey",
+        "title": "Nasdaq Extends Drop by 1.49% as Tech Stocks Lead Declines; Tesla Falls Over 10%, Nvidia Drops Nearly 6%",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaVFjdkU3aHRDMVp2dXQyVGQzSlRkMXVRb2RqY1F4WTl0bkduZ0Fpdm1lUnZWR3gzdE9sSHhyYlJYWVAwRXhXdGZxU0tyVnV1dWx1cF9HeHg3M3RGZTd3Z2tWRkJiWWFXNlBjUmJoWTJwU3VvX2g1ZGx6RzFWZ0ctOTFTajZrQzVKV1NBSmpRaFpMczFoQXlxeWU0TUtzU3NIQW13UzNBRkZyR2JUM0hNaTdWbldnSjFwcHoweVJoTkRvbkN0MEU2ZU9DYw?oc=5"
+      },
+      {
+        "source": "TradingView",
+        "title": "Nasdaq Drops as Tesla and Nvidia Rout Deepens Tech Selloff",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaF9YaTV3SDdyOFlNM1ZidWRvdDFiUUZFWEl5WGdFM1FoRUNkZjFxTHhWT3p5QW9MbkdJZTlycXFrM2VwUTBkc0tsRVpHc3o2dkxSUWNFQTJ6NW05YTZBQ3dHa05WaTVsR0tiRml5VloxeTJWSTdWWUpjMVpyTkRCNExzSnYxdHFWQWMxYXlBRlNHXzNXbEV6bE9NbjFKMEZfQTFzM0tqeS1BTnpmc2VUb2ZXalFUTC1jU0E?oc=5"
+      },
+      {
+        "source": "Upstox",
+        "title": "Dow Jones, S&P 500, Nasdaq futures signal mixed open amid tech selloff pressure; Tesla, SpaceX, Nvidia shares in focus",
+        "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQNkVlQzlEVGx1em9JWHVjaFNvTVd4bGc4ZTVBMWZqem1yN0VlVm5WbjVuSXctZUZOZHJCeE9GcXdINUYxWE1IN0ZaWlN5aHJtclBJeXp6UnFvWEt6NjRLSW9fY0hJNWtYSHM0SURmVHZPZGdYZkl2THZONGdULU9wY0JjaF9WdjFGUDc0R1lYSmZ6NUZ6dnBINXJBZjR6OURfQ2x6OG9pZ2ZvSG9jVWExS2hLLU9uWlJlWDJVelJBYXE1WlRCUWFNcUFHT3Y1NFR0amNkUFFIbnRLcTI0cXU0ZDZqbUc3Yjgxa0JjWnhBbzZCeTZfN0NmMXRRMGtRRTZrbTRybExyUHcxVWtS?oc=5"
+      },
+      {
+        "source": "24/7 Wall St.",
+        "title": "S&P 500 Opens Lower as Nasdaq Leads Tech Selloff on December 7",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMXhlaVVjQ2V0Zkc0T1VHQnVNc21vVVJBTTB4OURIaEVWR1ozdFA2V1pwTFV4ZVFiVHRuT2hLbEU0ZDUxUklwZjB6anFrWmNDVUYyZThxWl9ldHBmRGk3ejgwQXdsNEh6aEcyc1l0YzJoNWYtQ19BYUpWeVFYem9VWl85cjM1TGl1Xy1PcGR2enU2eEt5SnZ4U2p6MHVlZFBtb1daN1lIT3JiRUxaRlNDTlNORmtjWmE3Y1ktY2pTN1pDTF9IZzZnY3pn?oc=5"
+      },
+      {
+        "source": "WSJ",
+        "title": "Nvidia Shares Extend Losses as Accounts, Huang Future in Focus",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTDZwcUtoZUJzWWkwcE41c1dFUDhmVVpvdklKenNfWjdGRnJ4LXJvOUYxeG5ITnZVTTJ3UklUUXRBY1FjZUY4cEgzNUFlbWlzZnV4ci1HQmt0c1RlNWxFb0NvR3FRQzdFS1E5bWRXVWZLWnJzcmVNcHNZdUR6VlZvekpvME1SMjltM01kOG11ZkZsWFh0M2thM3hrWC1KN0p1UzVIcG90clQ?oc=5"
+      },
+      {
+        "source": "Business Insider",
+        "title": "Nasdaq 100 Index",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WbGl3X2pxVGxQLW9uSmxtVGwwWDA3aW4xTTl4SDZnSXlNbUJDSWgweThpRXozeWYxdXI4MnRnMXBNZUQ5TVlTaWpFNUxSMndtYjNodDdkLXY5R1A2VnlKQVVJaS1JM0lIOUE?oc=5"
+      },
+      {
+        "source": "Breakingthenews.net",
+        "title": "Nasdaq 100 slides 2% on tech sell-off",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZzEwLVY5dGp0b005aF8tLTlXSUlSZS1zTWZkM3F3U3Z2bVhOclRvSUtLMlI1X0FCeHVYUnNlbjRPY05KdlhzSE5QVm9idXpUN3NYTVVheW9rZEJvS2o1MkdScnFHaEhvaVlwSVRrUnhtU29xOHhOcnZNdW5yM3VBX1RIZ1NSek1F?oc=5"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "ai",
+      "name": "AI Companies & Models",
+      "color": "#7c3aed",
+      "stories": [
+        {
+          "title": "Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable",
+          "tr": "Nvidia, OpenAI ve Microsoft, yapay zeka ajanlarının birbiriyle uyumlu çalışabilmesi için bir konsorsiyum kurma kararı aldı. Bu iş birliği, farklı yapay zeka sistemlerinin ortaklaşa çalışmasını kolaylaştırmayı amaçlamaktadır.",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc3RJUlU5eUV5YkNyVmMxTUVyd2FYOUh4SE1IVXp1bm9RMlB0OHQxRFJjVG1tbU9hbXBLb1JQc3ZseVBzU2p2WThsR2s5bHlIM2xNSEZMeDBYaGhvT0RUV2Q2MTU1elByb1FaWVA2QlExN2hxWU1Fc2pwS0FYLUNCWG5uTHdlUk1nQ1FOT211UTFxYU5YOURMNE94aGp6NjAyZE1xeFM3NFFQck1Fb3d4T1lGUHRKTVVsMENLNktfckM?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-07T18:39:32+00:00",
+          "topic": "ai",
+          "coverage": 13,
+          "score": 27.8,
+          "related": [
+            {
+              "source": "Bloomberg",
+              "title": "Nvidia, OpenAI, Microsoft Unite to Make AI Agents More Useful",
+              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM0NCZXJ1RkNxNDQtcXpVVFVqdXVSS1NXSUlXdVViX0J1X0h3VG0yUnQ2NFhwbkN4Y05rUkJRRTVOelB1MjVLQjByMmI5R0k5b3NGUzcyM192NGJtRFV3eFh2U1JJdzhYajBWZW9oejVpcUtvc1JPZmZ3OW5IZ1A4Vk1nNWpyU2UwdTk1UDlSVFVjZlc4TUkxOHFqZjBhWm9UOG5hNHlZNFZGdkJxaHNJ?oc=5"
+            },
+            {
+              "source": "The Verge",
+              "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+              "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYzlhZTFLYU4ta28yV1d2ZkFsMUl4Rkt5dmNfS0V6ZDFVeW5yT3JyWXBLYUtnU0NNMHZvMWIxb2pXMWFPN0dlWVh4TXY5QTZnb2VYVmE2MUN5SllCZ3JzWGwwM2tZVHNHY2tzMlBhRDBmcHpBcGxOTnFxZkxqdTJzbFltNW1zeWpIR1I3Wng0Rm92aWk2MTUtM1h5SUNYRHJuVlpN?oc=5"
+            },
+            {
+              "source": "The Indian Express",
+              "title": "Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable",
+              "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZURreGFjRnhuZmFQcThKeExRVFVvYnQ2WFNsODRSZHpjN2k3clRiZUJVc2xCNlh6cmZvODFoVWJWaUk0Y3lIRUhOZnFVY1ZKS29aVkFBbHJjeWhkRzBBRXJBSGdrOHp6MDZ0SW1PMS0tZlNDUDlUTGRCZS1hTXhOYkM4d2RRTnpOQmEweTNKbUpYc290ZmFsUzFudjYtUG1hUUFGelM3NWxiM21SY2lzUDFVeW5RTUNicExha2NnNUkwVTNmc2RwSmRtbHphRjRRdFA1cWg0YlZ5OEZxOE9WQzNXYmfSAesBQVVfeXFMTUtJZzV4cWJSakl1M0d5V0tSS0VtN19SdkVRTllsSXZrRmJKLTFuVVY5Q1pkeTlSN3ViODRpazFTYUZjNmpCaGliQ3hPeVdPaktNNE0xQlpLdTBhUGR4aU5sNjNpcWtIYUJvQnNYUFRsam1pRlZfdFJ6ZnUtZ0wwTHVLUS10WW05WHJjS0xQLU1Ba0dJekZZM0JJVWlJRl9tbC1ZYUxsak5jM0dzVmwxdGI4cVhmeTcxUmQ2T0ZWUFdDenU3OWc1bDc4SFFMQWVIWG1pTVd1SjlPVE1KRzJmZnlEZXFGek5kOEw5NA?oc=5"
+            },
+            {
+              "source": "Briefs Finance",
+              "title": "Nvidia, Microsoft, OpenAI and Notion Form Consortium to Let AI Agents Share Data",
+              "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNY0tJc2ZPcF94c19Gd0loYXRZRHpVRXEzdWxZcThxUkJndlVrdVM5THhUclVDbEN2ODdBNHJTU2JxQjA4S1YwYV9NdThXdHdRZGY5R2dERDg2NkhzWlFfcWxrMG5IYm8tTEgxc1ZQV1dGYXIzYjFPRktxVnN4ME5xc1R3d3NvWUhoV21ZdnJmeURIQQ?oc=5"
+            },
+            {
+              "source": "SiliconANGLE",
+              "title": "Nvidia, Microsoft, OpenAI and Notion form AI data interoperability consortium",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdWp5djk5MFQwREJlaHBTUkJnZnlmRXRnZXdBSk00SHY0RExsTnA3SFNPSDBnS3U1NWhqWFJGOTZ0Y2czX0ExelcwTnBna2JvenhGbVVHWVprVU01eERqeHdpUU9ucXJsRXlYamNBNVRzczZjd1MxanlNSXc2YnJJODlLOXdpZURYdjNiWWJ6WHBYOUlmc2lNY0VUZlEzTUNCZ3hKZ25ZUkdadXdBc3NtbXpn?oc=5"
+            },
+            {
+              "source": "Anadolu Ajansı",
+              "title": "OpenAI, Nvidia, Microsoft, Notion back initiative to connect AI agents across platforms",
+              "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbDNNUzJaZGdkMlNObkc0QWluaVRyQXpYNkEyZk5sR2ZiZXYwUXdERGo5VXFaNHFVNWpHNW16U2NJaUY1aDQwd015SHFSY2hNRkgyaFVDMk8ta3dkblE3TTkwRjJCeTRzLVMxR1ROb24zSDBUTE1VOE1pRmo5aU1iTDdMMFN3UVZiZk02TnRQOHZjbG5hM0Jua2hhNDMwbmNzY3dIbGhoRGh1eVRzUnljb0Y5eE94eWNwVURyRXQ4cXg3YzRncWRiaVVHTEU?oc=5"
+            },
+            {
+              "source": "Quartz",
+              "title": "Nvidia, OpenAI, and Microsoft are forming a consortium to connect AI agents",
+              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8yMXZzTXBlOE5kZjFYV1d4YTdEMkhfaF9peXFaVV9uRGEzN0VuaGlINUdhdzhUN3plTGctNkRLbU14c0RPMC1uRzBYV05JMkhyX1BHZk9QN2dES3hyUi1acnZSdExHZk1vRDlDOVRhM3lrWmda?oc=5"
+            },
+            {
+              "source": "The Defiant",
+              "title": "Nvidia, OpenAI and Microsoft Form AI Agent Standards Group",
+              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdDZTOURUdnlQMXo0aE9Nc3JKMV9IUmVRNmVSb01TYVpFUlh4ZFRHbFpNeDlUZldKX29QUjhPeXl5MHM0REJTaGI4a1o1dkVKRkluaWRpTE8wMDJpSnVQOUZvUmhQbGRpS0lqVFJiZmtxdkk2eXBTT1BTTjdUZXlNMVdacGoyNmszNTdiYlVGNWxsUjFDWWc?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "OpenAI and Anthropic confirm finding weaknesses in cryptography used by the internet.",
+          "tr": "OpenAI ve Anthropic, internet genelinde kullanılan kriptografi sistemlerinde zayıflıklar tespit ettiğini doğruladı. Bu açıklar, dijital güvenlik altyapısının ne kadar hassas olabileceğini gözler önüne sermektedir.",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA1dGRVUTZydUdjbU5fb2xsYkxTSlp4Q1FILXNPODZYQkRDZUVrU1lLRk9UaC0xQjJTbXVOc1c4dEJPYVZFQi1fa3Rfa0RtRkZVV2dCLWxTYW9JSks0ODhKYnNQUE0zSXZKTWc?oc=5",
+          "source": "N2K CyberWire",
+          "published": "2026-12-07T21:26:22+00:00",
+          "topic": "ai",
+          "coverage": 8,
+          "score": 22,
+          "related": [
+            {
+              "source": "Forbes",
+              "title": "OpenAI And Anthropic Confirm AI Found Flaws In Internet Cryptography",
+              "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVnZZeG5mcGNuZmVic0xpdkdZNGNnQTVkMzR4dXU4eDhqSGtWMGtyOFNlRENDX1BvQzFqZGZjcWZ3ZWo0QVVRclFtWDFvQmMwdEJyQXpfcGs0aEZjR3Z5cHR4bHA2T2JTTlNGRmJIUTFPaWtaS0FFTjdnVnlrUnp6akhacDlwQ0NXUFR0T20tUVNpZjduN2VUQUF0VnZIOTVuNXJyTTh1dFM4dWt4cGk2UUo3NGpJZzd1TmdZNA?oc=5"
+            },
+            {
+              "source": "MeriTalk",
+              "title": "OpenAI, Anthropic Confirm AI-Discovered Cryptographic Weaknesses",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ1Z3eVZvRmVFOEQ0YjdxRDVfcWNVa01Pa3RRa0t0cGg5dWp6VTNfaS1mTVN5N0ZLNWlyVm9oTGM5bGFrX09qX2laRnlHejFpaldfTnFXcUZCOGwzWVZOS0Q2dkJjTmpuc01iRmQ3OUw4MzEySW1xNS1ySFNCZkp4Mm16VWNNXzhzZ05tM2dPeVRnWE12dFpKdERUUW0zXzg?oc=5"
+            },
+            {
+              "source": "BankInfoSecurity",
+              "title": "OpenAI, Anthropic Uncover Cryptographic Weaknesses",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWHZ1R09qWE43d1FRSVo5OXhRRHpKdzRfR3o0akwxaXJKbDNsQnppTzQ0V0F1eUpIX1dXX2pIUm1FWW5aUnRpdDBESllsSTdhQWVtb3gwN2dOVVNGZzNNdjhYTGhrQ1QwT2h6WmhaTUFSaDh4RWpTeExQemtIWUVHMUZGZU5USTNOQ0YyM2pXTVpGd1ZP?oc=5"
+            },
+            {
+              "source": "Manufacturing Business Technology",
+              "title": "AI Models From Anthropic, OpenAI Found Weaknesses in Ways Data Is Protected Online",
+              "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeUg5Z0lFX2thaE0tYWFZZlJaNnhNdFQ4T0wzMXBnekxONTdMcHRaTVZxSGVyUHZpaWdHekZVQXpyMEpkbTJrWURiTkR3TklsUFVDVFlSNjFNYmxRWkpSUHp1RDZkRS0yam9hUUpEdmxLWlJhRjhucHp6eng2OXF4RnhWMTROUTMwSmFmZzd2bEhtbE55amY1d3NoX0p6S2xmMXZUcnNOWFpHZW9VQ0steERiOE1VcVEyV3FPMmVyS2FZSXVjdlB5Ty1na3M?oc=5"
+            },
+            {
+              "source": "CryptoPotato",
+              "title": "Tech Giants Google, OpenAI, and Anthropic Pause Cryptographic Research (Report)",
+              "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNldnOVdBU0ZIc2dnYWFSX2hhTDlhNVdnSGE2QXpiNXhsSTBYa3lidERHTTh4Y1lIYTltQkpfR2FVZ1dfbERkX1E3S1VLYjBxVVpEMGZPZ2ZfRG5kSV83VmNTaUN4QzQ5R1pZeHhkNjRUdHVQTEFTbG1SYzBrU1Y5ajRGUmhwNTBPRXNYenlrMlVVVGl5VzJ1ZFItLVBnckhFYVUw?oc=5"
+            },
+            {
+              "source": "SecurityWeek",
+              "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZHJkS2k4YmlQZDhZUDRfZnItYjJxNk1nNEduTEtxTnB4ekJaTER5Z2dhVmdQVGtTb09Ja0ZfZVZ2dGVKTXpZREV1cVUtY2JOZHpnaGp4NFVlZHJIaVFJa3RHOWlTX2JkdHRPdnFJV2Z3NWh3VTZXSnhDbGxqaHJ4QmRfSHE5cU02MHhuRkVHOGNBYmotTUMzd0xkb1NLLWw4SkJJeDIxSzZ2Y0HSAbABQVVfeXFMTVpMNDhKV1hCOWNLdnZyQ3EzVU16UG9HRi1VSGVSblotY3llY3ptOEN5NWJIcy0wQjBuU0hIMS1OU0hXSllQR2JBXzZXVXpBWHpFdnhNbXRjRVlyQ2p6b0MxcTcwdGUtaTNMaXRwRlNSQ09ZMk1rNjhIZzhrZHRfZ0VxR3FRdmhScmdobUtOdnJVSVJ3anROMF9JTnpxOHE1ajBFZDVGQlN2YlozOUZXOVY?oc=5"
+            },
+            {
+              "source": "Fox Business",
+              "title": "OpenAI and Anthropic flag cryptography weaknesses as companies transition to post-quantum security",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CMmoyY3VYT21wbTJ6VUU2ZW5CdG4zUzZfXzI0ckF5RFJUdnB2R3EzalJYWVlzMFk2M0o1M1RiV0pLZFN3N184bEcta19LbEp3cEE0MXBuUFc2NFk?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Anthropic CEO says US should only pause AI development if China does too",
+          "tr": "Anthropic CEO'su, ABD'nin yapay zeka geliştirmelerini yalnızca Çin de aynı adımı atarsa askıya alması gerektiğini belirtti. Bu açıklama, küresel teknoloji yarışındaki rekabet dinamiklerini ortaya koymaktadır.",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ3hoMEpJd3FKQy1qTjBjU0ExaFd2VEdXU01rcy1Mb1JIekh5WGQxSE5leGRrblh4RTAwU0k0UU5tenRnM2lvV1ZSVGZMcW4wUmN4N3VMbGZYbnZaRmhKeGlQQXV0OVBZRXFDRlpBYk1JeHZrUDNwUHRXX3J6YlJTbzFSUnZMaUxTYnhlbU5oSmQydk9RX2MtYl9ZV0VFVUZXREZaZ0FhNWJVZlhjY3Axd3h6RTJ4YV9nUUowdA?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-07T11:29:12+00:00",
+          "topic": "ai",
+          "coverage": 5,
+          "score": 21.3,
+          "related": [
+            {
+              "source": "New York Post",
+              "title": "Anthropic CEO Dario Amodei warns US shouldn't pause AI development unless China does too",
+              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdkNGVGt2MUVUYklWbzZ0eXFRZkNESjY0cnZMa0d6dXdrNmtPUXdlMXE1UXdXdmZJUjZyZFF2d3hCV2dRamx5UmhGWi0tVWExREt1SnlJeW8yNEVTLUZPNy0tYktxcS04UlpGNkdrSmctckdncTJTSGhVSzdtcm1aZU5vZXBIWlhjSm83WUg0bzdoalpDWFJOeVJ3X0NScjN4MFJSemx2Ynl4RHFzZXhONk5jYi1pV01UQzVyTFJET1ZqbFFwOVE?oc=5"
+            },
+            {
+              "source": "Yahoo Finance",
+              "title": "Anthropic CEO Says US Shouldn't Pause AI Unless China Joins",
+              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdC04VXd6cEdXOG1pY19vMEJ2UG9CMU1IV01valZFS0tOd24taVlqck9FSnVHVDN5N2dxWE5GNm5nQ09Ic0FkV1dITy1zVFpFNFdnc240VXdMcE5XYVNMeEt2TWlvSUZwVTRubzJNQkd5Nmd5UkdkSVdjbGF1ZUNMT1o3ZzczSGdBWkduRFU5Q0lTX3d1NkE4eg?oc=5"
+            },
+            {
+              "source": "Fox Business",
+              "title": "Anthropic CEO backs AI pause on one condition",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYks0a3FzcldzYnVQR2l0UmQyM2xQajJmZDdJTjlNSThCaDQ2d0ZZS0NLTTVCSXFtTFBVSFd6M25US04yYnJuNUZTV1Z6aDQ2QWpmUExQY3YtclNuV29PbWlfSF9BWnJWQW84bnBEUlhHOVljclVtVnJRZHlrWEEzZERZY0NKQWY0Mm1WedIBkgFBVV95cUxPT1RuaXJCcndhQ1IzSHNKZnR4dWNDRjQwcXZjRjR6VTdSWXVKcUZjNDJ2WV9MUWtqQ1EzbGQ4S01aZXRfY3BjZ1FESkJVeVhZdGg2OHVZOVMwQzRhbWtTMURpR1RlUmF5Y1AyenhmeWd4V2ItV2QzLThLajFNdEotTVJGUzVzNVhYSlJyLVltWVA2dw?oc=5"
+            },
+            {
+              "source": "The New Stack",
+              "title": "Anthropic’s CEO admits he never read leaked AI bill — and backs AI speed limits",
+              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAzU0hiYnhPWFViNUVMelRIanlzU2Rsb0x3S2hFdHJicjFLblduWE5Bd3dTOEJoQzZIOGVzMkM1dklUZHotUTd2eXdTVmdLZXFuUmFYQUdPRjVUakhKTGJiYXZSVWM?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "OpenAI's Sam Altman says US government wants to oversee AI firms' work on cryptography",
+          "tr": "OpenAI'dan Sam Altman, ABD hükümetinin yapay zeka firmalarının kriptografi üzerindeki çalışmalarını denetlemek istediğini belirtti. Bu durum, devlet müdahalesinin yapay zeka sektöründe artabileceğini gösteriyor.",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHNnVCYVFrXzdCSXVicVNBQkZ2WURKb1V6emgxaURzS1kzaFZ4NDhsNTRSbjlIMUZkZGVHUlUwdTRTX0ZfNEI1T2lDd1dzRG1tdGVCeWRET2tubGs?oc=5",
+          "source": "BBC",
+          "published": "2026-12-07T10:47:52+00:00",
+          "topic": "ai",
+          "coverage": 2,
+          "score": 16,
+          "related": [
+            {
+              "source": "Ticker News",
+              "title": "U.S. government to oversee AI cryptography, says OpenAI’s Altman",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOaWxKbVlPUjlOX19mQ1N2RHIxV2pNOUNUVXlPRHZpZ0ZILWh1V0lEUE9IajE4N2tIcDFpdXVzMVRHWHdlN3AxQnB4cmVxZnZUVV9SeG82R3RKRDNCWGNDNXc3M2NOVHlTMEI0YnNPMFZpR3RBZUNXc2NJaGFrUE1sLUtXSWFUUlIwVUxKVg?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chips",
+      "name": "Chips & US–China",
+      "color": "#0891b2",
+      "stories": [
+        {
+          "title": "Nvidia’s Top Lawyer Says He Wonders if Affair Colored Jensen Huang’s Decisions",
+          "summary": "Tim Teter, Nvidia’s general counsel, told lawmakers he was no longer sure of Mr. Huang’s motivations after the C.E.O. admitted to an affair with a woman linked to Chinese intelligence.",
+          "tr": "Nvidia’nın baş avukatı Tim Teter, CEO Jensen Huang’ın Çin istihbaratıyla bağlantılı bir kadınla yaşadığı ilişkinin Huang’ın kararlarını etkileyip etkilemediğini sorguladığını belirtti. Bu durum, şirket yönetiminin motivasyonları ve güvenilirliği açısından soru işaretleri yaratmaktadır.",
+          "url": "https://www.nytimes.com/2026/12/07/technology/tim-teter-nvidia-lawyer-testimony.html",
+          "source": "The New York Times",
+          "published": "2026-12-08T01:53:29+00:00",
+          "topic": "chips",
+          "coverage": 13,
+          "score": 28.8,
+          "related": [
+            {
+              "source": "The New York Times",
+              "title": "Nvidia’s Top Lawyer Says He Wonders if Affair Colored Jensen Huang’s Decisions",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNV0xYZ053S2NaWlJwcUJDS2pOaHh2bnlRSHZFZWt1TThOZXRIZDkzQVVTSHM0ME1nMGVRaFpZaFhUMlY0dElmOFJFT002dm1BbEZjdWprWjJscFplVnBaZnJZck9fWGZocXEtb3J2T0M0OTB3V1k3TGNteDFZdWxtRzRyM0pBNUVFZ2MxLQ?oc=5"
+            },
+            {
+              "source": "CNN",
+              "title": "5 ways Nvidia’s top lawyer called Jensen Huang’s testimony into question",
+              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRFB1dHF3cnB5WFhyT2wtSEJLS0g4cDlXbUk5Wm5FM3dkSU96Mm1CVEF4OEZ5UWdVeU9CRzhCYjRweGJMbEoxTVFDbUhmLTNCa2FkVjRWYUNsMElzT1ZpdkF2cUhvZ3B1MFgzS3BvUEg1RkFhaWg1OE9CN25NQWJrNC1n?oc=5"
+            },
+            {
+              "source": "WIRED",
+              "title": "Jensen Huang and Nvidia’s Top Lawyer Can’t Get Their Stories Straight",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMlJMRTdERnZ0VmJCWmMwY3hpblNtUmkxNlhyT0lmcFM0X3ZpcDAwcUJPX21kZFRaRm44bVB4ck1tZjE0WFl1UjNUNE1iWGxkNVV3UGxfNFoxTmMzMnBfODBYVm1mSml2Y1BLT082NEx3YnJzMFh6WDJ6Qi1MYl91cFI5NzBmbVpSMXc1TWpBcjRkeml0cFlXUW4wQUk?oc=5"
+            },
+            {
+              "source": "Politico",
+              "title": "Nvidia's top lawyer contradicts Commerce Department, Huang on Megaspeed 'no-sell' list",
+              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSmE0LUlUTTZHR0djYk8xY0hJdjNwcUdIaDRpT3NRSlgyY2ZTdDZaeUkzS0VyM1ZlSFp4SHpNVUVELTc2aV9sLUdWUVFxRXZxalk2NS1FbDZTenhaVkZZV3dvcGVKLUliQndyN2M0aGdxMkVlLVF6NlkwaGlOajQyZzF1d0QxUmZHb3hudDhBY0s0YXRuOGJyR1RnSDhWNmNjbHhRSjQxOWQ0WXFORy1aLXdibnBsSm9ZdzA0NV93OA?oc=5"
+            },
+            {
+              "source": "CNBC",
+              "title": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQV1BRYzJrMXM4UnN3emtZNmV0QWREZVAyOUtrclNZVXhrS0JVV1E0QkFWQnBBWVcwN3lhbGZuczdhdDk0bVhLclh0dHA2OThON3lRYlozYVNtZ2k2OEJiUWVnSVBLVk9yYXRnSDlMbW1jcHN1YlpTMVJPVTZYR2x1dtIBhgFBVV95cUxQckJ5ckhMTEdJZXZuUG9SSVl3bGIyN1hjUW1FbjM5RllxcTZ3VUhVNnhrWXNFUmxZTlpqcDd5YXlxUjN2NnBCdktJMnc5X0J5TW1hSDV3a2pTTk1pc0tHb2lNRlJRM3B2SV9DWUY4ZnVQNTV1RGFjV3VGTnhtbThvVXBQejlldw?oc=5"
+            },
+            {
+              "source": "NBC News",
+              "title": "Nvidia’s top lawyer told lawmakers he can’t explain why Jensen Huang took personal devices to China",
+              "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPU0hRXzdZQmRiRzg3M25wS0tlaTI5WlVhSDUxazZyakllUWw3eGZoOGpGUlU3dDhEVzJjWGNxMi03NW5uTU0wa29jR1p4ZFNMajhDbVdXeDhkUGRNODhxYW5pczk4WjZWRXU1TGViZzY5d1lSd3hLR0hPb2ZvOVhBb0NKelBFRnJkclpBdUhGdXRDWHFtbjNwUG54a3dickJOdjUyV3NhT0FnRTF1U3NDZVdLRjNqZjVIaGpMNl82Z3RmdVBr?oc=5"
+            },
+            {
+              "source": "BBC",
+              "title": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
+              "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "The Washington Post",
+              "title": "Nvidia’s top lawyer appeared to contradict Jensen Huang in congressional interview",
+              "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObEZYb2ZobzUwRDUtb2pwSGhuOGNocXNJUWVkZVBSZF9tNFhWajZaUzNfUXJsbUJ2amgzWlFBaXRQd1ZXcEpORVpvQkpYZ2FWbEJZWnE1d1hMeDBBRi1wbEwzNHJkcEpZNXZRaVF2Z0FBYWZsb3JGeHBEYnZvcUZsZm55M21pTDY5cjBGM3RkR3VBNnNVRzl6VDVEdUNUYTlIbWNhbE5wcUQ0LTUzcWs0QnBlMG9fWEQtMFFZUG5UWi0xX1E0ZlFaOQ?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Nvidia investor sues board for damage caused by rehiring Huang",
+          "tr": "Bir Nvidia yatırımcısı, Huang'ın yeniden işe alınmasının şirkette yol açtığı zararlar nedeniyle yönetim kuruluna dava açtı. Bu hukuki adım, kurumsal yönetim ve karar alma süreçlerinin denetlenmesi açısından önem taşımaktadır.",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRlJCd3labkNmMEl0cUU2cXE3OG1Dby1WbE9pVmhBS0VIQ3JIMmQ2eHdMYWNWN2RZdFZfOTFEcGRFaF9JYzd1YUNiNnFFQVVjTVhVd0FIQmZaNFBjSEJxYzJaOVRselVZVERmU1ZVcHUteUVRc3I0dTFBeGw2STBIS1c5d2lfdk9LSko5d29sMzZOVDk0N21GUWlFN1ZmWVF2OGRkR2ItN2gxZw?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-07T20:21:11+00:00",
+          "topic": "chips",
+          "coverage": 6,
+          "score": 22.3,
+          "related": [
+            {
+              "source": "Bloomberg",
+              "title": "Nvidia Board Sued by Investor for Rehiring Huang After Affairs",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOUJhNmZ3NWFsZDJFTTg4cEtTWkNyLVBzdTBnSG9RTFRWVUNxVTFYdi1hOUUyVXRJNXh4LVJKaUI1Nk9uQnE5SUFSSWJZS2I4OFhHWG1TY3NRVGtXSUFDNHhGZWtiMEk2NWtYazdkMVMxQzFydmdUSGw4SzJoWkVCLU0wVm5EME13UmFhMjNjWlpYekRCeHljaWdqcFREVmVwRGQzYkJHR3JKdXZrNnNoalpSMA?oc=5"
+            },
+            {
+              "source": "Al Jazeera",
+              "title": "Nvidia investor sues board for damage caused by rehiring Huang",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdVRuVWlUNUt6VmNISVZOSjh6MGd5WE5UbXpqS1BNaGM3U1lNSkxXS2NTelBaMlpMSjhTdXhkVVFVUnIzeEJ4a0FEMmx6TE9ua2tjSzNoTENNOVpzUjZmRFRGQkRrVmF3cWJXNHdIYmZfVGFhS1h5YTNrdnZtNEs5Sjg4TmM0SDIxMlUwWmcyY3d5Y2NDUDZ6ZXFtTTBjZW9ycWxpeG9hSjdjQdIBrwFBVV95cUxNUU1QRzRjUXRJUThOY0RsMVhlTHZrN2RpeTFBcDVGY3ZicGpyOEVlV1ZFSkJ6c043MnhabUNEY09wclZhRVB0cENOZmdDRWFzSS1GNzNRWjk0djVTWWJTcTV5REVmbEkxZ1hEY1AwbGxXd0pIZTBBTWhSU053UGoxcDFlQ3pRVUFBVW1xQWdfVmVfUnFYNGppamZMYlhlMktTeUtsUjI4VVJrUFFLZXpj?oc=5"
+            },
+            {
+              "source": "The Independent",
+              "title": "Nvidia board sued over CEO Jensen Huang reinstatement amid China intelligence allegations",
+              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONUs3TTktN1JVeUFWVzZGY0ZQd3lfaXFCUENGYjMzelNNeXFDYy1XMzVXbjNKNFJZNmVxeEIxQWxjbFZyOHhLMWJxSFlPWGVhZk5oSk9GWDZFNTNnWmN5bDBtUFdKQ25sazdNeGlKYlFVWGFzUEhtZ3VuUEVVT1ZRNzBtZF9mUVZYZzNUbkQtVnV5a1ZzcTJwbXVlV0JlQmR6R0JhLUVn?oc=5"
+            },
+            {
+              "source": "Yahoo Finance",
+              "title": "Nvidia Shares Plunge as Secret China Deal Surfaces, Board Sued Over Jensen Huang’s Return",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSEZER0xUVEViRG1sZFZqZ015NU81RkdBWTV1LXRnRTNpOURRRnRTTHY1QnVoVXBWN24tQzBTSWdRQVJjR0RjR2hLYnN6cjBLendaNnhENkpwMTdmeExOd050TFl1LU5INHAzYnpTc0tYVDhXS1habGlNQll4VnRmQjJZSF9rN0tSNFV3eUh5YWk5dXhwVVNYRmh3bnAxLTg?oc=5"
+            },
+            {
+              "source": "Quartz",
+              "title": "Nvidia board sued for reinstating Jensen Huang before its probe concluded",
+              "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Pci16WG5WUWRwN3l0S01OenBfR0M1aEpTQ1ZOc3NoeXZjd3JwQmxSbTZKWXh5VFN1UWtwcVlWX0tIeGFGekM2OVY3SzV4MzZNeG1IdmEtVFk5TlBnU01FZGRsSEZxQWg4S3F5cjE4ZTd6ZTJLMHFlUlZMXy0?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Nvidia agreed to ‘non public’ conditions with China to get key technology, testimony shows",
+          "tr": "Tanıklıklara göre Nvidia, kilit teknolojiye erişim sağlamak amacıyla Çin ile kamuya açık olmayan şartlar üzerinde anlaştı. Bu durum, teknoloji ticaretindeki gizli anlaşmaları gün yüzüne çıkardı.",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOUhCU2hGa1gxM3N1OE9QNG9yYjNZc19MdC16dUI3OUpaN1QtTXFRRWQwZ0lmQkRhTm9uU0xSdXlhVzVONlJ3Z00ya092UEctaXRoSng1Uk0wYnNOcHZmdjBiRWtfWDljb1hPX0h5Mk03a250eWtmRWV1YWVsejZxQk5DWmp3YnppMGFUYVMxZV9qQQ?oc=5",
+          "source": "AP News",
+          "published": "2026-12-08T02:33:00+00:00",
+          "topic": "chips",
+          "coverage": 3,
+          "score": 16.3,
+          "related": [
+            {
+              "source": "France 24",
+              "title": "Nvidia agreed to undisclosed Chinese conditions to secure key technology",
+              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNT0tMSUtnZ3pPVnozTGt3SlAzUmlGRF9yYTZpTld6NVNrbEhQSERSR0FpTWliNGVsNUJ6eDJpb2JvRGU1TUdBOFc2VXpFSGwwYkhUVkdmTlF2bVZSWW1OdkhUR1lVZWNkcDd6SU9zNFhKVmpuTXFHOFVrSnhKSVRUdnRFOUFGZS1PYlNNM1oyN2hhbDBFU3JGZmd1dnh6SVBiQUNjZjctcERwRGZPZFo1Tjg4czM?oc=5"
+            },
+            {
+              "source": "The Korea Herald",
+              "title": "Nvidia made ‘non-public’ deal with China, testimony shows",
+              "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE00OU1LNDZGeThrT3VzV1BQX2ZnRFpYbC1LVHRjMnJkRUdhZWVMSGtUSTZJQjVGT1dudTBVRGxxMVRtdHVnUmRvdUlUVnJPNV9UZ2x6eUY1aw?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "How a CEO and General Counsel Work Together",
+          "summary": "At most major companies, the chief executive and the general counsel have roles that go hand in hand, but come with different responsibilities.",
+          "tr": "Çoğu büyük şirkette CEO ve baş avukat, birlikte çalışsa da farklı sorumluluklara sahiptir. Bu ilişki, kurumsal yönetimde denge ve uyum sağlamak açısından hayati önem taşır.",
+          "url": "https://www.nytimes.com/live/2026/12/07/technology/nvidia-teter-jensen-huang/what-to-know-about-a-ceo-and-their-general-counsel",
+          "source": "The New York Times",
+          "published": "2026-12-07T23:31:12+00:00",
+          "topic": "chips",
+          "coverage": 2,
+          "score": 16,
+          "related": [
+            {
+              "source": "The Information",
+              "title": "Nvidia CEO, General Counsel Diverge On Chip Export Compliance Details",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPU1lUM3piOXFwZjZpN0FrMHVhckhrYzhyLThEUk5qSjlQalpIbGU2VDUyWVdhVjZTcWR6b1F6c1lnOWIxLUtVSmZlakkyRFVqaUtTcUFvanp1amNYN3JTMEtNbnJ0dVl1UmJZSmZQOWhQTllNTU9VNTZxVmI4X3cwOXRDb2JGako5dTlyX0tmZDJTVnBoWENzWVpIWFN1bjNVMGZ6eUNOZ0RoQQ?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "Markets & Big Tech",
+      "color": "#16a34a",
+      "stories": [
+        {
+          "title": "Tesla and SpaceX End Merger Talks as Companies Disgree on Valuation",
+          "summary": "The deal would have consolidated Elon Musk’s business empire, but the companies could not agree on terms, according to filings.",
+          "tr": "Tesla ve SpaceX, değerleme konusundaki anlaşmazlıklar nedeniyle birleşme görüşmelerini sonlandırdı. Bu anlaşma, Elon Musk'ın iş imparatorluğunu birleştirme ihtimalini ortadan kaldırdı.",
+          "url": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html",
+          "source": "The New York Times",
+          "published": "2026-12-07T23:32:55+00:00",
+          "topic": "markets",
+          "coverage": 3,
+          "score": 16.3,
+          "related": [
+            {
+              "source": "CNBC",
+              "title": "SpaceX and Tesla terminate merger talks after valuation clash",
+              "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html"
+            },
+            {
+              "source": "TechCrunch",
+              "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+              "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
+            }
+          ]
+        },
+        {
+          "title": "Nvidia, Microsoft, Oracle, CoreWeave, Anthropic, and More Stocks That Explain Today’s Market",
+          "tr": "Nvidia, Microsoft, Oracle ve Anthropic gibi hisseler günkü piyasa hareketlerini açıklayan önemli örnekler arasında yer alıyor. Bu şirketlerin performansı genel piyasa eğilimlerini belirliyor.",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ndlA0STB3SVNqQ0lrSk1LVXZxR0JTUW9SNTBzclVzTFlIVmRuYXpTanBfRGo1cEdlTTZrejgxZUxrNnhoeU5LREV0dExKenlVcXRmZ2JCLU02TWVfRkViNURPaWM?oc=5",
+          "source": "Barron's",
+          "published": "2026-12-07T21:38:52+00:00",
+          "topic": "markets",
+          "coverage": 2,
+          "score": 15,
+          "related": [
+            {
+              "source": "Yahoo Finance",
+              "title": "Why Anthropic Stock Was Falling Today",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNEhhTDRGZWxDRlc0Nlh0MGNiQkUyc04xc2V1c0dxbHRwUFJJRWZDMHhfdXJuOEZBY3NTS2pPQV84UldpY1FQX3lzcUJSMEd2NEhsQUNYU0w1YjNWMnFxU3pNLW51d3JaT3I3SjV4VVRqdXp1T0tVaExnS1BuaktrUjIzdTM0T0NkaEkxbDBFVnlEVlBFUkJMTHdRcUEwR1U?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Stocks fall with Tesla, Nvidia; US yields and dollar ease ahead of Fed",
+          "tr": "ABD tahvilleri ve dolar Fed öncesi sakinleşirken, Tesla ve Nvidia hisseleriyle birlikte borsalar düştü. Piyasalar merkez bankasının atacağı adımları bekliyor.",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRjl1dU1ObkZRWVdHZ1VuZkNpU3NJeW5JS1BtSU95X3lXS01yXzY0MHBNWGZWbzItZTYwYUZBNzY2ZHMxUlMtWm5yUGUwMTduMjFkVWhCd2Y2QmhpaThLNG9hUVRXQ3ZyZnE4WGNPQUw4bko2eGFrdl8xeG14REJkdExaOA?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-07T22:39:54+00:00",
+          "topic": "markets",
+          "coverage": 1,
+          "score": 10,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "software",
+      "name": "Software & Developers",
+      "color": "#2563eb",
+      "stories": [
+        {
+          "title": "HashiCorp's keys to the kingdom allegedly nicked in GitHub raid",
+          "tr": "HashiCorp'a ait kritik anahtarların bir GitHub baskını sırasında çalındığı iddia edildi. Bu güvenlik ihlali, yazılım geliştirme platformlarındaki riskleri gözler önüne serdi.",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPT01qMXNvUDBWQldOb0poUFVNdWZrazBNdjFvY1o3WjRPT0UzMjZmQ2c1dG15QjZlTWVaZXMxZTZyUE1LaGUzYk1GeHRhQ1ZmYUl1Z1U0WFZGaTNKQmF0MEdMYmhEME5NRVA0LVpUTWcwREZEd3lGNFJ0YWJfNm13bE1UWmNsQXVBck1NVnV4b0p5bmUycExWdE13eUxSWDJLZlJoSS1jOUFzXzBtRHJPWHZuR2ZIc2lub2c?oc=5",
+          "source": "The Register",
+          "published": "2026-12-07T14:45:00+00:00",
+          "topic": "software",
+          "coverage": 4,
+          "score": 16,
+          "related": [
+            {
+              "source": "Meteora Web",
+              "title": "HashiCorp GitHub Breach and Stolen Signing Keys",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BanBoVWVZM2tQLS11QzkyRzBQUzI2OHZwRFd2YUF0TW55a2Etd2J0OEpPcmRtSlRTWWN5bGQ4V3poa2hMUzBVU0NKS25FdEIydWlfOGxlUmZnQVN4dFQ4RmtLT1Zzb2lHNGRDRnRrekM5MkU0c2VSYWhKNU9yeHM?oc=5"
+            },
+            {
+              "source": "Howl.Link",
+              "title": "HashiCorp GitHub Breach Reportedly Exposes Software Release Credentials · cyber.hendryadrian.com",
+              "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9GRFBsWEZReDFENXR4Smo0UVBwRnlyVnBZak1qM2VZLTZrOVoyckJrSDk1NmVLZUpsQ2R3?oc=5"
+            },
+            {
+              "source": "BleepingComputer",
+              "title": "HashiCorp GitHub breach exposes keys used to publish software",
+              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWnExd2xVZ2VJdkJmZGRsUngtUS1pck9LZWhkRVhkbk1XN3A5c2pGNXZOVDlHcEdISTFkWXlqSHpuVVFrQlQxOS1hNEtVekRLa2phYzdYVERtYXlhSkI3SW9mazdJN3NXZ1EzUDhCMmhuUVZ1Q2pWX2drckxTQUEwV2FMdU1BeGk0ekxZUTd2WWxYU1o3SklDODNlRmthbFpJWmhGcDhfVEV4eEVaUnc?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "DOOM’s Modern Trilogy Has Such Complicated Lore That Even Its Developers Struggle to Understand It",
+          "tr": "DOOM serisinin modern üçlemesi, geliştiricilerin bile anlamakta zorlandığı kadar karmaşık bir hikayeye sahip. Bu durum oyun dünyasında dikkat çekici bir detay olarak öne çıkıyor.",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Wbi1lMDdacmR6dWRmbXVXUW0xVV91TDZBNTZwS1IyczRwbzdTemtkb3ZtRGhDMWo1RVdVS2xzSnlUVW4yY1ZSdVctMVlrTlFlY0JUd24xcDF2dGN3NDFveVlleXZ0OGYyaEw0aUk0c2xyQQ?oc=5",
+          "source": "MP1st",
+          "published": "2026-12-07T17:08:26+00:00",
+          "topic": "software",
+          "coverage": 4,
+          "score": 13,
+          "related": [
+            {
+              "source": "Video Games Chronicle",
+              "title": "The modern Doom trilogy’s lore is so complex that many of its developers didn’t even know it, former producer says",
+              "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMlg2UE0zRGxid2FUM0FVcW5DUDNUVGIyQ1p4Q0NBU2piUVpQSUpaR0dqWXdFN2ExQlE4aXJ6MWRURUpnVUk3SWNkQ1d3OW9jbFUwV3ozSW0tMnYwSU5iX1NReTBaa3ROelF5M0tpdHJoQk9ENHRzRFduc2tYaWVWN0ROandIc1dvQmV2U0xrTXJWZThCdEtLOWtLZjJWUlhXWkQzb1FXZUE5aENtY2hGMUxsTTZJNGZCd2p6S2tXZ0V0ZEdFbTFrdzZmZ1N1SHVZTW1pSjRmSXIwTHlWb0g2Zml1dDJMU1U?oc=5"
+            },
+            {
+              "source": "Wisevoter",
+              "title": "Former id Software Developers Admit Gaps in DOOM Lore",
+              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPT0s1Q2R5QllFVHlhY0Z2Y1I5VlF3UTdUNGViOWk0NGw5bk9nVWFJV2JwTVIzR2xxMUhJeERNcjJ4M0l4ZVo2bjh1cXhfaG1SN0FPV0ZOQzVnQ29odW5haWx2YWlXQUJqV0EyVnozc3F1Ny1kSmlfVHg0eEJlYTRrckJWNEV0Ql9P?oc=5"
+            },
+            {
+              "source": "OtakuKart",
+              "title": "Doom: The Dark Ages Producer Andrew Willis Says He Studied an Entire Lore PDF Before Discovering Most id Software Developers Didn’t Know the Story",
+              "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNODJxc0RYX2lJNUJ6VTQ2QjRoWEdJbGlqNHNsOVM5WHhETzhoRGpUXzdvRGtYMVlqUjgzcU5IMHBnTlNQOXVCNGVXUTZWOERJY0hQUnl1eUFMWFBuWU9lTjNHcWhNYUZjei1sWXhkV3BRc3JVTFFBMFNlVXNxbGFPSVpQb01DS0tNaDNtbVZTQ1ZhWVVnbmlnQzVNQlNzSDhJa0lLZjNTMGFEZExWSFhRNjBXVUdwRHF6VlNHajkyMmZVUEM0bmJGNG1mN1YyQXRRbmFLSmxiT1NjdnhDUXVZZ1RoemhXaWsyRTU5eERuYzZuc3ZNZlB1blpTUQ?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Fake GitHub Repos Spread ClickFix Infostealer",
+          "tr": "Sahte GitHub depoları aracılığıyla ClickFix bilgi hırsızı zararlı yazılımlar yayılıyor. Bu durum yazılım geliştiricileri için önemli bir siber güvenlik tehdidi oluşturuyor.",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQemNUWDJxa2U2ZVlCUDE1OVFCZ2xOdFJjOEFTaHdIOGJZaG1wY3FkZmxqRHA1U2ZfOEVMTTRWSXlsczhqTWlpZzNRVks1dGllT19SWXAwVFgta0RlTkVEUmZ1R0ZwbnVRNUJxUHFycjlLQ19JV2VCMjFDbm9nUHNzTVJwUQ?oc=5",
+          "source": "Wisevoter",
+          "published": "2026-12-08T03:15:00+00:00",
+          "topic": "software",
+          "coverage": 2,
+          "score": 11,
+          "related": [
+            {
+              "source": "BleepingComputer",
+              "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPazlTRmR2amZFM1JPRTZSejN2UFQwemJEaDcxSXpvbGJMZ0Uzdjk4S1NJNmRzUDNJZlR2UkhaQS0zSzVLZXR1OG9McWJzcnZsQjRIU2pTazJzcE05TkVFbkN4TTJiXzh1WnQ4MTFZY0xCYXhUa01Eald2d01hMWhVX3lGWjVkbmpsN3FiclZsdGxvY2VsbHhYSEN5dDEtT3FBdnlUdnVJUVI4LUVtLWZIeg?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Open-source AI software for automated processing of marine invertebrate cardiac data",
+          "tr": "Deniz omurgasızlarının kalp verilerinin otomatik işlenmesi için açık kaynaklı bir yapay zeka yazılımı geliştirildi. Bu araç, deniz bilimleri araştırmalarına katkı sağlamayı amaçlıyor.",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5tYkdzWW5UQzlGbUxpZVhkUkpnLUFicDZDOC1UZklZWmU4UGJuR3Y3U1hyeEQ5VWU1MjAyZXNPN3dGU3QxeDc1cDEtSzJ6c1RIX2hvWVdhWUMyWGIzdFNLczdBRzhjSkV3RGdfcS1Qa3B5dl9fbmxDTVdn?oc=5",
+          "source": "Phys.org",
+          "published": "2026-12-07T19:40:06+00:00",
+          "topic": "software",
+          "coverage": 2,
+          "score": 9,
+          "related": [
+            {
+              "source": "Asia Research News |",
+              "title": "Lingnan University co-develops open-source AI software for automated processing of marine invertebrate cardiac data, reducing manual counting of complex data",
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbTA0THVscmUtN1llWHdjSUVjektqZWRidlJUZ01PaTY0OHdsOUpzd19XYllvZzVFQXJpOUkwdHM3ci16bncyZURaZHZ3VHVTYUFxUFNpOXl1X2J1OF9Od1g0eEJxX2IwXy1rR0MwQTZOcklJbHdqRko1VFFVUVh4VEx3UEdmSU5ySWtaWkFGcVRBeVhQeWtObk93MDFyNWY5MjZwZXhHSkl1S3p0TlBwM3BadU00V2tkMmRldEdDYkY?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "name": "Security",
+      "color": "#dc2626",
+      "stories": [
+        {
+          "title": "LG Energy Solution resumes operations at 13 of its 15 plants after cyberattack",
+          "tr": "LG Energy Solution, siber saldırı sonrasında kapattığı 15 tesisinden 13'ünde operasyonları yeniden başlattı. Bu hamle, şirketin üretim faaliyetlerini hızla normale döndürme çabasını göstermektedir.",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcFlhZ01aWUY1MjBIZjIwN2FLQUdoaDc3OHgzWWg2MFh5d3dpUmxjWEdQT2VreHBXbEJaaU9xSFVaaUd6emk3ZE1wOWt6ejFVRFVtZ2FHQjI2Z2NrWkUzUDliLW1EZU5yZ01aYUlZOWtlVUU5OWxyeTM5OWtGandrZFRLLWoxS2o5YndtSUpqR0NZUHlhQkszMWc3N2dmWE0tb3pfR2drWFdXN2pQdGJ2aUZlQVI0Y2Q2dzVoTF80NE11Zw?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-07T23:59:39+00:00",
+          "topic": "security",
+          "coverage": 15,
+          "score": 24.6,
+          "related": [
+            {
+              "source": "Reuters",
+              "title": "LG Energy Solution says it resumes operations at seven plants after cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSldBT1VKODZidnh3NFNvVWRzbUdfNFNNZlQ4Y2kzUjNMTGhuWFpmQ1V3ZVZFQ2RQbVdYQzJDN3lhZlJYbmZBT0VEQUhCbmRoMmYtc1dhT1pDSDFxcEc3WnBnMENGNGN1R2RHaC1kYkc1Sjc3b3JRQW5ldVNFV19nbEd4NUtmVzl5RWloYUJ3SWV0eTNKdnpoeGt3WWtHYTVwclZ3SWJJX1N1QXozVDVlOC1zX1oxWWFQUUlRb0VQTFJiVGxSSmFqZThYcw?oc=5"
+            },
+            {
+              "source": "Businesskorea",
+              "title": "LG Energy Solution Restarts 13 of 15 Global Plants After Cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1PSmEySHB1R3llWFU5dmJDM3huaXJSZFdfOVdzYVRTVUltTlN1a2Fob00tNVNfZ0ppaWhpTldNbHZBaW9lWWNES2hyeTlOaG9rU0txSWdCN05hMGVMcUZIb2wxbkNnS2JRcVY0TEFsTXNnNFRh?oc=5"
+            },
+            {
+              "source": "Yonhap News Agency",
+              "title": "(LEAD) LG Energy resumes operations at 13 plants after cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBmbTFEdmYzbGtTTWl1QUZIUHdiTEZsRVlrc1FNa3NlSmlxZW1XR01vWEV6cFh2QXJITDh6TzNNZ0dTVTBkWEVBaEFEWjFfQ0J1amo2QnZrZEJ1dw?oc=5"
+            },
+            {
+              "source": "SC Media",
+              "title": "LG Energy Solution resumes production following global cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcXVOb0FLVU1uclpKM1FSNFJTOWM5eHFjZW5Fdzlzc3NpV1U4azNQVDVXbEp3RWs1elNETEk3V2UxblJXbXhreHkyYTVsbjl6VF8ySDlRZGhpaVN2ZGNMUWNCal9qVEN0MmlqMXpoRlVTQXNUWF8xTktZWHkyZEg5VDV5QnIxeUdmU1dtNDhLdGI0VVUwa1BUWTFjZG0?oc=5"
+            },
+            {
+              "source": "The Korea Herald",
+              "title": "LG Energy resumes operations at 13 plants after cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE85ZVo3SzY1YXdXcmN4dlVMbHZlN2NuN2RGNE43UWVqZU04ZU1uVjNUT2pkaTdEUXpoMFI3NUJwTC1kcDEzZHRCc3RVTGwtMm5xaXEtM0NhRQ?oc=5"
+            },
+            {
+              "source": "marketscreener",
+              "title": "LG Energy Resumes Production at Most Facilities After Cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTkFWTzBhUl9pLXFmWVpFNGVUR09QSFZMZElPUXhaZWtNM1JEQTlfUy1ONi1aNm5MTXFubmEzelJFLThxWWdOdUVhX1VRaTFJMlEzWFc5aUtrYlhETEp4SG9JdlN2Zy1BSmRRXzM0aUZ4a0ZxUUlxV0NPNmthZ1p0WjEteG55X2FianpkaXhjRUI1T1VfT016TmsxTW9KbVdHOWFaejI2WEZHZE1ndFJlblE3cVptdmlrS2c?oc=5"
+            },
+            {
+              "source": "upi",
+              "title": "Cyberattack halts LG Energy Solution plants worldwide",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUTVUem9qWHoxUmN2VndpeDRZaHRoaUwtanVxNVFYYjZlRXJsQ2lLNXljZnE0TDE2WFYwUEJ5b2szTWl3bDhsd195RTZiYXV1UnNQUWJxZ28xUDlNdFdZVFdrS0J5VXJDbVpSZFdjNTRXMW14RjhIYmRuQi1xQ3Q3TlQwQTcyZ2dfZEl1ZGEzQklRamo5Q0IyV3NmMkLSAaIBQVVfeXFMTmdTZUM2ZTFtU1ZtYWhBc2tsQjlEM2J0dkxtOE1JRl9WUjZ6STNoVHE1QnkxWW1PZ0tEZ3k4RUNGdFVaM1kyVm9fdVdwNWtsQTIzYl8tbHhUejU1NnpsT0Fzd1drRlRvbG1yTDRwWjI4RERwUUVDODh0YTBLSk9CY3d4eVc2SnE0dTNReXVlVGViQ3BUbVFOSnNNYml4RG41ZWl3?oc=5"
+            },
+            {
+              "source": "The Journal Gazette",
+              "title": "South Korean battery maker LG Energy Solution resumes production following cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPOWhlcDljVlAtVHEwLTNWU1V3TmQySFN1MFdINFNRQ3BVd1RKN2VWZ2djeVhJNUQ4MWxIVGhRWFhBeFpSZzVwaHFlSnJGZmFzQW1mRmpub0tnWUZjb1p2N2F1Mk5RV1E4Z0xVX2FYYlhLYXNCVFZMRl9sdG1wbmtLUExyRjUwRHVuRFlWeXVfaUNmSUpudDdXVFI5MVdkSVBqUVNLUWtYX0xwUGlXbjhNaEx6bTA2VDVDNndRTlBTTko0a3pNV1hGWkZSbjAxbmNUcmd1SDdOdnpfZVQ0WWJGaEJXak5JWHBiTVpSZkc0eEtqOWh0NktVUnZvaHJ3d2lmcU1LNm9xbnBsQ00?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "South Africa's Transnet expects full port operations to resume on Monday after cyberattack",
+          "summary": "South Africa's ports operator races to restore container terminal operations after cyberattack ABC News - Breaking News, Latest News and Videos",
+          "tr": "Güney Afrika'daki Transnet, siber saldırının ardından konteyner terminali operasyonlarını pazartesi gününe kadar tamamen yeniden başlatmayı bekliyor. Liman operatörleri sistemi ayağa kaldırmak için yoğun çaba harcıyor.",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdWhaWENaMzRUQnBQTm9WOTNtaGFwck9uVUFpRFB2V3BzQkhDR2JEYUNEOG5qclV2a2JwRnZGSHJBX250ZzJiSmhaS1ZOb3hUbHVFY0hpdEZDUm9DWURPazllQ24yNVJXSFlOZXQzeVlmaUI1RmwxWTBqWndzd0F6cmMzQlFFZEQ2S1lZallVa05NZTdYdnR3c1Nwb2YwRGJ6UlVualZqZkRMTGduWTFqbXdRR25zVlRwV0N6QVdUTQ?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-07T11:33:43+00:00",
+          "topic": "security",
+          "coverage": 5,
+          "score": 18.3,
+          "related": [
+            {
+              "source": "Breaking News, Latest News and Videos",
+              "title": "South Africa's ports operator races to restore container terminal operations after cyberattack - ABC News",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYWpUUlpnYXBjUWNBWW44Sm50Q0d6MG5wMldXcVlEak1mQ2JpelEwQmJUNWdfUzZhdkNDVEZCTVdoUE5qNGxBakJTSDFhempoWTU1QW55NDgtb0ZMQlhuSFAxZUNscHJrUXpGYndhbGFkOGozVFhBcWFaa29PeWJTVXZsT2c0NjRxMzl6dlVLVkhienQ1N1NhQ1FzNGxxVVpTNU84THZKcDIzUnlvZWNzREZ30gG3AUFVX3lxTE0zSVJIUmZFSDZBUGJFeDdseG83OV8tNklQMjFCMDNJYkJiMmxRbUNNd2hCU01xa0hSRGVsT0hnQUFqdHJobXYzVlZuV01VeWMxbnRjQnpFaG9DZW9yTmVTRno3ZWJwY3ZfcjdzSEVIeXVVRFNocURLN3J2WjBxT1N5NHJkZHE4YUxTVUQ3RE1OZWd5Tm1kNXFDSDc2Zk1RRVJCSDRUaXp5ZktxaU5BeVZCajR1SEZqQQ?oc=5"
+            },
+            {
+              "source": "Fox News",
+              "title": "South Africa scrambles to restore operations at major port after cyberattack on terminals",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUVpfZXVienpmM3owTGQzdDE4WnM1d0RxckpabDVmLVNsNW5nVnVBcnNiX0h3NTNHcWFkTnZ0cDNTYW9DV191S2FQTzRDN2xPRzllWFY0MnVHQXFwT3Z1emFIdFhXNUVEMlBfWHRLVnFsZEc5el8tdVlRRWotQllhRFFtTGMzV2RnWWcyUGs1OEd2bTZTNkdnQkxCTWFScDJMdTliRE9OZ9IBrAFBVV95cUxPakFVaXRFLVRHbG1mbElIMW5oMHVRd3owTEwtZW9aM2o5WWRUcXpMS211YXJGeG1jWVJfaUVDT2tHUFBfYnNsVFRjVi1fUnFqbkt4bUxJQUdVcHBGUzhCa2pvQmE2NFRrZ3ktMGdvcktwODQxQ3ZPNDZMSEdEQ1JqeUxqQVZ5UVhjekhDUDY0a1lpcWRLX1R5dWtDZ1FVMWx4NFFiRUhRSExicllH?oc=5"
+            },
+            {
+              "source": "Bozeman Daily Chronicle",
+              "title": "South Africa's ports operator races to restore container terminal operations after cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQcnQ4Tk4yTlZpNHhTdVNPclU0cm85V0JBaHVCeDZBNGI4S0dsNTJtVWpnM3gzblBlbWM2aDlMRUtTU2hOaWxLak5reUVsdTdqOFlERE8wOThOZy1MLVBBOEJNLXg3T0JXZFBhR25ZaFU4Q3JtVnUyYUNCTUFOQVBXbms3Qm1XMzEtbUtEUXp4TGZWdEV5MzYzUU8wcTNvbHhmR04xNTFmc2hKOEF3al9zbnBsX0hmSTdnYktaWml1Ym9UTFlLeWdrTXpqSDJxY282Y1hPV0dDLUwxNTRfc3ozZkVNVkhUXzl0a2kzM1ZfSTVkbDhXeFc2Q2pHdFRkdnh1bmE2dDVUckQwVTBBUDByVXRDdXI2MTY2bllUSGh3bUs?oc=5"
+            },
+            {
+              "source": "The Maritime Executive",
+              "title": "South Africa’s Transnet Reports Quick Recovery After Cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTGpZZDBFak1VNTJjbV9XZThRUjRueTJCUEhyMGZ3VjdUZXVuNVlRTzgxTzloR296YmFsU2hWaG5YWnpoQWgyNW9iOTYzempudGUxOXlrclNhMldTSVZjZ05IYUl4ZWFlem5xOXBLQXRoQW9nbWo0MlBLeFpmY2JRY0hkVVNHaGR6TzBvQTBOaEJYdzNueTNZTHNmLWNLQ3BLV3VYWUJn?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Last Week's DoorDash Data Breach Reportedly Impacted More Than 273 Million People",
+          "tr": "Geçtiğimiz hafta gerçekleşen DoorDash veri sızıntısının 273 milyondan fazla insanı etkilediği bildirildi. Bu büyük çaplı ihlal, kullanıcı gizliliği ve veri güvenliği endişelerini artırdı.",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcWpxYy1vVGtDQWFLWEJsRDlwXzMzMHFyLUtZeGlGS2FtY2V1eEI3MDZhc3lvUWJxYm5PUXNZc0oxV1BJQzFmUURsbHBvZzJnd2V6VUJnaFBLTW5lM2V3d1Brc0pnNTlwanZITFEzakJUWmYtelpmMTJCclJFLVhmTFFGQlBSLVcwRG5IM2dCVmlBSEdsZ3FZWldRTWl6WkxzSGtSYjJFVjNyLWZxU21ISTNkMDI?oc=5",
+          "source": "Engadget",
+          "published": "2026-12-07T19:46:55+00:00",
+          "topic": "security",
+          "coverage": 5,
+          "score": 18.3,
+          "related": [
+            {
+              "source": "NewsCord",
+              "title": "DoorDash Discloses AI-Assisted Data Breach Exposing 273 Million Users’ Details: 7 outlets compared",
+              "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxORUtfV3dDdGQ5Smg3UHd4Z1poVjFLdF9EdzZWenhIWXZ4MkgyRGdkUGhLNWZZalhqckZpTXhUVFdFcWd3WlIxUkZvSGNaZTBmelNaN1RFanVDYXVrNF93RVc2cGtFekpBcElsRlRNS01oYmhVN1dqVGM2SDZoUVRoYUsxb2RISWJia185d0V6anRzNzVRSGRJRXdvaFcwNnY2RmgwNzE1NVBSbG00M3RhckZsSllvNG03OTdZcjhSSUFyS0U1cjQwWkRIYjVKZzE3TTRGbHlSTC1JRzVyX0dSMW5pM05YZw?oc=5"
+            },
+            {
+              "source": "BleepingComputer",
+              "title": "NRG Energy discloses data breach exposing customer information",
+              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcHlBRHFKZVp5MGhMcHlrVnVrS1dTUEtLRVFwSXhtZEdhRF90X2pBZ3NjbnlaZ3l0NTdoZm5Na21iSlZCSHdfQjZNT21RR2x0SmpWOTdFOUNMTTZkaUtrcFoxenhESlkwRTRxY3JHVzJhQXhzdkllc1YwZmdPUEdjXy0wZGZubFQ1X3Z5MElDVFczellQMDZ3Y2ttbXdYYTlzX05CY3VzOXN4M0F2R1lj0gG0AUFVX3lxTE1EWE9OZGpUX3lpeWFJX1dQM0hZTy1ybmlaM1RIYmJqRHcwcGt6WXJWeHcyYnNNRHh3UEJqLW8xRHUzODN4c2hyelBRQWltZndtNENraDZ0T2o1MWdlOVpYVzJ2TWIwM3NPOWtWS3phZzh6b0dxNl9udm5qa0xkM29YX2V4WDZTREZfRHJ0UVBrNlppY19pMGVLWExkNFQxNGFMak5YTmpja0Y0eFJLYmdoZE53Vg?oc=5"
+            },
+            {
+              "source": "TechCrunch",
+              "title": "DoorDash data breach leaks over 273M users’ addresses",
+              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOV3RhNktILWJVZUJUdkVMMWFSWndMVXFPSjRPNVhkTjR1ZkJJa2pLcENIVHRpYkVMQzhzTFJEVGJ3QmEwV1NjVXhNWFRqWWFwNkR2azFqX2JxbjhYVFZUaXY0ajdxWU9abTlpNG84S0hVdmxVZEp3UHZlQlB3RENLWE1YMlhqLS0zSl85dy1Jelc?oc=5"
+            },
+            {
+              "source": "Beinsure",
+              "title": "DoorDash data breach linked to 274 mn email addresses in AI cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQnZVMVZvV05PMy16X0p3WkE4eE84Z3JaRnNCX3VUeWJaa3Izc3JtclFPTTl1dzNHUXBUSEZTSzA0SllCZ1Fpak8tUDJLUXMxZlJIOXlUSC1fY0tSSkI0UTBqeG1QTUVJZkc5Rk5VYWpmMXdqQXlfRG9VcVlpNTRGX0daOW9mVHBNVXd4RHhBMGdpb2NMYmVUVDVB?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Microsoft Exchange Server Spoofing Vulnerability",
+          "tr": "Microsoft Exchange Server üzerinde kritik bir kimlik aldatma (spoofing) açığı tespit edildi. Bu güvenlik açığı, sistemlerin yetkisiz erişime karşı risk altında olduğunu göstermektedir.",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNkdNVVJDSTE3QXEtZ1ZPMGU1Vk1oMEl6UC1rZ1BzaGhwRXZrQlByd1Z3cEU2aGJqdlRuWkVSYzVkblNMNUwzb2laYjZ3cjFHeHhJZW5vYlgyaG5HWEM3bkR3Zmx2cWZTM2xtaEs4NS13LUhVUzVLeEhGYW96Nk9lemtBTWZBLVA2aGY2bEJIQTFIT1NpSEFrNU4xMnp6dlE?oc=5",
+          "source": "Hong Kong Computer Emergency Response Team Coordination Centre",
+          "published": "2026-12-08T02:20:22+00:00",
+          "topic": "security",
+          "coverage": 5,
+          "score": 17.3,
+          "related": [
+            {
+              "source": "Sophos",
+              "title": "Microsoft Exchange Server vulnerability (CVE-2026-145693) in active exploitation",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTGVHMUlTWWNla0VhTHJXS3BwUmk3TzZvR0Noc1V5SXFZanRKVHUySElIVlRxWGFxak9YSmVnVzhWYWExYkZzUjlmNVc5M1dpdTFSSmM1TTZraEg0SXVYMmRObDQ3aVdJMVJkNkRCbjM1RTdUYlQzS21CVEpEdkg0WUhlVTNid0JITjlmQw?oc=5"
+            },
+            {
+              "source": "CSO Online",
+              "title": "Microsoft warns of actively exploited Exchange Server OWA vulnerability",
+              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSUswX2hIRmdZa3Vfandhem9KQ3BBMlFZWjJ1RTdpb3UyR1ppWlJ4Y18tbmZhZ3VYU285U09CN0NuYnhFS1ZmeGJWOVljbVR2YnBsYjlJRmRyd21FZjlIU21vNkx5a2Y0OE5WSXFSUUg1LThFaXllTjFRQkRFUXdTUjMtTXFnOWpkcFlOYWtzTEswVnNIZkVqMGZ5WF8wdGhxZjhoYllVcmpZZlI4bzQ2WXdtdDRqd2hvb2c?oc=5"
+            },
+            {
+              "source": "Washington Times",
+              "title": "Microsoft uncovers ‘zero-day’ vulnerability in its Exchange Server",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeG9ieE8zSVltM3pEbFgwbU5ZZTU5VEpoaFBfdzEtdnp4LS1vOTdDbi1ELXBtRFdiOS04UjJvc3BYYkhqR2p0QTJZT1BFWTkwTW1icFNCZW9iS1MtNTM1U25selRBVm0zQkd4Q0dWMDRmbGhjV2RiVHlxcGZuaUJPYjBLVzhvUFZOWmF2NnFRanlpMU9fMWpTazctQUtDVm5pejYzelUxaU9hQQ?oc=5"
+            },
+            {
+              "source": "Dark Reading",
+              "title": "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNWg1QzFFN1RnaXkxc3FySHlfZ3ZCbF81OW1paTJGS2luY09POTh6U1BqYjhsRGc3REpJTGZ2Yl9VT3ZhWTBPZ18zWTFfUVBJeW9qWHRrZ3VKWlUxaVFSVkd0YlBORENzcWxub1Jicno0QS1XRzZQUWNfLWRPNnZOOV9RdXhPU2V3SXY3cDk0Mm1BbUl4UzFSTHB2cl9mZjg?oc=5"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "consortium",
+      "partOfSpeech": "noun",
+      "meaningEn": "an association of several companies or organizations",
+      "meaningTr": "konsorsiyum, ortaklık",
+      "example": "Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable",
+      "storyUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc3RJUlU5eUV5YkNyVmMxTUVyd2FYOUh4SE1IVXp1bm9RMlB0OHQxRFJjVG1tbU9hbXBLb1JQc3ZseVBzU2p2WThsR2s5bHlIM2xNSEZMeDBYaGhvT0RUV2Q2MTU1elByb1FaWVA2QlExN2hxWU1Fc2pwS0FYLUNCWG5uTHdlUk1nQ1FOT211UTFxYU5YOURMNE94aGp6NjAyZE1xeFM3NFFQck1Fb3d4T1lGUHRKTVVsMENLNktfckM?oc=5"
+    },
+    {
+      "word": "vulnerability",
+      "partOfSpeech": "noun",
+      "meaningEn": "a weakness that can be exploited by a threat",
+      "meaningTr": "güvenlik açığı",
+      "example": "Microsoft Exchange Server Spoofing Vulnerability",
+      "storyUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNkdNVVJDSTE3QXEtZ1ZPMGU1Vk1oMEl6UC1rZ1BzaGhwRXZrQlByd1Z3cEU2aGJqdlRuWkVSYzVkblNMNUwzb2laYjZ3cjFHeHhJZW5vYlgyaG5HWEM3bkR3Zmx2cWZTM2xtaEs4NS13LUhVUzVLeEhGYW96Nk9lemtBTWZBLVA2aGY2bEJIQTFIT1NpSEFrNU4xMnp6dlE?oc=5"
+    },
+    {
+      "word": "consolidated",
+      "partOfSpeech": "verb",
+      "meaningEn": "combined into a single more effective unit",
+      "meaningTr": "birleştirmek, sağlamlaştırmak",
+      "example": "The deal would have consolidated Elon Musk’s business empire",
+      "storyUrl": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html"
+    },
+    {
+      "word": "allegedly",
+      "partOfSpeech": "adverb",
+      "meaningEn": "used to convey that something is claimed to be true without proof",
+      "meaningTr": "iddia edilen o ki, sözde",
+      "example": "HashiCorp's keys to the kingdom allegedly nicked in GitHub raid",
+      "storyUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPT01qMXNvUDBWQldOb0poUFVNdWZrazBNdjFvY1o3WjRPT0UzMjZmQ2c1dG15QjZlTWVaZXMxZTZyUE1LaGUzYk1GeHRhQ1ZmYUl1Z1U0WFZGaTNKQmF0MEdMYmhEME5NRVA0LVpUTWcwREZEd3lGNFJ0YWJfNm13bE1UWmNsQXVBck1NVnV4b0p5bmUycExWdE13eUxSWDJLZlJoSS1jOUFzXzBtRHJPWHZuR2ZIc2lub2c?oc=5"
+    },
+    {
+      "word": "interoperable",
+      "partOfSpeech": "adjective",
+      "meaningEn": "able to exchange and make use of information across different systems",
+      "meaningTr": "birlikte çalışabilir",
+      "example": "Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable",
+      "storyUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc3RJUlU5eUV5YkNyVmMxTUVyd2FYOUh4SE1IVXp1bm9RMlB0OHQxRFJjVG1tbU9hbXBLb1JQc3ZseVBzU2p2WThsR2s5bHlIM2xNSEZMeDBYaGhvT0RUV2Q2MTU1elByb1FaWVA2QlExN2hxWU1Fc2pwS0FYLUNCWG5uTHdlUk1nQ1FOT211UTFxYU5YOURMNE94aGp6NjAyZE1xeFM3NFFQck1Fb3d4T1lGUHRKTVVsMENLNktfckM?oc=5"
+    }
+  ]
+}
