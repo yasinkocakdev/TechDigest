@@ -1,0 +1,626 @@
+{
+  "version": 1,
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T04:01:21.5160508+00:00",
+  "model": "gemini-3.8-flash",
+  "stats": {
+    "fetched": 433,
+    "stories": 20,
+    "sources": 79,
+    "feeds": 13,
+    "feedsFailed": 1
+  },
+  "headline": {
+    "title": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
+    "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+    "tr": "Anthropic, artan siber güvenlik endişeleri ve siber saldırı riskleri nedeniyle yeni yapay zeka modellerine sınırlamalar getirdi. Şirketler, olası yapay zeka tehditlerine karşı güvenlik önlemlerini artırmaya çağrılıyor.",
+    "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "published": "2026-12-09T01:52:49+00:00",
+    "topic": "ai",
+    "coverage": 32,
+    "score": 35,
+    "related": [
+      {
+        "source": "BBC",
+        "title": "Anthropic restricts new Claude AI models over hacking fears",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oRGlzRndJdGdzZDI4d3l3eC1YZGJ1YlpybHhzU3NDaTBSakIzelJ2TU94djlSMGxIa1lGS1RoT3paVXhLODNRdXk5Umc2Qmw5b3NsTy1OWGk3TTA?oc=5"
+      },
+      {
+        "source": "CNBC",
+        "title": "Anthropic restricts Claude AI models from being used to break cryptography",
+        "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html"
+      },
+      {
+        "source": "Engadget",
+        "title": "Anthropic Bans Using Claude To Break Widely Used Cryptography",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaVEyZTVTeFBLWjFvamstTVFDZGlyalVxeC0zOEZsaURJNm1veWRLaFY2RXpJV0psNjhBN0VXNE1QM2diSmhSZXd5VEJOdjJLUUlDWDhwdWpUUG9HdW95emlnM2lKTkdHeV9zMGRWa0o1NDd4NllwbG83c1pNd1RxU284LWt2bHpPLUlYMVFjcXRPM2RvTzYwMXRpRQ?oc=5"
+      },
+      {
+        "source": "Politico",
+        "title": "Anthropic bans Claude from work that could break encryption",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRURQQnZDWVZoVkZ2R1k5M2NHWmpkZWZITWRfVW5GZ01wTjd4dXFFUmZ1SUlBTWwzSVpCdWVLOFRyaEdYcUhDQ083cDlhcS1HYnhIdGlXMDBRc0JtRWxEdHFiX1R4SFFicXVfY0gxejZpd01VenBOc2lDcWhfb043Tmo5ei1zb3NQ?oc=5"
+      },
+      {
+        "source": "TechCrunch",
+        "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQnVLc3BkcDR2dFhseVlYcjlqdzhuS0FyWGhpWkVkQU9oNW44eWZ1czl4R3BGTlBvdjc4Q01Ga21FdDAwMERrdlFORGY4T0hBalo4bG5RSEJad3J0OW9KcTJiSTdVdmxZemJEdFhvdHlTUmF1bXpFQlQyVFA4WEw3QkducFBIcU9OQkFzLTN3WkpLOEliRTBQSHJJR0o2bm9XbDBQcGc1QkNHVTJhd2EwZTlsY1FYMFly?oc=5"
+      },
+      {
+        "source": "Moomoo",
+        "title": "Anthropic Bans Claude Use For Cryptography",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPX3FEOU1BZFJ3Qnc4S3NwSmQwbHV6M01hNDl4RUdXMUZid3FDUGFsdEdXUDZSdTQ2ZFJVRWhRS3ZtbVdUMVJyTTEzemliX0Z2eU9tM1RBTGhwWmo0dkpvY3BxOS1tbGUyT0JPQjhuNVAwUHdpa1BMQ0xWbC03TEp5WkVfOTNyTXQxeFZHZlE0ZHA?oc=5"
+      },
+      {
+        "source": "Newser",
+        "title": "Anthropic Bans Claude From Cryptography Work",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTlNBSHF6MEM4YmIybXh2bkVTemNNaDU2dHhJQm9aSlBiS1Zib2hYRW84dXZIWHZiOTZuY0J6ck5VWld1dlJuZFpsNjRiNlRnZjFxREplYVpBS0xMa3lpSGdRVkhFWWpsZ21MMzdOY1lFMThXWVQya0pUaTRvRFJWQjhnNm1ER2hDZHFrUll3WQ?oc=5"
+      },
+      {
+        "source": "Dallas News",
+        "title": "Anthropic restricts Claude’s cryptography work as concerns mount over AI's rapid development",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYlZjMWdPcEk1Zk5Bcnl4b0hCSGM3UzRJWFZsbHhTNnh0UnNlOWxzbGlxWmR4MFI0WXBEWGFXeFhTSmJWNVpBcjVMVnJwOVl4VkE3T1pudWtHWXI4TmEwYlMzeDVuVHBtUUxXNF9wSWV1OExYeUxDSGJYWV9MQXFaS1hYVVJQeHZFb2xlM0tmOE5zOVdXTHN5d3VYb05nV3hGalNfbFhSYw?oc=5"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "ai",
+      "name": "AI Companies & Models",
+      "color": "#7c3aed",
+      "stories": [
+        {
+          "title": "OpenAI’s ‘leader in waiting’ Greg Brockman on going public: 2027 is ‘most likely’",
+          "tr": "OpenAI yöneticisi Greg Brockman, şirketin halka arzı için en olası tarihin 2027 olduğunu belirtti. Bu açıklama, yapay zeka devinin uzun vadeli finansal ve kurumsal planlarını netleştiriyor.",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ04taGZTaTRsbzVVWkVQZFVXRUFHV3JyeEpyVXpPb3Z2RkR4ZlJxYk5oU1lSUDVNeUZWWkp0alhpQ0lBSnFHTllua0p6RlZnNUxURUViUC01S2RyV1BiM2c3SUFqTi0zbEdVc0JjUU9MMUZuZzNQcWp2SHBkNWRnaGg3Y0tEeWRtTEtvRVRJME9EbW1KNWpjQ3dKU0VwRDFhTWFZWW1vemxBV2M?oc=5",
+          "source": "Fortune",
+          "published": "2026-12-09T00:33:00+00:00",
+          "topic": "ai",
+          "coverage": 3,
+          "score": 17.3,
+          "related": [
+            {
+              "source": "shattered.io",
+              "title": "Brockman: OpenAI IPO in 2027 Most Likely, ANT at $83",
+              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTEc0QUFUUnc1SnJzNjF3bk1DN1RvVnRDbHYxcmFfTDFzQ0t1ZXlORkpMdTRJYWZJakJmVjhKdFFaQW54cU41b3oyY1ZOcXZLTERxVzVRaUNlM3cyaWpXOG9OaVJudHhtWWJlQWpXUjdkVVpNcjgzT3I1Yi1tSkpjUV9GQ3JaYjRp?oc=5"
+            },
+            {
+              "source": "Startup Fortune",
+              "title": "OpenAI's Greg Brockman calls a 2027 IPO most likely, weeks after Anthropic listed",
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMTNSUVppQlh5aHM2TUxIZ215T1dmZzlvZnk3cDYwY2tadFNxa0JtQW5tSi1od1k0eGlkRFdyamxaLWtJXzA5bUVBRkNWRjBBN3c4QkpnM0gzVThkaGF5N0stWF9zZ1dOQXpaQ3RlRE5QOEJOdHZ1c0x5cVpsWUZRM1pBWjh5R0hXV0FMRTdyUjBDRFR4WUxYYjhadXJyWVk0VnJOMlhXcFNTZVE?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+          "summary": "Governments will inevitably step in and protect people from unsafe artificial intelligence, Smith argued.",
+          "tr": "Microsoft başkanı, yapay zekanın kontrolümüzden çıkmaya başladığını belirterek güvenlik düzenlemeleri çağrısında bulundu. Hükümetlerin güvensiz sistemlere karşı devreye girmesinin kaçınılmaz olduğu savunuldu.",
+          "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
+          "source": "CNBC",
+          "published": "2026-12-08T17:13:26+00:00",
+          "topic": "ai",
+          "coverage": 5,
+          "score": 17.3,
+          "related": [
+            {
+              "source": "Al Jazeera",
+              "title": "AI is ‘slipping beyond our control’, top Microsoft executive warns",
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZFp5YmJ0M0xtUUtRT3B5WFRPY1dmYlRwRzgtWktwcTc3YWVNQWFsLWVubFQ2bTFxNG9PeTdqX25nUFg1T2lzb1hJa0NYakRxWGItZWJka1FfRW83TXl2VDVoNVVEaUtUTHdrMUFNcmdVQnM5cS1yR0h4dV9NeWd4S2NCM1lJeHBHRGhxN2xiYno1QWJJZW0yenRHSWdHOHlkX1ZIck16Q2FjbU3SAbABQVVfeXFMT05aQWFySkw1UEJIZVprLWJOUnd2ckltVjNmcS0wOWZTVFprU09PRHZnaUFmMTdTXzMxdXhJZWRlcHBMNlJlSFI0UWJQaWl5LUx5WmZHalFjQ1ZYWEcwZ2JyTVNGcGhhQThJM2M1SVRQdkJVSmhMM3U4U2dxMXpURnZoVEV3ZGhZZnFBazZneV9Mc1VfbTdEcUxxOXBnV1U4VG5DRDFlSEp1MFhYLW1QcUY?oc=5"
+            },
+            {
+              "source": "The Guardian",
+              "title": "Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’ | AI (artificial intelligence)",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTUZlb2hUeXlISHBTS094VFhkSW1KQUItYTltbXJUOEVRZG14Zzl6X0pXQVM2TWdFMjR6YlA4S0xjWjNTaVA3d2g2di1EQUIyVVZ0SlliR25FZGZlNXpSQlN2RGJORWE0WWpUcHpJMWszMFVkX2NrQ0V4RXh1cWY5WUgwQWlyN2pGcjJaX0JSYmlRZ0h4R092Q0U4Y0g?oc=5"
+            },
+            {
+              "source": "CNBC",
+              "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOamZWZk5oaTQwTFhLTkdxVDdWcWQtWVpGZ21rYWh0NE9hY0RRc2hfOTV4UXZMYVJWYS0tM2l4aTNNWGdUb3pETXhDZ3JMRDJZU2NXdFNiekI5SzRQajhCS3djV01SVTllX0JDdjJnXzlCNkZidmcyNzdDWlN0cW10bHJzdzB0N3ZYR0NHbWx3Tnlrc29JX1VGOGVmU3A5d3ZZemxKcEhZYlJZMzjSAbABQVVfeXFMUGNjbHVCNHNsUzZadkZRcjBJVS1xT25HM0Y3bTU3TV9DQXctYlFJMjhJZ0pCdDc2cmZ0TExtMkhIZ3BHaE9nWnlKci1hWWhFejA2LWlKaVY0UTU2c08tdThROVM2N19hSC02V1VYd1hZb0UyanhhSUNIU3pkbFpPUWdfNlBOWUU1WFA3WFdNNVc2NjZ5c0FrTWIzLWJuZ2JVVzNVMXNURW1OUWtpQkNRdng?oc=5"
+            },
+            {
+              "source": "Breaking News, Latest News and Videos",
+              "title": "Microsoft president warns AI is 'slipping beyond our control' - ABC News",
+              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUFdsVU1FMjZ5Q01hUERqTEh4eXJXanNPSTZ2U1JYSF9vbUFWM3MtUFliNERiZ0s3VEFINFhxdjhabjdwQ2Y3UHB3cG0teGw5ZTViclZtQXRRX2V0MlpKVC1nek9xWVZFcUQ3V1hhdFJpdkhTZEpnU19xR0hpTjNOQ2Q4WFRRcm5tMmF5Rm1XUnVaYmVmdWphWtIBngFBVV95cUxQeEtGbTFzY0dZbEZDSmNua0JVUjQ0NlowdWNzbjhUcnJoSHVPSlJWcXdkZVotZWJPVmRFWFBOSlJpRlVScGoxbGRVMlZhVjlOQVR6RjhOVHBRTU40bzliQVZaazlWTW5YM3R5YWw4NldYN19fWF9KUnQ1dnBaenJHMFdGU1FhMmR0UC15U0hfUGNOX3duS1hYX3pvYVBpdw?oc=5"
+            },
+            {
+              "source": "Nine.com.au",
+              "title": "‘Slipping beyond our control’: Microsoft calls for urgent action on AI",
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOY3dud2JvU1BsRDduUmJFd1dkVmJ1aTJYc2g1eDFTcXd5YXFHMlhHMGk2bUFIcTNCMC1Dcnl5WGNQM3BpVEdrNTBwcEVGRUhPOHVPUy1kY2UxYVJraEYyUk43ZEFqejdaNHkyQkpSeWowd2RUeVRxVmRjUEJmYnJzQTh1MHQ5RVUwVFdKTDBrZF8temRvb2dhVjNxVFRsa0g5STh2S25ZSGhETDFGVldxNw?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Former OpenAI COO Lightcap in Talks for $1.3 Billion Value for New Startup",
+          "tr": "OpenAI'ın eski operasyon direktörü Lightcap, yeni girişimi için 1,3 milyar dolarlık değerleme üzerinden yatırım görüşmeleri yürütüyor. Girişim, eski yönetici tecrübesiyle dikkat çekiyor.",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQl9UMjg3a09PR1lybEFYSjJCVE5UTFFPOW5mMDBQdVRDMnQwTlpWQzc5cVhBazgxLUNMOHhBZEFEYWRUYjJENlNmOGd1N05iOVJXUFYxbHRQbW5aRm5YOW5sNlZYRUhCY1JPdnRiRkc2NnNKY1pLa3FEZWVnY1kyS2xDd3hGZFJCU0Z6YlVEMUp6aGV6d0YzSmo3X19jcFNVV2JNSmQzMDdXX3k2RnFKc3JDSjZ2YW01c0N1b1JKWFJLUQ?oc=5",
+          "source": "Bloomberg",
+          "published": "2026-12-08T23:46:49+00:00",
+          "topic": "ai",
+          "coverage": 2,
+          "score": 14,
+          "related": [
+            {
+              "source": "TradingView",
+              "title": "Former OpenAI COO Lightcap in talks for $1.3 billion value for new startup - Bloomberg News",
+              "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOaUVudU1IbVktX0JmakVVUU5BMFFDS281VFhDX19mSlE5TWlUMVhBRGo4dE5UcHRIclh3OWloaDQydEFoM0pPMDdwbm5qWmxKNFktbVhmQXdjWjlOYzlhNW5oQXg2M01JVUdGNm81ZVdDdmFZR3JDUUVQem1WUlFXVXBHd05CZEZhdzA4TFVCVk5JXy0yVkxfUW1MbVVxLWJJVTBOWXl4TF96dlBCdUNPVmNKUVlFeXZqR3pRbjZ6WWpJWmVXVmNyRkw4N2Z6QUl2dmNHNEFhakdOWHd2SmN3SndiSG5SYnltdUhhM2dFWQ?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "OpenAI is launching a 'binary scanning service' to help businesses find hidden security flaws in hardware devices",
+          "tr": "OpenAI, donanım cihazlarındaki gizli güvenlik açıklarını tespit etmeye yardımcı olacak bir ikili tarama servisi başlatıyor. Servis, işletmelerin güvenlik denetimlerini hızlandırmayı amaçlıyor.",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTjNaZEw2TDU2dVgwekFnNjNUVVBPbTdkTkZQd0ZxNlFCWEoyaTlMbm85OERRQTd0T3VqZlctMDgzVTZJeDNPYlUxMGJzQVBjWnE1RVNxM2lzdjNBaGJHQ20xMFU0QnpCVlBPV21oQUFlRGtGRi1jckxRNUIyU3NMNTdJZGVXNE1nZWpQdVNwSUM5d0pqVTdsN0JDS2NzX1BhYkpnQTZlT3NISTAxbXd2VGN6b3l6Um9rR3RNcWJRcnNINWp4M3RhSEJCYTBIMzctc3lkQlgyV1FLMGc?oc=5",
+          "source": "Fortune",
+          "published": "2026-12-09T01:11:00+00:00",
+          "topic": "ai",
+          "coverage": 3,
+          "score": 13.3,
+          "related": [
+            {
+              "source": "Unite.AI",
+              "title": "OpenAI Plans Binary Scanning Service to Find and Fix Device Flaws",
+              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONUo5UnZILW1JVklBdE5taUluY3p5R0FsbG1PTUREWkJvcXA4NmNHZTdIVmVheHJfQ05mSDhVem03WlhPV2JQZVZxc3NHUXZXS1F4UDE3bmwxc3NlM1Ata2I3NExTNXNuSkhkdm5zR1VLemZNei16cWdQQVYxeTV2LW1xbjBmRXd4aEViZF9fRVI?oc=5"
+            },
+            {
+              "source": "Crypto Briefing",
+              "title": "OpenAI plans binary scanning service to hunt flaws in device firmware",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1KeU0wVGFCb19MUkctVzFQblZzbVBaaEpSMXpkdVlnSy16SEJ5T0Y2ZnJQYldvZjJiaDJXVUNRcVFFczU1Z0dQVWlFblQ3WnpEUXZ2enBqZmtjSE1adDFKMTdxWEd2aVdueExjY2dGUFJ2SWxDaUl2SWthS3pOdw?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chips",
+      "name": "Chips & US–China",
+      "color": "#0891b2",
+      "stories": [
+        {
+          "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+          "summary": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China.",
+          "tr": "Çinli bir CEO, Nvidia teknolojilerini Çin'e yasa dışı yönlendirmek için komplo kurmakla suçlandı. Bu vaka, Nvidia GPU'larının sevkiyatına yönelik açılan ilk büyük federal ceza davası oldu.",
+          "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+          "source": "CNBC",
+          "published": "2026-12-09T03:22:14+00:00",
+          "topic": "chips",
+          "coverage": 3,
+          "score": 16.3,
+          "related": [
+            {
+              "source": "The Verge",
+              "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+              "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj"
+            },
+            {
+              "source": "TechCrunch",
+              "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+              "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"
+            }
+          ]
+        },
+        {
+          "title": "Nvidia chip sellers favor U.S. data center deals as China curbs hit, sources tell CNBC",
+          "summary": "The AI infrastructure industry is racing to adjust to new U.S. rules concerning remote access to advanced computing.",
+          "tr": "Çin kısıtlamalarının ardından Nvidia çip satıcıları ABD'deki veri merkezi anlaşmalarına ağırlık veriyor. Altyapı sektörü, gelişmiş bilişime uzaktan erişim kural ve sınırlamalarına uyum sağlamaya çalışıyor.",
+          "url": "https://www.cnbc.com/2026/12/08/nvidia-chip-sellers-us-data-centers.html",
+          "source": "CNBC",
+          "published": "2026-12-08T11:59:31+00:00",
+          "topic": "chips",
+          "coverage": 1,
+          "score": 11,
+          "related": []
+        },
+        {
+          "title": "China’s Hygon to unveil new GPU that rivals ‘international mainstream’ products",
+          "summary": "Chinese chipmaker Hygon Information Technology is set to launch a next-generation graphics processing unit that rivals “international mainstream” products in terms of computing cluster performance, as the country’s leading GPU makers accelerate product roll-outs amid tightening US chip restrictions. Hygon’s new GPU, the DCU-4G, is expected to be unveiled later this month along with a new line of supernode clusters based on the chip, according to a report by Chinese financial media outlet...",
+          "tr": "Çinli Hygon, performans açısından küresel ana akım ürünlerle rekabet edecek yeni GPU'sunu duyurmaya hazırlanıyor. Bu hamle, ABD yaptırımlarına karşı yerli çip üretimini hızlandırma çabasını gösteriyor.",
+          "url": "https://www.scmp.com/tech/tech-war/article/3377362/chinas-hygon-unveil-new-gpu-rivals-international-mainstream-products",
+          "source": "South China Morning Post",
+          "published": "2026-12-09T02:00:36+00:00",
+          "topic": "chips",
+          "coverage": 1,
+          "score": 10,
+          "related": []
+        },
+        {
+          "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
+          "summary": "Car buyers prepare to pay the toll as memory chip shortage comes for automakers.",
+          "tr": "Yapay zeka veri merkezlerinin bellek çiplerini hızla tüketmesi nedeniyle otomobil fiyatlarının yükselmesi bekleniyor. Çip kıtlığı, otomotiv üreticilerinin maliyetlerini doğrudan artırabilir.",
+          "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
+          "source": "Ars Technica",
+          "published": "2026-12-08T17:53:05+00:00",
+          "topic": "chips",
+          "coverage": 1,
+          "score": 10,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "Markets & Big Tech",
+      "color": "#16a34a",
+      "stories": [
+        {
+          "title": "Nasdaq rebounds 0.84% as Microsoft leads a tech recovery",
+          "tr": "Microsoft liderliğinde teknoloji hisselerinin toparlanmasıyla Nasdaq endeksi %0,84 yükseldi. Bu gelişme, teknoloji sektöründeki hareketliliğin piyasalara olumlu yansıdığını gösteriyor.",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8tcTVHY19oSXdYdTFaaDNydXdJNlh2WEEtRkJaOUtjS2NZWlRpc1NOazFyVmhVdklSekxVZ0VGX29sdmVYMjU0blFzM2lZak9rM0tmU0pMN1N3NzBfenZqX3MtLTkwdldsT0NIRE80TDdPbEczS0tFdlRWckxDZw?oc=5",
+          "source": "Crypto Briefing",
+          "published": "2026-12-08T22:02:23+00:00",
+          "topic": "markets",
+          "coverage": 15,
+          "score": 26.6,
+          "related": [
+            {
+              "source": "ad-hoc-news.de",
+              "title": "Nasdaq Composite Closes 0.84% Higher as Tech Rebounds Ahead of Fed",
+              "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNc1hMZXF2VWJrZG5GNzJkVVZNSWVKck8xcVJKeHh1ZDR0RzlxV2x2NWhfbXgxbHlOUlk3aEhuZm9TN1dIdGhOSW1xNWIyZHRlY0tsbHBSMGpaREJfLTYyUHhJWTBCa2tULWdiZnJPM0NiVVN2ZXFpWHdBSHpmWV96Ul9rRjduOUNYYVRpYlY5WW53ekJsVVJONFRaVnMxV2Y3ZHlPcTNvV2FXdWVPVVFlWFA0TmxILU1hbTZ6eV9RQVVKU1lTdEJuWGduWHhTVHRY?oc=5"
+            },
+            {
+              "source": "bloomingbit",
+              "title": "U.S. Stocks Close Higher on Tech Rebound; Nasdaq Gains 0.84%",
+              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBaNnJfU2VjSGN0eGZQbWhjWTRWQkZ0aV8zT0ZzWWUyVUM3NEFJWnRINzZLWGozYlFQS0NSbTM5dHpnOXBlVTRYYUtHb0pNWEpYM18xRA?oc=5"
+            },
+            {
+              "source": "BigGo Finance",
+              "title": "US Stocks Rebound; Nasdaq Gains 0.84% on Tech Buybacks, FOMC Anticipation",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5UVjZxZFQ3WWdrNS1RVmE2NlNRQ0ZCMGN2dDR6aUlibGRHd0xwZWxNQzdPT2xrSWRabjdXRmJBRzZDWWMyUWM2aktwSnRRM21meVpzaVBHRlREdGwxOFZ3M3NCWUlfX3o5THZ1OEQtRS1oQUZJV1E?oc=5"
+            },
+            {
+              "source": "The Lufkin Daily News",
+              "title": "S&P 500, Nasdaq tread water as tech rebound falters ahead of Fed meeting",
+              "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNMGVDRzZPZEVSUWk2Q2diVU83X3E2ZEFBbER0TzFMeVZmUGZTVm4zanFXU3BoMnpQd1RvZlpVSFFpUXRyYTNmanc1TEVwenljbTAteExlSkVhV1BVSDBwQ2Z4T1VJMS1xdXpRXzJNM2dSSVd6MXVGeVZwUEU4YjRHU1JoR183UHZNZVN2Wm05NzR2ejllS0ZwaUJjdG10TDZjUmg2VW9VWFpOR3VqSHRPRkZxSjBtY3ROZjBidE8zSE5hX25vaG5GZ1pIMmcyUHplRVJqcTBwNkRiVmhFOVRiWUpaRE9kNXlfM3lJcEtpMmlfRGFGckctMWZwb25DZWlz?oc=5"
+            },
+            {
+              "source": "TradingView",
+              "title": "S&P 500, Nasdaq tread water as tech rebound falters ahead of Fed meeting",
+              "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbWotSnJCTUo3b0diZHBFbi1NN3V5eTVidF8xOVF3Qzk5cEM2Y0Q2dmp5cF9TVFlfeUo2NDdscTRDcjZZbjFiVk1RQW1mLVlUZ0VWY04yRzJQYmtfZGg0Y1RwSmpvNUV4TzZvYm10dkhGYnRsdXRYZW9iVFcyWUdib1ROdVM3VnNiY1dGamRGMGdUTzV4Vl8wR0JtOG9SNjlTblVNYVlRQVEyb2JsNF9GOFpDcXJlWW9Zck05dWRzOUJ2eXd1WWZSUDdIbkFtVWFldFpCZ1NET0g?oc=5"
+            },
+            {
+              "source": "marketscreener",
+              "title": "S&P 500, Nasdaq tread water as tech rebound falters ahead of Fed meeting",
+              "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdTUzSXdCZ1RiQUlid2ZzRGRndVQwaGNuQkVDUWM0VUlEWU01eUJOT1V0aWlUdEVxWjVLdnF3cFpaNF9mZGJBbC1MNDdoV3hSSW5KVTdjV20ydElWQnE2bU9iWTRoSktpanhocDMwQ242T2pFRkdSN2t4Z0NzTUh5MjN5cjk2UDBROGo2ai1wQnhzV3h2OWJJZnM5cDNZbkx5TkZuZlc1Ry1mdmJVREtuOUMzcU0zYllGRVotcHdzc1d3Xzg5OWM2RU9R?oc=5"
+            },
+            {
+              "source": "StreetInsider",
+              "title": "S&P 500, Nasdaq tread water as tech rebound falters ahead of Fed meeting",
+              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQm50d0NWeTFBRExiZXQ1RlM5S2pQdWNLazh0Z0Zsc21nSzlFT2RoUFQ2alJvVnR5dC0wNG5sd19tbFdfUVpxZHNBRkVZUkFKSjM2dzZKaEpiaFBXRGFPUFB5TXYwY211OTRKVlcwNmE1V25xSnFiWjdqcVE5S0NqcWM0RTFGaEt1YklCdWRxM0M0LUlmYVAzSmFldG81VEhjQkZ5NHd3Qkd2b29fLV93UWdEenU?oc=5"
+            },
+            {
+              "source": "JournalArta",
+              "title": "US Stock Market Today: S&P 500, Nasdaq Futures Rise After Monday’s Tech Slide as Fed Meeting Begins",
+              "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQcDBsV21EWEJMblEzaWl0MXNYdlkzYUFCUHhaT2dtdnVsems1RVdCQWYwQTJwY1V5SUlUUFlWNnNZRThkTzJ4c0lCM3E2eExfWVVTNElTWFFPYkJPLXpuRDFFYXg4aG1YclN4N1gwY0tHT2YzdGV4aUJsRUlPdW9Bb3czRUJoWk9yUVlETXJYT0ZuYjU2dmlZN2lVUjhjQUJVSlhpYzVQTTBWbVFHcWd0V3dXZzdkeWY4b3RYZlE4aWpiSnA2S1ozVEt4YUMya0k?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Marvell CEO defends Lumentum deal, touting earnings potential despite stock sell-off",
+          "summary": "Marvell Technology CEO Matt Murphy defended the chipmaker's planned acquisition of Lumentum.",
+          "tr": "Marvell CEO'su Matt Murphy, hisse satışlarına rağmen Lumentum satın almasını savunarak kazanç potansiyelini öne çıkardı. Şirket, yarı iletken sektöründeki pazar gücünü korumayı hedefliyor.",
+          "url": "https://www.cnbc.com/2026/12/08/marvell-ceo-defends-lumentum-deal-despite-steep-stock-sell-off.html",
+          "source": "CNBC",
+          "published": "2026-12-09T00:24:32+00:00",
+          "topic": "markets",
+          "coverage": 1,
+          "score": 13,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "software",
+      "name": "Software & Developers",
+      "color": "#2563eb",
+      "stories": [
+        {
+          "title": "HashiCorp restricts software releases following GitHub bot compromise and credential theft",
+          "tr": "HashiCorp, GitHub botunun ele geçirilmesi ve kimlik bilgilerinin çalınması üzerine yazılım sürümlerini kısıtladı. Olay, açık kaynak ve dağıtım altyapılarındaki tedarik zinciri güvenliği zafiyetlerine dikkat çekti.",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOck90aUFXNmpVRFR0cEIwaUVwQXFFTGt6ZnpfTnpFejB5VFRuTjNDUTBZS1VRZ1oxZHZKVWM4MTAzcVNUVFpiUU1fMjkwR1VCYU11LS1lQktYbmNaeTlZaUFJaVFsX2U3ancxT3EyOS1jU2ZPZkdycjQ2UVU5eTRqVUpFMDEtS2ZxNk5CNE9XUGJUWVhWcGc1andld3VwWm81aDZGX09MTVlyc2Q1TmllcVFNMU5XU1VFbTVyZFd1Q1R1M2RjQUNkR1d4cVVWdXZqcTJjc2RnSXFEdzjSAdsBQVVfeXFMTnJPdGlBVzZqVURUdHBCMGlFcEFxRUxremZ6X056RXoweVRUbk4zQ1EwWUtVUWdaMWR2SlVjODEwM3FTVFRaYlFNXzI5MEdVQmFNdS0tZUJLWG5jWnk5WWlBSWlRbF9lN2p3MU9xMjktY1NmT2ZHcnI0NlFVOXk0alVKRTAxLUtmcTZOQjRPV1BiVFlYVnBnNWp3ZXd1cFpvNWg2Rl9PTE1ZcnNkNU5pZXFRTTFOV1NVRW01cmRXdUNUdTNkY0FDZEdXeHFVVnV2anEyY3NkZ0lxRHc4?oc=5",
+          "source": "TechGig",
+          "published": "2026-12-08T23:35:23+00:00",
+          "topic": "software",
+          "coverage": 6,
+          "score": 16.3,
+          "related": [
+            {
+              "source": "CyberScoop",
+              "title": "HashiCorp restricts new software releases after credential theft in its build systems",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOTQwUm1BNnl0NTl2ZWl4R3lDemJZUWhya2sxbkZxSms1WmpLQVh1SWd2TzRGTmh1UW1UM3Voc3IyeXVybVpRSURoSnVvMGtja19XREU0TTNGbXNybVd3T25SU1JqeUlUOEs5ZUM0TzRPcWpRU2RDT29uUHhxNFVucWwwZXFOdzZVc0ctdw?oc=5"
+            },
+            {
+              "source": "SecurityWeek",
+              "title": "HashiCorp Restricts Software Releases Following Cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeU9XUWk1RkZfZHFvYUdOeGplb2dPNkk0QmtHUGRqTzM4ekJyM3VWT2JjMWxOTnhCbEtTczJjZXRiTk5BUmZCLUVBdzA1NHBadXN6bnNoY0lGSG03U1dfSzAxVHg2YVYydm54cnFrWUNwSWZQNjlCdEc1MVczU2dPWjZnVkg1NVlFeTlxeUNrVGFraUnSAZgBQVVfeXFMTll2NUotcHV6TnF6cWZka2pWZEM3YVJURmowalVieGw1d3hhSWFIc0hrY2dTeGpKcDc3TU1hcTEtMDJuU1hBVld1NmVsZ19mUjdUcDN0TGhUR3I4XzYzRndRSEY2MkNGQ2JDRVoxWW0wcUNITTV2Q1dZREhDNFMtY3gxSlBpVWZPT0M1REFtNUNoQnZPVGg0Skk?oc=5"
+            },
+            {
+              "source": "CyberSecurityNews",
+              "title": "HashiCorp Restricts Terraform and Vault Software Releases Following GitHub Security Breach",
+              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBWdTdfVFNZNHpNOHk1elBzNGx2RlAyeWNHNk0xQ1VyQ3JUcHJxTVd6aVJUX2xmYTNKb29MQ0NjcWJQeUFYakplWG1DNk9Fa2c0LUhqd0ZuQ05KLXoxSE1udWl3UGNyc1pZTWpILdIBckFVX3lxTE9JTEU5M1dpaW5wWWNuaFRQYXlKcV9CUmVJRVBJd1I5WmdQU2pMbTZxbmZlM0NMNHp3dl9yeTdsZXJpckRhVDBYeDBsLVpIaHRrbkRnSXVKUm05WWZDTHFhc1dGZHZqMEc0cTBuUGM4Y0JoZw?oc=5"
+            },
+            {
+              "source": "Howl.Link",
+              "title": "HashiCorp Restricts Software Releases After CI-System Cyberattack · cyber.hendryadrian.com",
+              "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1FRWFfVWFORkdIQjRVbGxlV2NsMU1oeWk4MzloRXNLajFoMzBWMW9vbDZDTUY2dWhXZEpB?oc=5"
+            },
+            {
+              "source": "The Hacker News",
+              "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5Mekg5VTNJalVjbnRockxFSzhYcEgzTTNJYTNFanBWNy1lM0x4dmVCaW9Td3JReWg1dWZfOGNZWHlwcXFvcll1MFpZdUlEUEw3Mld1ZTF5MzhtOU50MUVuT1ZyM29PeHo0ek9CX2FFZjF3UnJVeFNIUw?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Open-source NVIDIA driver for Windows 11 enters development",
+          "tr": "Windows 11 için açık kaynaklı bir NVIDIA sürücüsü geliştirme aşamasına girdi. Bu proje, alternatif grafik sürücüsü arayan Windows kullanıcıları ve bağımsız geliştiriciler için önem taşıyor.",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNenVQblAtTVdEdExvYzNXa0UwbldZRFZBdWVtb1NudlYxRGI0Y1B6bHBJaEhGUlgwN0c3a1psYVowd1FNbjViWmNjZk1UVWVOZHctZEtHUUpSTXdPU08zbDBOTDI0UHloaHVBRTJydmhEZFFxVXA1ZmRVWktyVWVqdFRUa2VONTNPZDNWVQ?oc=5",
+          "source": "Mezha.net",
+          "published": "2026-12-08T22:29:17+00:00",
+          "topic": "software",
+          "coverage": 2,
+          "score": 15,
+          "related": [
+            {
+              "source": "Windows Central",
+              "title": "NVIDIA's Windows 11 drivers have a new rival, and the open-source project developed in Rust has my full attention",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcTlwcnRqQVFLTWhsaE1MZXVLc0dMUjlNdTRjaVlVVl8ybHFDUl9RVFRaT1F4YjlOaTBVZHRzR1ZUTlNXaGNyMG82SFpSYkpvSExRdnk4TnlxdGFYV1dUTUN1LXZFRm1NQmI4SVFRdnFSY0FXU0k1MEk2TGd4cFZnbg?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Linux Foundation Launches Space Grade Linux Foundation to Advance Open Source Software for Space Systems",
+          "tr": "Linux Foundation, uzay sistemlerine yönelik açık kaynak yazılımları ilerletmek için Space Grade Linux Foundation'ı kurdu. Girişim, uzay teknolojilerinde açık standartları yaygınlaştırmayı hedefliyor.",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQM1BBRy1VV1F1Q2ZCNHlfTk5CSVdZODhyLWpoQ3BhVWx1OXJjSFRGV3JHcUt6c1RJNS14bHpkRTdUd0QyWDhVX05yWEozWldGWWhGWE1jWmpqT1VDUjFzQmJrVDRvWXd2alUzQjNyamd3bHprcVVIZjlOc213ZmZULU5fa3ZQaE1Zd3A0WDF4elBVT1dYZ3hoUG9fV19jRDk3b242WWRodEtoMHBBRVU1ZjVUUDg3M2M2dkFOOXpKbVhTNk5qRmVqVjRlcnM3UFhVWnUyczd1dkl5R0NFWnRGb000cjMzdC1PNHfSAeoBQVVfeXFMUDNQQUctVVdRdUNmQjR5X05OQklXWTg4ci1qaENwYVVsdTlyY0hURldyR3FLenNUSTUteGx6ZEU3VHdEMlg4VV9OclhKM1pXRlloRlhNY1pqak9VQ1Ixc0Jia1Q0b1l3dmpVM0Izcmpnd2x6a3FVSGY5TnNtd2ZmVC1OX2t2UGhNWXdwNFgxeHpQVU9XWGd4aFBvX1dfY0Q5N29uNllkaHRLaDBwQUVVNWY1VFA4NzNjNnZBTjl6Sm1YUzZOakZlalY0ZXJzN1BYVVp1MnM3dXZJeUdDRVp0Rm9NNHIzM3QtTzR3?oc=5",
+          "source": "Linux Foundation",
+          "published": "2026-12-09T01:13:18+00:00",
+          "topic": "software",
+          "coverage": 1,
+          "score": 9,
+          "related": []
+        },
+        {
+          "title": "Google Antigravity | AI Coding & Agentic Development | Software for Autonomous Programming",
+          "tr": "Google Antigravity, yapay zeka destekli kodlama ve otonom yazılım geliştirme aracı olarak tanıtıldı. Araç, yazılımcıların otonom programlama yeteneklerini güçlendirmeyi vaat ediyor.",
+          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNOU1Ha1hTV3hsc3NyRzlKRzRvcHE4bEcyU1lvNFJRQmM5Y1ctclhNUFdESDJvUWhfQnpZVE5vd2pUOWo5dTY4RTAyT3EwempVamJtei1TWDZlVERJRkMtWVhZM3Z4QjhWcDd1bERYM3BtRFlPaVZwcTBkWGZ6VS1DeVprMU93UkM3UTIwTUg4eHg1NzNiUE5ROUNpQkxVbFMwZVA5WkRPN08zWW54WjRrU2VKS0tHOG8tT01XWExkVzVkWDRqSVZ3SG5TYnB6SEJGS0t1M3hQU2dtYWtqUVZoNDRpV0FnNGdKemNvdDZ1WlFndUNULS1UeXVIVWlKaVNndmFxeG5LZGpmdw?oc=5",
+          "source": "Dailyhunt",
+          "published": "2026-12-08T16:39:23+00:00",
+          "topic": "software",
+          "coverage": 1,
+          "score": 9,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "name": "Security",
+      "color": "#dc2626",
+      "stories": [
+        {
+          "title": "Australia Post says hack exposes data of 5 million customers",
+          "tr": "Australia Post, gerçekleşen siber saldırı sonucunda 5 milyon müşterisinin verilerinin ifşa olduğunu bildirdi. Olay, posta hizmetlerindeki müşteri verilerinin güvenliği açısından kritik bir açık yarattı.",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPb3Z6VVdzZ1Z1NFlYNzVjOHBfVGYzdHJVY2lHRVFEdWtqYTh2WWgwcjRCenh4NXQ0bThZcWxZUlBWc2xmRmludXd6WlZVT2QzQ1RXc01MV2toOXR1ZlNjWjk5NWhqeUZ5a1FsNHBhRk12aGw5eUo1dk9TbGxkVVh5LVh2NVFaUmRxZnpGNlZPUjVfaXJMclJ2SFRXWmZlOTNzQ3dmOWRhWm5VdmtHMVlJ?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-08T13:17:05+00:00",
+          "topic": "security",
+          "coverage": 8,
+          "score": 21,
+          "related": [
+            {
+              "source": "BleepingComputer",
+              "title": "Australia Post discloses data breach affecting 5 million customers",
+              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTG5HbmpOOGt0OWcyejRZdkZvZHoxTnFnTjNtRkFfa01oaXkwTmNyclRsbldHOFR5dVNSbTNqb0o1bG1ObW83MzdwdVM0NlNaNEFuSHhFTVVkQ2t3cWFzYkJWWm4zUWdkQ2dqbWZRUWVEc0xJVjdfR3NFWkdaMFBXc3VYVmRNSVNBdm5ZNXZpZWpyTkxrWXI2VWI0MGE5VG9aY3liX3I3VVIxSFc5bDIyc2NFTFnSAboBQVVfeXFMTVdqU2pIYzZMQmhOSUlVbGxDRElaZ2dkcUxIUU0yb0wwaDdVM2lXV19yVXg5UVdMRlozQ1FpNE1Ya0tXVnV1b2hpWXJSQ29EQkhJc1oyX3N0OWR4c0l5VWZsNWRuVnh1Q1J5Q2w5NTlueF9ZUjdSTnd2LW85SmN5cEgyTFJSeTQzQTZMMDhVSGoyeWs1aGxCVTA0MGF4U0RBMWZweU13ZVdScm1YbS0wT195b29ReXdzQzRR?oc=5"
+            },
+            {
+              "source": "Mashable",
+              "title": "DoorDash suffers massive data breach, with 270 million customers affected",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4SXlLTzZCUEc5aTJLbG56bWpwcjlOa0FtblZJTEJ5TW5BTmtaT1RQdkNzaVU3YTIxZGw2V0lCYmdpTGpRYnpUVEdZNWc5WFQ1ZjhLazFJQXBXQQ?oc=5"
+            },
+            {
+              "source": "Security Affairs",
+              "title": "DoorDash data breach exposes information on over 273 million customers",
+              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOa3djeGlUMmxRRFdIOVQ2UzZsRlBSLVBuQ01ZRGRaMTJ0NHlqbTRkeVVTR0p1c3o3U3dJZkoyZGlhdnZBZzRlQk9OejN4X21oZWx1VFdnUDJyWWdfbm1JdGM0clN4SzNvSXN2aVJTT2pPNFljWUQwWl9GZllpSndfM1VodUpxdDJPVXZ1ZmZEdHI5NUZVOW5QTzk4SWVpWUZsd09RX0tuTWd6aUdWN2twQmNiX0tsbU5aZTA5c3g4c9IBxAFBVV95cUxOLVZEVlNQeG9odDJKM04xWlNZTGVhVHdCUFVmRHNkdFlHODhIVnVUOGYzMVJrMDNKVG45SkdRX3ZPYUxsX3dfcGVPbE1GdklTS0NDNDR2bXhIU0JEMWVWQ3BYSE53MHJzeHFXOVZ3SEJoSUFSYXJ4NVpTcHU3UU52NTlPYTFOaXFxNjF5RjJiZG9ORjhZNGNleDZ6Tk5FQ1FuX0doZUxKZ1l2NGpfM1htQVNHSkc4SFc1Nzk2WkJEYm1raEVw?oc=5"
+            },
+            {
+              "source": "Security Magazine",
+              "title": "5M Exposed by Australia Post Data Breach",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdFBYa1FxSjRqeF8weHMtc2lTRkhSYm5USnR0dnhkeHoyMDlyaTl1TFgtTlF2dmxqenJIaHpzVFlfUFBYbjFkQzVzMTlHakxjWDZwTUVDOXZPSXpOYlNHaXYtSUxoQTBvQnVfUFJ2MjF4UmtWbDhrOUhESkF5OHRmRVBQWFh0Nm5lUVVsUHNFN0F0cE0?oc=5"
+            },
+            {
+              "source": "KTAR News 92.3 FM",
+              "title": "What was the extent of the DoorDash data breach?",
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRWFxMmszVnlkNWt1UUpycjk3QWpfR0ROS00tbkx5RENfYkpHeVBFMVJhQ0ZBdnNrZFFIaFJwZnZUQnFaYVc0ak1oWWdMLXhFWEwwdVc2V2pQSm1Vc2lkOUFicTd5VGtONkd3dG5ZYzZIalZ2QTV4NXlQVlhKWTZkcy1kTmU5ZFFteU9fdmdlOEpZZU5WU2hGazk0ZDNvWXl5TFFBWUZialVvamc?oc=5"
+            },
+            {
+              "source": "Fast Company",
+              "title": "AI-powered DoorDash data breach involves sensitive details—including delivery addresses and emails",
+              "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRmstMGd5Vm5nd3N2LXhHcEYxcUhrRkVYZlZaV3FmSUpJc0M0TGNCNm9YNkdaQnhuRTY4dXB5MU40Rkd4YmRKdDE3ZWpkTGd6dXIwNmxDRzNDS0w3Q3YtTktqWkRYX2ZTeW5GemNjdGswREJPV2xKNnAyaGJ0Nms0cC11ZTRVMWYyYzZaeUZ2UURDMGlmZXVPNXhyTEdFb2k5clNiTVo1YjF5WHNsUTdDSXZyWThGYlQ5azQtWTlqNnpMNkVaalZxYVlZVjZyYWZx?oc=5"
+            },
+            {
+              "source": "SecurityWeek",
+              "title": "274 Million Emails Potentially Impacted by DoorDash Data Breach",
+              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUVRBdEdtNFlGenVMaGhyQm1FX3BTd0RBZXpQR2dfaTF5UE9zZ2dacEhBa2JQRDg3WHlRU0ZST0tLWGdZWEI4d0Z3cVN4cjFuNjBSS0I2cEdYaW5uV2tpeDUwajgxNDRNZHA5d0MxSm00cWRyWkM2VGhRaFlZMGhWdWtxQ3BDVGRPRmtTYTZHTFUxY3Zsbm5Td9IBngFBVV95cUxPZkZuZk5ud2g3cDlMTjRfWEdTZWo2ZEJuUzF6Qk4tWXpUVElKMjNHOEh2d0Y2YjN6eC1pYlR1QXZtT2Y4aklkSG5JeUc5NUQwQ2Q4NWktOWhSN1RrMEpmUkkxMGxEVUJlTGxPd2xTS3VYcENvQXU5RlJfMTVGeTZLVUhucm0zeFZxUEdlNjFBNGRKMkZ4VVZCb1RNTVRHZw?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Australia's Woolworths says online services remain offline after cyberattack",
+          "tr": "Avustralyalı perakendeci Woolworths, siber saldırı sonrasında çevrim içi servislerinin kapalı kalmaya devam ettiğini duyurdu. Saldırı, firmanın dijital hizmet operasyonlarını doğrudan sekteye uğrattı.",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQV1ZmdmJIV2pGaVdyaVJBZXFFTXRlblkxR3lwUGlfTUJ6eTM5OHZROUROeGFOSS12ckl2SVU4US1SVGlLM09fV2F0bDVSM2huQTc3NnU1U3lSeEVJQVJEcVVad1ZPZmV0SHllY1BSY1AtTGNhTVVmbTF5eEg5S1M0TDhYVEdPODRwYXlVcFJlZW45cXBtMVdOM2p6T3ozZHdBdUZYMjNXMlFTcHN4UDZ0UGtmYUsxT2tFay1WZDRfVjlLNjh3cjgtQldR?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-08T23:50:31+00:00",
+          "topic": "security",
+          "coverage": 7,
+          "score": 20.2,
+          "related": [
+            {
+              "source": "Investing",
+              "title": "Woolworths shares hit two-month low as cyberattack keeps online services offline",
+              "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVU9TdEtiNEprY1Y0TEppcXZOeEJ0eVF0WnZXMk5BbFhEX0pSRk5feW9WWTNSY3BfX25Pdks2dFJEU1pmb0swWlVydGRPd2hKVndWRlRNTFhmeDN6NHpZODJQOUhER0ZkNG5GTkNOVVQ5aWtzM0ZqV19mV3ZKTWFlZnRDdUJEbDItOXhQTXNZcWZkZEk1c19XRm9fZzR1aFRHNmI2NllUQlJDcVdRRW1xRFFBQUFxY3JrWFAxZm1IdVl1ZUpCYkt0QlhMQ3k4RW0yY1E?oc=5"
+            },
+            {
+              "source": "SQ Magazine",
+              "title": "Woolworths Halts Online Shopping After Fresh Cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE16b3U3YnpvbGswVG9zMFJqeGxOZDgzOEtmLWs2ZThjbF81TDM3M0JCWHR4VW9rdnFOWkJPbTA5YjZ3WE5lMmt4cWZONGNrRmVON3hWWXNQZUJyS0NlWE9hZTJJWDI1cXAwQzhVa0tqVFhfZG5CcFE5SFhn?oc=5"
+            },
+            {
+              "source": "Insurance Journal",
+              "title": "Australia’s Woolworths Shuts Online Shopping After Second Cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA1eFFaQ3RkTGRERTEtWU9VTnRWVzBqWHAzVE1Gb3Z2a3gyTUVtSHZnUkdZeHZVY29HMzY3aEZxc2ZKNmtYWVM3OWZqX3BUd1BubDVidFJMVzk4dG1DSmlrelo4Q0RvbXA3SHZEN2NxS1VLS05WbkhLWkRBTGtLQQ?oc=5"
+            },
+            {
+              "source": "The Guardian",
+              "title": "Woolworths cyber-attack: customers refunded for online orders amid second data breach in a week",
+              "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVzlnQm9DdWt2TS1WMFBIckZHYWRnblZMdGdSaU90cVJiSWtyaEFlS0pWbHVjcXBJaUwtSWZjUzRpWkdKdWlSWTJLZTRwQ3Z3OGtwWldpTUhqOXljaGVQcXJoRklnTGhLWWZkUlJUeERURmNFZm11Um9Zc0Ywenc0SDFPMmlnQ1pwdnRIa1FvMklXd3VzWVVRQ0ZvdlhSMXlKUHNSczh5QWtiaVZ6NFlUWjVBdXMxcVp2STh1SmJWNUJuSXZtNG9kcDJWUHE?oc=5"
+            },
+            {
+              "source": "Information Age | ACS",
+              "title": "Woolworths suffers second cyberattack in a week",
+              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVlY1SllORWVCeXNMcGZiVVFCMFJGUVkzTzgwaWV3c2Y2WjNBRTBocGNtM3pBdlFtazhaSlhoUlFMa3JCaHhXcVBGVVFBZHBuRGpQLVFrUVpzNXlRRXdidy1MOEVJbk9LMkZxMEIzd19CSmRoTXUwZkhIOUdzS3UyU3lmSEdfdl8zYnNxS2M1V18?oc=5"
+            },
+            {
+              "source": "Ticker News",
+              "title": "Woolworths cyberattack causes second day of online chaos",
+              "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaFd1MElLQVlSLVh5R1cxRkFjQ1Y3UmUwc2VCZ0ZqX3R0YjVqbEkzUU9mZ3prRVFwN0ZpQVJnRXkwM0g3dklZWHQtMmVWY2JUeTQwdHdzQnJEVFE0S0t4aUtSUVBWd0VsRUFtMVdBNURfeVBRS2t0aDdkUVZwaG5Yamdoa01tUQ?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "JPMorgan investigating alleged data breach, finds no evidence of leak",
+          "tr": "JPMorgan veri sızıntısı iddialarını incelediğini ve şu ana kadar herhangi bir sızıntı kanıtına rastlamadığını açıkladı. Banka, finansal verilerin korunmasına yönelik denetimlerini sürdürüyor.",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTVlSOEdrNF9jTk8wQ0RleHU4RVRFVzB0LVBjbWtKb3FrSG95VVMtMWk4b01yMWJKRWJ2cjRjNUlxaE50N2p4RkRHVmxjN0ZlcU9iTmNUaDdwR3l5VFpFUzFFN3o2ejFiYkFXRlhqdXRqdXEwSkN2YlMtTVJBTGtQOTVwOWI0X0FoLUZ2U1YwdDRyeWliNE5TLXVJTUtSamsxOU5FNXBDRnBGS09GX3cxbFlrQjg4MUNVUVE?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-08T19:55:38+00:00",
+          "topic": "security",
+          "coverage": 5,
+          "score": 19.3,
+          "related": [
+            {
+              "source": "TradingView",
+              "title": "JPMorgan investigating alleged data breach, finds no evidence of leak",
+              "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMTVKOXMwU1hyc2JSTDlzVTFzN3NrTmI2NUdpelE1VE5xYVNoRjA0WlJUWHBIOGtkM1BFa2w0eThIYXhxb1o5d0dITldJNGtac0p3d0RUcHJ1NGZNTmIxLTB2Uk5pUzNwRkVrZF8xM2NDUndGcDliTXdWamt2R0FyR0hDZ3FCWVJxUzBJMVA2R1FqRjByNU9McG1uVWp6MWdYYmVlWFo5WXFRa2V3LVpmY0JlcnlLNlJpU00xalJORzFGUFNwQlZoWVZmN083U2NxaW94VQ?oc=5"
+            },
+            {
+              "source": "Kansas City Star",
+              "title": "JPMorgan investigating alleged data breach, finds no evidence of leak",
+              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBLZGxSYTZqQzJWR2xYcUdrY2UxVkdYWG95dUJCX0tDaU5iWW1sRjB5RXphVi0zeXRia29HWS1xOFVjMHNHQm40UjRiVDN1ZF9oMkxyZThIQ0tTUEI4QWNtYWdIbFFyV19WSXVXZU5hUQ?oc=5"
+            },
+            {
+              "source": "Forth.News",
+              "title": "JPMorgan investigating alleged data breach, finds no evidence of leak",
+              "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5kbmJ4Ylk5emxOaWdvcVNra1hyOXI1RGNDTEZJUmNMUHplQ3Y2MUhJRUpXLXZRaDlZSGtXc0dVTTdhTWJycEN5NzBQRm1WV3p2Q1pKNTRLUUlENUszdUVvN05GNA?oc=5"
+            },
+            {
+              "source": "Investing",
+              "title": "JPMorgan investigating alleged data breach, finds no evidence of leak By Reuters",
+              "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOHJiX0E2a1lUb0R3TkRZUnRKVUxHY09FQmVjRlFYWEprU1d1RFpLaGdTRUFWNnAzYkc5bUplRnhPUW80QlJEdVhsSXN3UE9zMTBoYVBrS3N6UlNjRkhZYmFtb1diVVVTWFpQN1R1ZUJyZzM4aDhhZ1pMVUVSTENoU1U0Mktka0VWM1FFdzlqWGRQeU1lMjR4T1B6MkZINkdtODZNUVF2REhoQU1fd0plV3FRVGxDWEJtcFJCa2JnWmZNTjA?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "LG Energy Solution Cyberattack Halts All 15 Global Plants",
+          "tr": "LG Energy Solution'a düzenlenen siber saldırı, şirketin küresel ölçekteki 15 fabrikasının tamamında üretimi durdurdu. Saldırı, pil ve enerji tedarik zincirinde büyük aksamalara yol açtı.",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRmVsREJfMk43SE1Dd1ROX21QQTV3emVVUXBXVzRHcHl1ZWRsb3JmOUVYRFAyNVF4VUF2WTgtWURVOXF6WWlOZ192clVENmpMZk9lRGRoVlg4YjNyWHNBeFRsRkFZTm9ld0VIX1RHXzZGc096U2dKb3NreHRjTWVZZVZKR0NYTHNrNW00R3lGb3podw?oc=5",
+          "source": "Safestate",
+          "published": "2026-12-08T19:54:10+00:00",
+          "topic": "security",
+          "coverage": 5,
+          "score": 13.3,
+          "related": [
+            {
+              "source": "IndustryWeek",
+              "title": "LG Energy Solution Suffers Crippling Cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQR1lOTmlVcDlVUUJoN2RSX1dTOGJlWFJqRE5sTm8tRS03WXFLakY0TjZMVUYzZXU5alNXb2dubmZmNDVHbmFpZzJpTmlpQUxBZnJhdVNmd0h2OVU1aXowd1NyYkZiUUgtWTJnaGRUNlJyeC1DVW1hRmVNd1N1QkdkWmxPeXRPLXBrekJySG9NalphaDAyQTdKS2tIa2VQenNpUERZanBBV2lRYXJmcWU3SUVfWThIbUVTYk1QR1h1bGtYR1JQOEhn?oc=5"
+            },
+            {
+              "source": "SecurityWeek",
+              "title": "South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQalZCaTZSaGVmQ3FkMmpQZ1k5eWlLWWpJTXlIMlFHSUFESkEyckQ0eDVzRXhFY1htNHdjSWk0YlZ4TFJQT3JTU1Mta1BKak9vUC1wbUhHVFNKMm9LTHZqZnpaa3czSnpuX1ZtRjdwYmUyenZrM1VGS0dkWVBtVC1YR0g1ZmlVYlRRc1dEeHdqb29NZnRvRWhfYjFTLXRWVDl5TlFyX2ZMNkN6cGEzN2lHM05YdkplLXPSAbwBQVVfeXFMTTBkY2M0Q0Y1Y0VjSDY1dnZaVjhWSlF0b3BzY1VXeTBuT0RIVU5WMFlwRTUyNjFUUVBsYVo2cThHZEZxYjlRQkdZOTczNGZaSC1nTXdmN2NTdTdfWjcyYUZCTWxOYXJqQmxtZ1pNM1Z0Zk44RDJUR0ZXVkZMUjlSTG81WkNFSXpMdDR6LWZ5ZzhsNVhmUmF4dmtRU3IyT3huMDFwQWhVNEZESFhRclhwUzBBc2d5aFMwdzBjc2c?oc=5"
+            },
+            {
+              "source": "Business Insurance",
+              "title": "Cyberattack shuts down LG Energy’s plants worldwide",
+              "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNb2J6YTNGejZIOEhEXzFVRzNTUHd0ekRzQ3NhdFk2UUhiWWxvcnd3WVR2aHRsajFOZFJ1SDUxR3JWX3hIMzdCZkxKcVFzQnhqdV90cXd1aG81OUFwdU5HTklhbEZlNTBsTVJGRUMwNjZjVEtwdnkwdi1Ga2stcFR0Rm9GRzVOQzlSSlBCeU1R?oc=5"
+            },
+            {
+              "source": "Yahoo Finance",
+              "title": "Ransomware Idles LG Energy Solution’s Global Battery Plants as U.S. Sites Restart First",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQ2RhdlRhNGFOOGlmLVRxd2dteDNFQUhkZmlGamNuUXh1OFNFWXVEaGlaWmo5RXROanl3dEdwZ2RnblludnZzOGRXb24tSHktUlZ5VXRIWXFQQnoycFU5cjh3OS0xOVdmQ0oxSkl2cThZeUdDZ0NvYklHTVFmc29BeGQ5ZmpQYnRwWlVYbzdQbmw5TkZjV2N2M0VpNkRrc1la?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "policy",
+      "name": "Regulation & Policy",
+      "color": "#d97706",
+      "stories": [
+        {
+          "title": "The New York Times Sues SpaceX’s A.I. Unit for Copyright Infringement",
+          "summary": "The lawsuit is the latest legal challenge by The Times over the unauthorized use of its news articles to develop and deploy generative A.I.",
+          "tr": "The New York Times, haber makalelerinin izinsiz kullanımını gerekçe göstererek SpaceX'in yapay zeka birimine telif hakkı davası açtı. Bu dava, üretken yapay zeka eğitiminde telif tartışmalarını alevlendirdi.",
+          "url": "https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html",
+          "source": "The New York Times",
+          "published": "2026-12-08T06:32:20+00:00",
+          "topic": "policy",
+          "coverage": 3,
+          "score": 15.3,
+          "related": [
+            {
+              "source": "Ars Technica",
+              "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+              "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/"
+            },
+            {
+              "source": "TechCrunch",
+              "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+              "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "beef up",
+      "partOfSpeech": "phrasal verb",
+      "meaningEn": "to make something stronger, more powerful, or more effective",
+      "meaningTr": "güçlendirmek, takviye etmek",
+      "example": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+      "storyUrl": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "word": "inevitably",
+      "partOfSpeech": "adverb",
+      "meaningEn": "as is certain to happen; unavoidably",
+      "meaningTr": "kaçınılmaz bir şekilde",
+      "example": "Governments will inevitably step in and protect people from unsafe artificial intelligence, Smith argued.",
+      "storyUrl": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html"
+    },
+    {
+      "word": "infringement",
+      "partOfSpeech": "noun",
+      "meaningEn": "the action of breaking the terms of a law or agreement; violation",
+      "meaningTr": "ihlal",
+      "example": "The New York Times Sues SpaceX’s A.I. Unit for Copyright Infringement",
+      "storyUrl": "https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html"
+    },
+    {
+      "word": "acquisition",
+      "partOfSpeech": "noun",
+      "meaningEn": "an asset or object bought or obtained, typically by a company",
+      "meaningTr": "satın alma, devralma",
+      "example": "Marvell Technology CEO Matt Murphy defended the chipmaker's planned acquisition of Lumentum.",
+      "storyUrl": "https://www.cnbc.com/2026/12/08/marvell-ceo-defends-lumentum-deal-despite-steep-stock-sell-off.html"
+    },
+    {
+      "word": "conspiracy",
+      "partOfSpeech": "noun",
+      "meaningEn": "a secret plan by a group to do something unlawful or harmful",
+      "meaningTr": "komplo, gizli anlaşma",
+      "example": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+      "storyUrl": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html"
+    }
+  ]
+}

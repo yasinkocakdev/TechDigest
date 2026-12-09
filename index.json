@@ -1,7 +1,21 @@
 {
   "version": 1,
-  "updated": "2026-12-08T04:03:35.569988+00:00",
+  "updated": "2026-12-09T04:03:26.7852286+00:00",
   "days": [
+    {
+      "date": "2026-12-09",
+      "stories": 20,
+      "headline": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
+      "topic": "ai",
+      "topics": [
+        "ai",
+        "chips",
+        "markets",
+        "software",
+        "security",
+        "policy"
+      ]
+    },
     {
       "date": "2026-12-08",
       "stories": 20,
