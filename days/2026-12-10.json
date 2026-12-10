@@ -1,0 +1,362 @@
+{
+  "version": 1,
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T04:01:22.0061059+00:00",
+  "model": "gemini-3.8-flash",
+  "stats": {
+    "fetched": 83,
+    "stories": 20,
+    "sources": 7,
+    "feeds": 9,
+    "feedsFailed": 5
+  },
+  "headline": {
+    "title": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
+    "summary": "Huang's conduct has led to several investigations into Nvidia's operations.",
+    "tr": "Nvidia, Çin ile ilgili casusluk skandalının ardından CEO Jensen Huang'ın maaşını 1 dolara düşürdü ve olası para cezaları konusunda uyarıda bulundu. Huang'ın eylemleri, şirketin operasyonlarına yönelik çeşitli soruşturmaların açılmasına yol açtı.",
+    "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "published": "2026-12-10T03:59:52+00:00",
+    "topic": "chips",
+    "coverage": 3,
+    "score": 19.3,
+    "related": [
+      {
+        "source": "TechCrunch",
+        "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+        "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/"
+      },
+      {
+        "source": "CNBC",
+        "title": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
+        "url": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "ai",
+      "name": "AI Companies & Models",
+      "color": "#7c3aed",
+      "stories": [
+        {
+          "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+          "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\" The […]",
+          "tr": "OpenAI, ChatGPT'de şiddet riski içeren sohbetlere müdahale eden yeni güvenlik önlemleri açıkladı. Sistem otomatik uyarılar verip konuşmaları sonlandırabiliyor veya kullanıcı hesaplarını askıya alarak zararlı durumları engellemeyi amaçlıyor.",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+          "source": "The Verge",
+          "published": "2026-12-09T18:19:04-05:00",
+          "topic": "ai",
+          "coverage": 2,
+          "score": 14,
+          "related": [
+            {
+              "source": "CNBC",
+              "title": "OpenAI announces ChatGPT interventions to limit potentially harmful situations",
+              "url": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html"
+            }
+          ]
+        },
+        {
+          "title": "Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers",
+          "summary": "The Gemini AI \"minis\" agents work across Microsoft 365 and Slack, and Google will support models from OpenAI and Anthropic alongside its own models.",
+          "tr": "Google, Microsoft 365 ve Slack ile çalışan Gemini 'minis' sanal iş arkadaşlarıyla yapay zekâ aracı açığını kapatmayı hedefliyor. Şirket, bu sistemde kendi modellerinin yanı sıra OpenAI ve Anthropic modellerini de destekleyecek.",
+          "url": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html",
+          "source": "CNBC",
+          "published": "2026-12-09T17:40:51+00:00",
+          "topic": "ai",
+          "coverage": 1,
+          "score": 12,
+          "related": []
+        },
+        {
+          "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+          "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+          "tr": "Anthropic, Claude yapay zekâsının güvenlik sistemlerini kırmak amacıyla kullanılmasını engellemeye çalışıyor. Teknoloji devleri, yapay zekâ kaynaklı saldırı endişeleri nedeniyle kurumları siber güvenlik önlemlerini güçlendirmeye çağırdı.",
+          "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-09T13:08:04+00:00",
+          "topic": "ai",
+          "coverage": 1,
+          "score": 11,
+          "related": []
+        },
+        {
+          "title": "Chinese open-weight AI model reaches ‘Mythos-level’ cyber capabilities, researchers find",
+          "summary": "A major Chinese artificial intelligence start-up has closed the gap with top US firms on offensive cyber capabilities, raising fresh security concerns over the spread of freely downloadable hacking tools, according to British government researchers. Moonshot AI’s Kimi K3.1 Pro matched the performance of Anthropic’s Claude Mythos 5 in simulated computer network attacks, the United Kingdom’s AI Security Institute (AISI) said in a blog post on Tuesday, making it “the first open-weight model to...",
+          "tr": "İngiliz hükümeti araştırmacıları, Çinli Moonshot AI'ın açık ağırlıklı Kimi K3.1 Pro modelinin ofansif siber yeteneklerde ABD'li rakipleriyle arayı kapattığını açıkladı. Bu durum, serbestçe indirilebilen saldırı araçlarına dair endişeleri artırdı.",
+          "url": "https://www.scmp.com/tech/tech-war/article/3377435/chinese-open-weight-ai-model-reaches-mythos-level-cyber-capabilities-researchers-find",
+          "source": "South China Morning Post",
+          "published": "2026-12-09T13:30:08+00:00",
+          "topic": "ai",
+          "coverage": 1,
+          "score": 10,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "chips",
+      "name": "Chips & US–China",
+      "color": "#0891b2",
+      "stories": [
+        {
+          "title": "Nvidia Outlines New Risks to Its Business in Filing",
+          "summary": "The A.I. chip maker, which has been under scrutiny over U.S. national security and chip smuggling to China, said “additional matters may come to light” as it reviews its business.",
+          "tr": "Nvidia, resmî bildiriminde ulusal güvenlik ve Çin'e çip kaçakçılığı incelemeleri sürerken işine dair yeni riskler açıkladı. Şirket, iş süreçlerini gözden geçirdikçe ek hususların gün yüzüne çıkabileceğini belirterek risk seviyesine dikkat çekti.",
+          "url": "https://www.nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html",
+          "source": "The New York Times",
+          "published": "2026-12-09T23:46:06+00:00",
+          "topic": "chips",
+          "coverage": 2,
+          "score": 14,
+          "related": [
+            {
+              "source": "CNBC",
+              "title": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
+              "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html"
+            }
+          ]
+        },
+        {
+          "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
+          "summary": "Megaspeed's boss said a man claiming to act on the company's behalf was 'never authorised' to do so.",
+          "tr": "Megaspeed, Nvidia çiplerini Çin'e yasa dışı yönlendirmekle suçlanan bir şahısla olan bağlantılarını reddetti. Şirket yöneticisi, kendi adlarına hareket ettiğini iddia eden bu kişinin hiçbir zaman yetkilendirilmediğini belirterek şirketin mesafesini korudu.",
+          "url": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-09T17:45:48+00:00",
+          "topic": "chips",
+          "coverage": 1,
+          "score": 12,
+          "related": []
+        },
+        {
+          "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+          "summary": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps.",
+          "tr": "Açığa çıkan mesajlar, Alice Huang'ın Nvidia çiplerinin Çin'e kaçırılmasındaki iddia edilen rolünü ortaya koydu. ABD'de çip kaçakçılarına yöneltilen ilk suçlamalar, Jensen Huang'ın hatalarının etrafından dolanarak konuyu ele alıyor.",
+          "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+          "source": "Ars Technica",
+          "published": "2026-12-09T21:15:28+00:00",
+          "topic": "chips",
+          "coverage": 1,
+          "score": 12,
+          "related": []
+        },
+        {
+          "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+          "summary": "Broadcom's earnings report lands as AI buildout concerns continue to spark an extended selloff.",
+          "tr": "Broadcom, yapay zekâ çip satışlarının %245 artmasıyla güçlü kazanç ve beklenti raporladı. Bu başarılı finansal sonuçlar, yapay zekâ yatırımlarına dair endişelerin teknoloji hisselerinde düşüşe yol açtığı bir dönemde gerçekleşti.",
+          "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+          "source": "CNBC",
+          "published": "2026-12-09T23:12:12+00:00",
+          "topic": "chips",
+          "coverage": 1,
+          "score": 10,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "Markets & Big Tech",
+      "color": "#16a34a",
+      "stories": [
+        {
+          "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+          "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+          "tr": "29 yaşındaki Vignesh Rajendran tarafından kurulan yapay zekâlı ilaç keşif girişimi Valkai, Seri B turunda 1,5 milyar dolar değerlemeye ulaştı. Sequoia, Index ve a16z desteğini alan iki yıllık şirket biyoteknoloji alanında hızla yükseliyor.",
+          "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+          "source": "TechCrunch",
+          "published": "2026-12-09T22:19:32+00:00",
+          "topic": "markets",
+          "coverage": 1,
+          "score": 7,
+          "related": []
+        },
+        {
+          "title": "Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000",
+          "summary": "Google researchers published a report that appears to have tempered concerns about Bitcoin's vulnerability to quantum computing.",
+          "tr": "Google araştırmacılarının kuantum bilgisayarların Bitcoin güvenliğine oluşturduğu tehdit endişelerini hafifleten raporu sonrası kripto hisseleri yükseldi ve Bitcoin 50.000 doları aştı. Rapor, piyasadaki kuantum panik havasını dağıttı.",
+          "url": "https://www.cnbc.com/2026/12/09/crypto-market-today.html",
+          "source": "CNBC",
+          "published": "2026-12-09T18:34:12+00:00",
+          "topic": "markets",
+          "coverage": 1,
+          "score": 7,
+          "related": []
+        },
+        {
+          "title": "US AI cracks: why foreign investors are warming to China’s tech sector again",
+          "summary": "Cooling enthusiasm around US artificial intelligence buildouts may lift China’s technology stocks, as investors bet Beijing will ramp up spending on the frontier technology to strengthen domestic substitution and close the gap with its American rivals. Wall Street firm Bernstein predicted an acceleration in AI infrastructure investment in China in a recent report and recommended increasing exposure to companies including chipmakers Semiconductor Manufacturing International Corp and Cambricon...",
+          "tr": "ABD'deki yapay zekâ harcama coşkusunun azalmasıyla yabancı yatırımcılar yeniden Çin teknoloji sektörüne yöneliyor. Yatırımcılar, Pekin'in yerli ikameyi güçlendirmek ve ABD ile arayı kapatmak için harcamaları artıracağını öngörüyor.",
+          "url": "https://www.scmp.com/business/china-business/article/3377383/us-ai-cracks-why-foreign-investors-are-warming-chinas-tech-sector-again",
+          "source": "South China Morning Post",
+          "published": "2026-12-09T05:00:23+00:00",
+          "topic": "markets",
+          "coverage": 1,
+          "score": 7,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "software",
+      "name": "Software & Developers",
+      "color": "#2563eb",
+      "stories": [
+        {
+          "title": "Microsoft finally addresses years of complaints about Windows Search",
+          "summary": "Windows 11's taskbar Search mercifully ditches its WebView2 shell and preview pane.",
+          "tr": "Microsoft, Windows 11 görev çubuğu aramasındaki WebView2 kabuğunu ve önizleme bölmesini kaldırarak yıllardır süren şikayetlere yanıt verdi. Bu adım, kullanıcıların arama deneyimindeki performans sorunlarını gidermeyi amaçlıyor.",
+          "url": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/",
+          "source": "Ars Technica",
+          "published": "2026-12-09T22:18:23+00:00",
+          "topic": "software",
+          "coverage": 1,
+          "score": 7,
+          "related": []
+        },
+        {
+          "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+          "summary": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
+          "tr": "Fig'i Amazon'a satan kurucu, işletmelerin hazır yazılımları yapay zekâ üretimi özel uygulamalarla değiştirmesini amaçlayan Hercules için 41 milyon dolar topladı. Girişim, General Catalyst ve a16z desteğiyle bu vizyonu hayata geçiriyor.",
+          "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+          "source": "TechCrunch",
+          "published": "2026-12-09T17:00:00+00:00",
+          "topic": "software",
+          "coverage": 1,
+          "score": 6,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "name": "Security",
+      "color": "#dc2626",
+      "stories": [
+        {
+          "title": "Businesses told to patch systems over vulnerability in Microsoft software",
+          "summary": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.",
+          "tr": "NCSC, Microsoft yazılımındaki bir açık nedeniyle saldırganların uzaktan kod çalıştırabileceğini belirterek işletmelere sistemlerini yamalama çağrısı yaptı. Açığın kapatılması, sistemlerin güvenliğini korumak için kritik önem taşıyor.",
+          "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-09T19:05:08+00:00",
+          "topic": "security",
+          "coverage": 1,
+          "score": 8,
+          "related": []
+        },
+        {
+          "title": "Wealthy households are being targeted by AI-driven cyberattacks. Many lack basic protections",
+          "summary": "AI is accelerating cyberattacks and wealthy households are not prepared for it.",
+          "tr": "Yapay zekâ destekli siber saldırıların hızlanmasıyla varlıklı haneler doğrudan hedef haline geliyor. Birçok varlıklı hanenin temel güvenlik önlemlerinden bile yoksun olması, saldırılara karşı onları oldukça savunmasız bırakıyor.",
+          "url": "https://www.cnbc.com/2026/12/09/wealthy-households-ai-cyberattacks.html",
+          "source": "CNBC",
+          "published": "2026-12-09T14:31:10+00:00",
+          "topic": "security",
+          "coverage": 1,
+          "score": 5,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "policy",
+      "name": "Regulation & Policy",
+      "color": "#d97706",
+      "stories": [
+        {
+          "title": "House Votes to Ban Sales of Chinese Cars in the U.S.",
+          "summary": "Critics warn that the protectionist legislation, which now moves to the Senate, could hinder American automakers’ ability to compete internationally.",
+          "tr": "ABD Temsilciler Meclisi, Çin menşeli otomobillerin ülkede satışını yasaklamayı oyladı. Eleştirmenler, Senato'ya gönderilen bu korumacı yasanın Amerikan otomobil üreticilerinin küresel rekabet gücünü zedeleyebileceği uyarısında bulunuyor.",
+          "url": "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html",
+          "source": "The New York Times",
+          "published": "2026-12-10T02:38:18+00:00",
+          "topic": "policy",
+          "coverage": 1,
+          "score": 11,
+          "related": []
+        },
+        {
+          "title": "More kids on Instagram and TikTok than before Australia's social media ban, survey shows",
+          "summary": "More children reported using eight out of ten platforms than they did before the ban came into effect.",
+          "tr": "Avustralya'daki sosyal medya yasağına rağmen, ankete katılan çocukların yasak öncesine kıyasla Instagram ve TikTok'u daha fazla kullandığı ortaya çıktı. Çocuklar, incelenen on platformdan sekizini eskisinden daha sık kullandıklarını bildirdi.",
+          "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-10T03:04:24+00:00",
+          "topic": "policy",
+          "coverage": 1,
+          "score": 9,
+          "related": []
+        },
+        {
+          "title": "Supreme Court's 9-0 ruling against Paramount helps users fight privacy violations",
+          "summary": "Court says 1988 video privacy law applies even when consumers don't buy a video.",
+          "tr": "ABD Yüksek Mahkemesi, 1988 tarihli video gizlilik yasasının tüketiciler video satın almasa bile geçerli olduğuna hükmederek Paramount aleyhine 9-0 karar verdi. Karar, kullanıcıların gizlilik ihlallerine karşı korunmasını güçlendiriyor.",
+          "url": "https://arstechnica.com/tech-policy/2026/12/scotus-adopts-broad-definition-of-consumer-making-it-easier-to-sue-video-firms/",
+          "source": "Ars Technica",
+          "published": "2026-12-09T20:25:04+00:00",
+          "topic": "policy",
+          "coverage": 1,
+          "score": 6,
+          "related": []
+        },
+        {
+          "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+          "summary": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable.",
+          "tr": "JPMorgan Chase, Goldman Sachs ve IBM'in CEO'ları, Beyaz Saray'da JD Vance ve Jay Clayton ile yapay zekâ güvenliği konulu yuvarlak masa toplantısına katılacak. Liderler, yapay zekânın getirdiği güvenlik risklerini değerlendirecek.",
+          "url": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+          "source": "CNBC",
+          "published": "2026-12-09T14:35:28+00:00",
+          "topic": "policy",
+          "coverage": 1,
+          "score": 5,
+          "related": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "beef up",
+      "partOfSpeech": "phrasal verb",
+      "meaningEn": "to make something stronger, more effective, or more substantial",
+      "meaningTr": "güçlendirmek, takviye etmek",
+      "example": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+      "storyUrl": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "word": "hinder",
+      "partOfSpeech": "verb",
+      "meaningEn": "to make it difficult for someone to do something or for something to develop",
+      "meaningTr": "engellemek, aksatmak",
+      "example": "Critics warn that the protectionist legislation, which now moves to the Senate, could hinder American automakers’ ability to compete internationally.",
+      "storyUrl": "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html"
+    },
+    {
+      "word": "scrutiny",
+      "partOfSpeech": "noun",
+      "meaningEn": "critical observation or thorough examination",
+      "meaningTr": "yakın inceleme, denetim",
+      "example": "The A.I. chip maker, which has been under scrutiny over U.S. national security and chip smuggling to China, said “additional matters may come to light” as it reviews its business.",
+      "storyUrl": "https://www.nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html"
+    },
+    {
+      "word": "upended",
+      "partOfSpeech": "verb",
+      "meaningEn": "completely overturned, disrupted, or changed something",
+      "meaningTr": "altüst etmek, sarsmak",
+      "example": "Anthropic hosted a small group of technologists at its headquarters last week to share an alarming discovery that has upended digital security.",
+      "storyUrl": "https://www.nytimes.com/2026/12/09/us/anthropic-ai-encryption-internet-security.html"
+    },
+    {
+      "word": "tempered",
+      "partOfSpeech": "verb",
+      "meaningEn": "lessened the severity, intensity, or extreme nature of something",
+      "meaningTr": "hafifletmek, yatıştırmak",
+      "example": "Google researchers published a report that appears to have tempered concerns about Bitcoin's vulnerability to quantum computing.",
+      "storyUrl": "https://www.cnbc.com/2026/12/09/crypto-market-today.html"
+    }
+  ]
+}
