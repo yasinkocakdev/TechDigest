@@ -1,0 +1,722 @@
+{
+  "version": 1,
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T04:01:12.3403189+00:00",
+  "model": "gemini-3.8-flash",
+  "stats": {
+    "fetched": 510,
+    "stories": 20,
+    "sources": 97,
+    "feeds": 14,
+    "feedsFailed": 0
+  },
+  "headline": {
+    "title": "Jensen Huang Pledges to Remake Nvidia’s Chip Business to Prevent Smuggling",
+    "summary": "The embattled Nvidia chief executive outlined new security measures in a statement released before he faced a House panel. He is expected to discuss classified matters behind closed doors.",
+    "tr": "Nvidia CEO'su Jensen Huang, çip kaçakçılığını önlemek için şirketin çip operasyonlarını yeniden yapılandırma sözü vererek Meclis paneli öncesinde yeni güvenlik adımları duyurdu. Huang'ın kapalı oturumda gizli meseleleri ele alması bekleniyor.",
+    "url": "https://www.nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html",
+    "source": "The New York Times",
+    "published": "2026-12-10T23:03:46+00:00",
+    "topic": "chips",
+    "coverage": 27,
+    "score": 34,
+    "related": [
+      {
+        "source": "The New York Times",
+        "title": "Jensen Huang Pledges to Remake Nvidia’s Chip Business to Prevent Smuggling",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQN0lMSFRXWHBQNk8tZ0dfM0JCeDM3dXh6bTJGTUFvYldkenc3N19VZ2gxM1VGWXRpMmJLbFdIenY0cFB5N3hSRU9DZzFEUmNVeEdJYmhBb1J0RkpPTVM2dV9IcTZWcENCMHphTlJsN2tZRXZKNDJ0NDVVYVRSUnBCT0h4bXFLR1NVMWc?oc=5"
+      },
+      {
+        "source": "Breaking News, Latest News and Videos",
+        "title": "Nvidia CEO Jensen Huang will tell House Intelligence Committee of steps taken to prevent chip smuggling - ABC News",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUWFGdHJoT19Tb0xNajlVN1lOcFVGMUlpdzN2bTNTZ3kyMUp0akpoZER1czJQaldONWFRQ2lNdXZpVGxKR1NRT0NkWjZSOGxpWVJMZktWZkswbENFYm1hdGdTbWJXMDdtSWJjN3dyT0ZVcmNBamk5c1A3dkdMUkRScmV4RF9VQ3F1THFDaXlpR05RUGJsT09PTWZBbnd0WEFGbTlfQTUyVXVMd9IBrwFBVV95cUxNeml2WlZjMUdrcXV6ZjUtZUVxNzY3WkV3VUtRZXdLRVlFbDA2UEFRWnd1N19OOFl2cWp0RWlWZnZGX2pvUU51cFh5QnFZWU16RWt0RU5sRDJab21oMjdLRkVXaTc5Z0I0LUh2Smx3RzBsdlZpT01UbmNHVEZvSHV3Y3IycUJaZFl5dWd4b3dqNnQzVE9Na1FMc3JobEZmQ0Jjenc5SmFjaFNLV1BsMGJN?oc=5"
+      },
+      {
+        "source": "France 24",
+        "title": "Nvidia's Huang pledges new safeguards to prevent chip smuggling to China",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNc2tuOTRRZHI3NnhHVF83MFAzZEgxaldPTEtrbUhlUElrNTQyNGZJM2FpRnp3MHR6MHd0TlQ5RmpTaHI5MF9NZ0d3b1JXdEFaTHh4S09QMHlWRDYyMGg5a2IydWhyQ1dSSzBGSDdqUG05TEh1LUpHVGR6WGdBajl1LVFfYlJicjhiN29UdzF2ZUNRbWM4Ym9CNm5BMjVmUmN5WlVOY2tqUUZ0QWxvU1UwUTZSX3RpdUpPQ1E?oc=5"
+      },
+      {
+        "source": "NBC News",
+        "title": "Nvidia CEO Jensen Huang grilled by lawmakers",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxON1Q1LWVpYl94Wl9qY0liMVFSeENkSFFUdVBHWnpWOXRWQU4wT2NfQTM0OU5ZYUNFcHBFbXZsbGZWT1h3ZTlaUmR4LVVNbmI2NWRncGU5MWxraVNrVTdKSjg0cEdQQ202UW5zcHYtTjNadXBvQXdOTXc0SU9RNzFRRXNNaXhIenRoajk4WXdmdHppMHlkdkRkUkFPVlhTTDR0bHc?oc=5"
+      },
+      {
+        "source": "Fox Business",
+        "title": "Nvidia CEO Jensen Huang apologizes for affair, says chips diverted to China in House Intel briefing",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQk1OVEFtSzRRM3I4Z2xyRzZTb0VOQlZaQWdiSGtseDAzSThzX1p0ZjVfbl9DV0FpNmFHSXVEZDlkT1lYaG5vcDFkZnBiMU1hYUNoc1VjM0V4TGRxMENMbUdtd0pCRTdscERyd1dUSHlVczVzUEdvbF9ENUNwcDNsQWVSX1ZUOGdUTHlKUDl0YW9wSG91NHZvUXA4bktaSFlUNzI0eVhaVG41SzlMYS14cEpiMl9xT3k2OUQ3R1VvSEJhVjQ?oc=5"
+      },
+      {
+        "source": "Newsweek",
+        "title": "Jensen Huang Testimony Made Republican ‘Sick’—What Nvidia CEO Said",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWkI1aHBsNmgyajROektoYkVxLXM4SGgtT0c2RFo0THRvS3FCQmJ1b3Y3V2taRlZYNUh5QWJPdkhMbjBWVDN5c0hwa3RZOUc3dk9GUlRIWV96Q1FON1BZV2o2RjBlaXlTYno5Y3VrSXU4QXd0aG5xRWhHdXVmbVNKZ2ljSVA5MUQzZmlWT2JoUnlnZU1VVHRvTA?oc=5"
+      },
+      {
+        "source": "Los Angeles Times",
+        "title": "Nvidia CEO Jensen Huang apologizes for poor judgment about security",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQWVTc1NqQ296MWJRb2FQUnhqSE9GSHRZcWJaMWVURGJEXzF2MWtSeTRScEtTdlVXM3VCcGRyOHBSWFl5YnpLNjhYLU9KeV9CUHRGWEx2OC1LMnp1dDVFWEZhLWpKdE1lcWtnRG5mNllCQzlSUGExUnFjNS1VMkREQ0dTYmFuczhpRTlWejFLTERqQk5vdkZGYU5xcHVRbGdxY2NDOW9fSVl3N3Fra05sMmlTS211SFUwOE9uVTF3?oc=5"
+      },
+      {
+        "source": "Yahoo Finance",
+        "title": "Jensen Huang's House Intelligence hearing: how Nvidia got here, and the security-clearance question lawmakers may ask",
+        "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQQnRrYlhnY24zUXhyeElKLTZTZmNPSm5JSjFUcGdCZGs2d0N6cWZwdDQ5bHU1SDBYOFRIR3c3S3MxSVdicTFjZ1A1MWo4T1k1cHpRWnF3RU8xd20zN1hyalJsT2lHTV85LWVLOV84Q0swcWt5dU9IdlR0dGstYVFnc3VUSl9RRFhkNndOdi1KdHBvWEVTSUh2dTFXdUdZV290ZEd0YzhFSV9VYjh3ZWpXZURrZDU0aFZWZ3V2OFc1T3BHUXJwWHJZTmJsckpqYzNGdHZvd19NcjVUTmtsNEk2WkFBdW1YUDNYYzJIMU9oZWt5VjR3aUJid2x6TlVtN2px?oc=5"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "ai",
+      "name": "AI Companies & Models",
+      "color": "#7c3aed",
+      "stories": [
+        {
+          "title": "Anthropic CEO Dario Amodei named Time's 'Person of the Year'",
+          "tr": "Time dergisi, Anthropic CEO'su Dario Amodei'yi 'Yılın Kişisi' ilan etti. Bu karar, yapay zeka sektör liderlerinin küresel ölçekte kazandığı belirleyici rolü simgeliyor.",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMjV6WG1BUDY5eGE1SWFZX1NwTV9WRDVLNEd1b0U5NFZ6UTdZaWVLMEQ2OExRQ2xiLUxmUFlZSVl4V1hRWHF5dkZ3ZzNmUElocXBXWXVmcERvdUFDWnB2ZVVuUlVCN3ZPZWtacEpVd1FVa3JySmRLbkZORGthVUdpekpQaU41YXJFUFlCanFaVE1hUF9IUE1LSTJWWkVQQzF5ejBIVHlTZkpab0ZTX2c?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-10T14:24:25+00:00",
+          "topic": "ai",
+          "coverage": 9,
+          "score": 24.7,
+          "related": [
+            {
+              "source": "The Guardian",
+              "title": "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’",
+              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQTlqbFFQay1VSVY4eWtuY1NNdlZNVkFnV2o2YXpjR2Z2cldXeXFMOWM0RENUbnlXSW55ekZsOXNGX3phOXZWY0ZGZlEydzlPeGNiTkpZM1B2MDNSVk45V3JDajhqR1lYRzZPTnlwRWdWcDZLOWRyanQ5QTRRVTFGSkNzV0FvQXlLR0ZfSEdMMVFKTFBLNFVIZ043QmhFZw?oc=5"
+            },
+            {
+              "source": "조선일보",
+              "title": "Anthropic CEO Dario Amodei Named Time Person of the Year",
+              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWUxIb3Z5N0F0UGVNbnlTVm1VYWUtdS1td2tUa0NfcVotdHpLdmdCYzNzc1djX1R0SmhRdURZQjNDUVY2Z29EVzZiS283SlM4bEpKTDY5akUySXJub3RpVDgzNHRXSmpRRnJEWjZSQ0xmWDNGemotT3o3ZVVsVVBlWi1CMFFESU5p?oc=5"
+            },
+            {
+              "source": "KOCO",
+              "title": "Anthropic CEO Dario Amodei named Time's 2026 Person of the Year",
+              "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNd3BKSXFEZ2o4ZFVGeTRUZUNjUnNGajJvVGhDR3FMbEs4b1VEU0tZc1BsMlNuRHJSRUhaVUZzUUJIbDJIc0htWmRFUkRTNl9QYXFZYlFOS2NvNklTanpNcnlGemF6V0JwYllWbG4wVjAwVGFud2U2SWtHSF9MdlZiM2RpRURsZ3M?oc=5"
+            },
+            {
+              "source": "upi",
+              "title": "Anthropic CEO Dario Amodei named Time's 2026 Person of the Year",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdC1rNDhnU2FrRExtX2VmRFRnaGpxandxV2hwYm1kMkN5XzBiUk1HYUo4cFJVT0pMRnFWdElLTmVzXzRRV2pLa0M5b1RtYnNYVTBOM09ZVGp6eWFnaXlRS05ONFBoM21TcVJ2MnZvWnlZbFhiZ1JMSFZQV0ZjTFlOVzYtRzl4VW4zN2hjU2ZYS1h3ZUHSAZgBQVVfeXFMUHc2VVluNzlqenJMS29rSGdaMVRqdVRRdWd4ZlAzX1ZjOTY1TG5LYVZuU09kRnEwVDNVLXFOcXpuNFEzWVVBb1BQcDNnTFFhWVhfZ3pjY2ZBMmNia0RtYlA3cDBqRUg2Y1NLbkJLSXgxQzZvNWF4U3UyMndiSzYtT0J0eUxlNEFDZ0QzeE40Mm5udUY1N3BXUDc?oc=5"
+            },
+            {
+              "source": "NBC News",
+              "title": "Anthropic CEO Dario Amodei named TIME's 2026 Person of the Year",
+              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTnRCRVB6VDRncGNwSVlndDFoY2pRal9IYnJmdnBrRmdpbGdYMFBValRlQl9NUV9vczVJTndiM2Z3aFZvdV95VTY0X3N4UTZ3X1FvdEdDOU1KbTU4dFhQUWtxcU1zUzU3Z1l0Rm9aRUhVcWZUc2M2TE9SeDNxbVVkTmhhUkl6RWlHMUd6X0U1VEsyTklXU0dEaUpaWjdVdXBPZkRzcWZDQnBLenRSakVR?oc=5"
+            },
+            {
+              "source": "The Hill",
+              "title": "Anthropic CEO named Time person of the year",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOR0RKSzdaMHJ0YmhGNUZGZ2lsUVlUSlFzX285SUZxdUtCMlpkek5NQWRvNWt3cGtKLTNsM2YxY2Zwd1RDc29tN2ROMXdPVW95UUJLaFFfVlRmZnFQNFNqMEtiU0FwSlRSNGxpRk9mSjdmc3BONUVvRVB1T3B5ZmJLVjBtT05qT0NYZHQ3V2xRQdIBlAFBVV95cUxOV1lZUmtwT1RWUTItQktEdk4tRktkcVZFRnRBb3N4ZEFQdnd5Z2o0NXMteWRGV2pLSXhKLUdoZWxnV2hDUEgwUERjRi1ITTZsRTM4aW5mN3BzTzUwUlVTVmNubk8zQUxjS3V2d1d3WWQwQWRmY3A1cGJySWZIdjdSdUlWcDRZcHhZcll4OFBTVUhCVnlS?oc=5"
+            },
+            {
+              "source": "TODAY",
+              "title": "EXCLUSIVE: TIME Names Anthropic CEO Dario Amodei 2026’s Person of the Year",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNWk1WGFqMFB6eDVqbjdIOXQ2TExuSzEtNFlqZTNMX1ZuMlg5ck5SWUlQa2lEWW1sN3o3TlhvcmdobmZUSmg1M1VQNWVpREozSGppM1EtRW1yQlNFTks3NWZJcWRLNG9fVE1EbUtPbTE2LVRwMTUyd0VzSlZtbXJZYl9Idkg4QlhQdkpYVHNyRld1MjQ?oc=5"
+            },
+            {
+              "source": "Time Magazine",
+              "title": "Why Dario Amodei Is TIME’s 2026 Person of the Year",
+              "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQS11NWxuRlI4eHRLNUdpY0FWSmNJNXhEOHg0bk54Xzg3b0xWOW1uTHltaDhrTHpPQVFWc2lKcVdLZFVzMlBQX19hanlvRU1YYjRLX244ZjlKNklXSjk3QlNUSTBmdmxxZFRVYWtwQVA1bG5xN2hUVlR3YTVYTDFrVlc3QkFSX2c?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Investing in San Francisco",
+          "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+          "tr": "OpenAI, San Francisco'da aksayan konut projelerinin inşaatına başlanabilmesi amacıyla Housing Accelerator Fund'a 100 milyon dolara kadar kredi sağlama taahhüdünde bulundu.",
+          "url": "https://openai.com/index/investing-in-san-francisco-housing",
+          "source": "OpenAI",
+          "published": "2026-12-10T15:00:00+00:00",
+          "topic": "ai",
+          "coverage": 10,
+          "score": 24.3,
+          "related": [
+            {
+              "source": "CBS News",
+              "title": "OpenAI, Anthropic commit $200 million to San Francisco housing fund amid affordability crisis",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcnBxdUVpdGxNZmlBZnEwOUtwTF9NSjMzNTA5MFdGZ3NKaFJtVktmdHFoQzBjRnFOazV3Qk5GLW1DX2pMdjRxcVl3NEx4T0F1dmFQVUNCSm9YbkhmNlptOFg3NUUzUUg1c0JRbm45X0lnSlBxODdJaExXZXQ0TTRram9TbTRSV2lZMUF4M0E2Zw?oc=5"
+            },
+            {
+              "source": "NBC Bay Area",
+              "title": "Anthropic and OpenAI to fund low-income housing project in San Francisco",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNkU4N2RlMlV0Wmc2TlV2N1RQOFB4MjdVWmVjR1VITGpON2ZGeXZXd3p2NC1FU2FUTlVaZ2xQWVZfOVR5QTFCdzBNX2NRcVpQUUJUNU1HSzV0dC1sMXMwVnA1ajBlYjhIUGJUZUVtemV0cmVQcFZhTUFfaXdCWUdYS09WYVZ6U0xCQXZUNVZkTm9DU0pJYThvRDFOcm3SAaQBQVVfeXFMUElIOEdLNzIzakljak9CZXZVeVF6SDVjUzVZOXZrdUN0VElGTUc5VHBxdTdfNW1XZ25hSGIwZGhsTDRFOG85VWc1YnJvX1RRT3R0a2huWTNCRFVoN3FnZ2IxcjlBdTlDZk9qeGZUbGxKMmZ6S3BabC1EQUNFTnRBNTd3UzlyZURzbmRVTTJYN2tBYmR2VEFBSEF1aFJxWkNHb0JIMTU?oc=5"
+            },
+            {
+              "source": "GrowSF",
+              "title": "Anthropic and OpenAI Back $240 Million Housing Fund",
+              "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQS1ZFajVPX1I2OW1UeE93M0o0MGJDWUx5c28xaFhBVm1FU2FlQkQwYUhRM3d4WWw3TEZ2TjM2WmtwNTNNWVJNQnZ5TU9zMnc2Q1c3UUUzUDFMQ1V4VDdtRDhhZUd2OXNrNXNESVJvSW1uM01TeEdzRU1TNVJhUGNOc1kwS0FraXBwYWc?oc=5"
+            },
+            {
+              "source": "SFist",
+              "title": "OpenAI and Anthropic Pledge $240 Million For SF Housing, With Only 20% For Affordable Homes",
+              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZXd3YTNWWWdGS2trMmNadmtWMWdMN0F1R2dVQVd2OHBRS1Q5VklucUtBTFVOOU9qNlFKSEt3UGNyQ1VNNU52OTI5UWtkREJqNkZJM29KOUNQWEVOazg0aXVlbFNwbzlyYnlpS3RVbU5uc2pnNFBoMExSNl9UT1AyVml0TU9heF82WGdJNWJ2U2NoX3ZoNW9seTA2amZDdFRDQ1Z4MGR5QnNsRXlSM05qLWRQX2dleGJHNFE?oc=5"
+            },
+            {
+              "source": "The Business Journals",
+              "title": "Anthropic and OpenAI lead $240 million S.F. housing fund with Treasure Island plans - San Francisco Business Times",
+              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPajdtZlJyRUNGZThaZEx0LUpzdTBCc21NYW1jLUNCYVVob1VuSlh6TkZYZEpMS21FWHZEQlFyMlFFLUZJOTE5OU5nV2dtaG1NWVRnejNNRldyTm5EcHVXdUFpS1VKMDluNWtyZ21mSDd0TW5oM2xiQlp5a2Y0ZmtFRHBENXRuQUZGRzBKalJISjNLMnp4RHFvUFZhZDdfTUIxTFFob09R?oc=5"
+            },
+            {
+              "source": "ABC7 Bay Area",
+              "title": "AI rivals OpenAI, Anthropic pledge $200 million for affordable housing in San Francisco, including Treasure Island project",
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVzQtemtJV2VpMnlMX2dLWUFOanFjbTgyS1ZpT2ZQM0lOdUt0elFUVjktYkFlbzBBRHdmSHVoUXhtbEw3aFdoTl9BUEdSd3JBMno0TnFuMjBRTjNUbzkwSHB0eHJLUlEwSC04ejdwTzFaUzhPYXNEVzRnVmVXT3M2amhkY3NtRVVDSjAzekFMZHJSYUdKWnVBdkgwYUxJMUtlMTROekp4U0xlSmMzMGUyTWVHVEhoRThIYUwxV0VRS2vSAcYBQVVfeXFMUEtzSHY4WG1xQ2MtTURKbVNoMGNSdVBCN0xQcFZ1UTJUcjBxYmlUYl9pVVhKQVR6bFpRaTdIV243VWw0Vzg3Yl8wNnA1d0o1ek12NFU2ZXFMU0hOVzFPbE9Ecmg1LVBoZFBrMmJuU2hoOFotaTkzd2QzWTJ4dUM4dS1IUndoNU1OWG9BWk1GMlNoTDFFa3B6NWdIYlhaUmtpMEt3dmdvLUc2cGpYVnZYa3ZCTHlvREVScF9rSkxXeWJTRDJoeFVn?oc=5"
+            },
+            {
+              "source": "Mission Local",
+              "title": "OpenAI, Anthropic announce $240 million S.F. housing fund",
+              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNd3g1cW01c2ozcWtRNjRjYXJ3RGtWX1R0SlViUUREblZXY3ZIZkVxd0JZM0JRNWdEMU1KamRXeUpmRnlXSmdGUGpQdHFoY3A0dXZlLWUzYmtvYTBia08yVUltSUZUaG5fYUdPNHNuOU1HdHQ1VXo5aFJTS0NfbGlWcjFDODBQMkEwM2VR?oc=5"
+            },
+            {
+              "source": "The San Francisco Standard",
+              "title": "Anthropic and OpenAI headline $240M San Francisco housing pledge",
+              "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNa2h4NjVEaEVjS2h0akttbmU4X1ZhUDgxRmx0aXZYNkRFYXVfV0k4MWdkT2gxTmVBRTY2a2VwZW5rYmNDQUVFaDA5SUZUSjJsWTN2VHk0MlFpanVCUHhMc0Y0NFd1RlV3ZS1ZeE5lbFlrY0NEbHdkX0ZKRUVqQTR6Vjl6WDM?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders",
+          "tr": "Anthropic, felaket düzeyindeki yapay zeka risk değerlendirmesini yükseltirken şirketin CEO'su teknoloji liderlerini eleştirdi. Bu adım, ileri yapay zeka tehditlerine yönelik endişelerin ciddiyetini vurguluyor.",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBCNWhtbU5vNU5zLWRjeDFNQkQ2Vm1JRU5qbkVCMFBTZnV1bkxWWHdFYVRGNlQ5QmpHVFNrRlExSmxRcGdIdllvZ1hidVg2T0lYWkYzc2dDSjVmWnVjLXRieWRibw?oc=5",
+          "source": "Forth.News",
+          "published": "2026-12-11T03:28:18+00:00",
+          "topic": "ai",
+          "coverage": 8,
+          "score": 23,
+          "related": [
+            {
+              "source": "The Business Times",
+              "title": "Anthropic CEO Dario Amodei says tech leaders misunderstand AI risks",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSVdEODRGV3htT3RvWlBzRHNacXRTZ01Kc2d2N1dGUzN0TUdQYUV4clp2MDhMYkEzVDl0MjJaYUpNc1ltLURCaDd6ZFBkMk1pb3l2OExZaGJScVdObksyVzZZQ1B2VlExR2RMenFOekpjcXFGdGdzTW5rVnZhcW9SV2k3dHNjVmZSWDFBTldMc20wMThDLVBPQjNpTXlPZFRCUDE0RFRobG9uRjlu?oc=5"
+            },
+            {
+              "source": "Sacramento Bee",
+              "title": "Anthropic CEO Amodei says tech leaders misunderstand AI risks",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE02T1JpbHBuRGdBSnNITFh5YVgwcms5dndCelUwNnA4dXJJNUozZF84d0s3MmhSWHdqcGFwc2piQk8yUHkxMTVPaVVYNjNoMXZkT0VYeldWb1ZJNjZQY1Q4M3NaS2ZSTWUydGc?oc=5"
+            },
+            {
+              "source": "Investing",
+              "title": "Anthropic CEO Amodei says tech leaders misunderstand AI risks By Reuters",
+              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQLWNTOGhZaGFqdXJIX21xZmc2M0RpdGhNdE5Mc3haeUtRVlBwR1VrRS13QkNfYUVoU2F4VG1KN082UlBxLWk1ZFRiaWdvQWZMLVk0S0M2d3FiZUgtQkZnSHZtZ1BBaktCNzZpTWxoVk5QZTZJeTN1WVZ6UHAzWTlGbEY3akNjOGZWYmRyUHd5WWJsek9SbFN2bGdpa3h0b0FLYk84cmFJWXRpaHlnU1B1RE5JWkxsVGZzdEE?oc=5"
+            },
+            {
+              "source": "NDTV",
+              "title": "'They Don't Understand': Anthropic CEO Takes A Swipe At Jensen Huang, Mark Zuckerberg Over AI Risks",
+              "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOeEUyNEpTX2hFVlFsUVAtSTdxUmRINTQwaWluZjhGTDE4MlBCblJwVVpiR3libGpGNmQydUJkb0xIYm9LWXBqSmtwSnk3QjBsRVNHcFRNbVk3QXJYV2ppcFU3TTJ6OEs0dmkyTkd5N3FuVmY3dk9HQTBZRnNLb2FxNlo1eXZQWF9wOEh5Sy1Wal9hVTFtUjY3OHBoUWFrODdLdUZWVUoyclNXanRHUVltemhvZmFFZ2tGMGpyNGtYZ3JfU1ZjZ0gzQU9GQ0MzLWw2S09OYkdINUFId9IB4gFBVV95cUxPOGR5YzF2SVZSSEowYjZLQkpjdTMxcXlHY2xWa1NMS2pVYmMzUER3SlRVdnJ4M1NqVDVYMlN1OXV4SEtFNjIzVTFHQ0lUODlhRm85X1lmbzhEVHdmT19XQmFCVlI2OEJjd1Z4TWQzMkQzandqVzlZaU1FREV5djlNVi1wSE5ZQ1duU0Q5SHJKbXMyZVNxMFcxS0JOWjFpVjV3RURTSkROQXppcjg2dHVwYkJUbFhQMGF4dzJPZEoxcTlEUzZWdDUtUVlYRVo0Zy1oR1FJY19iRDhOajZxVWw1eWhR?oc=5"
+            },
+            {
+              "source": "Benzinga",
+              "title": "Mark Zuckerberg and Jensen Huang Don’t Understand Complexity of AI: Anthropic CEO Dario Amodei Says ‘This",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYm5UVTRJa1BLLV8xTzJCSUV5enF0aVBCZmx1cF9vU0piNUFtWGVJbUhENjdoWUJqaldZVS1EQkpuSWEtYnNnblI5LTN4N1c3Z1Y3T2luS3VNbzhNSXB0Zk85OFo2elpXVmtGdkU3VzFZeHdSMEVmRkRjelVSMnFLdm53Vmp4QWYyQzEzYVFsNEZkcU0?oc=5"
+            },
+            {
+              "source": "Realtor",
+              "title": "Anthropic CEO Dario Amodei's Home Life Is Unusual for a Tech Billionaire",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNd3cyRkpjSmdUZ0ZWRG8tQjBIRTZzVXM1ancyeHgzTkpDeHFWcFhJNDVmR2NJQVFtWTUxemZIdl9FY1lzRDY5NEE2RXJDNHo1YlktNkFCUF95VkE1c3BRRGlWNlBlYmg0ek53a0lpSFJKNzZjMjJnLWgyNDR1QWNkZzZjOTZwTVJYaFFmcEdZM0hoMjVF?oc=5"
+            },
+            {
+              "source": "The Times of India",
+              "title": "Weeks after OpenAI's bugging scandal, Anthropic CEO Dario Amodei breaks silence on spies in AI companies",
+              "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOQW05RUpzdzI2WUJ1NkFZMnJxNXNqaUw4OEpqQ2s4djk4QnBxWUNZOXVzNHlMTkhJSVIycDBfQVB5dHkwZmQ2aG12NUN6NnJoM2VHNFVKY2lqOVI3cV92R0FNcFNYYmFTMXpOXzd5Z3phQ1p5Mk5tUnZEbE00dXJxTnBET01oVE15SVd0eHhPeDVSRU9JcmNtYlhzUVN1OW9rclhCU2Z2LS1uRVJBV1dzSGtWaEc0VUpPamFqd19VeVRmZnZPeGZ6ZU9teWxFUW1DZGpfNmFaWmM2NmptVk1CUUl2MjNzRXVuQ1Z5UlAtT2RJckF3V2RIai1kdzRsRDRzTEljeDFJd1BkOURVUUhBYnJyc9IBmAJBVV95cUxNNUdoUkFtR1g4RmJ5WEdHLWJSSUozUXpXc3FvN25ydWJwSXh6bkdIU2VhSzcycXRCTWdCNWwzRzlmWENNZDI1bEYyR3N2NElLSG0yRS10Vm1nQ3VJS2Q0OElkSXVYdUs3andqZ3l4ZmdlXzJnNE5JVk9WWWJUSUpXZDAzQWFaSm5FOGZwU0pnZU9GMldYdmRxekJER1hXMTN4WEVsMzUzZ2xkX0dHRzNQTktxRElWY1BTNTlCbnQ0aUl0THp1akhjcGYyeTR2YkdISTVoWDlWVUt4Vnh6Q1V6V0p3ZER4UG1VZGNuX1RyT1dBTE9JcENGdjRER3A4Uko4cUh1RzYyN3Jjbi1sVXpZX29KQ2MyRGNX?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Anthropic says catastrophic risk from automated AI research now 'uncertain'",
+          "tr": "Anthropic, otomatik yapay zeka araştırmalarından kaynaklanan felaket riskinin artık 'belirsiz' olduğunu bildirdi. Bu durum, otonom yapay zeka süreçlerinin kontrolüne dair öngörülerin zorlaştığına işaret ediyor.",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdzA2Q2pEX0ZhQVV6Q1hUenV2cDRUd3lmZXhxV0VkY2xMd2luZURqQS10RnhJYWFVUFY3NGtJX3llSVBLMkhTaHRLeDdieldWdjhQbUwyRU5iOXJZV3QxblJINzVIVnh3U3hCT2NhdkQwXzRPRTdGZmdlZmxyTjJ2Y3FJeUpwQm04ZFB1d19kdWFtY2taSXJHTmd3ajg0bUs4eTZ3dllfQjdQQjNWMzFyRzIwd2d5M2hH?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-11T01:53:49+00:00",
+          "topic": "ai",
+          "coverage": 4,
+          "score": 18,
+          "related": [
+            {
+              "source": "Anadolu Ajansı",
+              "title": "Anthropic raises AI risk assessment, says security concerns cloud automated AI research",
+              "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdDdsemFiaUZyRlh1ODlXc19QcWVYU2ZSczllTk1iRFgwRHJaa1FOVURCRHVkd013SGU5SktYNm9RYmtlcUtacUt5ZTk1dlNXdDRaMzFVMWxtM09OY3V6azZobGFrSTQwTjZVMXpOelh6NWxUMHRNYjdwTU1TdXVOTzVfMWd6VkdwRjJZRFhJYnZHRmpENXBCd0RfaS00eW1kWmZ2T3pwQ1hZcHpfQV9MbWhJOHZxTHJ5LW05dVRzWjJSNnZTSkNr?oc=5"
+            },
+            {
+              "source": "TradingView",
+              "title": "Anthropic says catastrophic risk from automated AI research now 'uncertain'",
+              "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRGJOZm4xUFV4Y2tjU0VfMS1MOEZlTy1mXzBDNGdOQXctTmFEWVVyUk0yV1FiM0lzVjVOSlFWZm9jWUV4Rk5WQUVUM2ttV2JOSFRXQ1ZYN25CRXM1WFhoOVR1V2NOTlZVY0FBYU1EMk9uUm1OM3lpbXRibGRURjd2dEVsNjhKXzhCNWZZUzlhbUE4MTRSRDdvc3kyZ1lwZmZHdFB0RmswSVh5bGI2cmtQTEtjQ0RxMnFGUThnSGZFc2d1bXdWNG5QbjUtMVZBamROdVlBSmZqREVLSDQ?oc=5"
+            },
+            {
+              "source": "The Defiant",
+              "title": "Anthropic Says Automated AI Research Risk Is 'Uncertain'",
+              "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeVZfaURIaGNxcS00ZlFmV0pFUk53R2hYbXZ3TjdwWkFDaFVBV1hweFN5VWUyYTROdnRpOGFpc1Y4OUp5TFN3bkcxeUtmUERDQXlXc1VETEFad09zS0lCLWZoRzVJVUg0UGJnUUdXVC1xbXlSWVowR3RrWkI2Zi0xeGpZVFh3dDVOT09ZTjZxTDdPZw?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chips",
+      "name": "Chips & US–China",
+      "color": "#0891b2",
+      "stories": [
+        {
+          "title": "Nvidia Cuts Jensen Huang’s Salary to $1 and Flags New Risks in Filings",
+          "summary": "The A.I. chip maker, which has been under scrutiny over U.S. national security and chip smuggling to China, said “additional matters may come to light” as it reviews its business.",
+          "tr": "Nvidia, soruşturmalar sürerken CEO Jensen Huang'ın maaşını 1 dolara düşürdü ve işlerini inceledikçe yeni risklerin ortaya çıkabileceğini bildirdi.",
+          "url": "https://www.nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html",
+          "source": "The New York Times",
+          "published": "2026-12-11T01:27:12+00:00",
+          "topic": "chips",
+          "coverage": 4,
+          "score": 23,
+          "related": [
+            {
+              "source": "The New York Times",
+              "title": "Nvidia Cuts Jensen Huang’s Salary to $1 and Flags New Risks in Filings",
+              "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQ01GOW9xYUgxeGlYdnNPamt1ODZFMjR0cUE0c0lyeFNhby14aGE3YkZ6X2NoTzBueThNM2JjWVgyQUZDRzNqNWNiTmoxbzBSVUpEOGVMM1N4bUlDcUZjQk8wOXFvR2FqeXZSRTNERXZsVHFrZXFVY1pKZGItZUdnTExIT2VVUQ?oc=5"
+            },
+            {
+              "source": "South China Morning Post",
+              "title": "Nvidia cuts Jensen Huang’s salary to US$1, warns of penalties linked to Taiwan shipments",
+              "url": "https://www.scmp.com/tech/big-tech/article/3377532/nvidia-cuts-jensen-huangs-salary-us1-warns-penalties-linked-taiwan-shipments"
+            },
+            {
+              "source": "BBC",
+              "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+              "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "Los Angeles Times",
+              "title": "Nvidia docks Jensen Huang’s pay to $1 a year",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZWx6SU1Zc0NFQ3dvQnFmSEVFTGZ2SWlJYkhoYmdJTVRmZmx2ODJCYl9YWEhuOExqWjQ3VkJWdGlsaUh1M3BtSE0tbGNVRUU4NDZnellBa0FvNGd6MDBuU1hGQjI4MWc5RzZ2V2QxVGhKZFdyUU5DVmR1MWN4alVMWGVhbEtFZHpYV1hucEcwSkdLcjd4?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Nvidia-backed Nscale halts work on Anthropic data center over funding crunch",
+          "summary": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.",
+          "tr": "Nvidia destekli Nscale, yaşadığı fon sıkıntısı nedeniyle Anthropic için inşa edilen bir veri merkezindeki çalışmaları durdurdu. Bu durum, Nvidia'nın tasarruf döneminin projeleri doğrudan aksattığını gösteriyor.",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMFdwQ1hZNjZFSll1OGNwYk90MmV5YnRPX25YMkJjTG5EWXdQSjdqekJocWQwS2ZYbXJVUHN5bXdla1dlbkdBOVdmd0tfSWU2a2tHeEJvMHdPQUM0bHVmajJEQXB6NjlaVUpJb1BoaGh1RF9TU3Y5MkxJazhpcTlNVThxSXV1eUc5LUVnSWQyZ1NkWXJfZmFOWWR5WlhqWVg4R2pxU01KNWctZ2JaYnAxMmppTmZTVFhDN2ZNNw?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-10T20:10:31+00:00",
+          "topic": "chips",
+          "coverage": 6,
+          "score": 22.3,
+          "related": [
+            {
+              "source": "Bloomberg",
+              "title": "Nscale Pauses Work on Anthropic Data Center After Cash Crunch",
+              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOXo4WGZTcUltZWlqWmhxTXQ1c2wydWcxZjJSWTRLNGhQVDBLLXYyNVllazJya0ljTmtlcm04ZGVBQkhEdGNEb1pLYmZSWHlnVHk0bThrNkxfZmdvei03VVBPYmY2N01PZENGWlRqd0FHcGc3dEdmT3BYR2xkLTZEa0lHNTMwMVJIaXV0NTFyUklGOUlMenZCb2hEdnk2SFlHVWEwRmFKTDRBaDJhX2hOUndSZEU?oc=5"
+            },
+            {
+              "source": "TechCrunch",
+              "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+              "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+            },
+            {
+              "source": "TIKR",
+              "title": "AMD Sinks 7% on AI Financing Fears After Nscale Pauses Anthropic’s $45 Billion Data Center",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQREFja3k3Q2pRYkVQT2lpNzQ3VEtfdnpUektFcVo1ZjhyQnljUm5MT0dpUy0ybUFEZzJ1c2JUYVdCZGFsZ1lqaTkySlhqYmF4YVYxc2t5V29FcW54WHlaZnA1MGV5WDZ6a1MxVEtKM2d1eENTOUo3c2h5UW1rdU5WWWhrMU9ROVNrMG8wY0NPOGJDdk5aRGliR1hEb1Y5eVN0Q0FYTVVIdFlLSUZlUzZjeXMwWQ?oc=5"
+            },
+            {
+              "source": "MarketWatch",
+              "title": "A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction",
+              "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPd0dSUl82eEN2UnQ1VFBTOUVGV3o5ZHh1cjZWOGMxbzJVQ3hXTzczWEllZ1NWVzZ1NEU4OUtiZmJFWTlMbFdOV1Fzbi1yN0RzcVg1N21BSW92VHVlTVlHQkVRbHlBaVloX3ZDaTdZTGtYcENLSmdyRGU4b1FYZS13Ujh5MXc3YWhzNDdWdVRFY1Z4LTJtZl8wQmZ5enlCa3hNQVVWVy1IMllKMUl5cGI3enNZcFdRZnVUOTZxNmdkSzFqUC1MeGhzaDZrRnVzSlppLVEwUFk4MzdXUkVkRUVMbXBVMTIyZw?oc=5"
+            },
+            {
+              "source": "Yahoo Finance",
+              "title": "Nscale Is Pausing Construction of a Data Center That Anthropic Had Committed $45 Billion to Rent Compute From. Is This the First Major Crack in the AI Trade?",
+              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZmVFR3dDNElxSms4MG9rb3F0cTBleS1PQjZTT1dZZ2E3UnpSRllRU0hWendtbXpLQ2k1eGZiaUtmdUN6U3BFY1JyOFY5RVNwU3JQZVB4aDZKeWphbmpkQ1VhY3FXQTJNQ3lfblN5VUQ4eUQyZEVHWkpVdktzWks2RE05aTNDZzdJSmFreG13eU01U1MyNVB0QmpVbl8tQm5ySzc1dzR3?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Nvidia’s Stock Erases Gains Since Jensen Huang’s Return",
+          "summary": "The company’s share price has faced pressure as Congress stepped up scrutiny of Mr. Huang and the company released a delayed financial filing detailing new and daunting risks.",
+          "tr": "Kongre'nin Huang üzerindeki denetimlerini artırması ve şirketin yeni riskler içeren gecikmiş mali raporunu açıklamasıyla Nvidia hisseleri Huang'ın dönüşünden bu yana elde ettiği kazanımları sildi.",
+          "url": "https://www.nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html",
+          "source": "The New York Times",
+          "published": "2026-12-10T22:39:27+00:00",
+          "topic": "chips",
+          "coverage": 4,
+          "score": 20,
+          "related": [
+            {
+              "source": "The New York Times",
+              "title": "Nvidia’s Stock Erases Gains Since Jensen Huang’s Return",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBFSHBSdEZOc3o0UHJHaF9BZDN5S0tyN3YxSXBLT1h1SFVfQ3hzdkRaWDl4NHI1R21KaHg5cEhwTHUtWjNaZG1Ib1VWUTg3UkRPM0FnQ1NubklrMU1kRE9FRTZxdUpWUDN4Rlk1VjFwZ0NucjhJeDhiLUs5UDdweDg?oc=5"
+            },
+            {
+              "source": "MarketWatch",
+              "title": "Nvidia has lost nearly $1 trillion in market cap since Jensen Huang’s return",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLW1fVUVHdUFibUZ1cWpIVnd3c1NHVXU3N2VHaTVKZUp6RDZNTFVqTTZxVEpvWFhTNFlqTWhKVnRIZjkxcGxncGkzX0N4M3JPTmVsSlY1UFVaOVhiYnVSTFJkUGxYUVdKTEU5b21iT05FSG1rWk4xb2FGV3cwQnBuOG5KdUQ1VHZ6YlZDdXpQYXNBTFdjLUZWSWJCeXQtY19fMFp0MDZZd25lYjJSZ1EybGFmcjJIdFFC?oc=5"
+            },
+            {
+              "source": "Barron's",
+              "title": "Why Nvidia Stock’s Jensen Huang Rally Has Faded",
+              "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9MREhJU2dPclhOUzBjaTZqUDRIazRQbFlIX1E1dzd4ejR4bWx3VFc2RFZudy02aWJ2YjEwcnA0OFF0cGdVMmVKMHg3UE05T3NaQ3Q1TVNCTGhIOFhjT2VSVHN5Z3Y3dmZZLW1uLU9za3VkdEd2Sl9nUE54d04?oc=5"
+            },
+            {
+              "source": "Benzinga",
+              "title": "Congressman Sold Nvidia Stock the Day Jensen Huang Resigned, May Have Lost 30%",
+              "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYVUxTmktSm1QME05Ylh6dUpXalNjT3FGLWV4R0sxOGhtdW9YUDhoY29NN2dRLTZUUFBuMjlUd01yR0l5c0ptTDNYcEdJY1JBTUFCZGhhbzNrcmw1X21LNGdlVmkwcHkyMTFnS0ZnNTZFTzd4ek9Mc3BJVy1abGh3WGdKYVZlNzVWTlZVQlJMaXV6Y1l4VndKR3hsaDdGT3hjOUU3YWVVZnpVMzhZTy1ua3U3TWxPNGw5QlljRENBY1RWZW41cG9jbnJn?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Nvidia CEO Jensen Huang's apology does little to calm roiling anger on Capitol Hill",
+          "tr": "Nvidia CEO'su Jensen Huang'ın özrü, Kongre'de şirkete karşı yükselen öfkeyi yatıştırmaya yetmedi. Bu gelişme, yasa koyucuların şirkete yönelik baskılarının kararlılıkla sürdüğünü gösteriyor.",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRFBCd3F5YTZEQTFzaGswRzlVUHE1dmdkWjh2cjlEX05rSVpDOWN2dFNFVFZ0elNZRTd6M1NtQWctdTZFZXpJTUxGR0MxNnZVQ2QyWVpyRmdNNmhqenZSMmdwMDRnTk9kMDRzV3N0ak5SVk9qengwWHd3bE85aDJjSkNKemlRWWpFOW5fQTBvNFM0dWJfR2l1cHRoLTZXRGNPbnpYN1IwTy1nNnlYc1FnbUJYU1IzejgxNUdSd0d1MTRnWm1YeTJ6eG9QS04tUQ?oc=5",
+          "source": "The Washington Post",
+          "published": "2026-12-11T01:40:24+00:00",
+          "topic": "chips",
+          "coverage": 3,
+          "score": 18.3,
+          "related": [
+            {
+              "source": "Sentinel Colorado",
+              "title": "Nvidia CEO Jensen Huang’s apology does little to calm roiling anger on Capitol Hill",
+              "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQb2hsNF9SVVhBZS03Zi1kUk1hNFVId054WERiNGRCXzA0SEFGdWtZMmM2VDNoeGxKMml0YUFOZlVvOTNfNUVZU0syRHZlYzZrbUptV3FFQWE0TVB1OGJtb1pzd3Fsd05DTDJIbzREcXVSM0o3VGlVeWF4WmQtMEp2ZEhLdWU1V3d5bWxPY2kwNWVtOUQxSnU1Vml2Y0xHWkMydkllVnROX01PR3NaaDZnSWt2N3loanFoekdVM3BQcjhBM3lIazMydU51YWw?oc=5"
+            },
+            {
+              "source": "Bozeman Daily Chronicle",
+              "title": "Nvidia CEO Jensen Huang's apology does little to calm roiling anger on Capitol Hill",
+              "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOZzE1MVBnTG8tM2tVcGxhX1l0RjJFOXNjSmp5YnFFNWg1MDNvcGNmcGMxLTNtTFMtNDhTWjRqUkMzeUJrNkVnaUhzaU1fVWxydzVYc2VEQW55bDRBQWUtTWtGc19jQm9vUFlVOGxlWVBIbE1DZGNYV2dSbWhfMXV4Y3Zhd0tpcHFLRERwcEdfNlhuRlZ5SHZmVUdYQWVOYWVJOGVZZC1QNGM1WFU1aWFLX01NX2xLUUE0dmRVR0pSMjFiVVJONE5FWm9VM2RqTjB3YnZibklnYUhjeThYSXFWVm5EeGJQaXh0REN5UHQ4N0dOeFVsbW8zN2hUcWVJcmlOTGxGakVISldXZWNLelk3Q0dB?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "Markets & Big Tech",
+      "color": "#16a34a",
+      "stories": [
+        {
+          "title": "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities",
+          "summary": "Nasdaq and Cboe are advancing issuer-led tokenization plans for stocks and ETFs, with Nasdaq targeting a Q2 2027 venue launch.",
+          "tr": "Nasdaq ve Cboe, hisse senetleri ve ETF'ler için tokenizasyon planlarını hızlandırırken Nasdaq 2027'nin ikinci çeyreğinde bir platform açmayı hedefliyor.",
+          "url": "https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html",
+          "source": "CNBC",
+          "published": "2026-12-10T20:59:16+00:00",
+          "topic": "markets",
+          "coverage": 2,
+          "score": 14,
+          "related": [
+            {
+              "source": "The Tech Buzz",
+              "title": "Nasdaq, Cboe Race to Launch Tokenized Securities by Q2 2027",
+              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQURlZUpuZGNGN3hVSVRxWmNBWGxHZjJWRnZ4QUJINjVkSndtQXpXajhDRUIwWHM4MlFQUmFUb2lNdjRCdmktZVdMOW9uWi1oTDVna21oeEpYVC1oako2aXIxa0owLUVZOUFQWXRCUUtSMWQ1OWZrbDUxcmY1YU9qVnRhck1QOF9pbXU2WkY5VE9vUUpSUXc?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Nasdaq, Dow, S&P 500 Futures Extend Selloff Despite Cooler Inflation, Nvidia-Led Tech Rout Deepens — Trump Slams Fed’s ‘INSANE’ Rate Policy",
+          "tr": "Düşen enflasyona rağmen Nasdaq, Dow ve S&P 500 vadeli işlemlerindeki satış dalgası sürerken Nvidia öncülüğündeki teknoloji gerilemesi derinleşti ve Trump Fed'in faiz politikasını sert bir dille eleştirdi.",
+          "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNNTNtMjlqZEdLUlZuTUxnd29UR2NicmcyTTVMMjQ3YnpUZ0U3aTNYNGlsRTROVHZTQU90S182MnljVE1hNjVvNzhmaW1pbEdydUEybzY0Z1htUmVVbExfX2xWMXd2NmFQY0RqcU1WZmgydUUtZFhUUk1hNUJpX3hvVExqTldrODJWeW9KbHdiTWtIXzlpTEFZVHh0ZWFnS2VpbWQ2cTZXem9MS2I0V3hIRzJQWFZLNVVKLXRPaFB1dThjb0tZbkQ5dWVyRDFNVHJCRldKOExtSFZRLVlqY3lUOGoxMzl3d19NaEV5MjJSbHFqaHV2dWNtMDEteTZvbFpaSEpHbUtGckZxUm9qOGdTNEo5Ym9VTmV6ZFV6d05R?oc=5",
+          "source": "TradingView",
+          "published": "2026-12-11T02:49:00+00:00",
+          "topic": "markets",
+          "coverage": 1,
+          "score": 11,
+          "related": []
+        },
+        {
+          "title": "Tech Stocks Sell Off Sharply, Pulling Nasdaq 100 and S&P 500 Down Around 5% in November",
+          "tr": "Teknoloji hisselerindeki sert satış dalgası, kasım ayında Nasdaq 100 ve S&P 500 endekslerini yaklaşık yüzde 5 oranında gerileterek piyasalardaki baskıyı artırdı.",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORW42QkM3X0FYODN0TDJJTVlCbWJfa25YZzd3eWF6em1ZcXh5OVVIUXA5TU5XdFRGX3c3eVhrZlRHbGRoWFNvVzBaMV9na1BmUkZpWG15V2Y3aklrN2VrVVBZVWlZY3kyVmtsSk03T1ZzZHZqVi1VYThPVVlTdFBicnUtcngwRVBa?oc=5",
+          "source": "Wisevoter",
+          "published": "2026-12-10T06:15:00+00:00",
+          "topic": "markets",
+          "coverage": 1,
+          "score": 9,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "software",
+      "name": "Software & Developers",
+      "color": "#2563eb",
+      "stories": [
+        {
+          "title": "Developer's Open-Source iDroid Boots iOS 27.2.1 on Android Phones Using Arm Processors",
+          "tr": "Bir geliştiricinin açık kaynaklı iDroid projesi, Arm işlemcili Android telefonlarda iOS 27.2.1 sürümünü çalıştırmayı başardı. Bu çalışma, mobil işletim sistemlerinin donanım sınırlarını esnetiyor.",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1aVEpXby13YlZWV1hzSXYzajcwYzdZNl9xUXlZaGZYUk1SNGZJMTcyd3Z3bUwzQV8xYTZIQVV2RV9fb3N3eGlSWG4wMElRQm5IMUdqVzVDVzJJejctWnJaT2VvZFB2YVJXV0syYzVTTEJSZ0tnVldPZA?oc=5",
+          "source": "Wisevoter",
+          "published": "2026-12-10T13:44:00+00:00",
+          "topic": "software",
+          "coverage": 2,
+          "score": 13,
+          "related": [
+            {
+              "source": "MacRumors",
+              "title": "iOS 27 Runs on Android Phones in New Open-Source Project",
+              "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE01RGhVaFNIV2FGSzlRVkVKV3ZkQnFBRFlsVlVkRkhLTmdLS1NWOExacF9ZY2JmYnZoWGNyeVJtdnIyN0JlbGlGcFozNVVRMTZYOUw5bExXREFPZVdzREJKa0JYT25Gcm1KRlpMVktFTzRpUEJickZvWENvdlg?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Microsoft's GitHub Copilot App Now Edits Word, Excel and PowerPoint Files",
+          "tr": "Microsoft'un GitHub Copilot uygulaması artık Word, Excel ve PowerPoint dosyalarını düzenleyebiliyor. Bu yenilik, yapay zeka asistanının geleneksel ofis yazılımlarıyla entegrasyonunu derinleştiriyor.",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdFdyQTM3TDBHbVB1WEpIczBJXzFpUE11cjNuYTBXOFhpWGE0YjhELVFNMC1CZHM3Q0MxMzBNQjBJbHZ4OUxHWnltaHc4NUFqN2FvR0tvemQ2UmRWY3hCQnYtdHA4ZnE0dFp0bW9GUVZGSjB6UEN6eU45bDhPNFpBeE1QOA?oc=5",
+          "source": "Wisevoter",
+          "published": "2026-12-10T19:11:00+00:00",
+          "topic": "software",
+          "coverage": 1,
+          "score": 9,
+          "related": []
+        },
+        {
+          "title": "Proton's New Open Source Coding Agent Runs on Linux Too",
+          "tr": "Proton'un yeni açık kaynaklı kodlama ajanı artık Linux üzerinde de çalışabiliyor. Bu gelişme, geliştiricilere bağımsız ve esnek bir yapay zeka destekli yazılım geliştirme ortamı sağlıyor.",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1fbG92SG5MSzNyTE1GazNNRDJYcHR1WjItUldwQThVTjRTNWllb2FUSTdyUkNsNTd1clVWSkNxTV96bGotVEJ3REIyNFV5RmZRRzJma3lRYmREQ1pLcENmdmZoRQ?oc=5",
+          "source": "It's FOSS",
+          "published": "2026-12-10T12:00:47+00:00",
+          "topic": "software",
+          "coverage": 1,
+          "score": 9,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "name": "Security",
+      "color": "#dc2626",
+      "stories": [
+        {
+          "title": "State Unemployment Benefits Systems Are Hit in Cyberattack",
+          "tr": "Eyalet işsizlik maaşı sistemleri bir siber saldırıyla hedef alındı. Bu olay, kritik kamu destek altyapılarının dijital tehditlere karşı kırılganlığını gösteriyor.",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQR1NraFhRenA1MXVZdGQwNG9VTHlnVlFlX2tVWHY3VmpzdHYxOFNyT0YxVVc5Z1VEaWo2VjcyMzVZZ1NITVpEUzVoZ0tObk5xUU1OOWYwSEloOUpkZzZPQnhuVy1sUkhPUjJUNXNGRlRETE83RGZ3OHlIeVFwcHBQSjNSRW51SUJwcC10ZTAzSQ?oc=5",
+          "source": "The New York Times",
+          "published": "2026-12-10T23:37:59+00:00",
+          "topic": "security",
+          "coverage": 23,
+          "score": 30.1,
+          "related": [
+            {
+              "source": "Business Insider",
+              "title": "State Unemployment Systems Go Offline As Officials Probe Cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNU3hxdXJENWUxTlBUYkh6QXRESE9zQi0xaVhNLUd1aGwyNXpqMVlVVmRlZldWUENuMloxRFlWWm9xRFo5aXJoUjBfek9ZMzdLVV8xRHp6aExDQnV6cTZfMGxfSTROT2RvYjAweFU1aHBubklmcC1vTXhyQ0hiTmhfei1RZVhsNzRUZW1vV1pZRE0?oc=5"
+            },
+            {
+              "source": "ABC27",
+              "title": "Pennsylvania among at least nine states targeted in unemployment system cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQ3hzMDF5NnR3VjYzZEZFWHNoNHJDWHRBMFNIUVlvM2NTWVVZRFhtTWd5b0hTd1hRMEZOdF94aXJyVThlVzV2VHFQVjRJa0FuOXI1dXZpTEhWSDdNQmctRDQxd2dTWU1xNDNVNzN4UFROdEU4U2o5VnFSUVdhV0ZOSk1oSXA3dmZrbEl2bzFLdGQ0dTNhY0llLWVtTGpKeU0xOGVTcVJLR1FSZXJvb3Y1YUdxRnRfTC00TDJz0gHAAUFVX3lxTE9LQVFHd3BjWDBqLUdqOFVkZDJQRDcwQVlXVXdQVHJ1NDBaQXg3SERGOE9lN3QxSTJxRDdxbklLN0FqYmVHNkxrM2tHY1ZGOVduNjBGNFlseXZYZFVTTUxGN0FCZHVfSHpEUlRLYjRzRXhNdUpXZjdSRHVVdnhSeDFjdVV1SXl1WVh4WWo1dlgxYmxmX1JsOTB2SlJ1UHR0RTQxeHVoeUU3dFp0eDY4WVhzeTA2M1RFeXFJTk5WWHRScw?oc=5"
+            },
+            {
+              "source": "Truthout",
+              "title": "7 States’ Unemployment Systems Down After 17 States Are Hit With Cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTzZkUE54MUQwbTM0ZUp5ZlpWRVlqbUdyaV9MZGVMQURjR19zZFV0eVpFRzlvZjFaTi0yZVM1eDZVYXRpb2pONU5BYWZXNTNuVVVwbFlhc3hlRjNWZm1ZUUdsR1RZZ0VNNXlnVVlYano5cGZOWDZSMmp6SWdvVkhwenc1X18yZXhUMHN4QXhESmYwemw0MHR2ODV5ZzNZYzBRRkxJeDVtWEpqQQ?oc=5"
+            },
+            {
+              "source": "WGAL",
+              "title": "Pennsylvania among states affected by cyberattack on unemployment systems",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUnczV2otcmxTaGkxV1ZKVmpSM055V3F0QnAxMHYwaEozNk42andtaTdFNldFQ09EaG5MbU9zX3lxdmhxNUZDWkxxRVFLUER2UllWZ0laOUF2ZTAzb05TMWt0UFJYdjR3Sjg1cmFlUG5pMUlEX3U2V2JBYl9hVlNDWHhYVHZrb1BHNjZrYTZOS3lUT0V2NElwRHBGbTgzN0FX?oc=5"
+            },
+            {
+              "source": "TheGrio",
+              "title": "Suspected AI-assisted cyberattack disrupts unemployment systems across at least 17 states",
+              "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQTZPTk0yODNxN1VLM1k1eHNMRWU2UlJXa1otN1RGcXBRVHppUTNkU0ZHeDVJbUJhT0pIOTRCX0cyc0d3aDhWQ0Q3U1lfdXphOENqUTBaY2l3QmFuY3p5bDJFNnc0dHpTNWRLOUNQdEZNV3lrTmwtTDRub2NoY1NVR1VEbDk?oc=5"
+            },
+            {
+              "source": "SecurityWeek",
+              "title": "AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says",
+              "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUm1IdDBIdEVNajFfMnVjcy1IUjR0YkxRMjB5T0dBUmtVRlNGYUxMRnhrZHZaZlhmdGtUNTZjS19vRjVWYXBsRV94OVUwUXBwRHJsUjhCQk05T0JyTFJPcDR1b0EwYy1GR1ExRVlLUEdwWFVVdWYyMUJCdDZ4bU1JZml4QWJXblFtWjNfamZYb2tzMlRtOGxBX3F4RTcwWVVCVDRENkdhX3pDdGU0Z1BnTFYzT1dmNmtnMDBzUFFTQmlPeE5K0gHKAUFVX3lxTE5QMjVwZlZ6OXNNNkpRMUszSnFBeV9VLVlKUzZ5aDJMMnZLTENma3gxLTlMZ3h6RXlveDhEN1RSVTdrTHhjdzNield4WEN0OGw2TFl4cVRub1BMbHAtS29GR0lIdTFzNkRFQTljMDM1TFpEUnV1anRiY2xmYXVWNlRMcDdPaXNEWUZsaFc2M2JEUXFCa0ZLSkl6UHdaTUNMWE9uRURXRURkQ2pZRVdYalBLaDFFTUw2Y0c5UThlLXczYlhrT3lCNm5pRWc?oc=5"
+            },
+            {
+              "source": "Reuters",
+              "title": "Unemployment insurance websites down in several US states after suspected cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVFZJNjQwWjE0V2lQYTkwenhISjNtdXNhSTkxc2dMRVdJYnd3SURQcDdzUUt4bEItN0RGN0tTOXZUejJsLU1lTVJ0NHZvdU9Lei1qdlhaYzV2VVF0OWs0MnhGYVBBeVViZTV5VEZlRmptZW5BbTdFSDNpVEwxQ3pWTFBCSUVRclZrczNLMUlLR25RQVRmYW92Y2hzbS0xZm0yNS1MMkpyUjlfWVBZUTcxSHh5U29rVXdyenVIbnJ5R1Y?oc=5"
+            },
+            {
+              "source": "CNBC",
+              "title": "Unemployment insurance websites down in several U.S. states after suspected cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSUxfZ01rZklURUFXNmlsZHBpczVDcW9ZT0lTWEdiTlp3WVd3bzB5MEVCNmR2TjFieDdiME9PRGdLQkdhN1BVVjZvb0pzeXdveG5GQmU0TmxTb1hoSDBFUE41N1NkM1p5dXE3enh6VHdIVGFxRFNkZ1B4bTNRVEN5bURvMUNPQmFVQ3V2eGNEa3NOSDJtRzVOcEFZNTNRdWE4eFIxS0VJSWxndEJyWG5HWkhESnp4alpGWUR3RUtZd9IBxAFBVV95cUxObTE0T2x0OGJzU2JYZGZtNW9SVFo3bkZmRTBQQXdLVG1malRoc0JlX0gyTFZFU2Q0R3pmdkVXaE1kSVdJdndzWDFpSTZFUjlqcExlQlFBZDZmOWZnN2h0V1lfQjZIQ3ROUDdHdURjNTU0X3hQYndGME53TXR3NmVpOE1KRmhCemxoMW9iRjNzRlg5dW9YSUg5Vi1NYkl5Yk9HNmRhUjNZUDQ5RHF5UXQ5VjRGb0F3US1qN01sUGFBZU5BRlpx?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Nestlé says it was hit by cyberattack, impacting some consumer data - ABC News",
+          "summary": "Nestlé says it was hit by cyberattack, impacting some consumer data ABC News - Breaking News, Latest News and Videos",
+          "tr": "Nestlé, bir siber saldırıya uğradığını ve bazı tüketici verilerinin bu durumdan etkilendiğini bildirdi. Şirket, saldırının yol açtığı veri güvenliği ihlaliyle mücadele ediyor.",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUFJPMVQ2bkE1WG5lMkRURmI0RDRLcDBYS3U4WGswTk9xVWlRdktHc3ptYnB2cHc4WjkwamF2bDJSS3UtVFBMRUs5Q0YwQ2FVZzNNdEZma2lNMlZMMThsSXpFXzdJSGVBQXB4QUE3cHRoeEtXZTRnTkY1Szh1bHI1SExrbVJQQ3h3R2hCejI4T2Vsd9IBlwFBVV95cUxQMzR1a2hnVVZtVFA2Nzh3U09aMEYwc0J3VXN4aGxRbklmeE0xTi10eUlOc1dwc0w5WkVaVmxJZWw0R3JhNi01MTd5S1BZajNOakt2TjBWQktXOGI1RWdQM05KcE0yNlFHZThBZHFyajhhSWd0dGd2UGJqbHhzQzRsQ28wRkxaa3pFY2pDbnlmVl9lcU96cWNR?oc=5",
+          "source": "Breaking News, Latest News and Videos",
+          "published": "2026-12-10T16:08:54+00:00",
+          "topic": "security",
+          "coverage": 9,
+          "score": 20.7,
+          "related": [
+            {
+              "source": "Rural Radio Network",
+              "title": "KMOR - Nestlé says it was hit by cyberattack, impacting some consumer data",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQVJkSXhjV1p6LTc1anFrd1hMbk9qYUN4X0R1MHRsY2lUeE1zT2dhc19ENWNYUFlmMjdfWkkxVXhfTmdSWGlIbnBySGtYWHBkRGZtX0ZybkdkenNxQ3RmRGQ5T2VLZDQwSXU3UHlsT3RrUUkybEJpZUdMNW1rZzFoZ2RjRXVvb1RFVjFmX0Rjc1NtUGp5WUYxQ0R4aXczRFJLSjd0a2pCY1V1ZWlXbjNGcFEyUHEtNi1B?oc=5"
+            },
+            {
+              "source": "ABC7 Los Angeles",
+              "title": "Nestlé says it was hit by cyberattack, impacting some consumer data",
+              "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBYTUlUZHVjdXVmVmpneTFFMUFqRWhlMy1ja2J5QXBMZFFOajgxcVQxQmZhX2FqeWo0OUVFN29VVQ?oc=5"
+            },
+            {
+              "source": "FOX 26 Houston",
+              "title": "Nestlé confirms cyberattack exposed sensitive employee, customer and partner data",
+              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZi1tVmIyeXhqZ1FFUHBxQXV3OTQwMGp6ZXBOYTdaT3R6OWFVRENzMm01Ul9PazVHb0ZWd1F4aVV3TnRqM1pfb2R3RjI0dUVYOE5jNTJjcEl2ODg5eVlpZjVtRmxFd2FwV3JHTXFyakhwNlRaQy1JSkFEWmlRYmZwbFMxVnlHM0Q5bGdmaWhxRDR5S25TZ2E2VVZhZ0xSZzF0VlZud2o3WlYybHBRMk5r0gG0AUFVX3lxTFBLY0hYM3UtbU9uSzlkRGlqWmp3dVpmeTRLclo1ZGNjX3V6OEs4OXRzcDA3RU1NLU9CaUNIbHVuOW5ZdG0xUU9rMjFtWWNZME5GM0F6OFdlMF9FcFg1NFJmQzNYM3RyWU9VRGhTMVk3YnEwYnZWaGZhbHhmWElqLVA3b25HTUxnajcwLU9qbkFJT1c3eGY0RUNVbldKcVZlU3dvVTdkNkR0NHJLamtoSVlBTHVsMQ?oc=5"
+            },
+            {
+              "source": "Mexico Business News",
+              "title": "Nestlé Confirms Cyberattack Exposing Employee, Consumer Data",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRHd5RGhoOW5BcjFLZnhyNW9yMk5XbGdKVkZ5YkJtenY2Y21OUk5INTJuUl8wOWZBQW9IdFdyaElFVUFDbGRGdXdqN3BVRzZCWG1QWllmaENiUzVhZTFQUU52TDdweXJjNXJ5NW1oamYwTXp3c3VvcWFvY2xFc085T0l0SW1ibmNVQmRpb2wyTl9JWlBSRF9hVl9sRVNnUFFyVkxwcGM3VnNVdw?oc=5"
+            },
+            {
+              "source": "Fox Business",
+              "title": "Nestlé confirms cyberattack exposed sensitive employee, customer and partner data",
+              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQb2c0aGpHWWc5TnJyRkNFc0ZzbjJaaG53QTdkOWFTTG1rRUpUaG9qbHFBbjhydlN5T040YTFKRUZNR0xZRXR3SWpwYnhTMmNrV214eG0telhCRVpGNkd4Wi05SGdnNGlhQkdFQlVEQ0pHSHJzUzhnUnRGWl9GbUZmNGhGLUlMMVpBdnJCVzVxNXJ3bU5hWkcxd05rZE5SWUZnVERvdnMxa2ZmREd6MXF2ZnNocUtyUdIBuwFBVV95cUxQRXhZNElER2g2V3ZTRlhKd2RRNmU3b3NpN2lfdU9Wczl2RjZ0RlJHamhzODIzZW5fM2lYZ1l6ZFlkOTZTOVUyckwxYnVPOTB4WExSek8tSEk3cGFSYnI2TFNzREdZelhDWGF1QmwwXzliM0p3Y0FrVjc1U1hfWU1VN2ZUbnVPMWJ6U0EzMFRKc3JpWXAzZTFYQ05OZ1hhYUpYMEhkazZyTTNtSG9TX2NjbmNYc0hYWGFCWmhJ?oc=5"
+            },
+            {
+              "source": "BleepingComputer",
+              "title": "Nestlé confirms cyberattack impacting customer, partner data",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTGNOQVZPajBmV3N2RmJtaTl3NDZ5ZEktaHg1SEo0Wld0WmY0aW10RDZjMzJVOGdPZkhLN3cwdWp4S0VGMllDRVliLTA2RmhnRzJxVENkSEdTMWRKaW82MnNjRDVvYWRnazFNTElPNzB1VnpiSTlaZjRnc2pTbnRFaWpOWTRMS25NQm1NczdiNDk0cTg5T05ieDF5cTNuSi1vRnRsNFBISFh5UQ?oc=5"
+            },
+            {
+              "source": "FoodNavigator",
+              "title": "Nestlé confirms hackers stole sensitive data in cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOWpvWkpDUV9DV1A3WkNqYU51cmZOWmJDRUtPZFRiRnBPcEFLSk9RelhmbkUzTVNJd0lldUYzZUlzbzVCSXp2MUhVOFd4NWZjNm9HYjhkNm9xb3U3aXN6OURrdktaREx3ajhnb09uUU1wUG8zNW5VNW9NdVpPb1lNQlkyUVgzcVBld1VwbXRBdkptOXllc243T2JuNGVNczhHdmVLeHZKT3lPWnlXekxLRXJlaHo?oc=5"
+            },
+            {
+              "source": "The Block",
+              "title": "Nestlé confirms data breach as hackers demand $80 million in bitcoin, monero",
+              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTFJ1Mi1JdUdtVGY5YjJHRkNvb1REM0E5a3AwS0ZlZE5uSWpsZEhRNG95QnBrWF9SY1ozSGZYWGJEdDFwUlFHdzQ2Wl9uN1h2bEJ2RzNZQ2pMZElyUXEyUTNZUFNjOFFaQnFWYlRLeUdxYkJ0TVpEVmNqUmw0bjhxOHZ5M3k5djRmeFdKVTcwb0c3b0k5MUt4R1JNb1pFX19wQlB3RURDRTJWdWI0UktPdUpUa2t3akJ3dUd5NDhhT2ZMdw?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Microsoft Issues Emergency Security Update For Internet Information Services After Confirming Active Exploitation",
+          "tr": "Microsoft, Internet Information Services (IIS) üzerinde aktif istismarın doğrulanmasının ardından acil bir güvenlik güncellemesi yayımladı. Yama, sistemleri hedef alan mevcut açıkları kapatmayı amaçlıyor.",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNRG9xSEpOTkFQcGVDNUctTTF5RFA4c0ZEZjFpQnRzdk9pN1BFQUd2c29GOWpTVGlOb0xjZ3diRkQ0U3VuQmFnTTFCYW9LeE5fbzZ3bThrcGp1dnlMdy11R2lGLVppalJUM0YtalRoQk01ZXFCclc5N0taWWJub09QNlVhR3FheE5KZW1id2liN2RWdEs2bzJyNnMwbV9BRU5HRkdKNDRGeDhHZFNZRmxZM1hyc19FQXdpMlhpNDFnWVFRelFOaWhxcGxhY0p6X2RKUnVkb0RtYUNOM3RadzB6VW51Mk5EOVdYOVI4S1VIRdIB9wFBVV95cUxOWGp2VFZhZTk3dGdUMF96RVU5cFJrTk53SXFraFEwODJPcUpobzN2MjJzejdteEwzUFNWTjY4ZS1VeE1hWEZVTVJNc2VzdTlSR3VCY2toa2F5QTU1UTc3WExHdVZfaUtkUEd2M0ZZdTJNV2Z5azVnSnNqcUtTajhORHdzbUNQOXVFdFIyRE1iUndBbHRJalhJR3lFNUI2NGxXdlFqR0IxUXAyLVU0Wi1qb0R4ckRjNnhNYkFLT2JCRjhHRTE4Q2Z3ZGpPOFhxT0lEMEtGckNjcFp1dkdjM2dzc0xTMWJyeXBCUGp2Yy04MzBtYWhuNGZB?oc=5",
+          "source": "NDTV Profit",
+          "published": "2026-12-11T01:40:56+00:00",
+          "topic": "security",
+          "coverage": 6,
+          "score": 18.3,
+          "related": [
+            {
+              "source": "Sophos",
+              "title": "Another Microsoft Internet information Services vulnerability (CVE-2026-105519) in active exploitation",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYndBek54N2ZLT0VMX1NPX29sN2VSVHR4US1RN20tTVVXR0NSZXFSQ3lCZVZ1YWY3T2tQU0FGaXVVZWVsNFBnb3JWbERyek1Vb3BKWVU3Z0c1OHFGVVZNeUJHRVhHNTdlckdmVVhzc1JJVnJmdF82MmNVNWd5QmVBcV9XOF9nOTNLdVZtNQ?oc=5"
+            },
+            {
+              "source": "Cisco Talos Blog",
+              "title": "Microsoft Releases Update to Address CVE-2026-105519",
+              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBHdXVhUEl6S1IwLVNtWDhVcHNDWkJzUURBa1EyS2o0MXFETGZobDhtS1A0VDVMaFY5MWZXSzlPM2g4dFFoc3hNa1VkUDNfS19yVHdDNTNLMnhGMkNES1Jsaktobzc4OWxJZU1BRVFvdHI0dE0?oc=5"
+            },
+            {
+              "source": "Security Boulevard",
+              "title": "CVE-2026-105519: Frequently asked questions about Microsoft IIS zero-day vulnerability patched out of band",
+              "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNazBHY0lwQy1YaVk2ZmxreGo2RTNSS1JvdU9jQldkdEV3VFdtSTMtNU9NZDBRcXotQXIzbVc2cUJCS2U2eVhsd0lEdHdZZTZ1bDIxN2NVdlhDaDNjamxaWWlJMUF3ZnBhM3pHMWM5VDJqS2RsbzFRQnZYZmxPTVpYRGJha255UVl0M3RuUTBmSWNOOFlHb0hzM0o0b1N6ektiek9xV19Vdm9rdWJ0Z3ZsREtyRmtMVHNmOHNPalRETzBwUlloR2tXSXJoMUNuS0x3eXJsY2xla21OUFlv?oc=5"
+            },
+            {
+              "source": "SecurityWeek",
+              "title": "Fortinet Warns of Exploited FortiManager Vulnerability",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOM3VTVjFBWkNhVW05cGZLR1pLQUxrQzh5bVk2MVUtbTJUcHJqYnV5bDY5cS1Wc1JOdlY0M0RHWk11blRuZjNjWkVpOFBVVlZnZ2tXVWVGaDBZNDg1TU9leDU2M1NEOGlTcXFyell0bGhRM2JPYkFqWHdWaFN1ZXpQbm5LZVFkZW9jM3dWQ9IBkgFBVV95cUxPNThVMmpSSFp0ZExDMjlWSDhTSTBkV2pCdXJiOUFhYjhQTW14alU4ZXl6b2pTUXZQbTk0MnRJSDMzeTNsZXVHWnk5SDIxRlNaeWw1ZWdyLWtNNV9LMHMyOGktOWNPTHViTzVvRXFxX1BHR24xdnI4bmh1UXhiVTVubUttZXh2YllKejJLMmVzRDJYUQ?oc=5"
+            },
+            {
+              "source": "The Hacker News",
+              "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBxYXBlZFNzclAybzBkelExNnNQNjhzUDZ0RGk4ZGVrNTFtcXV5UGtuaS1UeHRmeFM3RThWZ2tyVlVJYlZ3NlVDdjNyaFNxN0dBWGpleWhnbER5MWJTNzBxd3dYNTZNamltZ19RSzFvTjJtbzF3X1c5MGZiTGQzUQ?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Active Exploitation of Critical Vulnerability in Microsoft IIS and ASP.NET Framework (NemesIIS)",
+          "tr": "Microsoft IIS ve ASP.NET Framework üzerinde kritik bir açığın aktif olarak istismar edildiği bildirildi. NemesIIS olarak bilinen zafiyet, web sunucularını acil bir güvenlik riskiyle karşı karşıya bırakıyor.",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9RRTd4RFl2T1BGVEtDdHU5YTJnbHpCa1cxSzNaLXRyZ1RxM1J5WnNvdi1TMXJraWlZX3R3TzZhOEw0dmRzTE5Tc1YzeFo3WFRFQXhoczVVNmlWYlAwc2lnaHBXWFhSaElPc19xdF9FX2hXQQ?oc=5",
+          "source": "Cyber Security Agency of Singapore",
+          "published": "2026-12-11T02:58:28+00:00",
+          "topic": "security",
+          "coverage": 5,
+          "score": 17.3,
+          "related": [
+            {
+              "source": "Unit 42",
+              "title": "NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited",
+              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9pTUVIdDMteVNXbTFlZkNkV1VGUmNWRi1BdDJOUmVoWXhQdW9tdHk2TE1vdVUtMjg2MzVFbnp3Qmt6U3BjdHEtZHBIUmhBSDd0V1U0bThTd2NUdlpGWjZFSm55eVdmTE1hQ0ZsWEZ3?oc=5"
+            },
+            {
+              "source": "Securelist",
+              "title": "Critical RCE vulnerability in Microsoft IIS ASP.NET (CVE-2026-142748)",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBTOUJJZXlpaEp5WWgtMlh5UjdGdkZSZG9qODdEcmlYZHRfZkZmU2pBRFhyTXRwSU9RMzFub21jTWpSVlJrOWRPRFFGRm5jNkh2S2czZ0RwWF9ZMGl2akdWN25pZGVOQVItT2c?oc=5"
+            },
+            {
+              "source": "Windows Central",
+              "title": "Microsoft issues emergency Windows 11 and Windows Server update to address major vulnerability being \"actively exploited\" by attackers",
+              "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPTHQtLTlzR25INVg4VGs1Wm12Y1M0TzBJcFo3T1VKRHlYaHRlbVNnWFMxdS1PaGN2NnVHeEp2LUpqcnp1aGR6R1JxdFI3SndwZFUzbWhYS1RwMmRLZy1RSjJIb1RoeTJ0RUE1Ykx0V3pXamp6WHJBeGVXMUFLa29QOHJsekRpLWQ4UkNyRlhhYU9LQVdPM2F0Y2xXaU14d3QtdnlNUWF3dFNFX3VGZzFEelA3WmU4RnhFZEVMM19mdjhabWZoRWhYekVMWW9QdnppeGF0eGY0RDN3UGRHU3VpMjBEU3RYOE5MdlpIdFZRT1ZFU1VmR28xX0g5R25kZ3FsSS1tVGgwR01odVlxeTJlbHhB?oc=5"
+            },
+            {
+              "source": "Thurrott",
+              "title": "Microsoft Releases Emergency Windows Updates to Fix Actively Exploited IIS Vulnerability",
+              "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUjBweGtKc3ZZRTFPWXpRdW56blNxaXdWSGotaWlCQVAxODFWM3dLQTJPRVEwYkhUY2oydWNXZVlEWXU4MzUxTmRhcTdDUTFhY0JZMWdqVnN4b0ZzdzVOWVhfUzQ4Znl5UjNNWmpvR09fdDVlLUtpTHNXeE16eDItSk5VZkhaRFBpMlViZHlXVnRFT0lvRGlaZDVpM0hfMzczREgzb2haTzgtZ2JteWdMU3M3YUJ2dHFfYXlXTkVxWk8xR1NrN3VZ?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "policy",
+      "name": "Regulation & Policy",
+      "color": "#d97706",
+      "stories": [
+        {
+          "title": "House Votes to Ban Sales of Chinese Cars in the U.S.",
+          "summary": "Critics warn that the protectionist legislation, which now moves to the Senate, could hinder American automakers’ ability to compete internationally.",
+          "tr": "ABD Temsilciler Meclisi, Çin menşeli otomobillerin ABD'de satışını yasaklayan tasarıyı onayladı. Eleştirmenler, yasanın Amerikan otomobil üreticilerinin küresel rekabet gücünü engelleyebileceğini belirtiyor.",
+          "url": "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html",
+          "source": "The New York Times",
+          "published": "2026-12-10T09:40:33+00:00",
+          "topic": "policy",
+          "coverage": 1,
+          "score": 9,
+          "related": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "scrutiny",
+      "partOfSpeech": "noun",
+      "meaningEn": "critical observation or examination",
+      "meaningTr": "ayrıntılı denetim, inceleme",
+      "example": "The company’s share price has faced pressure as Congress stepped up scrutiny of Mr. Huang and the company released a delayed financial filing detailing new and daunting risks.",
+      "storyUrl": "https://www.nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html"
+    },
+    {
+      "word": "daunting",
+      "partOfSpeech": "adjective",
+      "meaningEn": "seeming difficult to deal with in prospect; intimidating",
+      "meaningTr": "göz korkutucu, çetin",
+      "example": "The company’s share price has faced pressure as Congress stepped up scrutiny of Mr. Huang and the company released a delayed financial filing detailing new and daunting risks.",
+      "storyUrl": "https://www.nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html"
+    },
+    {
+      "word": "austerity",
+      "partOfSpeech": "noun",
+      "meaningEn": "difficult economic conditions created by corporate measures or policies to reduce spending",
+      "meaningTr": "kemer sıkma, tasarruf önlemleri",
+      "example": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.",
+      "storyUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMFdwQ1hZNjZFSll1OGNwYk90MmV5YnRPX25YMkJjTG5EWXdQSjdqekJocWQwS2ZYbXJVUHN5bXdla1dlbkdBOVdmd0tfSWU2a2tHeEJvMHdPQUM0bHVmajJEQXB6NjlaVUpJb1BoaGh1RF9TU3Y5MkxJazhpcTlNVThxSXV1eUc5LUVnSWQyZ1NkWXJfZmFOWWR5WlhqWVg4R2pxU01KNWctZ2JaYnAxMmppTmZTVFhDN2ZNNw?oc=5"
+    },
+    {
+      "word": "hinder",
+      "partOfSpeech": "verb",
+      "meaningEn": "to make it difficult for someone to do something or for something to develop",
+      "meaningTr": "engellemek, aksatmak",
+      "example": "Critics warn that the protectionist legislation, which now moves to the Senate, could hinder American automakers’ ability to compete internationally.",
+      "storyUrl": "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html"
+    },
+    {
+      "word": "remediate",
+      "partOfSpeech": "verb",
+      "meaningEn": "to correct or resolve a problem, vulnerability, or defect",
+      "meaningTr": "gidermek, düzeltmek",
+      "example": "IBM and Red Hat Remediate More Than 1,000 Previously Unknown Vulnerabilities in Push to Secure Open Source Software",
+      "storyUrl": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNSWhNTmU3QkZ6UktJRTl5ME03M3dFV083bUEyWFViSWtaSXhvcHFhUHZkdXh2T3FMMEZqckVBdDl4a2NkbjM0WjNneHptZUNTVVB6b3M2QkxEVVdROHd6eHFxeWYwUGRvRnoxM3NzamhnVEotazE2WWdXQVUyNm0yWjVDRm52YW8tQWprZEdvTjA4T1I1Vnl0NWhFLVlMSllqMkJqNV95cFFNY0xLLUo3dTQyOExFQ1pwenIzVkdycTd0bzU3NDNkMnFwQVo2SWVRdGE1bFFCNzRDVWdCTENaVno0bWZ0Zw?oc=5"
+    }
+  ]
+}

@@ -1,7 +1,21 @@
 {
   "version": 1,
-  "updated": "2026-12-10T04:04:12.762653+00:00",
+  "updated": "2026-12-11T04:02:27.5234506+00:00",
   "days": [
+    {
+      "date": "2026-12-11",
+      "stories": 20,
+      "headline": "Jensen Huang Pledges to Remake Nvidia’s Chip Business to Prevent Smuggling",
+      "topic": "chips",
+      "topics": [
+        "ai",
+        "chips",
+        "markets",
+        "software",
+        "security",
+        "policy"
+      ]
+    },
     {
       "date": "2026-12-10",
       "stories": 20,
