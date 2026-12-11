@@ -1,7 +1,21 @@
 {
   "version": 1,
-  "updated": "2026-12-11T04:02:27.5234506+00:00",
+  "updated": "2026-12-11T21:40:11.3800212+00:00",
   "days": [
+    {
+      "date": "2026-12-12",
+      "stories": 20,
+      "headline": "OpenAI Releases New GPT-6.3 Astra AI Model Amid Year-End Revenue Push",
+      "topic": "ai",
+      "topics": [
+        "ai",
+        "chips",
+        "markets",
+        "software",
+        "security",
+        "policy"
+      ]
+    },
     {
       "date": "2026-12-11",
       "stories": 20,

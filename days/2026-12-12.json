@@ -1,0 +1,642 @@
+{
+  "version": 1,
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-11T21:39:01.2439173+00:00",
+  "model": "gemini-3.8-flash",
+  "stats": {
+    "fetched": 498,
+    "stories": 20,
+    "sources": 77,
+    "feeds": 14,
+    "feedsFailed": 0
+  },
+  "headline": {
+    "title": "OpenAI Releases New GPT-6.3 Astra AI Model Amid Year-End Revenue Push",
+    "summary": "OpenAI's latest release lands roughly a month after the launch of GPT-6.2 Astra, which disappointed users.",
+    "tr": "OpenAI, hayal kırıklığı yaratan GPT-6.2 Astra'dan yaklaşık bir ay sonra yıl sonu gelir hedefleri doğrultusunda yeni GPT-6.3 Astra modelini çıkardı.",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWHpCdHJIRm0yYUFtRDF1OHpnUFg0R2xvU2xtYjQwT25UWWxBN3ptNGR3amp5YkpHdVBoLUIzRUk4aDJ3Y2c2UmN4ZTZueXFkMzBnNU1GdlRfU1p1ZjIwN0RUOHp3emFxcURENUxwMDlMeWpsUnIyTzBKbW1xbkp2WmRuSF9jbWZ4VGxsbTBuTnFTM1lJSzNlOHFHQzhEY1doSnYxUXJsTlZPZw?oc=5",
+    "source": "WSJ",
+    "published": "2026-12-11T20:20:00+00:00",
+    "topic": "ai",
+    "coverage": 21,
+    "score": 31.6,
+    "related": [
+      {
+        "source": "Ticker News",
+        "title": "OpenAI unveils new GPT-6.3 Astra AI model",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbnB5ZGxYNUVwajhJcEZIRk9sSEFHSnNvRFpFUVVYVUZneGlMamZiTTBNUEtzRmU3bkRiTmNyb01fRHQyNGVSSnloSEpsZTVoVWNETjNxOGY1bVg2ZExFcmZGWlByVGxpbmtSMl9vNjJGMkZud28wbFlLVFRoUGJQeFEzMnVDRXAzQ2VZUw?oc=5"
+      },
+      {
+        "source": "TradingView",
+        "title": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVk9fV1dNYWZOTVZydllseEcyTkNQdUZhUURyT2RGM3pIbU1xRTJ3eFpWWmVraGJtS1lpRWtUUHdLOFFzSGJuUzNNU3B1MklfVFpjQ210QzVFOTB4d2xBTGpTaWE2RFRiWnN6LVk5VHNSejZudV8zVFprem04QXdEdXRLZjVKd1hzSnRLZXQxRU1sSFlaZDNpSDRUX0gzemo1M09rWGdNRUk5M2dmb2FGamhBdEVZVFlPM3phTGRZb0pPVlZGekJpRl9QdWx6NTFjWXZWdg?oc=5"
+      },
+      {
+        "source": "Quartz",
+        "title": "OpenAI launches GPT-6.3 Astra to address backlash over its previous model",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5yWXBhdzNvaUxQNWtTNFpUX1QwWG96Ql80RTdwTnk0SmlPcUNFc1BaQzNWVkFPbmNRZGEwMDFJSVJuTlh4MzhJMHprMzV2Z2M2eklVa2t2WDZUMm9JNVpnMjBVa2xIb2NfbEE?oc=5"
+      },
+      {
+        "source": "9to5Mac",
+        "title": "OpenAI updates ChatGPT with Astra GPT-6.3 model, here’s what’s new",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAtWHlSVXh6NmIwRTMxU24xWDQxdlVWY216TXRuMWs0YkFTZG1jUi0wVEtNRzRsalFwMVlrOVpRVlowRmFlUzM5Tko5eHJHU2ZrbU9zU3hreFFVTUJCMDBvM0IzMmJuVldGYUEySzE1VlhuNVE?oc=5"
+      },
+      {
+        "source": "Yahoo Finance",
+        "title": "OpenAI launches GPT-6.3 Astra following criticisms of prior AI model",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZmQtSUtyQURNVk5zcnVKMHJHZzlOaWFjbTRmMTJMcUd5TFdLX2RGRWUtejQtRm1KelRGYzlIZVZtSGE0X0owRUI3djFaZXhaX0VtVm5mVFB0QUthR1B4Nkg2Y3Y4S0FodWRiWlQ1RWlpaTN4NHRlSnlnLTRUbmtYQUFLMjFHbE9PYS1rdDQzZm5PVlh2enBwQWFQN2dHT3NmRmVZZU12MnNvMm9Jczc2R05nSFNaUUlNdGlIRV9PdWphb3FuSUE?oc=5"
+      },
+      {
+        "source": "Investing",
+        "title": "OpenAI launches GPT-6.3 Astra with persistent mode",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaXI0RkNvYUZ5dmxJQXRsbW5vdWw4emdWRWZJdmxJbHV0bkxwck5sZWxkWjlMWVBHWVM5aGpzMzdrTFhlZ3k4cFY0blo3emVxdlZqSWxjay1idUtVMHNqMS1OeXR1R2NqUE9qSnh3bDEyUmlqSEIzckZGQVlVUmhkUnozRHVRMVp5UG1YRURfM2pfN0JVQTdINzFoSGZwdzEzUVByOXF1cVQ?oc=5"
+      },
+      {
+        "source": "Reuters",
+        "title": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0l3WVFGajh6ZTVmYzdkd19Mcy1jVDg3ZXJVMUtuSjNBRm9YM01Pd0tOaW85YXkxNTlIaGtELVZ3c1dJVTlqZ296Q1NHWEFGTXhjV0E3SEFqTENiQm5nM2VVZ1VFV3J0U1daZEhVWS1xMkgyWGpEX1AtNXdnZjdqNEFtTHJvRjI5LXJ3QndKYzh2Rk80NXNfMUExd0hDUEtHd1U5azBTeFlJdw?oc=5"
+      },
+      {
+        "source": "Bloomberg",
+        "title": "OpenAI Unveils New Astra AI Model After Backlash to Prior Update",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZ1VhSXBGLXkxaVY4NEJZX3daYXJxUVFKdlE4bjR5eFhQcGt6Y093eDBvVjNlX19qd1VPVU9GWWlYaWI1dzJRdnpNdFJHRHhxX3BTaHNJWHU2QmxHNEFaRTEydDdHTXpwS08wc3NUbXNqRlFwZGhxalpid21OWHhUOG1HU0V6cmh3RnVwN0xaRFVQcUFtLXJVdDdtS2RfcUxBbGs0TFhMUGZvSlpvTThSLTVzUm85Zw?oc=5"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "ai",
+      "name": "AI Companies & Models",
+      "color": "#7c3aed",
+      "stories": [
+        {
+          "title": "Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders",
+          "tr": "Anthropic, felaket potansiyeline sahip yapay zeka risk değerlendirmesini yükseltti ve CEO'su teknoloji liderlerini eleştirdi.",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdzA2Q2pEX0ZhQVV6Q1hUenV2cDRUd3lmZXhxV0VkY2xMd2luZURqQS10RnhJYWFVUFY3NGtJX3llSVBLMkhTaHRLeDdieldWdjhQbUwyRU5iOXJZV3QxblJINzVIVnh3U3hCT2NhdkQwXzRPRTdGZmdlZmxyTjJ2Y3FJeUpwQm04ZFB1d19kdWFtY2taSXJHTmd3ajg0bUs4eTZ3dllfQjdQQjNWMzFyRzIwd2d5M2hH?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-11T17:20:49+00:00",
+          "topic": "ai",
+          "coverage": 15,
+          "score": 28.6,
+          "related": [
+            {
+              "source": "Al Jazeera",
+              "title": "Anthropic says ‘catastrophic’ AI risks have grown since last assessment",
+              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOLS1jMkx6NUdWNlFSRS1tWHREcDdMQ3Y2VDVSVlFKYmNXbFl4N1hBTnk2RTRUZi04WERBZDhTTzAyZE1BRnZXQ2dnendPT0Q3cGhVdFFoRzNGTUxVUWViMko2bk9GdzRBYkI0cm11bHMyTGE5U0djYm9MaEFZZzlWZ1psWFlLaExyVlNlMGZvQnBZdzFBTjJ6Wkdnb3I0VGE0VGhLX3VVTjI3RVBNZVlGU0VodDnSAboBQVVfeXFMUEhHWGttNF9LYmpkWWsyejE5XzJHY3ZXeVJpYlQtWWliVnBtZERPeW1MOG4xVUxZQVU5b1dLLXQwOXl4dFVHc20tMzVRN1FFZU1VaDVBYkVfQTNYUXA3OUVMYkJ5S2RGeEpqckNVWndpc2dqYW4wcnUzOUZzTG04bnc2cmV5RVhvUWlDY2t5YXFPQldhS19VNGdkcUQwVDFIa2NyZV9ldE91ZHdZbDFLVkVneW1JYkY3TmFR?oc=5"
+            },
+            {
+              "source": "Newsweek",
+              "title": "Anthropic Warns ‘Catastrophic’ AI Risks Have Grown",
+              "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVGZxYjVMTENpZGp4T0JNcUNSNGliMmxmSEY3UG5MQ2ljZUd6RVVXTlpEQlNxRzZYN3RFazZ2dFFheXFxUjVLVjhLYThPaXpnQTB4bk55ZjZtWFJxVkFqekc5Q1FqdDAyZF8yUTJUTmNVRVNYWUx6eE5OeTJDWXN4RGVnR2JQU2RiN1E?oc=5"
+            },
+            {
+              "source": "The Hill",
+              "title": "Anthropic raises assessment of catastrophic AI risk",
+              "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdWE2b2Y2RWV1SndEcmhWTDVEcU93R0p0bG5YQnJYdXJHa1k2dHdBZlV6RFVER3BxZEI3djhST1Z3X2hFWU9xWmhnV0UwSmNBWDNOeS1uWUpQRkd5NVdrNk9CVUpJOENiX1hDaEpGek5GbENxM1NoM0p2UlNrVENoMC1idkpMbElEYkZDMXhnRG8zd9IBlwFBVV95cUxOOEpsSS1PTmZfc1oxZVFKaXR3T3pKTk1uV0lTYkNpREEtNlE1YkF2ekhwcGFKVzFGSC1mZWhIdzJWTl9sdVo3QXRQekRSbFpaQ1d4UzE4NXk2UXBXQlZMMTdEdHdKTmxSdkFsUl9TNzVVTVJlY3k1TmtGTEI0WmdIQlZ1UEs5TmpOeFRkVDhfWnJNd3Y5QS1z?oc=5"
+            },
+            {
+              "source": "The Decoder",
+              "title": "Anthropic raises automated AI research risk to \"uncertain\" after internal \"Model 7\" crosses warning threshold",
+              "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOLXc5RnJScndjOVprN0tuRVFjZWtSQ0dIQVhXZjNHRnFIZU44R3hSaXU2c1k3dnVhamFlZUU2R1M3MVU3aTl4anV5aVNha2QtdTZnUTZYVVN4RTJ3N0RGbFAwbHZFRm0yM3ZOTTBxOEtXcVhxZ052U1JfaWt0enB5QVA2aVBSOHdGdER0N2pFaWVSNFQzWndGRjZVMk5yMnFKNE9hM0RCb0RKZENGLTFUeW1tT2VkejcxUUx5WXdNQ0hIOGRPV0tOX21R?oc=5"
+            },
+            {
+              "source": "Forbes",
+              "title": "Anthropic Warns Of Growing Catastrophic AI Risks As CEO Knocks Huang And Zuckerberg",
+              "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOVlPaTluaXlheW9qQk9WZlFSOU1qZ2VXc0c4TGhheXVrZzhkblR1YzBRNjJCQXBMdGZwSlRjLTVwUXFHVEtHOUhIRWhKZk8zd083R0cxRUtIcndtS3AyX2ZNWHFlNTlfQ2VWQnE1OW5xWWpaeG52ZEx4UEx5VmVSZmkwdHpYYmF3ZXNqa0FCWW14N204OHVBNm5SZmtZV19Oajg0dHY3YmhwMEhyWkNTYmJxYXNRenQxWVpvVDdUN2psZUNiTF8tT0h1eTFWZUluOVdv?oc=5"
+            },
+            {
+              "source": "The Business Times",
+              "title": "Anthropic CEO Dario Amodei says tech leaders misunderstand AI risks",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSVdEODRGV3htT3RvWlBzRHNacXRTZ01Kc2d2N1dGUzN0TUdQYUV4clp2MDhMYkEzVDl0MjJaYUpNc1ltLURCaDd6ZFBkMk1pb3l2OExZaGJScVdObksyVzZZQ1B2VlExR2RMenFOekpjcXFGdGdzTW5rVnZhcW9SV2k3dHNjVmZSWDFBTldMc20wMThDLVBPQjNpTXlPZFRCUDE0RFRobG9uRjlu?oc=5"
+            },
+            {
+              "source": "Anthropic",
+              "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOdEdsZW1BSXl4bmx1UDQzN3NLUzJMNDN0TElXdkIxUXRIczFSM1daSmhKOGw5U2JxZEZJNW0tM2Vxb2xNd0hPbXAxWTdZLUYzS0VON1p3aUpVUWRHWE0w?oc=5"
+            },
+            {
+              "source": "TheWrap",
+              "title": "Anthropic CEO Dario Amodei Criticizes ‘SNL’ Impression, but Understands Tech Billionaires Are 'Fair Game'",
+              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcGg3X2xiSER6MjZGYi1vQ1d3U0hhOGdFUTJwMzVfaWo0anFJZ0wydmYxWjd3N3Q5WTdrajU2ZEVUR3ZPeDVKSEFwRnIyeW1BTlZtYTZvTmNNY3VMMHI1TGVrd3ZoMkFPd2NZbGZ1N0JXTVFRT3F4Qk5tVlNiOG8yUlYtOXozcUNHWkZ4Sm5Ec1dLR2pIa29tSHVfTkR5dlhBVkVRZQ?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Who is Time Person of The Year Dario Amodei?",
+          "summary": "It comes as advances made by AI are triggering increased concerns about the technology.",
+          "tr": "BBC, Time Yılın Kişisi seçilen Dario Amodei'yi aktarırken yapay zekadaki hızlı ilerlemelerin güvenlik endişelerini tetiklediğini vurguluyor.",
+          "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-11T04:44:15+00:00",
+          "topic": "ai",
+          "coverage": 4,
+          "score": 20,
+          "related": [
+            {
+              "source": "Reuters",
+              "title": "Anthropic CEO Dario Amodei named Time's 'Person of the Year'",
+              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMjV6WG1BUDY5eGE1SWFZX1NwTV9WRDVLNEd1b0U5NFZ6UTdZaWVLMEQ2OExRQ2xiLUxmUFlZSVl4V1hRWHF5dkZ3ZzNmUElocXBXWXVmcERvdUFDWnB2ZVVuUlVCN3ZPZWtacEpVd1FVa3JySmRLbkZORGthVUdpekpQaU41YXJFUFlCanFaVE1hUF9IUE1LSTJWWkVQQzF5ejBIVHlTZkpab0ZTX2c?oc=5"
+            },
+            {
+              "source": "ABC Columbia",
+              "title": "Times names Anthropic CEO as Person of the Year",
+              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQ2FFX3ZsUFljYUF4NkpHS285RzFQNkJKXy1qV09XUmNDanNNclhkLXNzbTN4aTEzdl9HQW5HMFNxS3VlVVNXOGFyeGQ3Tmh2OVJwbV8yUk5EUExLQnluMFFUWDVsX3pNVjJ0TUczRVNvQVF1VXY4bnpnbllacndkT3YxQm1kVDk0U0NFa2VrZFg?oc=5"
+            },
+            {
+              "source": "Futurism",
+              "title": "Dario Amodei, Who Says Anthropic's Tech Threatens Human Existence, Says He Consults With His Horse to Make Important Decisions",
+              "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9kUHZmbzFyVlVoYjFqbU1SeVk2RER5Mnc2SjQ5WndKd25jaFhObW1XNTQxTmR5V1Y1bURWWTFSOEoycFFCZGJCTlFlQWVDaVVmQXZFd2tmblFtZTZrOGRHcGliXy1Bc0xLcVNQdElkVjBveU1fTFVhUEN3?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Anthropic finally ends the wait-list for its proactive Claude Duet AI agent — but some users aren’t happy it comes as a separate app",
+          "tr": "Anthropic, proaktif Claude Duet aracının bekleme listesini kaldırdı ancak ayrı bir uygulama olarak sunulması bazı kullanıcıları memnun etmedi.",
+          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQRGp2VHQ0eFlRUkYxSFpMTjBySDZvTExaanlzekFNWF9Ua2ZvaFF4UlpzOGVieThPQVMxWi1GbzIwZGU2ZDJEZDdrNDliS1dMNlBHVmJBRjZWaWJsNGJwZVR0dXNXNzd2c2JWWXV4Q3ZqVkswS2JTOFZuYS1mbC1HUEcyOFE5REs3M3lvdnlWNWxqOFRVMXdxU3ZBcTdrVHk5WnpWaGZPWGtKRXFkZzRZQm5hVURYdmpxV2s2TFp6WUF3YjNNTVlhY1RfOThHcUdnQ3ZKTGdVR3U0cUNXR3AxSURUUWJEYUtxYUYwVWNIT0tCMk9VWDdYVzJ4UTVWMVk2aWF1UEpFaHlreVk?oc=5",
+          "source": "TechRadar",
+          "published": "2026-12-11T17:24:29+00:00",
+          "topic": "ai",
+          "coverage": 2,
+          "score": 15,
+          "related": [
+            {
+              "source": "The Rundown AI",
+              "title": "Anthropic opens Claude Duet to more than 150 countries",
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE90SVJHUGJFZm1vLTF2MFhGbGZQVzZ1amJ0ZmRJTHZIbnlVWHBFdVBxVld3UlZVZ3hzdEZsS1lfM2lvVTZHM2tNNXJqczQtZE9pN2Z2TU8wdGx6WWoyaFB1cHMwdFlyVlMz?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "OpenAI sets up first mainland China subsidiary",
+          "summary": "OpenAI has established its first subsidiary in mainland China, with a focus on supply chain management and hardware-related operations. The move marks a significant development for the American AI giant, which does not officially offer its services in mainland China. The subsidiary, named Aolian (Shanghai) Supply Chain Management, was established on October 12 with registered capital of 500,000 yuan (US$74,864), according to corporate registration information from Chinese business data provider...",
+          "tr": "OpenAI, doğrudan hizmet sunmadığı anakara Çin'de tedarik zinciri ve donanım operasyonlarına odaklanan ilk yan kuruluşu Aolian'ı kurdu.",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON0JPblJjX09SX1NXRnVsdDNiY00xSTFUV0owdElWQWl0TzdMU3A0S0JsSEpET1ZlbFFGX2taQXlINGtTazdxRmZMTjJmY1FDa3c0M3BRVUJsWElCU2dVaG5aLVRyVnRSdW5OM1JWeUpPRTVFZFJaWnAxTEFDenE2cUZCbVF6RUZwcERHa2RueEhSU1ViR18wZkNB?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-11T09:27:03+00:00",
+          "topic": "ai",
+          "coverage": 2,
+          "score": 12,
+          "related": [
+            {
+              "source": "South China Morning Post",
+              "title": "OpenAI sets up first mainland China subsidiary, focused on hardware and supply chains",
+              "url": "https://www.scmp.com/tech/tech-trends/article/3377772/openai-sets-first-mainland-china-subsidiary-focused-hardware-and-supply-chains"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chips",
+      "name": "Chips & US–China",
+      "color": "#0891b2",
+      "stories": [
+        {
+          "title": "Nvidia Cuts Jensen Huang’s Salary to $1 and Flags New Risks in Filings",
+          "summary": "The A.I. chip maker, which has been under scrutiny over U.S. national security and chip smuggling to China, said “additional matters may come to light” as it reviews its business.",
+          "tr": "Nvidia, Çin'e çip kaçakçılığı ve ulusal güvenlik incelemeleri sürerken Jensen Huang'ın maaşını 1 dolara düşürdü ve yeni iş riskleri bildirdi.",
+          "url": "https://www.nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html",
+          "source": "The New York Times",
+          "published": "2026-12-11T01:27:12+00:00",
+          "topic": "chips",
+          "coverage": 12,
+          "score": 29.3,
+          "related": [
+            {
+              "source": "CNBC",
+              "title": "Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says",
+              "url": "https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html"
+            },
+            {
+              "source": "NPR",
+              "title": "Can Jensen Huang survive as Nvidia CEO?",
+              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcktFeW1rWE9lc25rMmVuWTc2XzVhclFhaFN4S2c1d2luMVJqbmhwY1pQXy1TV0Q5eTdjQ0tYZE9Pb1pIYXp5RkFnSmVweVFheUt4QzEweUpVRHBONkhvV1d3eDNVV1YxTWZQR19BUnlxeDgzQUVVUTVKZ1R3NFdZTG5wQU9kSDBjc2JZ?oc=5"
+            },
+            {
+              "source": "ABC Columbia",
+              "title": "Nvidia CEO Jensen Huang returns to Capitol Hill",
+              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZnZBU09WU2ZqOWc0UjJ0T3hVTFR6Z3ZQdVRxR2lQanZianVrLUdvcXk0MTVXTERrMlYyYWlITDZxNGNiS1o1bzJUMVE4M21yQ0pjOFlOZ0k5OWVNR3E4eW9xMklwTFJyU1F4RTRyRnJxa0hGdmpDMnYzNEhaaWkxZVlFa0ZyMGM1RzBLWkk0ZEQ?oc=5"
+            },
+            {
+              "source": "The Independent",
+              "title": "Trump team on Nvidia CEO Jensen Huang: ‘Don’t ask, don’t tell’",
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWndtZEJsNFZpeHpldlk0WlVpX0hwRE0ta21YajlpQm9mcDlTdGRCTEkxVmdZOEZCSjJaTTFXMldkYVN4M1ZPU2dTYXpzZ1JNQ18tbkZfT2t5blBRSjFqT1FvU0Y0dzNMb0E5eHJPVnhNNXRNQU0tM0R1SlVhVjJnZ2tpS3B0bVVlN0JfTTE5N1MxR2l6MFhMYUctdnNTS3JnUUtORGlMSWlRU0tuZ002bWNkNXctanJGajJHVnppaUo?oc=5"
+            },
+            {
+              "source": "Central Florida Public Media",
+              "title": "Nvidia CEO's Capitol Hill hearings put China's secretive spy agency under scrutiny",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNREZHcm9YWmZTTUFJZ3M4SHowblNjYTdtMGNMLTcweFBtZzRPbTdKX2diN1pGS2RBOTdZQW9TaW84SjBVWnliWkdhUlNCaWVVV0xCM2RBTFZMNHVLSkdUT0RvV1lxQUF0cUZUVl8tbUVMQU5iVU1fUmh2Sm1qazY2Z3BGSVYxM0Qxa1g2MWl1SU9lYzIxVDNKaVZkZ0NoQ0tCVVhLZVRYV3BzUU5BQjBhVHFXQ2F5eFU?oc=5"
+            },
+            {
+              "source": "Axios",
+              "title": "Jensen Huang unveils sweeping plan to combat Nvidia chip diversion",
+              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaHEtUm95bzl1dDVzaTd1eEVsYjctdF9hcGo5bTdrLWlnWWt1VEwwOFNrWS1WR2lzdlUtM0Q3Q2JkLTk3MWdSWkFqUGFGXzIwekFMY2t2NFdPSTFyUzlDMHlFTS1aVlJzNHhaMXdLcFQ0SnR2T1FtUEdKNmpWNUcxWHVB?oc=5"
+            },
+            {
+              "source": "Investor Junkie",
+              "title": "Nvidia's Huang cut to $1 salary, loses $189M",
+              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMy1oaklydFlJRlMxYk1TYTQ4cEhOcHFXZUlZSm9XV0JxX0JTMm1keDNXSU1QVG9rUzJhR0RUT29MSDRDZ2g4TERxVjRNTVptOHBxUi1KMEt6ZG9qR2NweGJJcVVuOG8yMHNrNWZsMlFOOThyRHYwWGd5c210N3p5bjQ1TDZ4U016eGZQUkFYd0NxaEIwSjJtSllDSQ?oc=5"
+            },
+            {
+              "source": "NewsNation",
+              "title": "What is Jensen Huang’s net worth after Nvidia cut his salary to $1?",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaWFMazZ0UFJ6Sk0ycGZaRW5abzgtT0M2Vk1FY29ZQVhzaXdDbllZbkZDZm5aMzJhSmZxbmkwUDQ2OHBNWTFDMWRkTmVzQS04eTFkSTB0WW9YeVlyYm40QlllM25EU0R2UHFmUXBhV0FuSlhUQ3FiSzY0dHgwM1ItdEhWQ0FxU3pzejFhVUxkWQ?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+          "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
+          "tr": "Çiplerin Çin'e kaçırıldığını kabul eden Jensen Huang'ın açıklamaları, satışları yenileme sözüne rağmen ABD'li vekilleri öfkelendirdi.",
+          "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-11T11:15:53+00:00",
+          "topic": "chips",
+          "coverage": 1,
+          "score": 12,
+          "related": [
+            {
+              "source": "BBC",
+              "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FSEVxSkVvYUVGMFJueXg2MXQxUnVMRFVqbHJDM3dUWkFWa056ckxzUENFUXlYRlMyWG0xaEZqblNUNU5Kc01UdFh3VGR3VWdDSVRTelNiZHpGc3M?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Nvidia trades chip sales for rentals, taking on risks of aging hardware",
+          "tr": "Nvidia, doğrudan çip satışı yerine kiralama modeline geçerek eskiyen donanımların getirdiği finansal riskleri üstleniyor.",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcjlSZmNGa2F2eG5iY2NNUVBiNkh4R0pCV3hFbDloVlRfeTU5VktnazBnZi1WRnVhLWNGV2k4UDRGaWgzcG45RlZJTjdoQlZqOFJLN0hZVS1GeVNIWU5peEY2bGJwaXgweGpua2cwOE1OdjNMeHNvQ2hOeWh0NTJMbDlibl9TbExIM1pYRGFGX3I4bUJWWGViekJHelZabDB2VGFyN0xleDB3b2h5?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-11T20:31:41+00:00",
+          "topic": "chips",
+          "coverage": 1,
+          "score": 12,
+          "related": []
+        },
+        {
+          "title": "Watch Nvidia Tightens Chip Controls, AI Safety Warnings Grow",
+          "tr": "Bloomberg, Nvidia'nın çip denetimlerini sıkılaştırdığını ve yapay zeka güvenliği konusundaki uyarıların arttığını aktarıyor.",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSEI5dng2ejhRNEZMVjl5dzFmSXV4RjF4aGhTMUY4SFp1bkVHNHN5OS1Sb3R6M1VtdFZMbmhaeEoyVnNxMUktMTY1MzZGTDNNZzExZF8tc0tUMFp1NC02Zkk2bkxQV0NTM21iZERBckZDanVYanl5TTdqcFJKZDNVek9NX09kOHc?oc=5",
+          "source": "Bloomberg",
+          "published": "2026-12-11T19:38:03+00:00",
+          "topic": "chips",
+          "coverage": 1,
+          "score": 12,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "Markets & Big Tech",
+      "color": "#16a34a",
+      "stories": [
+        {
+          "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+          "tr": "Anthropic kurucu ortağı Tom Brown, çocukların yapay zeka patlamasından faydalanmasını hedefleyen bir girişim başlattı.",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPc0pDWGN2NjVTejN6ZkdXbnlWRnNKUXBkRm9HV1JlSEFqMHBfOU9ONE5pX1pSUk1QZEc4X2RxdU4xTDB0VWRsUHZ6dEJHS1RCdnJpZHZadjZiYnV0amw1Snl0ZXBrdUxHQWowcU1YQ0gwY0xvYWVCNm92R1N0T1F1dWdGSkU0eGQ4SnJJakVvV1NWMDUzT3BpdldfLWRJVzI5eURNX1BB?oc=5",
+          "source": "TechCrunch",
+          "published": "2026-12-11T18:35:40+00:00",
+          "topic": "markets",
+          "coverage": 12,
+          "score": 24.3,
+          "related": [
+            {
+              "source": "Fortune",
+              "title": "Anthropic cofounder Tom Brown is giving stock to nearly 20 million kids",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObW9aRHdLMjZlR2R0bzNDQzNpbGpHbmhHMXhsblp1QWpBbkVkQ3pna01JWENkSWpPWWRDUFpqTnB0bWljVUI3Ui1WazJjUWE4X2k5cWg1dVRtNnk1bkdzbzNQZEZDZ1h5REZEamRzaHR3bWxlV3ZFRWo2aUpKTTlVUm5ETDVBRG01bXZoOEQyY1JrRjVIN0FhZE5STW5GcmdHNDRMcUJPNG9mME4t?oc=5"
+            },
+            {
+              "source": "Business Insider",
+              "title": "Anthropic cofounder pledges a share for nearly 20 million children via Trump accounts",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZXlVaWluc1B3RDJUWWZfMWNsYzFVckJJUXNOQVpaS2wtSGM1SUIyUkg0UUJaOGR6WkVFVVlOTHQ5WFBQRHZlTzN5dERyWU5kY1JxWkx3dmhtQllwTk1ZYmcweDAtaTFfTkVKT1E1U0tGcGhvRDBhZl9LQkphN3lwNExXdXBFZHF1bG15WHA2Zw?oc=5"
+            },
+            {
+              "source": "CNBC",
+              "title": "Anthropic co-founder Tom Brown to donate shares to nearly 20 million children via Trump Accounts",
+              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5GM2xMVkJLQkFNZzN1VUpNSF9jekVRUVhBQjByZS1WMnVTVnk3YWFrLS05S1pEaUpwR0k0RFVlN2NsMWI5SDZ4c3N0QUNvenAzakRFTlBleEs2VHNpckJZckgydmxzNER0MXJtZHNB0gFzQVVfeXFMUGRjY2gxRDhzV1V3OEhsZV9qX1plYTVXSlRUVDh4UFlHZFM3MXBGSHROX3BxSUlrQmwzYjV4U0NtalBJYkRITjhVYXljMmN4Z0FKQ3h1ZTFrOHh3RVM3ZEVEdUZJSDVjNDRfeW9WaU1XOUItaw?oc=5"
+            },
+            {
+              "source": "Fast Company",
+              "title": "Anthropic co-founder is giving away 20 million stock shares to children via Trump accounts",
+              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWkJHWUdxbVFHdElpMVNNaWVOLU1jajhpWndyaVRNQ1dpTTB5bFBKYXh5VVQ4Ty1WVlJ3LW81ODVrc0FwMUl1ZThZcHp5eksyNXRQcHRfSlpETlVLVmE0MXFZS0VuRTdSNWJxMUF3dG5LQ1ZhSmRUTU9EODdXNmVJbENPZTY0UGd2Y0REOE1zOUpJTXlYRkxnQmdxZkFyMVFORHk2NTJMV3I?oc=5"
+            },
+            {
+              "source": "The Hill",
+              "title": "Anthropic co-founder Tom Brown donates shares to nearly 20 million Trump Accounts",
+              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUkc4bkdsVUlMR1hvZzJoVFRDU1lSQ2xxZWdUUXJRVjdubjRiMUVqVFZPalM1TnB3ZmVZaW05UUt0M2dhRE5RZWhYNXhvR0hYejMzZWxVbjJZZGs0Slh5ZFppUGFvd3NDOE52YXN4a1VjSWFXR1ozbVNrRzZmT2t6RFdQY2pIT1NSOEpfanl5cE0?oc=5"
+            },
+            {
+              "source": "Quartz",
+              "title": "Anthropic co-founder pledges stock to nearly 20 million children via Trump Accounts",
+              "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQ19DUWRwS1ZwbXdPQ3IyczRjQmRaMVg1ekx1OGdkV1FXRDF1ejlkOGlhM3VBLUtpam5HRFBBR2JQNHd4VW1pWHhKZHlnb1VOM1Q0Y1hTaFJ3eGlqZDlvUmlYVW9nRVVJcXNjenQtdEdTZ2s1MUZ3MDhhVGVwVUNiZHJsd3JDZw?oc=5"
+            },
+            {
+              "source": "The San Francisco Standard",
+              "title": "Anthropic cofounder pledges to give shares of company to millions of kids",
+              "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUDZqZVN5bVRadUN0UF84T1pfWlZsNXM1cjZyZWJZNjRyTXV6MWVEM0k4bkxYWUYxM19idDQ2cmFLU3NLbmNXQmVTNFI4dmhNak8zMnZGLVp4Ykd6a1g5MWV0VFJ6VGtYTGpPY256MGl1c3lvamtxVVF6YVNMTnJHQXFWamozV1g1RGhSc1dwVGtwUQ?oc=5"
+            },
+            {
+              "source": "Forbes",
+              "title": "Anthropic’s Tom Brown Gifts Company Stock To 20 Million Kids’ Trump Accounts",
+              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVF9EMDM0ZmZGVFZjUUdxZjJVTGdjOU9hZ3JRUW9rV1htZ3l4NDVIS2tIU3Nadk0xQjJLb1F5RnNTUkt5X3JXdUFBU1pVUk1YU0VQaUMyZUZVTDlFVUNWRHVrOWRKU2JlX01qbV85V2pBcEJHSHFrNTBIaTI4dmV2TEJvTFY3SU9UMnExYlVGT29qUnM1akJiNWl5T0pxQ25mTkZQQ2x0SGZBSTNOSUZhVENRNXZqRG9CWEJZWFBCc011dw?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
+          "tr": "Teknoloji hisselerindeki satışların durması ve petrol fiyatlarının gerilemesiyle Nasdaq ve S&P 500 endeksleri yükselişle kapandı.",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzJiWG9BSUExTUhDVHpHZDVkR05DYmk1TEppdVV4X01yb0FFMDVZSkQ0ME9kUGduUzZZX0o3dF80RUZTWmhMUGJOMTlabWJFM1kzQk9NTm9QN1NJb3kwVld4M0RudXd1X3ZnaXRFWnVfRmh0MjlIdGNzSlREWnRJWEl1RjIwUi1MYVlBQ0dOaXlpX3YzbEJpcTBJNzBOX3BCSUNEbUEwY0NuM053UG1R?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-11T21:01:35+00:00",
+          "topic": "markets",
+          "coverage": 2,
+          "score": 16,
+          "related": [
+            {
+              "source": "TradingView",
+              "title": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
+              "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNWRMUkF5b2FRN0tucnF4M184UGJaeDZDODZpODZyUkxrNElKdUU1SkJqRDUyZ19pTm5yUVBuRFc3MVFQd281Y2RlbWNyRjZ5cHJYakczSkd3aE9GZ3VzRDdWT3U3RE90Um8zNjF6Z29JSlBNb0RHYVBna29ZeFk4TDRWVXFxV1FxczZWLTl2Sm90RnhLTTBielNweEliUnYzSUVmbkhHTVpMaWY3Ull4eC1iWC1GeUdjZm1yOVAzOHBnUFEtemlNTWMxZEk2UXVnODlF?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Meta Platforms Shares Rise 4.96% to $681.52 as Investors Return to Tech Stocks",
+          "tr": "Yatırımcıların teknoloji hisselerine geri dönmesiyle Meta hisseleri yüzde 4,96 artarak 681,52 dolara ulaştı.",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQWZZdG5HaXhWOFNwelRsVTJYcE9xcXhZeWNLS0pvUzlBQmFzYU94amEzR0c4R0RjdmlPbGpFVXQxa0JSN09COUd0U3dGdlNLZHQ0c0RxOE9TaFJvVUVhVDc4amRKYmF4bUlKcnkyNm5oTkExMldXVkQ2cTYwOG5xYXozNUoycjJH?oc=5",
+          "source": "Wisevoter",
+          "published": "2026-12-11T17:18:00+00:00",
+          "topic": "markets",
+          "coverage": 2,
+          "score": 15,
+          "related": [
+            {
+              "source": "Around Prague",
+              "title": "Why Is Meta Stock Up Today? Shares Jump 5.43% to $684.60 as Tech Rebounds After Thursday's Sell-Off",
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRUFVX19aMllLdVNGVVFKZWtuTEQ0TS1ZYWlsNnFKWFhzdEhSQzk3Q3pxV05neEJQcjNhTGJGZWx6dlhQOVc3S3poUVZlTVctME83a1ZXQl9jT3BKYWhGVTZHWnZGbS1rd2Q1dVZZZ216Y3hpSTVDZjlZNjUtOUVjeXA2RUdDZUZsSzBnMEs0ZmRnMXlhWkdmNFV2cFBZNTBCcXk3a1E5NGFXQThwY29jZg?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Tech sell-off hits global stocks and oil plunges to multi-month lows",
+          "summary": "The AI trade and hawkish Fed keep investors on edge",
+          "tr": "Yapay zeka işlemleri ve şahin Fed tutumu piyasayı gererken küresel borsalardaki satış dalgası ve petrol düşüşü dikkat çekiyor.",
+          "url": "https://www.cnbc.com/2026/12/11/briefing-room-tech-selloff-stocks.html",
+          "source": "CNBC",
+          "published": "2026-12-11T11:51:30+00:00",
+          "topic": "markets",
+          "coverage": 1,
+          "score": 10,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "software",
+      "name": "Software & Developers",
+      "color": "#2563eb",
+      "stories": [
+        {
+          "title": "GitHub 'deeply sorry' after 'billing bug' slices large fees from one-time donations to open source maintainers",
+          "tr": "GitHub, bağışlardan yüksek kesinti yapan faturalandırma hatası nedeniyle açık kaynak geliştiricilerinden özür diledi.",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOTXRWdDZxQXE5My1lanBHRmJXSDN3YjNsYV83N0pGNkhiQVcxdHo3elcwcTRxajFmYmR5VkZrVlU1QXc2cUR4M0NtVHdyYTFKSUU4cmEyNkY3ZVJjZnNQaElQNjREeWlQaGVseHJHY1ZIeFdhV2J3TEx3OWZWczBOOE9LYnk4b3ZQV2t2WHJyZ2R2V3Q5T0Q1b0w2QTdULTRDUnVKX0tUWWYwTUppbjhhVEZVUlU0VURCS0ZGV1Noa2wydFV0a1R2bVR3dk5icVdwdnFoelFyZmVwSzBLNENSbWpwQzQ1dWJkWW1sV1ZYYw?oc=5",
+          "source": "The Register",
+          "published": "2026-12-11T17:15:00+00:00",
+          "topic": "software",
+          "coverage": 1,
+          "score": 10,
+          "related": []
+        },
+        {
+          "title": "This is Microsoft’s new Windows 11 wallpaper",
+          "summary": "Earlier this month I revealed that Microsoft was planning to change the default wallpaper in Windows 11, five years after the operating system first debuted. Today, Microsoft is showing off its new collection of Windows 11 wallpapers, with a series of designs replacing Bloom, the current default. There are three collections, all available on the […]",
+          "tr": "Microsoft, beş yıl sonra Windows 11'in varsayılan Bloom duvar kağıdını değiştirecek yeni bir tasarım koleksiyonu sergiledi.",
+          "url": "https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper",
+          "source": "The Verge",
+          "published": "2026-12-11T13:10:38-05:00",
+          "topic": "software",
+          "coverage": 1,
+          "score": 9,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "name": "Security",
+      "color": "#dc2626",
+      "stories": [
+        {
+          "title": "Ryanair reports data breach, affecting half a million passengers",
+          "summary": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information.",
+          "tr": "Ryanair, yarım milyon yolcuyu etkileyen bir veri ihlali bildirirken Birleşik Krallık merkezli Gumtree da bir siber olay yaşandığını duyurdu.",
+          "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-11T21:22:27+00:00",
+          "topic": "security",
+          "coverage": 6,
+          "score": 20.3,
+          "related": [
+            {
+              "source": "The Guardian",
+              "title": "Ryanair data breach exposes details of half a million passengers",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSG9STExvdUJLYXJtR3Y5ME5NTWNYdVlMeVFOR0ZQZ1FVTExUb3JrLUpValF0anB2YUVvN1JNNVVfd2pQS0U0SVdsV01YVmNBeXkwV2NNTEx1cUFoOWUzSHRrcUNWRWRBa3B4SDRpUDRUaG9SbTZEdkhhblNha2thX3FLSDdVZGhsTHNzQjJzdDhKSklUMW5wQVhzdThkQW5XZ211VnVFWUxGR3I1cndWU1B6aw?oc=5"
+            },
+            {
+              "source": "Beinsure",
+              "title": "Ryanair data breach exposes personal information of 500K passengers",
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYWYxWnV1Y3pocUk4WHhwc3JJOExqZUhtc1VWSWNKcnZ1WlU1UFh2bC1UZzNxUnRqaV83U3BKcFlxZWM4QlNaWUlHblAwdzFQWTVwblJWY3VEVUR2bnBFSzZ2SU5Obi1lRnJuc3FkelFIUGFzVDBzRHJ2S2dnRDQ0bE15dC1peFFMRzRwOWlhbW1zSVR5a0NRM3lR?oc=5"
+            },
+            {
+              "source": "Reuters",
+              "title": "Ryanair passenger data exposed in third-party payment provider breach",
+              "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQc2l3UTZQbFVYWHBSSlZpZXhHMVJoWWMwU0UyRGFOV204QkM5cnM4bFFJb2lfNWNZenRoNEFiYmFRaEU0UWdqQXg4VWZjYVluYm5Pc1Z2ZXdYTk01el9JVWlxMVRQTmFIQkl1VXBGS1F4VUpWMnkzT1ZaWlpUMmt3dzZLOVpXdkw2V1ltTlk0UmY0VFhTQV9ZWHM3aGw1b0tQOGlpV1pac2hkV21FdFdTcXpNbDJrMy1xVWlfdEQxMjdOaUNXTW5IeVV3?oc=5"
+            },
+            {
+              "source": "BleepingComputer",
+              "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxON0h2YzV5dEpMVWl3aDREci1CMDBGX2JPcmQ5cUdobkE2aHJiZmt5ZmU5ZDZ6UkF6YjFfSUZsNjA3YzBTaW81eFZMLU1mckNfMkZINDRQd1lrdXBScEJXMEs3NWI3WFZlYUpLQU5MSXdkODlJWVQwNmJHc0JhMHg5RFVNel9EYkNNZUNsVVRKcWpacDJJVVlNSDF2UnJmaEJlQkYtLW8zcnZfZE1lWkpMaFVSQ2k?oc=5"
+            },
+            {
+              "source": "KELO-AM",
+              "title": "Ryanair says third-party data breach affected about 500,000 customers’ personal data",
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeE93ZWcxbkxjZVNwZkFydDVPR3F0dGQxelNVc0hxeXkxSWliRERXZ1EzaUdLRHZSZVZKUzJLcTJodEtOdzF2SkF0dWpieVE1N2c1dzYxVTFHYVdkWE90S1dFN043SEViOGt3SklYeFZOZEZkX3hzN0hwVEk5ZDdmM2ZkRVVTQTgtRUZJNnBOeUJNV0hiLXduc0tac0xOak9CczZWU2JuSkgwQ0xyTGZqeQ?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Maryland Declares Emergency Amid Cyberattack on Unemployment Systems",
+          "tr": "Maryland, işsizlik sistemlerine yönelik bir siber saldırı sebebiyle acil durum ilan etti.",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYVo1MGp2aXRMUDFWdDVORUhhZkFvS29yRE1xN2c0TV9SN0U0dkNReU5CaFlraDdDOGMxb3VYOENtcVlxWlRzOU5LUnI1dHlRQVZ5ank1RFAxWDMyY3hWMmg3YTNLa2lhNGlud09TT2J4TG9HN25fQndqREZEUFM1NjlGSzNtZ2dTUTVKSmtQcUlqTFl4T2JDUmYtSHphOG9Rc3c?oc=5",
+          "source": "The New York Times",
+          "published": "2026-12-11T19:53:47+00:00",
+          "topic": "security",
+          "coverage": 6,
+          "score": 19.3,
+          "related": [
+            {
+              "source": "WUSA9",
+              "title": "Maryland declares state of emergency over AI-driven cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZm1LUlRBTXc2NmJxMXNWSWZsdEdSRjVoS2VGdU9OcC1Cd2ktME9QUTVXWUd2dldOUEI0c05RZTNQX3djTUN2aVlIc29fVDRMSHBBZjU4aUFDZFJZOGl4VGRTSUNmY1dDeFYxcEMzbGsxUzBpZ2hOZkhYZmc5RElPeHFTdnVGTUZLaXpsT0pBT283R1hla202REZnSFZ3WVhqSmxrTDJfaW1JbEdBdGpiNVVxelpmLW1weV9BMUJsN0t6V1FmU1k1TVNyd1pzS1ZMa2c?oc=5"
+            },
+            {
+              "source": "CBS News",
+              "title": "Gov. Wes Moore addresses Maryland's response to unemployment system cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTUZoblJoRXBMUll3NGE0Skh4Nnp5Skg5SVl2SVVKN1RXbDM3Ujd6eGg4MmNqWHJHVmJGS09reXIyR0MyUFRBLS1NYTRZbXpZSDFsMUJqekZhVGwwelQ5Y3F6LXk1MkgybWNmMy1ORTVLcENoaDRqMTZXbGhyc2xQZmItbGtycWRPYnZHaHBCdVdVX01xRl9idDlmVWhKS3JaeVVqTzZSYlpEVlpqVmc?oc=5"
+            },
+            {
+              "source": "WBAL-TV",
+              "title": "Gov. Moore addresses Maryland unemployment portal outage",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZmc5M0Z3TDUwZm9zc2xhZjV1ZGZrQ1F1SUhMc1dBWFN1UjhVZlduX3BzbTR1WWNjcmtIRG9MTjI3cUxLcFVpVWdRbjZOakhIVkU1cUpMc3FlWks1QlJMWjEyd2kzS1NIUVpJcW5jMUpIb3ZTM0tjOFhuNFJZZmxEYTM4bHA1dnhSUU53R2l6NjRJTzFzWjFQeXZmbnU2Q2s?oc=5"
+            },
+            {
+              "source": "WMAR 2 News Baltimore",
+              "title": "Moore declares state of emergency after cyberattack on Maryland unemployment system",
+              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcTc0anNPTnV5Q3ZZcGlSM01YZ3Mtb0RxT0dnR2NBQlJOV0tnN3hFbGM4QlhOOG45UDJCelN1VnMwTlZUSWlQX3FBUFNfR1BvTzVwT0g5YXEyS2doeEVnNE1Rck1rTnJ4M2VPV1NYckg4bFI5LS0tZlFsN19xZzBWT2o3R21BN2RSd0YtZ0N2bUJIaWw3dWRYZDV5Q2xwWFd4endmdW1R?oc=5"
+            },
+            {
+              "source": "Patch",
+              "title": "MD Under State Of Emergency After AI Cyberattack Hits Unemployment Services",
+              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMUZPUzJBWlo2VFUyOW1jTlNpeGM4MFhkVmJzOE1TZkRSWDkxR2QzT0s3dlpPZ2xBLTZsSlhUQnFGbEJWa18xVnhzY1YtcnNUNXpZZEtxblJkY1A5emZxX2VSNUZGWWllQ0NOR21SOFNpTmxqQnFmU0lFTTF5NzBnLWljbXNMel9WZHNSY2dOckVyaGJTUVNSYmFBaFNvVGhYc3pJZ1l0dFpLNXRBdFHSAcMBQVVfeXFMUGZhQ0pieE1EZ1dyVDVPcFN3U1h2aUlDUmxCVzR5cXk4YUtlSlFxQWczWm9hT2pfSUpPWDN0N3oxTHBKMF9Vb2h4WVlQaHJsTUI5bWFnMVEzMjBhVmhwTWk1dDgzR190Zy00TldKbFRvYlNTRGNZMnU5cktDZDR4LWxfX1ZjQlFBb3RRTWlSSUhyYVVxeW9yMUVnTkdUcDZPYWluMlEydGJRVzVtcTBNaHoxLTFqVF9RVTJLaDJhblM3ZVJn?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Exploited Vulnerability Forces Microsoft to Release ‘Emergency Update.’ Here’s What’s at Stake",
+          "tr": "Microsoft, aktif olarak istismar edilen bir güvenlik açığı nedeniyle acil bir güvenlik güncellemesi yayımlamak zorunda kaldı.",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONDNwQ2doT3NsUl9SSktpTDZVaExuSU1HNjJ0MDZkSU8xY2o4WU5wcFFmNXpLLTV1aHVEWVV3MUhldlhYWEV4NVNOOUFhTHZ0SzZkbjA2S0hhNk1hUTlKQXRqZVZMN0tfTXJuUEVuLVZ5T3paclZRNzVuem1JRy1HRFdUUmQ2SjA0dGNGc2FqTlcwQzYwSnNWS1RYUHR6NXpRZ1RKZ2hnV25IS0VQbEZjNkZZYTBidW5aRXk5elV5NlhrQm5xYkRUQ01NUQ?oc=5",
+          "source": "Inc",
+          "published": "2026-12-11T19:38:38+00:00",
+          "topic": "security",
+          "coverage": 5,
+          "score": 17.3,
+          "related": [
+            {
+              "source": "Clarivate",
+              "title": "Statement on Microsoft vulnerability",
+              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Gb1dfamhwaWg1VDNOdXlTaXZqVUswei14TXNsWUtVbnExNHhTVTd4ZGJWemJ3UGlnM2EwQWdQODlpbWJHU0VEZVdEZDhOUVctWlZrSV9BdWtNOHV5TUdZYXpuemJwX0Z6dGFPZndIb1VoQQ?oc=5"
+            },
+            {
+              "source": "Cybersecurity Dive",
+              "title": "Microsoft discloses another vulnerability in widely used besieged system",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMm9od2xYNm9Qd2dFM0x3d0F3Z0ZHcGRpMlNyQ3AzSDJma3JBYTlxYzhXQnVBRGdIbmlsVU5kTExLc2Mzb2hoQmhpSTZHZnVpMHQxM05pZE1UMUY4dWJEZV85RVhQRFdRb1dBOEZhc001emVWMW9GeW42Nm1OZzBjbXNiN01sSW8zRmJzRl9Vd0lIeUtn?oc=5"
+            },
+            {
+              "source": "SOC Prime",
+              "title": "CVE-2026-105519: Microsoft IIS Zero-Day RCE Vulnerability",
+              "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPOHh3YWV1d1I2YURwOHpzOGc3LVhod0ljZV9nNHhPanp1dzF0dkFWbUs3Mm9nWTFYcmpMaWFLNkRTcUJoNkhxU0hPbHkwdVlwemlEV05tczR0TEp4d1dnMDVyVFBBTHVfVHloOGNEOFozYm1HUG9kZE1IXzc2aUFvbTJMSVROX1FsOWhHeGpCNVpsY1lwTGZqSlF0dWhKbmR2bkMwRUVFZXpCd1NaVW1OenhMUTRDLWFJaFdNUllyZk1adVhTS2JF?oc=5"
+            },
+            {
+              "source": "Help Net Security",
+              "title": "Microsoft rushes out emergency patch for new exploited IIS vulnerability (CVE-2026-105519)",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMDdtNWQ1V19TWFRrUHFHa2ZmX3FaOUJfUHFVRXEwckU4T2lRUXByUnExaUxVSHZndXVhdVR3UHdZQnBJWUdWQWFDTmVBeEVrOC1tUlhpbnR5SmVJcGtVMVZGcExORy10OHpGbm5SLUxaMC1ac28tZUlENnJvUEUtQURqU1N4S3A3LXk4U29WTQ?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "US Air Force restricts software platform after discovery of Chinese code",
+          "tr": "ABD Hava Kuvvetleri, bünyesinde Çin menşeili kod tespit edilen bir yazılım platformuna erişim kısıtlaması getirdi.",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdkpqdXRkTDZ2ZWQ2ZE1Bc3Y2WmxrMmdoNnoyR1hVejVTbGtYaWVST3lxdVFoeENIT2tnV2tYN1JEQXJROXNUbl91UFZoSkkwMDYxalZKV2NsX3JBMFpkVGhNNUNzTkpQWjFiZF83R3pibktadXQwYWNHOGJ1TXNwQWtvc0J3b1NrLThXVm5vZ2tFamFNQnlrX3JBOHp4SzJvakpXSlhHN0EyQW51WHByMW40bHlmTzQ?oc=5",
+          "source": "Pakistan Today",
+          "published": "2026-12-11T19:37:58+00:00",
+          "topic": "security",
+          "coverage": 7,
+          "score": 16.2,
+          "related": [
+            {
+              "source": "The Express Tribune",
+              "title": "US Air Force restricts software delivery platform after Chinese code discovery, sources say",
+              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMklnV295SWh2UllsVnBMZ0pBdzNyaXNtR3hDbmRVSU1tUDlNR0xleTdnNmVMckItdlVQckV2STRmai1sSGFHQ05oMmhKVUNTOElaNS1nNDJaN3dyWWZzdzdIYVBJLVFtbl9WWDRqV0hCTjNXV09WaFo4bHFDOGJvVjlYVl9mQTFpbTVBWHRnVGNFVFhEYk1YblNUSC1CRWVhSl9ZaXJlSlp2aS1GcHBwYzJXc0FqWndVNkVGMUk4NjZTYnFYQ3fSAc4BQVVfeXFMTXZlUjRXRjUtNkFYNExxRGlrRzRna2ZVODJpeWwwUEdsNC1SOTFNRWFQWm95TEg4Y2VZbEVLc1JKMUNuRXQ4bmJ6a3RkWjVQN2tZc2EydHZnbkpITHFzeTlnX18zTzYwZUh1NklLSlhmaXRsY1E0OHZuQVhWSExfUXpjRlFTSjZfTEFacGhmbl9vMXU3eXBLaXkzQndsc2hGSE1rbjFuVEpSWlFWNGgyUjFpTjkwMkNWc2l0dHdiWGd0MXd6c0lwSmJESTc2ZkE?oc=5"
+            },
+            {
+              "source": "International Business Times",
+              "title": "An AI Firm Found Chinese Code In 22 Security-Vetted US Military Software Packages. Now The Air Force Has Restricted Access.",
+              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPU1pOd0NrTDVKamZPblphWG94SzVjTFpSaEtXTnpEQ1hPT1N6ek9YeXhMUUwxXzdxZ2VFeWE2R0p5OXQyTTJfQWd3NDZhRm55TXVfaG1YOVB1S2FoZWNIc3BrTDNXeFQ0SXllUklZWlZkOWNrTXlWMFozd3lEMDc1VnVNQWpLTFhlYXYxWFM5Xzk?oc=5"
+            },
+            {
+              "source": "www.techtimes.co.uk",
+              "title": "US Air Force Restricts Software Platform After Chinese Tech Code Found in Military System",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBaU0hyVmRObmlVbTJKMm5uQVNHT0pmc3BYa0xxVEpVbVZodHN6WHFZelRwbzNKa0JwU0tfWVU5S2U3S1pLWDd2RFgxWjRKRHF0eVhacVBYZkJnOFNQVDUwSHZRZFQteXJ1bzRUMzNieXVPNmJwTlhFcThtXzYzT0E?oc=5"
+            },
+            {
+              "source": "Firstpost",
+              "title": "Chinese code found in US Air Force software: Pentagon restricts access to key military platform after secur...",
+              "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNMTB3NWw0VkR6d3dJX1Blemd2cjJXcDNqVWRSTE0tSDNabXZPUGNhaEZXY0U2emt5U2NCQWVRa0FoalB2V0pFM2lEUElnSzN3N3VvYldnR0djVzY0eUdJRmhhWVhRWHNjQ0Z5MVVfQ25VeE91eDlZTlJoeWF0TEZaZTBSM3FsSzB0b3NPamNDaXY2eHRmd252VXRnb1lLVEhSaEdFbHEwd2picXpIX1VnVDBPdk1vUk5JMjlWSFAxdWVvSE1fY2tOWTVaVUl4X2I2VWdZSEtlbU1SYk1CR3FhdXNZc3hHeWxCaWF0UnRibnJxd9IB9wFBVV95cUxPTjhxeWp4YXB0RWp0ZE1vN3pwOHlTRjRodjVnNHMtNWFfd2I5MmdDMVRJTjgxOEdWZ3lMMzVsZE42T1RzTC12eDBMVDJpRkpNOGpxNUU1MjBBc0MtSmd6MjFkaTdqNm10YXBxT2ZEODRfQUN6djFWVFV2WUxsTjg3Z0pES21pTjZXcmZkSml5NlVDaFpVaFItNWVMN1NwU1JGaGROd0xubDZrZ2U3eHBrREVPNG51U2NUZE02V3FJZ1NlNDhzSTk2Uk5QcU1BcVFURmVyUk1hMGl5ZWlYQXhYYWk5UHBuZmxNZXJOWlZlYmZtY25td1N3?oc=5"
+            },
+            {
+              "source": "TechStory",
+              "title": "US Air Force Restricts Military Software Platform After Chinese Code Discovery Raises Cybersecurity Concerns",
+              "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWTdpcG55amZVZ3VmR3AxOFpRMXk2dmNIbm1WTmRkNEJyVjlVUXExTG5LNm1PVEFqOFhTcmNwMDhXOEZTTHlyRWVRTHFocEZwNllhc0Exa0hiaXJRZXY2MllISkFSVmQzZUV5RE00Z25EVGdDQ0paakJVc2Fnem9OeUw1QTV2LVJQM09za2pDRHZZZjRwanZHNTd6czNCR18tdzJ5S2RKZlJVM2sxeUZEbHdyVVI2a0c3aFRLZW5oOGppTm5PUGs3UnlB?oc=5"
+            },
+            {
+              "source": "The Times of India",
+              "title": "China-linked code found in Pentagon software: US Air Force restricts access to key platform",
+              "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOSVg5bWl0X2VNRndmRk9lZmJmeS1VUkdQRzYzM05kWm14bUVSRnRobHFObHVaMTJlbEFJZkEtQ1ZRUWxpQWc2MXpIdVBKVE8tM1FtRWtfSXQ1M0VSZHFrVjRQMmp2M0lkNUp0MEh2NDZCdVNIczJndk5VOTU0eFdEazg4azN3a254MG5VZ0pxSXpiek16bThubGZNZGFyLTBYcHJIRlMySVRqZXdlLXpNemNhVU5tMU1GQXFQb2dNREcyNE9NWU82WEE1Qmx6WWoxMmJmWG9Za29KTWlRTW9ScWQtcTJoRmNnZGdCNThhSkhkZ3c4ak9zdWVhSDhFTTl5UzVTOdIBigJBVV95cUxPRnNhZWNsSzNHOEF1TE5Bd29FOHowREYzdkpTMGY5YjVodEVXUWpEZnJ1MDZxUHIySDZxb1dxb1F2cnIwcU9hdThLeklUcUw5WEt6Q1EyVkQyVHItRXlWWVVDeVJCUGFLdzZONmhCeHJiRTFHb0J3Z29UYXF3bGQ1cGN0Q2lCSFFjNG5wcmlnNFFzNHNYODVVQWE1MHRhN2ZXZGdwUmtnbFNORmhZMTVhX0U5c1FWZ19CdElCeHJmd19oUHhlbjFCYXhZX2IxWHZRMlE1LURJTEdtUFhZM2NtMmFrQmFXRjc5b2Y3aFZvRTNGbzQyRUhqVkZQamlqcElBN3U5N3FSQ1ozZw?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "policy",
+      "name": "Regulation & Policy",
+      "color": "#d97706",
+      "stories": [
+        {
+          "title": "Trump FCC repeal of TV ownership cap to take effect as court denies stay request",
+          "summary": "Court says no harm is imminent but hasn't ruled on whether FCC repeal is legal.",
+          "tr": "Mahkemenin acil zarar görmeyerek yürütmeyi durdurmayı reddetmesiyle, Trump dönemi FCC televizyon mülkiyeti sınırı iptali yürürlüğe giriyor.",
+          "url": "https://arstechnica.com/tech-policy/2026/12/trump-fcc-repeal-of-tv-ownership-cap-to-take-effect-as-court-denies-stay-request/",
+          "source": "Ars Technica",
+          "published": "2026-12-11T19:05:47+00:00",
+          "topic": "policy",
+          "coverage": 1,
+          "score": 11,
+          "related": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "scrutiny",
+      "partOfSpeech": "noun",
+      "meaningEn": "critical observation or close examination",
+      "meaningTr": "yakın inceleme, denetim",
+      "example": "The A.I. chip maker, which has been under scrutiny over U.S. national security and chip smuggling to China, said “additional matters may come to light” as it reviews its business.",
+      "storyUrl": "https://www.nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html"
+    },
+    {
+      "word": "catastrophic",
+      "partOfSpeech": "adjective",
+      "meaningEn": "involving or causing sudden great damage or suffering",
+      "meaningTr": "felaket getiren, çok yıkıcı",
+      "example": "Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders",
+      "storyUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdzA2Q2pEX0ZhQVV6Q1hUenV2cDRUd3lmZXhxV0VkY2xMd2luZURqQS10RnhJYWFVUFY3NGtJX3llSVBLMkhTaHRLeDdieldWdjhQbUwyRU5iOXJZV3QxblJINzVIVnh3U3hCT2NhdkQwXzRPRTdGZmdlZmxyTjJ2Y3FJeUpwQm04ZFB1d19kdWFtY2taSXJHTmd3ajg0bUs4eTZ3dllfQjdQQjNWMzFyRzIwd2d5M2hH?oc=5"
+    },
+    {
+      "word": "vulnerability",
+      "partOfSpeech": "noun",
+      "meaningEn": "a weakness in a system that can be exploited by threats",
+      "meaningTr": "güvenlik açığı, zafiyet",
+      "example": "Exploited Vulnerability Forces Microsoft to Release ‘Emergency Update.’ Here’s What’s at Stake",
+      "storyUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONDNwQ2doT3NsUl9SSktpTDZVaExuSU1HNjJ0MDZkSU8xY2o4WU5wcFFmNXpLLTV1aHVEWVV3MUhldlhYWEV4NVNOOUFhTHZ0SzZkbjA2S0hhNk1hUTlKQXRqZVZMN0tfTXJuUEVuLVZ5T3paclZRNzVuem1JRy1HRFdUUmQ2SjA0dGNGc2FqTlcwQzYwSnNWS1RYUHR6NXpRZ1RKZ2hnV25IS0VQbEZjNkZZYTBidW5aRXk5elV5NlhrQm5xYkRUQ01NUQ?oc=5"
+    },
+    {
+      "word": "smuggled",
+      "partOfSpeech": "verb",
+      "meaningEn": "imported or exported illegally and secretly",
+      "meaningTr": "kaçırılmış, yasa dışı sokulmuş",
+      "example": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
+      "storyUrl": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "word": "imminent",
+      "partOfSpeech": "adjective",
+      "meaningEn": "about to happen very soon",
+      "meaningTr": "eli kulağında, gerçekleşmesi çok yakın",
+      "example": "Court says no harm is imminent but hasn't ruled on whether FCC repeal is legal.",
+      "storyUrl": "https://arstechnica.com/tech-policy/2026/12/trump-fcc-repeal-of-tv-ownership-cap-to-take-effect-as-court-denies-stay-request/"
+    }
+  ]
+}
