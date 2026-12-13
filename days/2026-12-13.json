@@ -1,0 +1,583 @@
+{
+  "version": 1,
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T04:01:16.2037546+00:00",
+  "model": "gemini-3.8-flash",
+  "stats": {
+    "fetched": 444,
+    "stories": 20,
+    "sources": 82,
+    "feeds": 14,
+    "feedsFailed": 0
+  },
+  "headline": {
+    "title": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
+    "tr": "OpenAI, Anthropic ile rekabette geri kalmamak amacıyla GPT-6.3 Astra yapay zeka modelini tanıttı. Bu hamle, şirketin hızlanan üretken yapay zeka pazarındaki konumunu koruma kararlılığını gösteriyor.",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0l3WVFGajh6ZTVmYzdkd19Mcy1jVDg3ZXJVMUtuSjNBRm9YM01Pd0tOaW85YXkxNTlIaGtELVZ3c1dJVTlqZ296Q1NHWEFGTXhjV0E3SEFqTENiQm5nM2VVZ1VFV3J0U1daZEhVWS1xMkgyWGpEX1AtNXdnZjdqNEFtTHJvRjI5LXJ3QndKYzh2Rk80NXNfMUExd0hDUEtHd1U5azBTeFlJdw?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-12T08:59:46+00:00",
+    "topic": "ai",
+    "coverage": 28,
+    "score": 31.2,
+    "related": [
+      {
+        "source": "MarkTechPost",
+        "title": "OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1IWmt2Z3FVNTFqSURxc1JYWHlsMHJzZzdCeFFxUm84NGhpQmZnbk5jWWxlSElad2Q4SEptX1VreGpUTlVvVHhmNENUVGhBVlU4cFFJd1hvQWNhWGxoMGVpeHoyWlZQM1RmSHNFbEJralpWaVhtb1F0ddIBeEFVX3lxTE1IWmt2Z3FVNTFqSURxc1JYWHlsMHJzZzdCeFFxUm84NGhpQmZnbk5jWWxlSElad2Q4SEptX1VreGpUTlVvVHhmNENUVGhBVlU4cFFJd1hvQWNhWGxoMGVpeHoyWlZQM1RmSHNFbEJralpWaVhtb1F0dQ?oc=5"
+      },
+      {
+        "source": "Mashable SEA",
+        "title": "OpenAI releases GPT-6.3 Astra",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE83N0JCRmMyRGNOZkozUTdXaDctYmNBdHlPV3hzOW9Za0FWM2htRHpZMnVCVHdHZk1PMXVTWFJ1eW9EeVRmVDdWVWVLRHhPMUFSZ0xhWW94d0M2R01OM1lYamhoYjJ2djNpMXZHWDZoR1AxQQ?oc=5"
+      },
+      {
+        "source": "36Kr",
+        "title": "Upgraded Riemann Hypothesis Proven by AI: OpenAI Releases 12 Consecutive Papers Targeting the Mathematical Holy Grail, MIT Mathematicians Conduct Rapid Verification",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5BQ3o5WnVfVzdPWlJRWlFQeW5xMXRsYzY0R19XaWlUWlhua2pUbzJNdXB4VzRTbk9XbDBzYlhuS2FvakpLdmdtdHdDWHV5ZVlQWjI4?oc=5"
+      },
+      {
+        "source": "Chosunbiz",
+        "title": "OpenAI unveils GPT-6.3 Astra with improved professional and video capabilities",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQa1NmM2QxdTVTMXc2TTJHT0NhNy1OLW44Yy1UWldoTmxxMHFOLUFSTEo4TTdGZFc5dTNIcm1rcEdGU3EzTzVPeE1CU1U0T2dnVzNsUldEREQzNlV5X2JXNEJwUVJBekdBZ005Q3BGNGgycnJHU0hJR1J5WS1YdnZkNkp3U3VFdjRzcWpueGNR0gGOAUFVX3lxTFBrU2YzZDF1NVMxdzZNMkdPQ2E3LU4tbjhjLVRaV2hObHEwcU4tQVJMSjhNN0ZkVzl1M0hybWtwR0ZTcTNPNU94TUJTVTRPZ2dXM2xSV0RERDM2VXlfYlc0QnBRUkF6R0FnTTlDcEY0aDJyckdTSElHUnlZLVh2dmQ2SndTdUV2NHNxam54Y1E?oc=5"
+      },
+      {
+        "source": "Crypto Briefing",
+        "title": "Kalshi claims OpenAI says GPT-6.3 Astra is its fastest-adopted model yet",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE85c3E0YnZKMjBLeHRURTJqV0p3OGpMTlVFMkVvckhuc0VNdjRNV0kxQ1Q5OXhlX3ZadUdpNzhiZ0xsMVlINFphM3JUenJtNHpvc1BDU0RkdzJ2SFNQS3BZNWhoa1c3RWJlZFVxMk9Yb0Z0X28?oc=5"
+      },
+      {
+        "source": "The Decoder",
+        "title": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdmhXdGxhZ1dCa3F5bjZRRHFVaFBGRTV3czllUzJ2R2xjeEloUW94dWVMb3J4Y0VZeVlKbXk2Z0tWVlVMLWV3d0huZXlXQ3A3LXVmT012SW9vYXVEbzhzZjVvcUNpUDNNYVg4VzliY05OZWF5c2FvY0VQTHFMZk40aEZuMGNudWxSTjc4bk1pdWdZbFpQUkpsTzFzTVA1ZUg4YU84TDh4MlA0RlZhOWdLYndTa2tNUXV5WVVIUzFR?oc=5"
+      },
+      {
+        "source": "TestingCatalog AI News",
+        "title": "OpenAI launches GPT-6.3 Astra with Persistent mode",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWXh4S3AyMWFZUDhhUTlRTU5fMkVyeUFFT0JOdGJQQnBCSjd5UUVicTVSR1J5NUhXSkFjVTNwRVZ3WGtoNnFDa0RPclVCOHFoRDY1aXlBNHpVeFlQZFRpVF90Y3JRR0VvUkJmWlFNSUQxNW9fNEFlaFo1ZGNTclc2dHVUTDRxTkJYc3c?oc=5"
+      },
+      {
+        "source": "Benzinga",
+        "title": "Anthropic Stock in Focus as OpenAI Launches GPT-6.3 Astra and Nasdaq 100 Inclusion Nears",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQOFpldzZ0bFIzbEtWQlBkeWFTZHpwY0RoVnVlNlpMMmZydkdsdkNXWm5xYV9xdmlBNWtvamNkZGdVU0MzZlZqcTBwWXN3cm4tQ3dtT1BlX0hPRWlXU1lHbVUzOWZLcUxvejlZQkxUNTc4SUZqZDBsTGNkSVhnaFI1WkQxQVVic3Zya2pMNndDOWx2c1VLbEJZM0RuOFRKblQtcWpmVnFTYVE2ZmhRVjN1cU5sYTBkMTJ0V3FQWTNteGhfV0ZKOEUtc253WHo2Ujl3MEQ3YzZMUHJWTXk0UXc?oc=5"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "ai",
+      "name": "AI Companies & Models",
+      "color": "#7c3aed",
+      "stories": [
+        {
+          "title": "Math war erupts as OpenAI undercuts Anthropic proof claims",
+          "tr": "OpenAI'ın Anthropic'in matematiksel kanıt iddialarına meydan okumasıyla iki şirket arasında yeni bir rekabet savaşı patlak verdi. Yapay zeka devleri arasındaki yarış bilimsel kanıt sahasına taşındı.",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQN1pMNGpQVnE5OC1qczNCeG9CWjl5cVg5emVzb2p3cFFRT0xrODNTNnZEZEd5QlBkNXhmTUo3UFhzT2lzOFZrNHA2dkxLaTM0UjB2YXN1RDBtNlh6dU41TEhSLTY1ZjlNNkdna0toYzMtMGhlYnREWUhodnJoN0ZFVXBoS082TTR4dkpVa3d3SmNHeTN3bWpUSWQ5RjQweE1OOEk5OA?oc=5",
+          "source": "Scientific American",
+          "published": "2026-12-13T00:20:00+00:00",
+          "topic": "ai",
+          "coverage": 2,
+          "score": 15,
+          "related": [
+            {
+              "source": "RuntimeWire",
+              "title": "OpenAI drops 12 math proofs five days after Anthropic researcher's Claude-assisted claims",
+              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMy13a0RhckVqLVN3cXk1SWJrWm91S3FvY0lXR291cFRWQnI4eHJrR1VEZ1Y3TWQtWkpNbnItQ0NqNkw2OElNV1IzZGY0Z1U1bUFrZFhaa3lDOG9uQVJsVF9MUUdfLXA3RnFYSk1SX05fZTMtRFZ0SlN0WTFoRzBwZG1ITGNJWVkya0ZLRDBLSkY5d2pyOW5Pb2pxMVdiWnNCV3dRQU13?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+          "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+          "tr": "OpenAI ve Anthropic'in eski güvenlik çalışanları, şirket içi rekabetin güvenlik çalışmalarını baltaladığını belirterek yapay zeka gelişimini yavaşlatacak yasalar çıkarılması için meclise başvurdu.",
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+          "source": "TechCrunch",
+          "published": "2026-12-12T18:00:00+00:00",
+          "topic": "ai",
+          "coverage": 2,
+          "score": 14,
+          "related": [
+            {
+              "source": "TechCrunch",
+              "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+              "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ2NYMS1Kd3V1UG40Vjk3RkNDZFpxelhrUTJwLXg2RElzQkdDNUhyNnRQcVdXdDd0bTY4ckZsOVZYRnlwZHdaRGxkWTJJakhDWEdNUGhmZngxQVE3QjByRFNqaTR4ZVBFdnJ5TGt0SXA2OTlyb3dKNGFNVzNfMFp5TEgteVZNUjRYTXRqcXVJWExQSmVYSmwxdVZYamJKS0JXVnowUDYxdkhUWm80LVQtYjZhbm1UaGRwa2dtMg?oc=5"
+            },
+            {
+              "source": "Crypto Briefing",
+              "title": "Former OpenAI and Anthropic safety staffers turn to lawmakers for AI rules",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQc2ZWTjZhdTZRQjBNbHZFR3h2Mm42LWlXNnUtSmYyeTllcml4VWt1UGR3U0lPaFMxdW9RazdyTnpKME1nY1F5bmRJLVBQTkdPVVF4dXFocEliTVIxQ05VTlpTOGEtMkIycnRJVF9LbjdRQ1RIM2tGRFQ0NGVvN1JNOHIwaw?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Over 200 academics and industry leaders slam Anthropic’s cryptography research limits: 'We should all be worried'",
+          "tr": "200'den fazla akademisyen ve sektör lideri, Anthropic'in kriptografi araştırmalarına getirdiği sınırları sert şekilde eleştirerek durumun endişe verici olduğunu dile getirdi.",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdnI0ellsdkd3cjQzLTN4MktDMWFBLTFySGVBSkFkOGVCQ2h4UHplcDRQWXJqdHgxUk8ydnNVcDZKZlJ0dnY0TkVNWGw1QlpXNF9adVhFbFh0VnE1UGQ1bFdGSUExOS1Hd1hYYmdOUFBkVlZQaDcyTTVoZ25vNUdQZW9nQV83d0VzTTNMdE1uX3hsTEJiajN3ejRsUmd2T0ZPV3JHOHdGM09yOGxYOUJ6YVRZZGdlQUZScERlMDRiTQ?oc=5",
+          "source": "Business Insider",
+          "published": "2026-12-12T18:48:00+00:00",
+          "topic": "ai",
+          "coverage": 3,
+          "score": 13.3,
+          "related": [
+            {
+              "source": "TradingView",
+              "title": "Cryptography experts and academics slam Anthropic's decision to limit cryptography research - Business Insider",
+              "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQcl94SWI3dXlnSlNGNFVnZ3dxY3VLYkxiUktBd0hzVmdobzk3RUhYTDRZbDhEUjhqRWVjcDJTMVl3MTRKYWNKTURzZkNEVE5ja242OElLM21vbVZMZk15bGxoTW52UDVJTUMxRUNKcXRFOExSZzF1VWlZclRXNHZKbkRCVHRfV3liVXIyZkZZeHg1SGc3MEZCTFdDZEhESVhTdnh2ckxpYjdMNnliZ0t5NVQ4YnBITks4SVdqdkZ4ZFFvMkFpa2ZaV09yWTNxZ3NtZXRIY0ZjUVdzbHZuX1BudGFKazl0R2x4SExNTkkxMWtTNVBZNWRaYmdjYlZ2ZURGdFVzTFZYeW4yQQ?oc=5"
+            },
+            {
+              "source": "FlipItMoney",
+              "title": "Experts criticize Anthropic for imposing restrictive limits on cryptography research",
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPS2EyQVBUQkdnX1NGd3FWTjdRRW5KWER0LXhLTXd5djJJV0VRX01qeXlIaFd1ZFo1Z2lWaHlGQU0wS0xCXzhOazdPWGNYLTd1T21oY2JwLTdZTmkxZmpnTkx4MXVYU3gtc3NSVEFMRndWQVp5Z052X3h5Wk1MX3lGZ2kyRkMyampaNU84cTAzWURaUnZrVGpDSHNkZFhwY3BsZUpfYnU0WmdQd0swVmhIcw?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "OpenAI Publishes 12 Mathematical Manuscripts Overnight, Claims Proofs of Extended Riemann Hypothesis and abc Conjecture",
+          "tr": "OpenAI, bir gecede yayımladığı 12 matematiksel makaleyle Genişletilmiş Riemann Hipotezi ve abc Varsayımı'nı kanıtladığını duyurdu. Bu iddia matematik ve yapay zeka dünyasında büyük yankı uyandırdı.",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBucFVHUWQxVEoxNTl2SmRjdnE0eTB6bjlmYjhheC1pLThFUGdrbnJRUEY5dlpXZkZOMFNibjFCTmtZdkhQZ284YXg5OFNhMUFJeDRRejc4R2NubXRuZFRCNUJCR0xFbHFYUnFiV1g0d2lzWHVzVWc?oc=5",
+          "source": "BigGo Finance",
+          "published": "2026-12-13T02:25:00+00:00",
+          "topic": "ai",
+          "coverage": 4,
+          "score": 13,
+          "related": [
+            {
+              "source": "Unite.AI",
+              "title": "OpenAI Adds 12 Manuscripts Claiming Riemann and Abc Proofs",
+              "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYTJqNjNoNnRrWi11eF8talpQeDYySm9ERjFCYjZsN3NCcTN6ZEJrdWd4emdmb2NVemNXZ3hVVGVDSDRBUkVneE9nWjdManZNX0lfY1lUY1dYOG5xVTBra2FmNG52c0lzOGoxVGcwYmVTNDhEX0oxazczNnJuZjVaU213LTktVUE?oc=5"
+            },
+            {
+              "source": "AI Weekly",
+              "title": "OpenAI Posts 12 Preprints Claiming abc, Schanuel, Riemann Proofs",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYUVjU2x1VDdSd0hNMlVXR3M0UnBNSFNCak9zeTg0NjdrQl9WbDVQamIxdnJibXJNOHhLRjJLSDlWUXVYZlpBVGdoeGE2UUJpd3A3cWNxVGlZSThDak9pME5mbEh5RVN2V0hGWVZCbUliS1B5V1JlQ1FQMm1VQWZ6R2dJbWxrWThfNlZsZmdvWkFKWXc?oc=5"
+            },
+            {
+              "source": "The Defiant",
+              "title": "OpenAI Posts 12 Math Preprints, Including a Riemann Claim",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaDdObFpYUjF4WGFwRy1OdTZRb195YnpvWnhWWmhUVkdaZzZnaHQ3dmo1R0N3UFNvMERMazJ5WHZHeUxJLUNLdGtfZ3ZUb1Bhbk5PZzFaYmFIOG1YSGdINlFMamhoR0ZIZUItNVhVdHY2aW5oQS1icURNX3hEcW1YYU44cE5yalk0clkzeEE4NW9fLWdM?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chips",
+      "name": "Chips & US–China",
+      "color": "#0891b2",
+      "stories": [
+        {
+          "title": "San Francisco Hosts a Jensen Huang Look-Alike Contest",
+          "summary": "A dozen people donned leather jackets on Saturday in San Francisco to appear most like Nvidia’s embattled chief executive, a local hero who has become a pop-culture figure. The cash prize was $100.",
+          "tr": "San Francisco'da Nvidia CEO'su Jensen Huang'a benzerlik yarışması düzenlendi ve kazanan 100 dolar ödül aldı. Deri ceketleriyle yarışan katılımcılar, Huang'ın ulaştığı popüler kültür etkisini yansıttı.",
+          "url": "https://www.nytimes.com/2026/12/12/technology/san-francisco-jensen-huang-look-alike-contest.html",
+          "source": "The New York Times",
+          "published": "2026-12-12T23:53:21+00:00",
+          "topic": "chips",
+          "coverage": 3,
+          "score": 18.3,
+          "related": [
+            {
+              "source": "The New York Times",
+              "title": "San Francisco Hosts a Jensen Huang Look-Alike Contest",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVWZUZTJiLTFWUm1yMEhkLVdTNEczbDBYdjZyTno1NktmUnFPQmlOS0hDbTZMdWxkYzQtb3dtX0toRVBqM2IwNElpLTVDMV9PdTNWbWkxd3h5VExuOVBOWnd3TVhOc3dxa3ZkN1ZiU0hJcWo5c2NPclZVUVpQeWloeXdieFgxRWthc0s5d25GVGcweUtmaG5vTU1MZWY?oc=5"
+            },
+            {
+              "source": "New York Post",
+              "title": "Jensen Huang look-alike contest draws leather-clad chips off the old block",
+              "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPNnpWNnBHNUpNYzl5cF9hZ0dmMmhNN1ozMUJJSVc3aDhJTUVXcnhBTjRRUGhGUFJNOURwMXF3d1N6YmhTRi16SURaZkpEM3I1b1RCOFB0eXVUbnVhejlubUMwaEZ2ekdrY090RXNEbGpkekJ3b3RBRWgxRGFWMW1yQ2N2NVZ3Zy1GMWFibkVDRkNkdGFsbXYyYWE0NEVISm1vdDlWMWwxRHlocHgwVUUzT05DVndxMGRYNk5DRV9UYjNWbFJDbFAxc3A0OHdtMXFhcjBTb1dhOHJ2a25hekE?oc=5"
+            },
+            {
+              "source": "The Business Journals",
+              "title": "Nvidia's Jensen Huang takes another hit as San Francisco hosts lookalike contest",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRjhrU25pVTlnUVhUQ1pmdU9MbU5LMWdHeDE4eS1VYUpBY0piN1BUQ0dSU2lvRlVuQ1BVMkpYNy1EZTgtNXFnX015dHNnMHp3QmIwUFRCLXRhYU1RNkV2Rm9XTHFUZkpyNnhWaDNmdHhydzl5TlZzblFyZmVuYVJCdkdSR2VRMFIyUFc0cEJEanhCcWpvOEk3b0VKVUpmWS1W?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Huawei's Ascend AI Chip Shipments Top 1 Million; Targets 10x Revenue Growth in Five Years",
+          "summary": "Huawei Technologies expects shipments of its Ascend artificial intelligence chips to grow tenfold over the next five years after surpassing 1 million units in 2026, underscoring the critical role it plays in China’s push for tech self-sufficiency. The Shenzhen-based tech giant is also on track to post annual revenue of more than 1 trillion yuan (about US$150 billion) this year, beating earlier projections after it “withstood the most severe tests”, according to a recent speech by rotating...",
+          "tr": "Huawei, Ascend yapay zeka çipi sevkiyatında 1 milyonu aşarak önümüzdeki beş yıl içinde gelirini on kat artırmayı hedefliyor. Şirket, donanım pazarındaki payını hızla büyütmek istiyor.",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1HMlRvVlR3U041RVV2aGxNLU9MLVRDQ28wcVdkOVdMRDZaYTFIUEFHMzJvQUxuQkVkQ2QtRXZlMVpaX21fQXQ1dllncnM1dExwdWRXcnNaUUNiQlVTSGRHeEFVSFRMSGttUlhWaHpncWMtNkNMcFE?oc=5",
+          "source": "BigGo Finance",
+          "published": "2026-12-13T03:05:00+00:00",
+          "topic": "chips",
+          "coverage": 4,
+          "score": 16,
+          "related": [
+            {
+              "source": "Crypto Briefing",
+              "title": "Huawei expects revenue above 1 trillion yuan, says Ascend AI chip shipments top one million",
+              "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBvYzNBXzBqaXlCQmRobC0xdERJSFB5cGZWVzZmbTQ3dVJpZy1ncndrVlhzUnBMc0JYM0pCckk0T3hWN3ZGaTZITUpGa2R3VjJWNjdQRDhUVzBiZEZ6R3RPVTJUYndOa3QwZDFFQ3BaNy1ERFRNaDJYSFpuVDE?oc=5"
+            },
+            {
+              "source": "Briefs Finance",
+              "title": "Huawei Ascend Hits 1M Shipments, Eyes 10x Growth",
+              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOE1OR0FFajVpUllZc1hMMi1wRUdzTUxaRU5RV1NBdFVOb3k1OWFyMVpUNnVtYTg4bUowUmsxTnd3VGhmTkczZThBOFJmOXpyVUxvRFJQbC1Ddm92STlxY0RGbGhnY2IyVFhHSnlkS3VRN1RXaElOQlhfaTJlQkcyYUFlb3J0bUUxcy1lbWkwVHE?oc=5"
+            },
+            {
+              "source": "South China Morning Post",
+              "title": "Huawei projects tenfold surge in Ascend AI chip shipments despite US export controls",
+              "url": "https://www.scmp.com/tech/big-tech/article/3377825/huawei-projects-tenfold-surge-ascend-ai-chip-shipments-despite-us-export-controls"
+            }
+          ]
+        },
+        {
+          "title": "House Intel Republican Says Jensen Huang Should Not Be Nvidia CEO After Classified Hearing",
+          "tr": "Temsilciler Meclisi İstihbarat Komitesi'nden bir Cumhuriyetçi üye, basına kapalı oturumun ardından Jensen Huang'ın artık Nvidia CEO'su olarak kalmaması gerektiğini öne sürdü.",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMkg5NEtuRnQ4SlhuSkMzVTUzNHJlRE1FNnF5OTcyRVRwOHJCXzFHdWx1eGkwb2dzOEFKaWdHbnZVc0tiVmFGQy14V2REaTBPZHlibXB5STkzSzNGNmpzMjFNa0hLQm5zX0t3S0VMVjdnQUkyRS15cUgyaml1dm1MaThLVlhaZ3p3bFpGWXJVMThoUVB4V2kyem5qQXQ3cXFhVGJjalN1VDY5QWxOZm5vNEw4QlpfdHM?oc=5",
+          "source": "CryptoPotato",
+          "published": "2026-12-12T20:06:00+00:00",
+          "topic": "chips",
+          "coverage": 2,
+          "score": 14,
+          "related": [
+            {
+              "source": "Congressman French Hill (.gov)",
+              "title": "RELEASE: HILL ISSUES STATEMENT FOLLOWING CLASSIFIED HEARING WITH NVIDIA CEO JENSEN HUANG",
+              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1mcF9ncGM1Y1Zub245U09UajBLRmVPaVdEUWJvdWtzNEluOUsxQnNBT0IwQkZXcDFaZm5XWExzdVJPbWlHWDdWc0N1R1MyM0h3aUZ0Y3dPRlFUMWZvNmJvd3VTcTdIY3NmeHJSaV9rMmRpdw?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "What is Jensen Huang’s net worth after Nvidia cut his salary to $1?",
+          "tr": "Nvidia'nın Jensen Huang'ın maaşını 1 dolara düşürme kararının ardından, ünlü tepe yöneticisinin güncel net serveti kamuoyunda tartışma konusu oldu.",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeHp5QXI5VEtvbTgtcmNtV2FvVTlzOWpQdk9CNTQxSk0wUVZaeFVNWHVkLVZmNGEwUi1udU5xNGlkb2pncW9jRnpNSlU1TXFNVkQ2LURCVHFYREN1aFNtVVJtWmdXTV9UM21qODVnRTRMMXBMY2VfWi10b2NPT0xwYThsblQzdlI1b3JCNGVRLTnSAZYBQVVfeXFMUG9xQThLN0IwWjhESWxXUnVRYU1IVmdJdDlaTUozZ0RHNi1wVVpPR2ROcmo1UEhoTG5OSEJtNDdkNjNNSExvOHFSLUdWbGN1Ykk2MzdsLVdNOXFKZnBUN2pnblQ0ZjFiRFNKUWdWWmZmMDQ5a0lWbTJzeW85a3J6MlNBU3FFSzI5UUtRa3ozZDJyYnh3RGtR?oc=5",
+          "source": "NewsNation",
+          "published": "2026-12-13T01:08:01+00:00",
+          "topic": "chips",
+          "coverage": 2,
+          "score": 12,
+          "related": [
+            {
+              "source": "Benzinga",
+              "title": "Jensen Huang Net Worth: How Much Has the Nvidia CEO Lost as the Selloff Deepens?",
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMnpJRHpkaklLQ2JLNVU0RTg2ajYtd1VOamZsWEJYZkpDb1lNanRYOFNtc0JsX3JrajZiUExaYzRyNThDeHlYemNQLVRuUXgzanNnZVRUdC1ia3p4N0ZKTnhkeUxlNGNzdVQwVk1rUWRZTHJyNzdWdWk1VWdXUFVNTFNHMVI4X0tlX3Q0Z0dEV2tiNTBrOHdHNE02Z215ZEdiVWRTS2gxZUtRdmZqT2ZORDBjemZVZWdIbjVZNUpzRWM?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "Markets & Big Tech",
+      "color": "#16a34a",
+      "stories": [
+        {
+          "title": "Nasdaq, S&P 500 rise as tech selloff pauses and oil prices fall",
+          "tr": "Teknoloji hisselerindeki satış baskısının durulması ve petrol fiyatlarının gerilemesiyle Nasdaq ve S&P 500 endeksleri yükselişe geçti. Piyasalarda kısa vadeli bir rahatlama görüldü.",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxON205a2t2ajRGd3dfWjJXT1hNWm95cnRkOTUxTmV4VkxfZ1pPTVhLUHVmY3kwWWFPcEtBT3BxYnFSdmw4bU5tYnV4RGNOb0VaaElCa3BVS1hibEpOSFQxZ2dBc3VRV0VuWHY3VUptTDk5WkZsa2ZnbmR2TXdUNjE5VE92MzB4OU9YYThVTHBVLURzZw?oc=5",
+          "source": "FlipItMoney",
+          "published": "2026-12-12T09:56:45+00:00",
+          "topic": "markets",
+          "coverage": 2,
+          "score": 13,
+          "related": [
+            {
+              "source": "صحيفة مال",
+              "title": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQb2g3RHVRbFZlSEZNRzZvcXdVZUZCX3p2dVFFUExFeWhiZmFXMDNBdHZTY2JZLVpzWUZnY0txZXFxVjlOS1pjWDVsTUI4T0pCTGtOTllPVmVwX3V5THByOUFSXzFqMnRra1NDU25ybnRfZk5NcHVhbl9CU2dpUzQxUnJacl91NE9VbFIwQTBNWUZ2ZmdTU1NwTXlB?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Dan Ives Stock Picks 2027: Tech Bull Picks AMZN, MSFT, GOOGL And AAPL As AI Winners For 2027 — Says Nvidia Fears Are Creating A 'Perfect Storm' For AI Stocks",
+          "tr": "Dan Ives, Nvidia endişelerinin yapay zeka hisseleri için mükemmel bir fırtına yarattığını öne sürerek 2027 için AMZN, MSFT, GOOGL ve AAPL'ı öne çıkan kazananlar olarak belirledi.",
+          "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQWjhLMFFIbXRkQUhyd0FPUnBhT1E2ekdibmZTNWxWcEYydlFLem45MlVmanZQeDBzLU5KVE84MHF3M0lFX1FEa1ZBUFFSN29QU1Fja1M2bkRqY1dzbHhraWNQQUtwZmhkeTF2RmRBQ0dJVnFSaDB6b3BDVlpyTDdxR3c4TzdtdldKSHg3NjY4U0xPZERPenhmQXAwVmhxcm5NOWc4ODFmaXF0WE9fb1ZXbTNzVDlNMXNteDB3eHpXX0FLNVc4NUxKS2dwTWpPQTh0SGtCajc1a0FlZG5pOHBxWGEyXzRoWUJ0MGU5ZEtnbW1hNFhfOUcxdS1zWUFydUFHWV9EdmdpdndzS09PUFk4S2t0Z2tWMFdMVjNUcGx6S0NzRVU3QndXSHFFbzNmTS0xM2YyNDJR?oc=5",
+          "source": "TradingView",
+          "published": "2026-12-12T05:57:00+00:00",
+          "topic": "markets",
+          "coverage": 2,
+          "score": 12,
+          "related": [
+            {
+              "source": "Yahoo Finance",
+              "title": "Dan Ives says Jensen Huang's time at Nvidia may be running out",
+              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcGpzM1hSRFN6cHFLTG56aTUtbGlOM0JPankya2ZJbXJGMnlMdm9aaGlFeGJLRlRHYkNsU2RQMzE1cmNmcmpkM3g5OFFKbkVSdHBuUE9kb3BCMTA3NnZUNzZMNnFFZXdpTkVvSExIN2FDZXJPblBaekRhR0tSWmxnd2VTSTRXQkVhcXQ3S1UtVGQ1bWtHZjRn?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Tech stocks rebound following sharp sell-off; Nasdaq climbs 1.09%",
+          "tr": "Sert satış dalgasının ardından toparlanan teknoloji hisselerinin öncülüğünde Nasdaq endeksi yüzde 1,09 artış gösterdi. Yatırımcıların teknoloji sektörüne güveni tazelendi.",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBiZUlMc3dNWHhWZC02cFh6alJqUTBvbXlzYkFDN25UWHRVUkFsQklHaTRfc3ZscktGTDl0bllESXlPa2VrQVBvUkI4WnkxZm9IV2hFcWJ4bjhuSXFKMWd5TURn?oc=5",
+          "source": "재경일보",
+          "published": "2026-12-12T10:45:11+00:00",
+          "topic": "markets",
+          "coverage": 1,
+          "score": 9,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "software",
+      "name": "Software & Developers",
+      "color": "#2563eb",
+      "stories": [
+        {
+          "title": "This Open Source App Runs iOS 27 On Android Phones",
+          "tr": "Geliştirilen açık kaynaklı yeni bir uygulama, Android telefonlarda iOS 27 işletim sisteminin çalıştırılmasına imkan tanıyor. Bu gelişme, mobil işletim sistemleri arasındaki sınırları zorlayan teknik bir adım niteliğinde.",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE51VzVjcHAxaE5nNlQ3V2tvSjRuZEpHeTI2U2FWdTQ3TUcyT3BjTWowUnZqa3B5MldIQk9fY3ljMU10eDZVRDc2WW42RHpuUlQ4MWsxQlNnZ3lOM0FNcGl3OWNDSU9TQjA2cmtNeDk5Zw?oc=5",
+          "source": "BGR",
+          "published": "2026-12-12T19:17:00+00:00",
+          "topic": "software",
+          "coverage": 3,
+          "score": 16.3,
+          "related": [
+            {
+              "source": "JournalArta",
+              "title": "Insular Open-Source App Lets Users Run Second Android Space",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSS1BaVZPaUtweEhyUW5RcGFTd2tRSXljZGpvU1huUURwYTVidGgxWDZEM3pBcmh1UGRNaVF3WDFydkp5aEdGX3hDV2JRRWFsSUtXOHFHdV9fSDhPYzRRS2dJWXZUeDNoNlczaW9IbTZOZGdSdVdiVnFhNVdwZnFZRV9FWmMyTGtaSi1Zcw?oc=5"
+            },
+            {
+              "source": "Moneycontrol",
+              "title": "iDroid brings iOS 27 to Android phones, Pixel 6 included: How it works and what you need to know",
+              "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOX2FybUhyelRZNFlJeW1wNmJ3RlVyRWgza0xZVXU5TEhfT3NHX192d29hRFVuOFcxWFczVDJOVkF5dnc0ckpjNHFUdzQ5TDVmNnBkaW1kYW51V3R0dVhIcmlsSDhUNlptVlA1RnBOZGxaR1p2dlEtcS1xcHNzUTVoMmR0OGQ1QlFrdU9fbktEb0JaRGEwdW92Rk5IMFltWkNTSEs1Sml3RUNzRFY3cEM3Uk53UDIxNDMtZGRvY0VjWl9oNGlhc0lpOW1iQ2k4ZXZaTGplSkp5WFZ2aWJMS1B3a2RSZHRmZjNGU1hTcdIB8gFBVV95cUxQdEh4WXdleEdVbTM5NWpGX05pdG02S2tHWEZJUXdPVVRhVmc5VGtCZHVYYXFCak5sWmR2VmxtWGVRLVY1UWtEeGhlU1ozZjh6dEZ2TVMzdGFpV0NxMlRDZ1JZSW0tb1hVc05FTDRzcFQ3cHhjakdKSlVxRzJINFRjYmZuZVlQSm9UVkx6UWVYMFJzdjlVUHRjOFJxZlBTNl91YXBfbGhDdzc1MnFDMldNX0JfeVpET19MZ0JaR2RsWHlrXzZYcWtGZHQyVGt5ZW96Sk9LQzA0RUZYQlZYNEZEVml5V0l2Tno1cGdnWURNeGI0Zw?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Microsoft says Task Manager CPU speed bug from KB5132057 is display-only",
+          "tr": "Microsoft, KB5132057 güncellemesinden kaynaklanan Görev Yöneticisi CPU hızı sorununun yalnızca görsel bir hata olduğunu, gerçek performansı etkilemediğini duyurdu.",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVHZReTJIeFdhNnB5MTlCc0QwUDFDZXRrU1hNQWlFVFRpRWhSS0M1NzRuMFBzaUF1QmF3TmQtZW43Z1E3WjVYTXJDTG1BRHZQNnJUMG94ZkhEQTg4NDRfOEhfYlZrUk5mdGQ1eENTUzdwdlhIZTBzS0dwSEl2bmY1eTlnRkk5ckk0ZlJDeTNrT0dpRjlqdGZJZA?oc=5",
+          "source": "MLQ.ai",
+          "published": "2026-12-12T18:22:38+00:00",
+          "topic": "software",
+          "coverage": 2,
+          "score": 10,
+          "related": [
+            {
+              "source": "news.lavx.hu",
+              "title": "Windows 11 Task Manager shows wrong CPU speeds after November update",
+              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOE1BYlplZkwtV0VYekw2NmhERl9ISkRQSWh1MDhsWk90aERhUENIYjlTdVRhLV9YQ0xoSk8xaFRaV2haRTdObWZ2VnZxRTJSbjlYTDluWUhhelNQYkI2cXVOWXFJVm1HVzZhU0lqOE40T3pyakJaWWx2ME5MT3puZXJVTl9JdHZxOXJYNUV4NGJKalhLMmVXX3dQZ3J3dw?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Linux 7.4 replaces Android Binder driver with Rust version for billions of devices",
+          "tr": "Linux 7.4, milyarlarca cihazda kullanılan Android Binder sürücüsünü Rust sürümüyle değiştirdi. Değişiklik, çekirdek düzeyindeki bellek güvenliğini artırmayı amaçlıyor.",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVlNRaTUyTkR1S0NLOVZfM1pUaFhsbGx2NkZWZDV0YkdCVjZNeG9uX3RUUjgxN2lEd3VWOUhTWG9sODVGTFB3ZXZHYjM1SEd2VlRyTUlQcHZETWVzb1hsYlNjSTR5ekZJRl9zcDRscW13ZU1wbC1vSXQwYUd4VTVERlR0MllGNG9IcmNPdm5kUWZzcTJOYWtGSVBNMTZvejJacGhzSW9HS3hGT2lDNGVVcg?oc=5",
+          "source": "news.lavx.hu",
+          "published": "2026-12-12T09:08:08+00:00",
+          "topic": "software",
+          "coverage": 1,
+          "score": 9,
+          "related": []
+        },
+        {
+          "title": "Open-Source Nouveau Driver Seeing NVIDIA GV11B Support With Linux 7.5",
+          "tr": "Linux 7.5 sürümüyle birlikte açık kaynaklı Nouveau sürücüsüne NVIDIA GV11B desteği ekleniyor. Bu hamle, açık kaynak grafik sürücülerinin donanım uyumluluğunu genişletiyor.",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB3M0Vva2lnbkt2M0VOZk9RMF9EUXhXTTUwLXYxVUk0Z09USDVTSWJNRnVYdUFJWl84RVE3azVrYVUyY2tUNUJidkhzU2Z4bnRMRm9NWmJzODQ5aGVQeHdzM2hBbw?oc=5",
+          "source": "Phoronix",
+          "published": "2026-12-13T02:02:00+00:00",
+          "topic": "software",
+          "coverage": 1,
+          "score": 8,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "name": "Security",
+      "color": "#dc2626",
+      "stories": [
+        {
+          "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+          "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
+          "tr": "Ryanair ve Jet2, 575 bin yolcunun bilgilerini etkileyen bir siber saldırıya uğradı. Ryanair 500 bin yolcunun, Jet2 ise 75 bin müşterinin sınırlı kişisel verisinin etkilendiğini bildirdi.",
+          "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-12T11:14:55+00:00",
+          "topic": "security",
+          "coverage": 18,
+          "score": 28.7,
+          "related": [
+            {
+              "source": "BBC",
+              "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12alhjY3diVmpNRUZQOWRhdUlaTkdXTEsxaDk1XzNDd19kZmZublBtLW1GMWxjbTB0cXUwWUJZbEhpRzFyYzdvSFE2QmNHbFN4Z2tHZDhQUzFNZGs?oc=5"
+            },
+            {
+              "source": "US Muslims",
+              "title": "UPDATE - Data breach exposes personal details of 500,000 Ryanair passengers",
+              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWjB4SXJPa1phTjRaWFhJM1UtV21hV0J5ZjBwNkFPeDIyMVhYX09UenRZT0M1V1JMT0dSbU82RnI2Ti1yRHVOakdDWmRzNVp1akJWd1hxTEl0b0RTZEo1QjJmUFhib1ExRnNveW1JM1p2NXBRWTAyTnBVam9qZ0JIc1ZhUlNyWVdrbWxHTXEzbldwNDJtX21ObVlSUmxFc0RwYW1UQW5UQ0FZal9ya2tZ0gG_AUFVX3lxTE5fOXdPLV9nMXpqMUxRRkIxalNTbFFTeldSR0o3ell2QUlmV1JvZm5OT2VidkNzX19JR0dCWExWY2ZEczQ3UVVLdnp6LVphN2VTX3hjZ1VNVnF0XzNUYzlpTWlFTVVUczJhcWFBeXU0OF9aVlFkbUk0WVFVd1ZEU3BCOWV4dm1fMVZ5TWVXZVVMd1c5bnBUWWlidFpEd2ZnTkNHNmQwYjNwcDJEWVRFVndDWTh4MnZTS1hNQm5adVYw?oc=5"
+            },
+            {
+              "source": "PinkNews",
+              "title": "Ryanair data breach: what customers need to know after 500,000 passengers hit",
+              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBMa1Y3SWFCRW42QTBVZVNjVThCakMxOWxtZEswZk5RMHlpX1JMWGVMdVliQWZHYlNReEMwUFR2VGg3ZWIzVGh6QkJROEt5QnNYRkdKdzVXTGZIc1F6ZHhUUm5OSGd1UWEyS2RCaGJzcWw0Zw?oc=5"
+            },
+            {
+              "source": "Ticker News",
+              "title": "Ryanair, Wizz Air and Jet2 data breach hits over 575,000 passengers",
+              "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcnZCMEFSZzlLaDNtaGlaeWhLd2tVX0Q5M2RKYTVGTWFmQTBhTnRRNmQ2LWtaVmFIblV3VWQtN3dkdWtLSkN1R3ZFWGVOekdEbkdPTUxfZmp2bEcwbm5nYXZLWGRKcHdfa0h1cVJVQU04cFJnaEZWMjJVRXhnNENRb3N2akZJakJxd3BGSnZsMmRDQQ?oc=5"
+            },
+            {
+              "source": "NDTV",
+              "title": "Ryanair Data Breach Exposes Personal Details Of 5,00,000 Customers",
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLXpKQkVyNkFuYjVTOVRXM3ZOVzVISEhvLXY2TnRtS1JnekhaOEwySWRVS3BFeTFjSl9oejFvMjM5SFhrU1JnVHRwWC1PcXVEN1R5eUhOMm5JQjhWVm1zSjNQUmtyMFRWRjEtaTlNa1hQQ0RFSjZPa3NhYjB0Y05lQ19OMEV1WmdvTUp3WnNIU1Zsblk1TUhsSFdWVi0xaE02OGxJZVRJYjVDOFHSAbMBQVVfeXFMUExJdEhUYW53RGt2ZXNBR2tCLS0yb3lCSWthX3lrb0t5d3BLSU9ZU3Z6NndtOTZINllmVWlqT2JGUWJ1Ql91MDgxZUhNeTFiT015NUJnY3A3aTVQZ2FHVzdWakRuN1ZsRy1ralNEakFGOTFTVVhMMFNRUDFWVThDNkZOSDdreHlkT2NEb3FnYUJWQU1mY2VnemFHYVRWT3V6LWlaWElIT19OMEZzTDBwNGhBREE?oc=5"
+            },
+            {
+              "source": "DW",
+              "title": "Ryanair data breach exposes personal details of 500,000 passengers",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOM1FzZXFveGVhYTE1RlF4R3RGZFp0SVdqZWs3MmltSE16YVFCUUVOU09VcEN3SEM2TWFpbVdHcXp6eDkzc1dZZVNxZnJyQ0ZDV1lYWmZLbnNVdTgyYnZGQTk1a3FMTVhOVWN2MlA1a0NYdkI2R3p1QXpFeWlCWS1qVGIwTlJpcFYzQWp3eWN1bGp1bmlZUThBM0FYY2ozUWvSAZ8BQVVfeXFMTnNJWlNhVVBmcUctZ1c1RnpiSnZDU1VTWDhyYkZZUm5IVU5TeEd4aFYxS1FQNFpWX3NMQkZVQ0xZR205b0Flb2VGMWt3YWE5a19XNGJWRVRLSEdWRXF2cDVZVk9lamlrekJkY3dOQWRrUjh3bjV0dHZSVU5DWGt3Q0JodlA5a2RWb3ZHVGdwa1UtZDk3ZjhnbXk2TDNmRF9Z?oc=5"
+            },
+            {
+              "source": "South China Morning Post",
+              "title": "Data breach hits European airlines including Ryanair, Wizz Air",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNY0xzakhOZnpoTDJDMTR5M0tpQmVmdnM3SEdZalhtNTZWZUpBa0xBQVhBcllIX3JyQnhoRkNERm9fOERHM1NjeDZRRU5LaTNrVl9Sd1piOHdGaTJIeWZRU0ZqTkowUkw2ZkUyRzZJM3UtWUk1M2dJbnZlWlFOSFRKTXVmWHZ3QTdzemlQY2ZnSTdERGE4WWlGVldEbEU3X1VEMVpuSjItWF8wRzVBcWEwa000X0t4OEnSAbcBQVVfeXFMTl9RRVBKVWR1bEtNek5aYkFwWkt2RFpqYmF6WUp0Q1ZWN2FfZWlGZmhkYjZvRUg3Q0ZzWmhaN2lpeVhfSktfeXlRTmQ0ejhyV0w3R3hTYjNUd3B1SjZnTTY3QTZRQXRXYlpvZ2QwRTFDR3NvMUt0NGEwdEtoUnlVVVhRZ2VtMktGR1FkTThMWWhFdjBwcWRBN2s3MEdCbEkwMVZteFJwYXpuNTJMWXhUbXdWTS1IbWNr?oc=5"
+            },
+            {
+              "source": "Dawn",
+              "title": "European airlines hit by major data breach",
+              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMklJdFBCSXlteDlqYXdZOTlvNU9FMkp2QTlOOF96a3AzWkZ5MUF0WE5IM0RZNmJteTU1QUpvY0Rvdi1neEM2ZXdGazdqUUwyTFplaDJFc0JERGtSY0JZQUp0MGEzS2VkWTR4UndIRWw5cDBtd09sN2h1RnpKX2lZMkpB?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Britain's nuclear research agency hit by cyberattack",
+          "tr": "İngiltere'nin nükleer araştırma kurumu siber saldırının hedefi oldu. Olay, stratejik öneme sahip bilimsel araştırma altyapılarının dijital tehditlere karşı hassasiyetini gözler önüne serdi.",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9vWFZhbnZLVFBuRUs3VTZSQnp0b1VGUFA4eGVGUFNFV3N4RjFDNU5QRnIwUUpEMm5Tdm1xSmdfMFpqekFoQ2lQZ29Dc2x5UURFTktqQWN0Tm9qUQ?oc=5",
+          "source": "Israel National News",
+          "published": "2026-12-13T03:48:09+00:00",
+          "topic": "security",
+          "coverage": 7,
+          "score": 19.2,
+          "related": [
+            {
+              "source": "NDTV Profit",
+              "title": "UK’s Nuclear Fusion Agency Hit By Cyberattack, Staff Locked Out Of Microsoft 365",
+              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSmdYV05QdFZEQUtNa2djZEpqOTBSaXNmT3JjRlhLZk84X0gtQUFzaVpfeENKbkJNUnd6czBBNUlsMXRjYmkxUExuaTFHc3lYNHNrQ2k5ZVBMem1XbFIzc0RRZjVENFFSeF93TG1TYXI3ZEZyQ2ZmNkowX1hzcDhSN3hPMkJfZncyUkRnM0dxRnpVNzdmYVFESldYaUd1eXpaaHUwc2p4UUZkV2t3UjJPei1XQkJiWU5KMWdRNmZ3?oc=5"
+            },
+            {
+              "source": "The Times of India",
+              "title": "UK Nuclear Research Agency Shuts Down After Shock Cyberattack; Sensitive Data At Risk?",
+              "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPN3BUZkE1TnY5VzNqSjhSN1F4MEpyWFJCVnUxSTdkRFBXbmQzenU2RzZTY1dpak1wcE5kelJoNEI5ZFEtQmg0WDdzajVtYnZIVl93NDlUSllnbXExd0pxOFlBSFNaR050UlM3eUwtaTI4Tm1jcHhNZ044TUIxSmNQTEtJcTFGNnk2clE1eUhFVU9GUF9mYm1Palk2OXRicGhBLTB6X1AtczZiWDFHUkpoc0tyS2JaT0tybGVTcUx3WG1BZTlkQS1xUG9TR3ljNjM2MTc4YmZucEhyNzNJRmN0RXY1bUNtWjhPbDQyM051LUx5OEI5VXpKeA?oc=5"
+            },
+            {
+              "source": "The Independent",
+              "title": "Britain’s nuclear agency suffers breach in cybersecurity incident",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVi1ZWFRicGxKbm8zMHRjZy1EbUJSRzVxMkpvRi0tRmdieFZYd3JlNE14bGJWbzhmT0dnRTZoWlRFUWRfdjdYclFEYWR5SDhESDNKWkFrcFFwV2tOMFhRdlhqSUh3NHpvdnUzWDJfaWx3MW5fMjVlTWZDSzBKMGdRRUdJanBDRGJLREVxTWJ0VXZMYzFjejhKckpScF92cVZfQ2FJS01oNTRvbVlI?oc=5"
+            },
+            {
+              "source": "KarloBag.eu",
+              "title": "Cyberattack hits UK Atomic Energy Authority as Microsoft services go offline, disrupting staff communications",
+              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQLXFZWnduSHg2UHYwS2lyN3I3Rll2Z2RnVVhseEsyc2FpRko2ejlCR0xrVm1qUlF5VzMyckVaNEl3dmlKTk5NVzRYTnlZdDE1VzZselhfVTVqVGR4dVI3bnJOZ3VOY3prOXJ4ZjY0V0E2LU5tWjdWSWQtbk9TVzhxYzA4NGNhX2VBZE5ZSGY3aWVhZ05BVWRrLS04UWY1OExxM3I4Q3BINWVnTWFzYTVZTXVBQ2dUWEVBRGw4clFR?oc=5"
+            },
+            {
+              "source": "Egyptian Gazette",
+              "title": "UK atomic energy authority shuts down Microsoft services after cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVkVnR21FWEtBbjl1VnRma2prYURvMUNPQVVFMWpqeTluTzJ0T19fQUpFU190MXl4VzlPU0FNbmtCRjdqU1lFZjdXaUdyVVpMZERPRGFSZ0ZPdlBRV0JSSDNNVEo3ZlRhWW9XMVlhTlA2alZwVTVhTF9xRmVfTGl4NVJYRDNBYVlUVG1nV2xSSzVRMV95di1vNVpJNlBqdnE0UFRROTdjRDBYUDJGVHdrNHhfTGdnZw?oc=5"
+            },
+            {
+              "source": "www.trendingtopics.eu",
+              "title": "Cyberattack Hits UK Atomic Energy Authority, Microsoft Services Shut Down",
+              "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0weG9sX00tX1lHUF9nYTlUem5zY3ZhWWRlVUlCT2FnLUljcERzOEFOQWltZkxxUGZVbVI5bjVLRlMwcUpFY0R1cTA5WV9jNElXeFlQb0V5TzIzajZsaHpmYWJfUXBuRGdxdkVuWHRFRXlaUnpKbjRrczV0Z1Y?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Czech Interior Ministry cyberattack knocks out digital ID and passport systems",
+          "tr": "Çekya İçişleri Bakanlığı'na düzenlenen siber saldırı dijital kimlik ve pasaport sistemlerini devre dışı bıraktı. Olay, kamu hizmetlerinde geniş çaplı dijital aksamalara neden oldu.",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQT1NJOGFHZzhvVS1WWmZBOVpDLXJpMUZsUjJ0LW51Qzluc0hxbDg5YU9uMHhwaXVTaVdwalREYjJFUzF3cm5jNmZpZm5uOWdUUHkxWFNmaVVERGZ6RW40LWZSQzF2T3Fha1N4SVhHRFZ6akhsQVB3dGcyRlMxczJ1TFZCdGNKb1F2ZG96bEdwU0g1a29LMTNUNzVNV2RPRkQ5Z2dr?oc=5",
+          "source": "CEO Economy",
+          "published": "2026-12-13T01:18:06+00:00",
+          "topic": "security",
+          "coverage": 4,
+          "score": 13,
+          "related": [
+            {
+              "source": "Security Affairs",
+              "title": "Czech Interior Ministry shuts down systems after serious cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONFplYjdxNDM2MUZ1UTVYSEtTODNabE1yZU5sVF8xYV9SeVVZMFREUTM5ZXF0bEp4SGJvMHZwUnExaXI5dGNna05zS196WC00Nko3SjRTbFJmQ3RnNnJGcjRmR1NWTWxlMDJOR0o0TFNhQW40eWsxeElpNGVrbXBMNXNaeHhFOWxpSXA1VHNWcVZnU1JxbURpRDQ4WlNGYXVwRlZNcmFlS0J2TDhzVEpoYmk0eDRsTTTSAbwBQVVfeXFMUG1VbDlGQnM3WU1wYnh6MHRqbklkaC1Pc0RPWDZNMEJOU0s3Q1dFaEx0cTFjRDNmaFhFQmdKeEZ5cVdPeG9lVWY2cENITGtYTTJvZVF2dWdIVWxvSmtBQXFFeDhZN2dFSFN6OVdnenJhUDhtel9oUUljNml0STN2WG13N0tXcVpoakU4WE9Pcmhrc0FjUnpNd0JabV9XQXJfZ1paUTFRdjVpblRMakhLWHVSYXJrSzh6Y05iS28?oc=5"
+            },
+            {
+              "source": "IntelliNews",
+              "title": "Czech interior ministry websites unavailable after widespread cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZnA4QzREUVEwek1zNV9SbFBZclVkbk8tRHBGTldVTDg0UkUzdHVoclJDOFhxU2g2UERkeU5hSFdOd1NFc3QxN1hUWVNDTHk3WjVsM084cjY4ZV96R0lJUExURnI0eElYYlpOMFA3bG1PS0JnMFpMSHhPSmt3cmQ3SUJBRUQzOHJHN05QZ1RKU01xRFBmUTUtRUVPekpPalVTd3EyQw?oc=5"
+            },
+            {
+              "source": "Around Prague",
+              "title": "Czech government websites after cyberattack: what works again",
+              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPX3lHM0tOT3JUdkVzVWNWelMyaFFzUUNxcW4tWTZra2xzSVE2eFVTaEZDUGswc000Y2M3OUlHaVZUcEVZY3g5ZHNqWGNiQ0hOOUV4el9TaW1CYTZlenRKeVJlRi1FOU9VdjE3R0kzdjJ1ZzFFbFlkU2s0aHMzODJka0xlQ2R2WWJfMm1JWnpvMk5RUjR3cWx4dlI3aF9rRS16ejI2TjZB?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Maryland becomes first state to declare cyberattack emergency | Los Angeles Times - newspaper",
+          "tr": "Maryland, artan tehditlerin ardından siber saldırı acil durumu ilan eden ilk ABD eyaleti oldu. Karar, kamu kurumlarının siber risklere karşı aldığı olağanüstü önlemleri temsil ediyor.",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQS2pOZVVEcDk5T3Jva3htVXFqMFF6MVNEMi1yZ1hSWExrRlI4RVJDWndIam1nRlhHeUZPeE5tQjUzTXpXYlo1RDhUaW1vVmk0MFdwX2prQ3h2T1JGQm1TZEt4YTlpeHUtUTAySTJDbVJJWHBQc2tPMVJHODc4b3h3ZEdEa3I1ZzQtcWp3Nm5GLVdwY0hoem4xM2lucThGZFVVSjJGVk5YaE9VMTRlanJwbHFmbjJiZGhXdmJrWEpn?oc=5",
+          "source": "Magzter",
+          "published": "2026-12-12T15:58:59+00:00",
+          "topic": "security",
+          "coverage": 5,
+          "score": 12.3,
+          "related": [
+            {
+              "source": "WBAL-TV",
+              "title": "Maryland issues state of emergency for unemployment cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZmc5M0Z3TDUwZm9zc2xhZjV1ZGZrQ1F1SUhMc1dBWFN1UjhVZlduX3BzbTR1WWNjcmtIRG9MTjI3cUxLcFVpVWdRbjZOakhIVkU1cUpMc3FlWks1QlJMWjEyd2kzS1NIUVpJcW5jMUpIb3ZTM0tjOFhuNFJZZmxEYTM4bHA1dnhSUU53R2l6NjRJTzFzWjFQeXZmbnU2Q2s?oc=5"
+            },
+            {
+              "source": "FOX 5 DC",
+              "title": "Senate passes bill to avert shutdown; Maryland under state of emergency after cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9tN0dYdmxtMkVuV0thV1JoREI2cFBhbGh0Z296YjZPWnhxbGFmQXJBZ3cxeGkzSVFmXzhEVEc3ZUNzTkt1YWhRR2ZwYVQ3RzNpVkhqb2FiaV9hbk83ZlHSAWNBVV95cUxPeUZJZTUxOVZoRUhvcHVwUUZiNVN1WEx3N2tVYjFpT3pXZmFyUFF1R19UQldNZFgyX01iZmIzSEdReGk2XzUyRkotbkt4LUZ1OEhvMk1CZG1LVUV3aFYxSml6SGc?oc=5"
+            },
+            {
+              "source": "Maryland Daily Record",
+              "title": "Moore declares state of emergency following AI attack on unemployment insurance site",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSjVzbXJ0dUhtOW8ydm9fVzdOV1JDck5zbGZKZ2hBMEkyMTRvQVBNajE4cGJ3N3I3V2xUbDVPdFJWZ3Y1cWd4Smt3U09wbXBPSDRCX3lSaV96OHRMN1NNcFJGWHRyNWJSZ0lUb19DTzBkMHJUcnJjR1RCRlVyeG1QZEhxaUxTeWMxVm94ZlZTazZTZlZ6d0NJNzVWNi0xMkNFdUE?oc=5"
+            },
+            {
+              "source": "The Arkansas Democrat-Gazette",
+              "title": "Maryland responds to cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLWFPWUlSUk9LMTBQOFlFelJIRlRJcU9ScUJrNHVZOVViZFV0N20zUXJGckdLVFhoajlyMjJ2T093Zmp2ZXlDeEdHeC1TWWhrS1NrWGZpVDAwa01zdXZ3eGg0S2h3Zk1XV3pmcko1Zlk0TVk0aTdqcFdwaG1nNXNJd3k3b2Q0U2wt?oc=5"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "rein in",
+      "partOfSpeech": "verb",
+      "meaningEn": "to control, limit, or restrict someone or something",
+      "meaningTr": "dizginlemek, kontrol altına almak",
+      "example": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "storyUrl": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+    },
+    {
+      "word": "embattled",
+      "partOfSpeech": "adjective",
+      "meaningEn": "experiencing a lot of difficulties, criticism, or conflicts",
+      "meaningTr": "zor durumda olan, yıpranmış",
+      "example": "A dozen people donned leather jackets on Saturday in San Francisco to appear most like Nvidia’s embattled chief executive, a local hero who has become a pop-culture figure.",
+      "storyUrl": "https://www.nytimes.com/2026/12/12/technology/san-francisco-jensen-huang-look-alike-contest.html"
+    },
+    {
+      "word": "undermined",
+      "partOfSpeech": "verb",
+      "meaningEn": "weakened or damaged something gradually or secretly",
+      "meaningTr": "baltalamış, zayıflatmış",
+      "example": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      "storyUrl": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+    },
+    {
+      "word": "slam",
+      "partOfSpeech": "verb",
+      "meaningEn": "to criticize someone or something severely and publicly",
+      "meaningTr": "sert bir şekilde eleştirmek",
+      "example": "Over 200 academics and industry leaders slam Anthropic’s cryptography research limits: 'We should all be worried'",
+      "storyUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdnI0ellsdkd3cjQzLTN4MktDMWFBLTFySGVBSkFkOGVCQ2h4UHplcDRQWXJqdHgxUk8ydnNVcDZKZlJ0dnY0TkVNWGw1QlpXNF9adVhFbFh0VnE1UGQ1bFdGSUExOS1Hd1hYYmdOUFBkVlZQaDcyTTVoZ25vNUdQZW9nQV83d0VzTTNMdE1uX3hsTEJiajN3ejRsUmd2T0ZPV3JHOHdGM09yOGxYOUJ6YVRZZGdlQUZScERlMDRiTQ?oc=5"
+    },
+    {
+      "word": "blunt",
+      "partOfSpeech": "adjective",
+      "meaningEn": "saying what is true without trying to be polite; very direct",
+      "meaningTr": "dobra, dolaysız, açık sözlü",
+      "example": "Wedbush sends a blunt signal to Nvidia stock investors",
+      "storyUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZnhPV1VrRnFUZTFXTklCVnR1NFhGNHptaGlDaldSRXE4dVZoLWJQU3hLa1BtbTd1eWp5RWt1MXF2VExFbXJiM1kxUnZOUTJaTjFxNjNxWkNFMVFxaUY0QkNMN0x1RWlHMWktcFdqSWh1QkM5WlhKWnJxUDlJSGxxdVM1UW9zNlZnTWc?oc=5"
+    }
+  ]
+}

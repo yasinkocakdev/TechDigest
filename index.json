@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated": "2026-12-12T04:03:09.7953145+00:00",
+  "updated": "2026-12-13T04:02:20.075512+00:00",
   "days": [
+    {
+      "date": "2026-12-13",
+      "stories": 20,
+      "headline": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
+      "topic": "ai",
+      "topics": [
+        "ai",
+        "chips",
+        "markets",
+        "software",
+        "security"
+      ]
+    },
     {
       "date": "2026-12-12",
       "stories": 20,
