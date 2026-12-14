@@ -1,0 +1,476 @@
+{
+  "version": 1,
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T04:01:29.3054609+00:00",
+  "model": "gemini-3.8-flash",
+  "stats": {
+    "fetched": 364,
+    "stories": 20,
+    "sources": 40,
+    "feeds": 13,
+    "feedsFailed": 1
+  },
+  "headline": {
+    "title": "Dario Amodei admits Anthropic doesn't know how its AI models work, human extinction risk is less than 10%",
+    "tr": "Anthropic CEO'su Dario Amodei, yapay zeka modellerinin nasıl çalıştığını tam olarak bilmediklerini ve insanlığın yok olma riskinin %10'dan az olduğunu belirtti. Bu itiraf, modellerin güvenliği ve kontrol edilebilirliği konusundaki soru işaretlerini artırıyor.",
+    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQYlBSTkVYU0E0UjZxNXNiM0xRU1N3YlNOTnl5Zi1EOEd0c19HS0o0eXNwTWw5MnpKTGVqUHh3V1RDbmZPcTJXQzAwVFZJS0RwR3FVc2lWcURfTzRUYXNkeFZIRWhHdHJ3bVRSZ0o2dzZUcUFKZG85QS1TNUwtXzZQYnpobU1wSnlsd0w5U0VrQ29NajBKeGpiTTZ4azAxUGdqWEQwSEdrd0JtNzRDVUxjZzZXakN2N05LVU9vVk5iS19YSjNIX1ZINV84S0JIWFFwUVdvSVFyVzdtZjBXOGVVMENrQTM0U3ZiTWRzdDdnQzExQmxLa1cyWkI5WncxQdIBgwJBVV95cUxOUDlWbnRLRUdkZkZFamdzODFDVDdOc3hHeUFyYXJ4T2dYZy16QlQtQmREaWFmMmpKU1Q3SExpeUJjbU1VTnVESkRicTQ0bF83Q2FGOG5fQTZVUWpVNk04MXEtOWNUdEhoYktkVVE2S2pZOXN1cG5JVzhHeGJESkFGNkIwYS1OamUtdE8tNzZxSzlabnB3WkxFMGdtbUZsQmZhN21FRE5yVjJXTjBwbTlHNXhsUWZPX29laXNKMFF0cnhnamZ6M0FYOVhoekw5bnZXODE3YXQtQjRrVHRiWFJMZUZhR1QxdVJQNWpDM3BqeEE5eDBfdVFIam01bjVVSUl6V2ww?oc=5",
+    "source": "India Today",
+    "published": "2026-12-14T03:45:38+00:00",
+    "topic": "ai",
+    "coverage": 11,
+    "score": 24.8,
+    "related": [
+      {
+        "source": "Crypto Briefing",
+        "title": "Anthropic CEO Dario Amodei says AI extinction risk is well below 10%",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0waGw1SGVrV0l5TzNoSXFoQmhjTGF3NEF0TXhsRG9BbHVVSjJJVGJMNmhnek9zT2tkdHgtNUQwVGRiM3JHV0FkUTluZjVCcGFwVjE4N2NQVXJodjhjcUxEY0ZxRVNhUk00WEN4d2RHT2FSTVR3RUJDZ0txWU4?oc=5"
+      },
+      {
+        "source": "Howl.Link",
+        "title": "Anthropic CEO says AI extinction risk is “much lower” than 10% | Межа",
+        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE41MkloMlJiRGo2d2J3OE05S3ROZktnRjQzSzE5MHhBVDJ1am8wYVRVTU1NMm1mZFhMZnpV?oc=5"
+      },
+      {
+        "source": "BigGo Finance",
+        "title": "Anthropic CEO Dario Amodei: Odds AI Wipes Out Humanity 'Well Below 10%,' but Concedes Models Are Like Plants—Hard to See Inside",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBrWkRmdXNRQUx3UXlya1BCMXlieElSaGZBTEc4alNzVHBROElySU5jWUt0UEt1Rm9mS1NkQlFmeEpLNmc1Yzd4ckdZZXhiWWRQTnlGc3RiVHk1YTA3bFNiVVNLT1cySjNDQ0NqUEd5Mnp2a3F4OEE?oc=5"
+      },
+      {
+        "source": "CBS News",
+        "title": "9 takeaways from Anthropic CEO Dario Amodei's 60 Minutes interview: AI promise, risk, and what some tech firms get wrong",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQREdHZmROYnVfQ1JQek9HQWJNTS05VUhRSEZUOUNtS05YX3ZIYWQyOVdoNlVMQnpvUm4xVWQ5THdMYkZoc2xNT1dPbktnT1p1d3ZidlNxN2NudnVOWnBvQlpfWTU2dVFxTFZnY3hiVGhoaEdoOGdMb2wzZ1ZHamJrS2NsbUZyS0ZyNDF2bWR4TC1DUzRO?oc=5"
+      },
+      {
+        "source": "Barron's",
+        "title": "Anthropic CEO Dario Amodei Takes Aim at Rivals on CBS’ ‘60 Minutes’",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5EbUx3Y1hqbGJBanRhNkpKNTkzRFlrTGhJa1RnSml0Rmkyb3hMWnJkekdmOUprNzdZVnYtN3lkeHNqYmloVHpfbEF1QXVlcGJPbG5qM0sxdlNKVFFfMmhVN3FHOTN0aFMwbHpVZDg2VmU3alpKTm9LdFZXbmpsZw?oc=5"
+      },
+      {
+        "source": "Benzinga",
+        "title": "Trump Thinks AI Could Become Too Powerful? Anthropic CEO Dario Amodei Recalls His ‘A Little Too Super’ Remark",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObnVjQmtlcGFiUkR5bFVPQ3l0M3FGNEczUGdYR25kR3k0ZXU1M2lIaWtrSHJHYXRuX3FjS3NDUThYWFlFcGdSQ1BwLUZKQ29DY09VVVhfY1hEWnhzTjBjcE54OFZsMzd5UlAwWUJYbTlZRmdpWEVPSjJmT2xZd05ueFZDUU9tZzlPbC04?oc=5"
+      },
+      {
+        "source": "The Straits Times",
+        "title": "Anthropic CEO warns ‘we don’t know how’ AI models work",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcVdkN0YzMDYwWVNnMFF6cUVmbmhra2ZScU1ITlNfZTN3UkdJV0w4cmtPSkh1cDBCV1JOdDB0OU9WMWZXY21yV0dqUEVWcWlYeUZZRy1GT1BoVGJZNk1GaVJKaUFBdld2akp0VDlFRmNOZTR0bVkxMERCQjh6WXh3MV9zY1VMWExSWGhCOXVTTWYtak9CQjlkTmRhQnBPdy1oN0E?oc=5"
+      },
+      {
+        "source": "Indian Television Dot Com",
+        "title": "Anthropic CEO Dario Amodei says AI should not make decisions for people",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVExPU3Z0emVsZ2ZRZ3gwSF9LOUFhUzJiQXRmaHBnZ18wOXJGNmMtM1B5dVc0Z1hxNDd6MVFpNTlpdkVwWDhDZXFSYUVmd0pzN0pXYTNYUXJvckxraE0xdzg0Z0RXUGo0dDFVVHBSODIwTHpGUjI2VDZ3akk5Qlc1cUFZRVVPSURDYVRKb0JSeTZYZWZmQ1JBZnphNXNzcXpVYnFJYXAwMWc?oc=5"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "ai",
+      "name": "AI Companies & Models",
+      "color": "#7c3aed",
+      "stories": [
+        {
+          "title": "Anthropic CEO Says None of Its Models Too Dangerous to Release",
+          "tr": "Anthropic CEO'su, geliştirdikleri hiçbir yapay zeka modelinin piyasaya sürülemeyecek kadar tehlikeli olmadığını açıkladı. Bu açıklama, şirketin mevcut güvenlik standartlarını yeterli görerek modellerini yayımlamayı sürdüreceğini gösteriyor.",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVVpWd1RKZjRrNl9RMjVVbm1vMlJhSFJiTnZ4dGthVE5IM1JKWEE2QXQ5TWR2dHVHZ2NTcGVENklCTjJGWmNTVWZ1TGFfeWVPX0JCbzVJVXI5VGlaVUJfNW96MnNQZUtQUlQ3bUk3Wmh0M1BQbkh0YkJyS0M1b2dDbEhiSUNRN19xX1ByelJBWkxvM0psZ0I2bVlzS2t4SUZpZnR2S0dfUENLdHRkLUZsSWRsTQ?oc=5",
+          "source": "Bloomberg",
+          "published": "2026-12-14T01:24:00+00:00",
+          "topic": "ai",
+          "coverage": 2,
+          "score": 18,
+          "related": [
+            {
+              "source": "BusinessLine",
+              "title": "Anthropic CEO says no AI models too dangerous to release",
+              "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQanhhamE5UHhKRW1MdDFramo4SzBvME1RdGVhVl9QNlFhNDR3RTBNQzdOVkx2WVJpM0gzdVFPXzI0d19TUDlub29WTHplYmxEU2hzaVc1a2FSSVk3MTJraDBLS2pNZTY4WHktdVFxM0hwRlptRWMtYmpNR1NZNXl1VzVpMWxjNjVVSE1pdjJsUTgxSWxuRE5NUXIwalVQYW14VlZSSXZldDV4N2FzeGJlV3A0aHpfb1U2M0VMUVhCLUZQRnI2NGV0V1RRcWVrNG5D0gHXAUFVX3lxTE1JNnZjSUpxTUVzQlN2azdBVDlmclk0LXpTcnc5a2JBMzc1cEVSQ0xPQjJ3NW9nc1pjUENqZ0dzN3BXUmdEVTVCbU41b1lvVlpzWm1KSUhTVFI3YmVKdzBsaE5GcGJGSld3QlFNNk1xMVU1WXN5b2NDM0ZLV1ZGOE93azk1bE1pODctaFVDUXFfcmUzNTRtbDN1MEVsLUdkREdqSDVWZlM3QndiTU1tLXBBeFl5dFdKOHFWN2w3aEhMNGZXYXMtdFpCYm9xZnc0eXpSMVNxMXNN?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Claude users’ biggest request is AI safety",
+          "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+          "tr": "Anthropic'in yaklaşık 490 bin Claude kullanıcısıyla yaptığı ankette, kullanıcıların en büyük talebinin yapay zeka güvenliği olduğu belirlendi. Bu sonuç, kullanıcı tabanının teknolojik hızlanmadan çok güvenliğe önem verdiğini yansıtıyor.",
+          "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+          "source": "TechCrunch",
+          "published": "2026-12-13T19:33:17+00:00",
+          "topic": "ai",
+          "coverage": 2,
+          "score": 15,
+          "related": [
+            {
+              "source": "TechCrunch",
+              "title": "Claude users’ biggest request is AI safety",
+              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbUlXckxIYUo1SmJvb1FYaWZPUkFNaWo4U3J2YXlBWHBZcEE4VHZjcGNqTGkydmJIRHQyaURlZThTT1ZZcUhFMGlMNm5OSVcwUk9XSW5wMUR6d0ItN1Awa1kzWnhLcWV4Rk9KVFNLdm93d1NRTlUzUFhnODVMWnRpVjdR?oc=5"
+            },
+            {
+              "source": "BigGo Finance",
+              "title": "Anthropic Asks 490,000 Claude Users: Their Biggest Request Is 'Safer AI'",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4wbW00WG04cTBMNWdiSTJGSnBjc3VPa1BkdWhManZXQllDckRMZ3IxX29qMWNvYzJ0SEZCeTd2MHYzemxJbl9TTUp0Y1dFLU10c0dUZHp1MHNhWmtKR2hSOWJDMm05RUtlb3RER2NDd2Q3SGx0UkE?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+          "summary": "Anthropic CEO Dario Amodei said people in the chip and software industries, like Jensen Huang and Mark Zuckerberg, don't understand the nature of AI systems.",
+          "tr": "Anthropic CEO'su Dario Amodei, yapay zekanın öngörülemez olduğunu söyleyerek Jensen Huang ve Mark Zuckerberg gibi liderlerin sistemlerin doğasını anlamadığını savundu. Amodei, sektör öncülerinin bu risklerden derin endişe duyması gerektiğini vurguluyor.",
+          "url": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
+          "source": "CNBC",
+          "published": "2026-12-13T15:46:31+00:00",
+          "topic": "ai",
+          "coverage": 2,
+          "score": 12,
+          "related": [
+            {
+              "source": "CNBC",
+              "title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YNk1iM0VJb2dQTXN2MFhQRlp5QTdWNDEwUFVJRS1nRWJvcU5pV1BGVkZKVWxPc1BzMTQ2WXNkUDdpS1BRWE9JZzc2YTJGVGRRMDIyZzZvY1dzSnF4YjUtYU4wemZuZVRKaWtIdVVhTXpkRVhTUV9UVNIBfkFVX3lxTE9Ic01TRUJKcWNuVXFBNzZqVmRiTkxMMlgwQndNc0tQZGVRV1NCalJraWxlT0VuMGFSN24wQnQwbWNJSE41aTVKZEdGS0JvRk0zMmxrX0tHTzdwQ3ZET2FJOTFXUE5SWnZOUjZtdFgxVTFMbXAtVTJGek9HeWxFUQ?oc=5"
+            },
+            {
+              "source": "Ticker News",
+              "title": "Anthropic CEO: AI is unpredictable, industry leaders must focus on safety",
+              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWnAwLVZFV3duek5BQkhPWXhDTGZYLWd6aHd0YVEwZjRXWkUyeU4xRzVCTnlsWHRfazVMWFhRZDJkTTJ6OGZncDhYTjB4WEdhOEhCLUtDamN0a0xUR0EtTmR3c3dzaUdacjRreEd6TVY3dk51SG5qYUJucWtPWmp5Qlo5QjlZeFRiRmx0eFBHUlIwTVdpQXc?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Anthropic survey finds many Claude users worry about AI dependence",
+          "tr": "Anthropic tarafından yapılan anket, birçok Claude kullanıcısının yapay zekaya bağımlı hale gelmekten endişe duyduğunu ortaya koydu. Bu bulgu, yapay zeka araçlarının yaygınlaşmasının kullanıcılar üzerinde psikolojik ve pratik bağımlılık kaygıları yarattığını gösteriyor.",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9hbjJUZXBjUjYwT3dwRlBfQmxSZnhaREdqbkdKYTN6eG9Sa3dTTkF0LUx1eDdmTE1rd1R3Si1VVTRDaGRta2d2enljbXo4RFdIVFhVYVpMVWk0WHJQSTlOaUJjRjdjb1lZZnRicFhBbDVZNGpmdmUzT1E5UQ?oc=5",
+          "source": "Crypto Briefing",
+          "published": "2026-12-13T19:19:42+00:00",
+          "topic": "ai",
+          "coverage": 2,
+          "score": 12,
+          "related": [
+            {
+              "source": "The Decoder",
+              "title": "People worry they'll forget how to think for themselves, Anthropic survey finds",
+              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcnFXUEM1OHZBYkk5NV9FSGlxQUtkNzlFeW9QNVRhV3ByOXlvYS1GOVgydXZ3cVZzM2k0ZklGOEg2Nk5EYkhobUt4WGNzZjZEZXJjSVhpYVR3NFI5aWV5alNJYmZMRndPM2NvN05aa19Qem02M0pzQ3l6dTRKLXFTR1F0UU9FS2R5TU5NaC1pVlUyM0xScVJtNTFJWUUxUVdpVlpyaw?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chips",
+      "name": "Chips & US–China",
+      "color": "#0891b2",
+      "stories": [
+        {
+          "title": "[News] Huawei Sees Ascend Shipments Growing 10X in Five Years, China’s AI Models Reaching 10T Parameters in 2027",
+          "tr": "Huawei, Ascend yonga sevkiyatlarının beş yılda 10 kat artacağını ve Çin'in modellerinin 2027'de 10 trilyon parametreye ulaşacağını öngörüyor. Bu tahmin, Çin'in yerli donanımla küresel yapay zeka yarışındaki iddiasını ortaya koyuyor.",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBaQ1lPQUZJUkdYV2dvaW9iamxZekRLenZrc2dxbHVaSmI2eTlLdW55TFFwdGJKV3JMZzM4?oc=5",
+          "source": "Howl.Link",
+          "published": "2026-12-14T02:58:25+00:00",
+          "topic": "chips",
+          "coverage": 3,
+          "score": 17.3,
+          "related": [
+            {
+              "source": "MLQ.ai",
+              "title": "Huawei says China's AI models will jump from 1T to 10T parameters next year",
+              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNFNCczNGRFdOaU9DWWl4eVpXLVhkWGExLVloSnU4UG9ZczFtNGZ3RTFuMG4tSWczVnZfZUR6NGNXV1BydUZOT01VcE9HY1hSYnBtZ3pLUjAzM1FDUzhQSF81WVRpeW1SUkpJanUyRDlvak1ZcnpIUk5HTi11UmNTTUNCM0hVRUd1MUs2ZG9KRHBzNE5kM3c2TkxJcw?oc=5"
+            },
+            {
+              "source": "Wccftech",
+              "title": "Huawei VP Zhang Xiwei Foresees China’s Grand AI Scale Without NVIDIA GPUs; Domestic LLMs To Jump From 1T To 10T Parameters Using Ascend Chips In 2027",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeURFdUtVcDZGOFdDdWZoX3NaTVZEanNpR3pzMDR5RFhHNkFKcG50UERFYVQybnlSakJucWl5YTBkOFlibXpXYU5ZUGhxTlhMZnFHaEd0UEZuUTR0ZEFLR3g1VC13c1h0RFJSRHRidlhNMGlxczZneGRiUFozV1dzc0pObkFqVnlKMy1BV0tvNUt2VnBQNE9iWThRcWFMUzRFdENKSU1zc9IBrAFBVV95cUxQaUZVQmczRHI0Tm5sRW1lVTZzZUdVTGk1Z3NmOERibE9XMmYwMFhodC1qT0gwX3cyUEFwbU9NQ2N5QVZ6WHZ4TmotcDg2bGlqc3lndGdIdk1YOU5IcWdIWGlHSGUzUGJPdVhyU2FManpGY2hnUkpmeHJhVXVEOHlUd3d6emVxVGRrWnl3Q1BVS2dORWg5bW1tUGl6d2NjbHpycmgtYnRNc1lqVGlI?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "US commerce secretary faces mounting scrutiny in Nvidia scandal: ‘All roads lead to Lutnick’",
+          "tr": "ABD Ticaret Bakanı Lutnick, Nvidia skandalı nedeniyle artan bir denetim ve inceleme baskısıyla karşı karşıya kaldı. Bu gelişme, teknoloji sektörü ile hükümet yetkilileri arasındaki ilişkilerin daha sıkı soruşturulmasına yol açabilir.",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZHdlRVBqczk4dmFLUUxvbG9PN016eDhqMk51elJVZWxGXzBTc0VGZU1xRDIxVnVxTDdUamVNZWJaaWxLWnBhSDZPc0RvdVFWT0NvLUp5ckRYT0RPby1XZXVfM0s2aEgtaU9ublhIOV9GYWhuM2I2b3FSajBDZ051Ymllcw?oc=5",
+          "source": "The Guardian",
+          "published": "2026-12-13T18:23:00+00:00",
+          "topic": "chips",
+          "coverage": 4,
+          "score": 17,
+          "related": [
+            {
+              "source": "HuffPost",
+              "title": "GOP Senator Argues ‘All Roads Lead To Lutnick’ In Nvidia Scandal",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeW9pODZXTjRnQUJWbGh5bWxBNDJwNTdoVU5RMWkyY05fYzJoaUZ1VktLcmo4cURBcjgzQjh4b0xEZzdnLWg4Q3NEQ3BmUE1jNllLMmN3d0I3OTFEaFB2UnRTSTRZcFRHd2pOeW1YS0xJY1pnUVBONGVTNHVLcklPMEdYSGlxZWdHenJoSl9BV1FZWlJHX3JGUmZzNHppeXc2UUJBUGFlYThEa1BhTEV4bE8wUW1WM25S0gG-AUFVX3lxTFA0V1hOTm9rYU1kQXJGVnpSbXhZV1d1SFhLVE1MY1h3QVcwTVRVWHFYQXNIbjVkZkhnYnd5eTNXM01HamJPNlJ1RFA5bGkwejItM19JSnBuU1UzSUMwQlRMcXdHa3FFNl9JRjlweEFYTE51TlZfMFZFUDgyRWkyZWFobU9hcnVFZmtMQ28zeThZYlZ6MURyUnBHalVJaFlWVlJBVVN5ODFBZTNINEJRTGZEM29oc1FyYXJldW8xbmc?oc=5"
+            },
+            {
+              "source": "International Business Times",
+              "title": "Republican Senator Says 'All Roads Lead To' Lutnick In Nvidia Chip-Smuggling Controversy",
+              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMGpQbXdIZkh0My1NSExVWkZmUlA3ZVZuNjNfYTdIc0dNcmNwdWZ2dDJRcFVmbEs0RlBuTXlIRDkxUmhrb3VXMXp6czhjQlY2QVYteEQ3RHBHYlhrSjZaVUYtY1VPZldhcHNEaWZEQTFodTNQUG05cjJ2TmR0eW55SDZB?oc=5"
+            },
+            {
+              "source": "NBC News",
+              "title": "Thom Tillis says ‘all roads lead to Lutnick’ in Nvidia scandal: Full interview",
+              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRkNtRTNtY2lza3IxTUhpZ2ljbnA4NUpKWGV1V0Q1eUFwUDRnRzNyWWpCWHRab2VEMk05VjRuMUFfb21KclpaTXNGMDZfWGRWTmk0SlRPOUFUV3pGUDZtSUNPUWFXZWdxN3lTWUxEbHpvR0ZjUV9kOHRsUHhObW1BNHRDQm44aTBkNjdGUmFYRzBBZ2ExTjNtRGdrTHl0LWdVT0g5di1ma0l1NlA0c3dHcGxxYy1BVkpoVXlXV1FrMGFrOHVSZlpTWGJZREVzUQ?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Co-founder of China's leading chipmaker says country is now five or six years behind TSMC, collapsing from one year at its best — SMIC blames US restrictions on chipmaking equipment",
+          "tr": "SMIC kurucu ortağı, ABD'nin kısıtlamaları yüzünden Çin'in çip üretiminde TSMC'nin 5-6 yıl gerisine düştüğünü söyledi. Önceden bir yıla kadar inen bu farkın yeniden açılması, yaptırımların Çin yarı iletken sektörünü derinden etkilediğini gösteriyor.",
+          "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQYkkwcjZrNVhQRk5mSVhmS2JsRFhHaU82blI1QUxhRnk0N3lmNWlBSVdDWllhUWVBYkdxSVA5cVU4UWlkekR6c2N1SFhTd2JvTHEyQTRSLWxraHR6YXNHa1QwNnF2SzdULU1YV25QM0xINGZuTC1ram1ZTTN5X0QtcGdVU004MWhxckV0VTc4WS0zQUZVVE5JWFQtRWJ3QlZQTWhfNFNUVEs1TTNBeGdSMlVSSkg5bDgtVWN3QklrcXVsdmg5bEFNdTZoUzFvVDJFeGtMbFhmcGI4cWI5d1MyZEJSeDdhdERuNHNCVk40ZThQODZBMlpocmVhck1Yd3ZfY1JaejFoMktYcVRST1dGUVdhbVc3UldXdXhWX1lWVjh2YlAxT05DeDc3QWsxV3ZGRGVyeEtQMkVsU1EwX25oRzJqQTlnMzlOM1VKeGl4R0hwVUQtSGc?oc=5",
+          "source": "Tom's Hardware",
+          "published": "2026-12-13T13:30:00+00:00",
+          "topic": "chips",
+          "coverage": 2,
+          "score": 16,
+          "related": [
+            {
+              "source": "Hardware Busters",
+              "title": "SMIC Co-Founder Puts China Five to Six Years Behind TSMC, and Says the Gap Is Still Growing",
+              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMGV2WU93T2V5YlhiZUNtNTM2bzVvaTFXVkZvZzhuWjNuR3ZWWmk5YXN5VVRuQ3ozODRwWS1reG5vS1JTZTNCMjJSbS03Ym5IU1M5UkdLVmw3LVRMVGtVQXdGa0lkb2owSDRjY09lQVpJZURGRVkwalh2eWtHNUZlSS1iZEhRYWR0VmhkTVJNakhlTW5UNHRYR1Fnem1iVHdGTE5EVHNIWUROSXNuekk4WkU1SVd3dVBRTUE?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Asia stocks bounce, eyes on central banks and Nvidia",
+          "tr": "Asya borsaları toparlanırken gözler merkez bankalarının kararlarına ve Nvidia cephesine çevrildi. Yatırımcıların bu gelişmelere odaklanması, küresel piyasaların kısa vadeli yönü açısından kritik önem taşıyor.",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOclhuUzRMVU9qQk41RV9OOFFBb3kzbGhtQnZ5UlA5RVR3ZUZrc2FGRmNRUkVLTVZheDAxSWczU19rUEdnYUtjQ1RjbmozZkhoM1BPY1QtX0lUTGgtT0xsaTJuY29mZUJUYWV6dEFBdF85VDRtVWlZQTdLZnJoUUlNT1lpRQ?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-14T00:53:22+00:00",
+          "topic": "chips",
+          "coverage": 3,
+          "score": 15.3,
+          "related": [
+            {
+              "source": "TradingView",
+              "title": "GLOBAL MARKETS-Asia Stocks Bounce, Eyes on Central Banks and Nvidia",
+              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5XQjU5cTJMNTFldFRjcHBUTDRMd2xBWHlJV05EZFpkV1JkWUtIdG9YOFM3UlBTMXU0NzVTUXJTWVk0Y2lXX0xGQ1A1UWZycDBTSnNfWU16cHZCb3ZBYnZ3RG5GRTNqdjg?oc=5"
+            },
+            {
+              "source": "The Lufkin Daily News",
+              "title": "Asia stocks bounce, eyes on central banks and Nvidia",
+              "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPLWVZaXVJQi1jX3NGSVBFNF9URFB3WFliU0FiQi1XNXg2YW5tZXFSOWg4ZG5MS2ZKdThjOFdoRk1SNDdfQjAtcEwyZnQ5eDBuQ1pFMFlIUE5aYXA4dXJCVy1sRWxnUlZZeFA2WkhnazBlTUJBdEdSNXlvOXFwY2wtY2NxZFdUbVJpQndTSVlaTnFsOHQyU1ZIR2hLdGlqRUc0MkZlM0VFWnJDc3J6SUxycHc2SzRzNW5sZjZTcFA2VzRsWjFRXzhDTS1YQ3MyWjN5VFlfY2VuaTZXRTJpV2dJQXFxUUxsUQ?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "Markets & Big Tech",
+      "color": "#16a34a",
+      "stories": [
+        {
+          "title": "An Open-Model Ban Would “Crater the Stock Market,” Says Chamath Palihapitiya. Nvidia and Meta Have the Most to Lose",
+          "tr": "Chamath Palihapitiya, açık yapay zeka modellerine getirilecek bir yasağın borsayı çökerteceğini, en büyük zararı ise Nvidia ve Meta'nın göreceğini belirtti. Bu uyarı, açık kaynaklı yapay zekanın hisse senedi piyasaları için taşıdığı değeri vurguluyor.",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORTlMNmlWMDQyU1NrZFNheG9pZ0IyOWZCMUVTc1NWaXE4MFZUVEtfcDRON3V1RkZpTkpYZ3dEcWowTXNEd3VidXVEMmJzRWdYNXRsRVJ6d2lLSDZpZThQb1l2LUF1c3NCTHc3eTlOWjlrRjYzeTlxSExyRXRfdUM2S1VnNU5OYThndGtRbFg2bE1vN1duZ3gxbWdjQkg5dllXVzVQMWo5TDk1Tnk0TVF0NzlxYV9fdWhrUWVQam1XSXMyX0hWdDkxeEsyWFdpU0NzM0dN?oc=5",
+          "source": "TIKR",
+          "published": "2026-12-14T00:56:01+00:00",
+          "topic": "markets",
+          "coverage": 1,
+          "score": 6,
+          "related": []
+        },
+        {
+          "title": "“92% of the Earnings Growth” Comes Through 20 Names, per Rick Rieder. Nvidia Carries the Index; Microsoft Pays",
+          "tr": "Rick Rieder'a göre kazanç büyümesinin %92'si yalnızca 20 şirketten gelirken Nvidia endeksi sırtlıyor ve Microsoft ödemeleri karşılıyor. Bu durum, piyasa kazançlarının aşırı derecede az sayıda teknoloji devinde toplandığını ve yoğunlaşma riski yarattığını gösteriyor.",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdGxQU3h4bzlaVHRtbjdGWmdHQXY3aGEzM1NLUWRQR0xhNFJ5WVFQZEhqcDJMSzBmUHhWWk9IN0xGV2N1dHA5bi1nRThNbGw2U0JmX21CNUMzZlJ5OXNnd3lKSVhjODFEa25FX3h1dU1hVHpuR093Mk4yaFMwRU1MSEVGc1JKR2JjRG82NTBBZ25QYWZDUnZzVnI5Y1R3VnlBV2NHSFpHV2g3NmxKYzBKWWI2d29mNnN0MUtRUDlkbEZ4Vnc0dXZUb1Jn?oc=5",
+          "source": "TIKR",
+          "published": "2026-12-13T22:18:45+00:00",
+          "topic": "markets",
+          "coverage": 1,
+          "score": 6,
+          "related": []
+        },
+        {
+          "title": "Nasdaq 100 forecast: US tech stocks extend decline as AI concerns intensify",
+          "tr": "Yapay zekaya dair endişelerin artmasıyla ABD teknoloji hisseleri düşüşünü sürdürdü ve Nasdaq 100 kayıplarını artırdı. Bu geri çekilme, yatırımcıların yapay zeka harcamalarının kârlılığa dönüşme süresine yönelik artan şüphelerini yansıtıyor.",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSlNwdTVYMUNCNm4xR3lzcTBJRzNTSl94WUdLOHVzVWZ4T1dwWERSTjR6VFdrNDhQRUtFd3RpUXlYaElCM1luYjk1Q1huQk5kbUZKWlZ4eHlwN24zV2VNOVg2eC1ONzJMSHFQSzdhanJfcHJMY0oyTlNkTW5xRW5nWjBERTJIMldpbjBxN2pwYlR0N1BCbUs1SUdMQmdKMXFUcUtQT18tb0pEZVdjQ0gyaXdBS2hBRU9MbFE?oc=5",
+          "source": "FOREX",
+          "published": "2026-12-13T11:44:01+00:00",
+          "topic": "markets",
+          "coverage": 1,
+          "score": 6,
+          "related": []
+        },
+        {
+          "title": "Can You Exchange XRP for Tokenized Nvidia and Tesla Shares?",
+          "tr": "XRP varlıklarının tokenize edilmiş Nvidia ve Tesla hisseleriyle takas edilip edilemeyeceği mercek altına alındı. Bu konu, kripto para piyasaları ile geleneksel borsa varlıklarının entegrasyonu ve tokenizasyonun sınırları açısından dikkat çekiyor.",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQ2VldldSd2RqNHBPME1HTng5V0tMNmJVRUJSY1FpaVpnVnlhWms0TlVKdXZuU3Yxa1hGd2ljR1FkYVJ3d0RYTENBX0R2ZDV6TGc3blNOQlNCZmc2RDV6enpLVWlVUWVHTVNXSUZzVGhGMl9ibm95ZmllcWxlMW9JLWp3QWxVWUo4Qy16Y1NSNnJmMEpMQVBNOTg4NXI2Vl9WdHc?oc=5",
+          "source": "Yahoo Finance",
+          "published": "2026-12-13T18:19:31+00:00",
+          "topic": "markets",
+          "coverage": 2,
+          "score": 6,
+          "related": [
+            {
+              "source": "24/7 Wall St.",
+              "title": "Can You Exchange XRP for Tokenized Nvidia and Tesla Shares?",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObE1yRExPTG5fUllmVGNieHMzbGZCb0J6VnlNcXU1cFNLR19LV09oS2U5b0d4eEM1aE5uRnkwbng5Z09WbGd2SC1pX3lvU0hFYlhqcm9DTUR5WmRRYXI2QWxQbmJmSlh6VzJ3SHBTYXYxUy1RLW5LZ1B3LS1JMmJianRHcWVFVFREZ0N2aG51eEQ2bk96V00xM2IydjVqa2FqX2dqSGRDNUQxNzhFUXRJdEZESTBMZVl3?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "software",
+      "name": "Software & Developers",
+      "color": "#2563eb",
+      "stories": [
+        {
+          "title": "Developer Boots Alibaba's Qwen3.5-9B From a 16 GB USB Stick on an RTX 3090 at 105 Tokens a Second, With No OS or CUDA",
+          "tr": "Bir geliştirici, Alibaba'nın Qwen3.5-9B modelini işletim sistemi veya CUDA olmadan 16 GB'lık USB bellek üzerinden RTX 3090'da saniyede 105 token hızla çalıştırdı. Bu deney, yapay zekanın standart yazılım katmanları olmadan da yüksek performans gösterebileceğini kanıtlıyor.",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPR0hyOGlrY3pYR0I3aHN5ckJzRG5aSVhvd1pyQXVQcFRrTjA3N3FRdkZwTXJ0XzZULUNmUksyRlo3MVI0NUdLQ2haTGxpVE84Y25YaVYwTmNfNmM2MTRwMDA0bHI0QW9oVTE3VUhVcUFQcG1qU0E?oc=5",
+          "source": "BigGo Finance",
+          "published": "2026-12-13T23:25:00+00:00",
+          "topic": "software",
+          "coverage": 3,
+          "score": 15.3,
+          "related": [
+            {
+              "source": "Wccftech",
+              "title": "Developer Boots Alibaba’s Qwen AI Straight From A 16 GB USB Stick On An RTX 3090 At 105 Tokens Per Second, No Windows, Linux, Or CUDA Required",
+              "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPa3poWHNPTUxJbHlVdlFMYnY2d2tGMmlrUmUxbjcyUE5rWGE3ZHB3TTBoOEZkekY5ZGx4S294U2RiRjJYSDFmWlotSGxCX2JPdVNhdGZ3dUd0THJONUJnWTVXbTF2ZnRsS2NWczlQUDdHQzlfcDVqZ1ljMERWS3kxM0tka01uXzY1U0M4WjhDRnduMWhkTjVjTlZCcjl2R1hpTkRPbzFGX1VxSmRUUU96QklyVTZhcjlZMmdERHhlOTV0cG9qZkxkVE1IdlBydlNuSVhsQzJxT053azBNdXczSXVlUDdjQjlyRVBPZ1ZmMW01QlpIYzdZ0gH3AUFVX3lxTE9remhYc09NTElseVV2UUxidjZ3a0YyaWtSZTFuNzJQTmtYYTdkcHdNMGg4RmR6RjlkbHhLb3hTZGJGMlhIMWZaWi1IbEJfYk91U2F0Znd1R3RMck41QmdZNVdtMXZmdGxLY1ZzOVBQN0dDOV9wNWpnWWMwRFZLeTEzS2RrTW5fNjVTQzhaOENGd24xaGRONWNOVkJyOXZHWGlORE9vMUZfVXFKZFRRT3pCSXJVNmFyOVkyZ0REeGU5NXRwb2pmTGRUTUh2UHJ2U25JWGxDMnFPTndrME11dzNJdWVQN2NCOXJFUE9nVmYxbTVCWkhjN1k?oc=5"
+            },
+            {
+              "source": "Wisevoter",
+              "title": "Developer Boots Alibaba's Qwen3.5-9B AI Model From a USB Drive Without Windows or Linux",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5iaC1TU1NRcTE5LVBKVU5pVjRHamNiYThJZ0ZfM3JZSGFRTjlZZmE2YkRmMEVsakNmb3JsSGItdGR1VEhld0FKQnRtWDk1d25qbXNDUHpuUUlnUFQtWmE1SEU2ZkFMOE8wWlVacFpjNmRRX3ZUTUhLTTBVaUxLQQ?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "tiann/iDroid: Run iOS apps natively on Android phones",
+          "tr": "tiann/iDroid projesi, iOS uygulamalarının Android telefonlarda yerel olarak çalıştırılmasına imkan tanıyor. Bu açık kaynaklı yazılım, mobil platformlar arasındaki sınırları kaldırarak çapraz ekosistem kullanımını genişletmeyi hedefliyor.",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaW1oSFREa212Y3lmZFQ1YVBYU3JhUW4xdTJGWEZnRTlDWWV3V0oxR0FveDlIclRXaTNKZlBING54ZUVTQmJxeDNBSVVqc1hOSXJvRXlJSGxtSjdyX04wQzdtM0lsb2NCcGpWQ2pWVU95QmUyWjEzT0RmbGE2M0Q2d1ZNS1VnZWZBbjFkLXNXLVZsRFdaUmlF?oc=5",
+          "source": "news.lavx.hu",
+          "published": "2026-12-13T09:26:20+00:00",
+          "topic": "software",
+          "coverage": 2,
+          "score": 11,
+          "related": [
+            {
+              "source": "The Economic Times",
+              "title": "iDroid app claims to run iOS 27.2.1 on Android phones without root; 5 risks users should know before insta",
+              "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOakFSb20wenRwWGV0VFc2VXJYdE93SGxLWDhMNkZ6WUg4TjVXQk43UGdSNjVPelJzUjI1T0NNSE1GMTR2ZDBSTVBNbG4yYWF6eEFIUXV3S3FPWkJMQXBtUHZ3ZWRfaDNYUFQtRWVYc28tN2w1dXkxaXdKWThCQTNJU2NEekRmT1F2QkJvQ25BOEp3emR2SFYzYUdsUFlYbWRGTjQ0MVFBeUw1bWFrdUJCcFh1a2NkQmJ5Nll2cWVJQ2ZYRjNld21iRjB4ZC1FMHRVTlB0UDM5T1phbzJRVjU1dng5WkZHcGNjRXVrcnI1ZW1CRTBhRHpJaTFHMm5neFR4bzdILVFOdm1UWm9pSFHSAZMCQVVfeXFMT3dka2JOLXhYOGtaWndMdm5QMC1kVlJ3Zm1Yb3JpbEtReXZYeGpIajFUX0cwcHA0Nnl3b1BkQWRIN0xLTS1fXzQ4TTAtZkl3SGJFdmlkcHQ5STh2elNJX0hwSnF5dVpnaVBvZEpOQnh1akxJUFczTEMtVEJZemgtMjhnLVlZckluY0MxQlVWUGdwZmRQNHdZYkVjRmtHY2J0R29uRjBLd3diRHdScEtYN2RVMC00OTRsamp0QktWM2FJV1kxUGJuSmRYVUFfTWU2S2Z3ekVTWjB4YVRVVDNjWTNxb1B6a1RJUDFJcF81ZVZXaXBBN0JLQ2JjcWNULWJfbElkTUlkeFVnbEdpS2lpUkZiRVU?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Open-Source iDroid 0.6 Boots macOS 27.2.1 on Android Hardware Without CPU Emulation",
+          "tr": "Açık kaynaklı iDroid 0.6, macOS 27.2.1'i Android donanımı üzerinde CPU emülasyonu olmadan çalıştırmayı başardı. Bu gelişme, mobil cihaz donanımlarının gelişmiş masaüstü işletim sistemlerini doğrudan çalıştırabilme potansiyelini kanıtlıyor.",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9HLWE4U0tCODhMMC1xQmtpS3JvOFZUOXFDbjM3QTZ1YjEtbXo1OWdjQnRQVXhRUnZLdXhqUWRNQlBHT2t2bXhTVFA5ZVoyNjJkQTNodE5HUERYWlNFZU9GQ0pKMU1XaTdOc0E4Smc5VGt0TWtfRDR1TnhGNA?oc=5",
+          "source": "Wisevoter",
+          "published": "2026-12-13T20:21:00+00:00",
+          "topic": "software",
+          "coverage": 1,
+          "score": 10,
+          "related": []
+        },
+        {
+          "title": "Developer Inscribes Open-Source AI Model Across 65 Bitcoin Inscriptions",
+          "tr": "Bir geliştirici, açık kaynaklı bir yapay zeka modelini 65 Bitcoin işlemine kaydederek blokzincirine yazdı. Bu yenilik, yapay zeka modellerinin merkeziyetsiz ağlarda sansürlenemez ve kalıcı bir biçimde barındırılabileceğini gösteriyor.",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB4dkdXTFVqLUlTSTZQeWltZ096eHBLaEZ5NjdqMXh2QUJDcXNDZVpHbXFYQzVUWG9zT0htZDYtYXJMOVpoa1F2NFV3eDJHOHJETE1oWlVoLTZ0MUE?oc=5",
+          "source": "www.tokenpost",
+          "published": "2026-12-14T02:09:00+00:00",
+          "topic": "software",
+          "coverage": 1,
+          "score": 8,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "name": "Security",
+      "color": "#dc2626",
+      "stories": [
+        {
+          "title": "Australia’s Albanese calls for human oversight as AI cyberattacks escalate",
+          "tr": "Avustralya Başbakanı Albanese, yapay zeka kaynaklı siber saldırıların tırmanması sebebiyle sistemlerde insan gözetiminin şart olduğunu vurguladı. Bu talep, otonom tehditlerin arttığı bir dönemde kritik kararların insan denetiminde kalması gerektiğini savunuyor.",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNS3VqMGZOaV9hZVVTWUY5SkpTTS11QWgtSWZVT3NyVXdPTnBrVWFJV0p5aldnREthQThQZm5EbjNKUlhsMGJUdzU2c3ZoZmN2RThMSVR2WkFsSXhiODRzMkpqNjVPS2FrQ3NQQUVqRkV4bF8tSF95bkpMSXFoaVd5UnNRVmo3QXNlLVpxX3NtTzdFaldFcXpKaXprUzJzY0lfdlJUN2xuWEpsZmpTZ2t0a1k4MkVkZ9IBuwFBVV95cUxPMGpwb1AzQi1IRHlCN0lvMkF1aFJpVUl0MWxKQVF0TkFmTElNSjd3LUx2U0lvb2EtU3doQmRnVER1WlVOZW83RV9UbExpbERuUjBFZGV3c3BZenVlU0RIWTlyYk85VVY5cWxsRE1ueHJ3TVJpTmFmU2FPOWI0MWJSWmZVSHktc1NKMFpVWWhpLW5KQlQtX1lTLTNvc2hwZnhnNlRXQjJmZkpGX2pKVnpicTRmc1AwVnBKRnJr?oc=5",
+          "source": "Al Jazeera",
+          "published": "2026-12-14T03:42:01+00:00",
+          "topic": "security",
+          "coverage": 2,
+          "score": 11,
+          "related": [
+            {
+              "source": "Sacramento Bee",
+              "title": "Australian prime minister urges human control of AI amid wave of cyberattacks",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpbHgyVGNIZE00aG5YbGNuYk0tTWhmbFZkSm5JVFh5WG5zeU1tR1daX21vdkhPU2dtLThNS1hzU1NuS08yYU54V3dxQ2VDLU5Zb2JvR3Q1S2pXZ3JyMGZ5WHpsS3BpX1FLMWc?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "policy",
+      "name": "Regulation & Policy",
+      "color": "#d97706",
+      "stories": [
+        {
+          "title": "Nvidia Scandal May Draw More Trump Administration Officials Into Senate Hearings",
+          "tr": "Nvidia skandalı, daha fazla Trump yönetimi yetkilisinin Senato oturumlarına dahil edilmesine yol açabilir. Soruşturmanın kapsamının genişlemesi, şirketle bağlantılı siyasi süreçlerin daha ayrıntılı denetlenmesine neden olabilir.",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE41bnF1VDcxTWJlNUtDRGVxRDIzdjRRckNMOXpOMzQzaHZTT1NmYjBuUGdrYU1zWHJxX2Y2VE95dl9jWDRKVVBqc2NIUVl5U2JSbjZkeC1oLUxCZUhBd2dzRUZWaUJpNEk?oc=5",
+          "source": "天下雜誌",
+          "published": "2026-12-14T00:59:35+00:00",
+          "topic": "policy",
+          "coverage": 2,
+          "score": 10,
+          "related": [
+            {
+              "source": "NBC News",
+              "title": "Sen. John Kennedy says more Trump administration officials may be asked to testify about Nvidia scandal",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNT3VfTHQ1UzJ3em1qUHVwcTdOd1hfQk4zZXZNb3dlOU0yTUMyNmRKa3lBbDUzNnhrZG1oSnp2UlVkZWpXNC02cVkyQl80V0szVzdfdF9BUVlSWUpFRzBDejZzb2pNTzNJc1lqVmREZ0VEZVJ6LW9UYU5xYmtYZDNlTWxnc2tINnduU2t6U2JHR3NwM3BZWm56NUcySlJWMGxRM1BkMGFORGVuallUdFo3YnFZUHZ5U3Fs?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "U.N. Outlines A.I.’s Potential for Child Harm in New Report",
+          "summary": "The report is intended to guide the development of A.I. safety regulations for children.",
+          "tr": "Birleşmiş Milletler, yayımladığı yeni raporda yapay zekanın çocuklara verebileceği olası zararları ayrıntılandırdı. Bu raporun, çocuklara yönelik küresel yapay zeka güvenlik düzenlemelerinin hazırlanmasına rehberlik etmesi amaçlanıyor.",
+          "url": "https://www.nytimes.com/2026/12/13/technology/un-ai-children.html",
+          "source": "The New York Times",
+          "published": "2026-12-14T00:00:05+00:00",
+          "topic": "policy",
+          "coverage": 1,
+          "score": 7,
+          "related": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "scrutiny",
+      "partOfSpeech": "noun",
+      "meaningEn": "critical observation or examination",
+      "meaningTr": "derinlemesine inceleme, denetim",
+      "example": "US commerce secretary faces mounting scrutiny in Nvidia scandal: ‘All roads lead to Lutnick’",
+      "storyUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZHdlRVBqczk4dmFLUUxvbG9PN016eDhqMk51elJVZWxGXzBTc0VGZU1xRDIxVnVxTDdUamVNZWJaaWxLWnBhSDZPc0RvdVFWT0NvLUp5ckRYT0RPby1XZXVfM0s2aEgtaU9ublhIOV9GYWhuM2I2b3FSajBDZ051Ymllcw?oc=5"
+    },
+    {
+      "word": "unpredictable",
+      "partOfSpeech": "adjective",
+      "meaningEn": "not able to be predicted; changeable or uncertain",
+      "meaningTr": "öngörülemez",
+      "example": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+      "storyUrl": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html"
+    },
+    {
+      "word": "escalate",
+      "partOfSpeech": "verb",
+      "meaningEn": "to increase rapidly in intensity, severity, or extent",
+      "meaningTr": "tırmanmak, şiddetlenmek",
+      "example": "Australia’s Albanese calls for human oversight as AI cyberattacks escalate",
+      "storyUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNS3VqMGZOaV9hZVVTWUY5SkpTTS11QWgtSWZVT3NyVXdPTnBrVWFJV0p5aldnREthQThQZm5EbjNKUlhsMGJUdzU2c3ZoZmN2RThMSVR2WkFsSXhiODRzMkpqNjVPS2FrQ3NQQUVqRkV4bF8tSF95bkpMSXFoaVd5UnNRVmo3QXNlLVpxX3NtTzdFaldFcXpKaXprUzJzY0lfdlJUN2xuWEpsZmpTZ2t0a1k4MkVkZ9IBuwFBVV95cUxPMGpwb1AzQi1IRHlCN0lvMkF1aFJpVUl0MWxKQVF0TkFmTElNSjd3LUx2U0lvb2EtU3doQmRnVER1WlVOZW83RV9UbExpbERuUjBFZGV3c3BZenVlU0RIWTlyYk85VVY5cWxsRE1ueHJ3TVJpTmFmU2FPOWI0MWJSWmZVSHktc1NKMFpVWWhpLW5KQlQtX1lTLTNvc2hwZnhnNlRXQjJmZkpGX2pKVnpicTRmc1AwVnBKRnJr?oc=5"
+    },
+    {
+      "word": "undermine",
+      "partOfSpeech": "verb",
+      "meaningEn": "to lessen the effectiveness, power, or ability of something",
+      "meaningTr": "baltalamak, zayıflatmak",
+      "example": "Microsoft's Brad Smith urged Congress to move faster on AI safeguards, warning that safety risks could undermine public trust and hold back innovation.",
+      "storyUrl": "https://www.cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html"
+    },
+    {
+      "word": "hinder",
+      "partOfSpeech": "verb",
+      "meaningEn": "to make it difficult for something to develop or progress",
+      "meaningTr": "engellemek, aksatmak",
+      "example": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "storyUrl": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+    }
+  ]
+}

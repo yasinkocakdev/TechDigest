@@ -1,7 +1,21 @@
 {
   "version": 1,
-  "updated": "2026-12-13T04:02:20.075512+00:00",
+  "updated": "2026-12-14T04:04:18.3075982+00:00",
   "days": [
+    {
+      "date": "2026-12-14",
+      "stories": 20,
+      "headline": "Dario Amodei admits Anthropic doesn't know how its AI models work, human extinction risk is less than 10%",
+      "topic": "ai",
+      "topics": [
+        "ai",
+        "chips",
+        "markets",
+        "software",
+        "security",
+        "policy"
+      ]
+    },
     {
       "date": "2026-12-13",
       "stories": 20,
