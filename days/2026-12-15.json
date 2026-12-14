@@ -1,0 +1,701 @@
+{
+  "version": 1,
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-14T21:54:57.4473221+00:00",
+  "model": "gemini-3.8-flash",
+  "stats": {
+    "fetched": 515,
+    "stories": 20,
+    "sources": 106,
+    "feeds": 14,
+    "feedsFailed": 0
+  },
+  "headline": {
+    "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+    "summary": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
+    "tr": "Meta; Instagram, Facebook ve WhatsApp'ı etkileyen kesintiyi çözerek kullanıcılardan özür diledi. Hizmetlerin hızla normale dönmesi kullanıcı mağduriyetini sınırlandırdı.",
+    "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "published": "2026-12-14T12:53:07+00:00",
+    "topic": "security",
+    "coverage": 46,
+    "score": 32.1,
+    "related": [
+      {
+        "source": "BBC",
+        "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GRnMyWXpTZmtnTGxsN0lmRGFQcndxYjVLYTZoNzVqUDB6TklsT2c1Z2ticldPeXU3RWlPekRRSlBOWDlZaUhGeHB4b3lJYjVRRmtJdi1CcDFERFE?oc=5"
+      },
+      {
+        "source": "CNBC",
+        "title": "Meta outage disrupts Instagram, Facebook and WhatsApp",
+        "url": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html"
+      },
+      {
+        "source": "CNN",
+        "title": "Microsoft and Meta products, including Instagram and WhatsApp, suffer outages",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSWhHTDZUTVVxbVhCTzlwX2x6Y19LaVhmemdfRjgxRThaNDM0ajBtQ1R5cDBpZEM5Q21KcEhtOVV1OFYxaWpiX1p5eGxfWkwtcWNZWGJONUVWdUtpSXhGaFBDNDlXWllQR1FyOGVlTXhXLUxjekdqNnN3RDVCcVFGTjRUVllZN21CWjFId1ZMaVU?oc=5"
+      },
+      {
+        "source": "South China Morning Post",
+        "title": "Meta services restored after outage hits WhatsApp, Facebook users in Hong Kong",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPV2Y4Mzd0WUJpbkdqN0hBcGN0TEIybVc1N2YzX1p3U0ZUN0dEeHJsUW5Sanp0dW9FeTZiS3FhMXdIMEFvaEJnRzdrTHhOSVloZzI5eGpMUl9MLWRvclNZM0pPQXA5c21idnZ2TlZuTXcxYjZLNTRGVEdGbGdzOUdVQnkwOGFvVlBCRmkxSERTdHp0RlR2Yk01TThDTlkxckphNEt2RTFXZTBLajJoU3VuQVh2ajdNZTJQUDhJUjNzR3lYckZkQ3IwUk5zQUNWRXQxZjFF0gHTAUFVX3lxTE1SN0hJdWl2eThZUWdrLWdVUEMzemFxbWt1N0M1dmQtT2FuNnpOWkFJaU9RZ3lVWTRXU1dHYUh6WFRXQnR5V2U3TDV1b0tzNmdHbk1PREtHeDFpbTBrYUp3QVFMZXNLN2VpeUQxNjlWTGpzUDA5M056MlRIWEp4UTFuLWJrRTdfMFZ6TFBSM2E3djBUcUxWMklfRHA1SlUwZFRRYjNHUnVtaW15X3pCeTYteFBITml6YllGU2JHNmRONldLT1ZyZHA3UEE4UXdMd0dvZ0E?oc=5"
+      },
+      {
+        "source": "The Guardian",
+        "title": "Instagram, Facebook and WhatsApp access problems fixed, says Meta",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMVJuelhSQTdpcVRqZ3JMUDMxQ2d1ZjIzYWR0cXhlZEY5SkwtcXhiSW0xUG4taUVCSHhQT3lJRW5jRTJrUjk0VzhxSkI3RDVyZU8tRlhubTlXZUJYdm1YVFRtZFZ5MTMxZDM0Q1pjUi1waFpuTzBnWnNrR1d2WHY3al85WTFDa1ZuZlV2RUJvWDVGVVU5cGpUS2p3ZF90cFhzbWk1Ymx5WmFzSmdfLVlCZUZZczNVbWpu?oc=5"
+      },
+      {
+        "source": "CNET",
+        "title": "Meta Says Technical Issue Caused Outage for Facebook, Instagram, WhatsApp",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcy1mU2dJVTh1emZkSTFzVkdMQWQ5OFNHejhCaDg2SVpid1pBM0RHQmoxU0lxTTRyTlc2c3MwNWN2QTNrUDItaXJ1SC1zMldERUVta3pkUnF0TkpORWNlSG9tYXpLS2NUZGtTUHVCMmxlMDNKR1F0NXhPY0ZBUmpCbEZzLWJJUQ?oc=5"
+      },
+      {
+        "source": "Newsradio WOOD 1300 and 106.9 FM",
+        "title": "Meta Blames Technical Issue For Outage",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObnFwUDE5X2pzOE5HTkZvbUpTaDR6bnZnUldFRmlQQ2x0VnFHRVNsTXljOWRxU2FDMEszcERCSENTczQ5SWVudXpXX2s5TW1fcTJscExCRERNakJ1WDdzUkdUQXQzanBSUi1UTEFjamp5bGI2dEF5YzFhc2gwTjlseldodVY3YVdDY1hVX1gycHI?oc=5"
+      },
+      {
+        "source": "Hindustan Times",
+        "title": "‘Not a cyber attack': Meta spokesperson says outage caused by ‘technical issue’ | World News",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOXRCSkR4eGFBaEFzbHpWVDRUS19rbTI2RE9uMGtNNVY4UFQ4YXJuMUZsMTB0NmFyRy1RMjZiR09oalhiZUZaS3A4ekJEaktDLUtfUlp3MTZWcFE4NEEtNlJaRnF6SXYwWlotc1BwSE9EZlI2emhUR0Q2U2NhWFFUZExrNUVKMG1lMkxCcnF2RWR6RmtIWE5XbTh1T3R3U1c0U1NmamZOWGcyNmt5NFRkUU5lYlZ5U1d6OFVOcTVMOFg3QmpPVDRjN0VQRmxfc1lYY0dj0gHYAUFVX3lxTFB4TUprcG9zRWtxTV9YVFcteXNHUU9TNUNSME1OQkR6ZVBmV3Z6RjdZbWZFQ2NiOW1GUjh3ekw2ci1OSngzcmFLSGx3RmI5UU9PdlBQekZ4eWVzWklFczNmMnZVNEZnTXlmOEYydDBXdDVjU3o5dEVlM2JBYVhRUGMzbFZSdl9qVm9YeDJwN1BCUlQtbGVpS1RSMzBlNDMzc3NNaThDMVFyLUtvM0FmM3V2eUQ1a2J0WHZ4c1ExMVJLSm9HMmpYdWRyZ0VlRmtid21pSVVlcTU4OA?oc=5"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "ai",
+      "name": "AI Companies & Models",
+      "color": "#7c3aed",
+      "stories": [
+        {
+          "title": "Watch OpenAI Will Let Users Control Computers by Voice at Human Speed",
+          "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+          "tr": "OpenAI, kullanıcıların modellerle doğrudan sesli konuşarak bilgisayarlarını insan hızında kontrol etmelerini sağlayan Skydive'ı duyurdu. Bu teknoloji etkileşimi dönüştürebilir.",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQThVdENodHM2bEtVWmpsRXdKekoxZlFzdXpGVnAxUGd0bDZQNnkxMHZYWjMtbE0yekQ2aGdrUWZxLU5hUUlEMDNHS0hudWRVaE9CcHhZMVFXVXNsMFVPbmxCcGE1Uk5aR240LVpGTkJ0Qm1HZjNuLWpvZkNfYU8tdElkTk9qcE1jbUxnYTNTZjF4bTZYdEFLcEhBMmNkTGxkcFRfd19JUkhPYjdxOTZuaXFB?oc=5",
+          "source": "Bloomberg",
+          "published": "2026-12-14T21:34:44+00:00",
+          "topic": "ai",
+          "coverage": 14,
+          "score": 29.2,
+          "related": [
+            {
+              "source": "Bloomberg",
+              "title": "OpenAI Will Let Users Control Computers by Voice at Human Speed",
+              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMmRCTGlCRVNTUVlxbkx6OVVGb01xbF90eVdhZWFoaXRzclR4X2RYVGdpY3lTeUVuMDRseHRGSk5GZkZnNjhxSDFaQ0tYSFhpZUQ4aEM4a092MUhOMkx4dDk4aUhRQWVPRjBJcEV3TW54OG96SEtXSGJuQW9pMWtRRC01UXVHWG5tbXJnQ1RZTmJlWk5HNWVkWm5MXzU4dFZ4a1hXQWZKSURrRWg4ZGFfSDYwM0s2N0hyZWRQRHhKR05nZw?oc=5"
+            },
+            {
+              "source": "TechCrunch",
+              "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+              "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+            },
+            {
+              "source": "MacStories",
+              "title": "OpenAI’s Skydive Redefines Computer Use, Again",
+              "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMGw1YUx6eHFkYnhUbGYyckJnblVxVDBScDRHanYzODQydXVtQ25aRWN6U3NRb2pEVHo4RWl6dlk0RThicGRlc2hZTnJyUGtBQnV2UTNJUVdMdTI1eEtpclVQY3FuV3BXQzloaGVyTGJpZmdmMXhCMGhjQ2xKZEgwelhZc1JqdmM?oc=5"
+            },
+            {
+              "source": "The Verge",
+              "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+            },
+            {
+              "source": "Mashable",
+              "title": "OpenAI launches Skydive, a much faster way for ChatGPT to use your Mac",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYmdtRW1PSkZWNHJGT1lpVzd6QzNhTDZfS1RtSGxIQmhpU0lGeTlhbUdmYmxmd3pEMHhhX0lndU1CaHRMakVpcjNLbWdSbFVESjNLZ3pjc0hLaWlMaHB4cGNXcUdOaFltZVNsZnVMdnh1WUtQWHZWSHBXVExBLUVMOA?oc=5"
+            },
+            {
+              "source": "9to5Mac",
+              "title": "OpenAI launches Skydive, a new way to control your Mac by voice with ChatGPT",
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOa3JNTHVSNm5RVmIzVDBKeTZXZWV6cThOX2hpRFFuT2M3LUZvWlZhRThWZW9Xd29Pd05RWmhOb0NmQlRlWnRwVWxOR3lFUHE5cEN3UXRWWVpWYi11THkwbGVTaGFpaVJSdGhoSm5zVk9pYjgzSnN4N3d0OTFVZEgxVDRPbHhqSUVQTmZaWk96dkNpTmNQV0tVTUxVNExvX0VXWjlGd3dwYndkOE0?oc=5"
+            },
+            {
+              "source": "Bitcoin Foundation",
+              "title": "OpenAI Skydive Gives ChatGPT Voice Control of a Mac",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORWtHS0VFZGJGRWNlZ1lPZnlXRmRFME1aTXdveHVhNjJCdUp0RWVtUDdyQ3hpS0wxU2hMd0xDa3hoTVhyckRzSVpyTWt5QTZfcWp2Z05kckdWTXFJU0V6UmNEdGVabW5ZMXNDWXc3VTNwanYteDRrTm1wMFhSdThxVUxCX0lNY2JvTDVsTTl3dThHVm1n?oc=5"
+            },
+            {
+              "source": "CNET",
+              "title": "OpenAI’s New ChatGPT Tool Skydive Can Quick-Control Your Mac Completely With Voice",
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcURPTDNIZTBfUXloUU1paWJ1eWNndHBiLUpLMjM1aTMyLXpwcUhpdXJCVTMzTnl4dV9NdWVNZ1E0NmVnUUxZV0N5SFdwYVZVXzd2SDVRRDh0bHdjdVJJRk5pTGFuMWZfdUdPOEl0UFdMYUFXMVIxV1U1UVd1OTZoMHhCVnRqV1lWWmFWS0JTSFJOckM5Qi1reVVB?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Google Launches Gemini AI Agent to Compete With Meta, OpenAI",
+          "summary": "Google's redesigned Gemini agent can make purchases, call businesses, and proactively manage users' schedules and inboxes.",
+          "tr": "Google, Meta ve OpenAI ile rekabet etmek amacıyla satın alma yapabilen ve program yönetebilen yenilenmiş Gemini AI aracısını tanıttı.",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQR3JxNzNvVEc4Z2hGS2lUM1ZWSDNubTRoSVFveVd1YlJ3VF9GRXpBT3d2aGowTGVLS3M3b3JIdDJxSkJvRzBfZ1E4UDBScjBtWVRGQVNnTU0xdTF1OGp5bnFKRDNrQkRjckxhajFEZWU3LU9BZkJYSWpTVGM4SWx4QjlfcXBET0kzZUlxRUs0em9NYmJMM21IVU9OZFNyZkdqTUwtZlZBRjM0bHNJX0Iw?oc=5",
+          "source": "Bloomberg",
+          "published": "2026-12-14T17:00:00+00:00",
+          "topic": "ai",
+          "coverage": 6,
+          "score": 25.3,
+          "related": [
+            {
+              "source": "CNBC",
+              "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
+              "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html"
+            },
+            {
+              "source": "TechCrunch",
+              "title": "Google’s new Gemini agent takes on Muse and Instinct",
+              "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
+            },
+            {
+              "source": "The Korea Daily",
+              "title": "Gemini Agent — Google Launches Free AI Assistant to Challenge Apple and OpenAI",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5vMXJNM2ZKR0p4YzlZNTVJdmxIR1FHZFowQ0FGZVdBRXE0ZmRlRDdJakZKWWo0WHUwWWVZeHdjWFlfZ3IxZmc2VzlOTlFIQU8tN2NkNGtqdkQ0eEpsT1I4dnVXYkJoXzJWYlFMeWhidDdYWkJaWk9sWlFiRGtBUQ?oc=5"
+            },
+            {
+              "source": "Quartz",
+              "title": "Google launches consumer Gemini agent to take on Meta's Muse and OpenAI",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1zd1VNeHYxMXlTczNCVEVYQUg2VEVsbFc2WlBMM1ozb2FfUmgxNVN4aXhXWjJqaDlhUFlheXF6Qm9hYjJTNkNtU2J6eUFYWVBJeWRKU0JHUnlzX0ptd0UwY3Y4ekM1ZlItandpOTA3Y1kzMTBTWmc?oc=5"
+            },
+            {
+              "source": "The Tech Buzz",
+              "title": "Google's Gemini Agent Goes Free to Challenge Meta's Muse",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRXhyNmFSaXNvckhmSHpUY3l0a2RwcEk3NENycEowaTdkXzZSbVJSeHN5TWJLRUtYSzd1Vk1OQnppemJZVFA4V3dxYW1WbW52UTgyWnZaR19ldFJsUEMzdTg3NHJCRlhRbHNsX0pOUzZHRm9aNjRzbEoyMG4tSEw3SXN3THotQ3B6WUVmWDlaZmVRUU0?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Anthropic CEO Dario Amodei says the risk of human extinction from AI is actually ‘much lower’ than 10%, but warns AI is still unpredictable — claims rival tech leaders treat safety like a simple bug to fix and calls for regulatory ‘speed limit’",
+          "tr": "Anthropic CEO'su Dario Amodei, yapay zekadan kaynaklı yok oluş riskinin %10'un çok altında olduğunu söylese de modellerin hala öngörülemez olduğunu belirterek düzenleyici hız limiti istedi.",
+          "url": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxOV045Q3ZWOEhRTG1lVnRqOXpsV28wbTlHTXlySW1SdlFRbUk4VWw4ZHpIb3FuMnJKMlZnRlVFbG9yYVdfMXQ4Wnl6bWdRZXEwVUE4RXZoMkY2aXVWVk9WWEhLbmRSdDdBV0d3d0RRWl90dVVlcWNYNzdDMWIxMlk1aG1mM2NkOVdIOVdOWkNLTEN1VGZ5NktQQWZPamN0X19LSWs5VVJWQVF4UGVYZ2JMYThndnRyVXlwY2ZCd3hYNnF5Mi1xYURSZHZrN3JrMzRaM2tSSWZkaGx3c2VuSHJfSmxFanZ2dnFnU1VobDh0QV9Da1ZtMXB0d0kxOHJyVmx3MGF1dkVEcXp5UUdHVVI2VVNGSmplbTNhSUh4Sko4cG1oNmlLWklCMS1mSENNZm1UNUlsc2EzSzY3bjM2TU54cllXVmY2SVVIaDNhWnVySXBMNVNRNkExbTlPXzc0UGVxeEQ5LVkwc2FPalNrbHdla09IYnlTS2NzdkpOYVZkZGh2a0w2TzVubGJlY1I0ZTZOWEEtbG1ERnRQeXdCVHh2ampkMTVFUC1NN3NLcElCRWhJeFV4VDFYT3dGYw?oc=5",
+          "source": "Tom's Hardware",
+          "published": "2026-12-14T12:18:07+00:00",
+          "topic": "ai",
+          "coverage": 6,
+          "score": 21.3,
+          "related": [
+            {
+              "source": "The Jerusalem Post",
+              "title": "Anthropic CEO Dario Amodei says risk of AI wiping out humanity is 'much lower' than 10%",
+              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FbndlNXpNSFVPQTB4NVgyZjN1Uk9QVnlxR3RlZkF5X2N5ZGpacU9WQWo2aEdaWTFXS2c1bml6U0hzQUhnUEJMMGxjRTh3cGNFTC1IMjBwV3FqekRkU2kw?oc=5"
+            },
+            {
+              "source": "AI Magazine",
+              "title": "What is Anthropic’s Model 7? Alignment Risks and AI Safety",
+              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaXFYbWt6czlDNnFjSDRzN0ZBRmR3V0d0RWpJRWxKY2Y2NExPOGxPU3k2R2NlNFJoTDdMZkt2Z2RWaElJdTI0QWlFQ1dXWG8tNHJkT0pCUUNwc3FlOFpIYkEyVnlLN3Z6ckZNQ1UzZ0JUTDBnVkQyZFRMS2huaHRmTXVrWl8zbkhFUzBtUmdzVXhsLThsOVpWV3ZmUFc4c2VVbW1zd0RhWXBmempOd2NwOVRTSWlfUQ?oc=5"
+            },
+            {
+              "source": "Newsweek",
+              "title": "Anthropic CEO Dario Amodei Corrects Chances of AI Wiping Out Humanity",
+              "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdnRuTTZvZXZHVFB2VW9KY1BiRnRmV3k1VXl4emtoeVJISmIxblJMVlpzMHIzaVY2VTN6eE5jM29zZzEzMEw5Q0IxRzJYc1FiZmQ0czA0Ri1WTFBsM0RfdlloQTRIeURIcEc0aTk4c1Bqa0gwRV8tMUlNQ3cyR01aVDNNLVdEbXc?oc=5"
+            },
+            {
+              "source": "Forbes",
+              "title": "Anthropic CEO Says Risk Of AI Wiping Out Humanity Is ‘Much Lower’ Than 10%",
+              "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNczA0THNOcmloYXFQRFV2eUUzN1hEOEdNWkZNbG4zWnZuWE5ic0tyYzB5X0E0RTBfY1dWVDFWQTBXaEVGRm9OcGNhQ0pxUFVJekJhNFhBR3pjSXFLRUNMcDVlWGh5QWRkQkFJMnpWMkhDNDlWTUExNEZpVjIyem5YNmQ4TmUyWGZ2ZGpfekk5bmVLNnUxeVQyckEyczVBUThIRWJNN1ducDA0R0lCMUlBQXgxYVFod2VrbDZZNlVvZDlUTUk?oc=5"
+            },
+            {
+              "source": "Fox Business",
+              "title": "Anthropic details safety risks of unreleased Model 7 after CEO says no current models are too risky to release",
+              "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTHdJeE5IbWVRZGpqNTk2cE9sRmRFZTN0V2p5VGM1UzE4a1hlZXFKNk9hNUFnS0RLRzRTMjBNUEgwc0xMQU9ZSDVKNlJBT1hJNTB5M3BBcGRDelp5R0IwSDVoMnNTSnJfX0lfUENrc2pHdVBxb3pGaUlNQW5TMENDLVEtSEtTUFVwQUFtRTJKNU9uM0VjN1hzSVpscm1Gb2YzRjE3TlNDdXpHVVIwOHYwNGwwQjlPV0VoWVN0TF8xRWdtaEdZelZVdTJWYWd2WS1WM2fSAdcBQVVfeXFMT2NTSC1OVVpGQlZidVVRRHdGdzBuV3Z4S2swUmswSjJIWm9TM3dRUFZVMWtmTzlDZDU4ZE5Odm9ndGU1NmtkeEZ6cHJ0YVlBbkIzeVZkM2pkRHJXSmZoODM4WmZCQ29xN3FRUE5NVXlPeEZzVWxwMDV3ODlKTFFsMUdzTmRrSnVQWm91dktXRXNaN2lOVWNMRkdZbXNtZ2FqLTVkMnlYWjBodTJuVTluOGJjLWstNkpWS01HQ1lOYWRfS3ZWeFVqM0x3TmlkNk10QzRKVi1IcFk?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Anthropic boss says 'we don't know how' AI models work",
+          "summary": "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS.",
+          "tr": "Anthropic yöneticisi Dario Amodei, yapay zeka modellerinin iç işleyişinin tam olarak bilinmediğini ve bunun köprü tasarlamaktan çok bitki yetiştirmeye benzediğini açıkladı.",
+          "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-14T04:45:19+00:00",
+          "topic": "ai",
+          "coverage": 3,
+          "score": 20.3,
+          "related": [
+            {
+              "source": "BBC",
+              "title": "Anthropic boss says 'we don't know how' AI models work",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqajdDZXVCejVtamQ0QW5hSWg1NUxPclZoSUF2VmRzTTRYU2ttWTRoMDdGTEE5c3FJNzA4OUFjTWVZX1JzZjB2bUZjVTBWaXFCT29TeUVEdk1tVlU?oc=5"
+            },
+            {
+              "source": "USA Today",
+              "title": "Anthropic CEO: We don't know how AI works",
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUV9LVUxNUlY4anozbDBWcWg4SkxnWktTSDNkNmhURmxZeGtqaGk1ZmhpNHVXbjQ4Q2JsNkhLS0xWZVFPdGNCZUxNR2syb1hRdWRCbGprX2MtVGhFY2NlZFh0NUNVQ09ubVFZMzA0TzRveHdNRU05TUI1VHBUVHpCd2FNTnp4d19NQzRvTG9EZFduNl9aQjRLdE1R?oc=5"
+            },
+            {
+              "source": "Detroit Free Press",
+              "title": "'We don’t know how they work.' Anthropic CEO addresses safety concerns",
+              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWmtBYVAwdDl3RmhvNXpmVkNObkx0Q2JMVVk0cWc2eDk2NmNrWEdta3RiRTduTUZqcUNSNm5HTHM5UmR1ZzdJWXFOWGFLcHVoMHdBMnY4M3RVcENremMyNndxMGNTT2RXSGVSdUhSM0RfalBJSTVEQzNLUDBsNFFtV2VwelFXMDl2VUI0aUZ1bGpuZVlpY2c?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chips",
+      "name": "Chips & US–China",
+      "color": "#0891b2",
+      "stories": [
+        {
+          "title": "DeepSeek Releases AI Upgrade Trained on Nvidia, Huawei Chips",
+          "summary": "DeepSeek’s newest open-weight AI model was trained using advanced chips from both Huawei Technologies and Nvidia, the Chinese artificial intelligence champion revealed on Monday. The announcement – which came just hours before the start of a highly anticipated G20 summit in Miami, Florida, where Chinese President Xi Jinping and US President Donald Trump will meet for the fourth time this year – marks another step forward for DeepSeek’s collaboration with China’s leading chipmaker, as Chinese...",
+          "tr": "DeepSeek, hem Nvidia hem de Huawei çiplerinden yararlanılarak eğitilmiş en yeni açık ağırlıklı yapay zeka modelini kamuoyuna sundu.",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPb0ZYLVhHQ25JSUw2NVA4d2xUcjZUVjJpd05BRWtEbXdrWWpoQnFtM2UyMTJhZHYzaHh2eGZKcW1zdTJXemJsZ2NfRXliZGpyT09QUlJOQnRXSldZQnVPTlptWkI3dHZZeEo0UExrdktURUlLNUxhLU1TMS1BbXhpOEg5QVo3bkxnM1JNc0tRcjdCMWEzVWlWZElBSmtOdUoxdFZYZGJWeWxHaTI0dmg0?oc=5",
+          "source": "Bloomberg",
+          "published": "2026-12-14T13:49:09+00:00",
+          "topic": "chips",
+          "coverage": 3,
+          "score": 20.3,
+          "related": [
+            {
+              "source": "South China Morning Post",
+              "title": "DeepSeek reveals new AI model trained on both Huawei and Nvidia chips",
+              "url": "https://www.scmp.com/tech/big-tech/article/3378051/deepseek-reveals-new-ai-model-trained-both-huawei-and-nvidia-chips"
+            },
+            {
+              "source": "Startup Fortune",
+              "title": "DeepSeek releases V4.1 Flash, trained on both Nvidia and Huawei chips",
+              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNempJNEdQUFQxTjZtaERUVWptdEl4cG9SX3lUcnVRaWlSbXVCQ0NQT08xQ1NTUDM3ZHJ2aHptbllhSEx0dVFocUNscFczNjZSQ21Odl9NUFMxRmZVdnpYaXZlcXR3WlBWMXJwWkszR0FhUlFrSE4zQjVwVUtSVjNuRUJZSGhURE9scXMwU2RRRlpWSXJnSHFoWlIxdw?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Nvidia’s Huang Invited to G20 Dinner But Won’t Attend",
+          "tr": "Nvidia CEO'su Jensen Huang, G20 akşam yemeğine davet edilmesine rağmen bu etkinliğe katılmayacağını bildirdi.",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM0ZZY21aZ2pBUWhUUUQzT3l5M3hNTnY4MkEwWmdveHNFZFpUVm51ay1Qc3M4TDhNY21UTkZ4TTdPZi1TajNoeXNvNFBSNkk0QlhuV2Z4RnQzdEl4TE1QOUpteklUakwtVUNaUkZjajNKWHVZbl9ZbW9vRGpkcWZkTmJVbGpnUDBRZEhtek5vQ2ZLRDd0dW1YMmR2ekp5NzY0ZGlFMG5jaVJ5ZXJWOENGZXVOaw?oc=5",
+          "source": "Bloomberg",
+          "published": "2026-12-14T19:51:52+00:00",
+          "topic": "chips",
+          "coverage": 4,
+          "score": 20,
+          "related": [
+            {
+              "source": "CNBC",
+              "title": "Nvidia's Jensen Huang was invited to G20 dinner but is unable to attend: Sources",
+              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOczlzRHlVejUwcVlBYno5Qm9YSGF3ZnZ0dzRJaFkwajlKVERTeGRoVDRzaUVQcFpFbV8yRHlKRFcydjBCRkZ0Vkk2ZmhMbUhFeHpNU3NNZEFzV2w5QTR1WEEyT1hxUEJsX2tnUXg0MDRpOWdhdXFSZi1LbndSVjFYbEVUbzRqdUFaczhJdUd1T1htMEppeDBxZTNWdzNzS2drUGxac3hBV2V3MjViQWswRGVyLXFTV1lhRXhBV05B?oc=5"
+            },
+            {
+              "source": "TradingView",
+              "title": "White House Invited Nvidia CEO Jensen To G20 Dinner, But He Could Not Attend - Source",
+              "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNN203bzFyTnR6aDlCblhDVHlSTHhLZnp2YmNZTkxucWk5OXNfX1dIT0lkUE1uMXBHX2Q3R0lzTzZ0Qm05UU9BQ1l3bFdpVVRPbG0tOWotbkhXLU1Fd1AwSUFCQ1lUT0hISWFqdXFwUFAybUFwTjNoOHltZWlPY2JfdXVNQnR4aXV4dXNWZm81SjlGS0s2TjZER3NzMk9ySXpKZUx5V1FVeFBwLUYxMTdmM25tLV9idTZYeC1JUmhTelBUcE9JeTc2cklCSk53aW9Hb0Ewa01OVkVWOXpVRS1hcnZodWpueFk?oc=5"
+            },
+            {
+              "source": "Yahoo Finance",
+              "title": "Nvidia’s Huang Plans to Attend Dinner With Trump at G20 Summit",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYU9weU1MemRZU2g4Y2NfYVY4amNPdnh5UUgtdWdCZ3VzSFJLZFZjU29kMjZFUGVrRnQxOWI3cWJCY0oySnZqNW8tMy04MmMtTXFUcURYcmsxVGF0dXJCamJoYU9MZWhaLTA5OTZQNWlSU3Z0MjRFMEh6UVNLUWdtRDQ4WGd1R2dlcHkta3lZTnNlWEQwa1hyTDNDcjE?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Dev's open-source program lets Nvidia and AMD GPUs share VRAM directly in one PC — RTX 3080 and Radeon RX 6800 XT train an AI model 20% faster by skipping system RAM using VRAMShare",
+          "tr": "Geliştirilen açık kaynaklı VRAMShare aracı, Nvidia ve AMD GPU'larının sistem RAM'ini atlayarak VRAM paylaşmasını sağladı ve yapay zeka eğitimini %20 hızlandırdı.",
+          "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxPWmNwVEphUHhJU1NyRzVkZVBTOEtMWjJHTWNTTFl3WC1fLTVvRTFjSmNBaFZpQXBPVHhkUHN2aDdWbFN1RC04SjY3bjNWWUFtR0VPSVFRTFk1d19maUk1MUI4MUdrV3phNFJjYl9DaHZLT013N3I2eU1rTXk0bjJ3NGtMX0xaQUdpTWNKZTMxOEpqdHRlRUJWRzF4UndZZjJueTUteFBmN2ZGWjI2UmlkWXVzcnNLOTFOOGlVMUh4cXAxNEVkLWZHeW1KV09QV0JhZ3ZzM3FGb3lHb0RPb1gxQXNWR2hVSldrbi05Vi1ucVkxcXR0QWJUdmkxbmM5RDY2d1lBR0xtOVZxTzdHbXNWdEE2YUJQRjZYNkZIbEswSWI1YUgwTmhxTUtqVGNBLXhRS29yVExRTFItbGFOWG56U2ZDSTY4WnRNZ2F2bE8zeXZEemc?oc=5",
+          "source": "Tom's Hardware",
+          "published": "2026-12-14T11:05:00+00:00",
+          "topic": "chips",
+          "coverage": 2,
+          "score": 17,
+          "related": [
+            {
+              "source": "BigGo Finance",
+              "title": "Open-Source Tool Lets Nvidia and AMD GPUs Pool VRAM, Lifting AI Training 20%",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9jd1hXOENSMXBScTVtTWFwSFUtaW5nWWlGUGhXNjFOQXRVTDBJUllaSzQzdnlEblZMMWVYS3hSMlFpX1g5dUc3MXFCQ2pVQXdtNm9MSHo5aERIT1pGRU9wYmdUMS00Mk41QjRuUzEyVHJxdTl0dVE?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Dutch PM vows to lobby Trump against US chip export crackdown",
+          "tr": "Hollanda Başbakanı, ABD'nin çip ihracatına getirdiği kısıtlamalar konusunda Trump yönetimi nezdinde lobi çalışması yürüteceğini açıkladı.",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWVNNRUlnSWdYdnRRanJ3Y1djaDZBRHNvem5oc0IyWkxtanZYcm1wN1dCaXhrbzFYOGxjUTF2bG5KUndHYlJKMmtFN3pZcW5Eel9ncU9VQW9PZ09Tb29wNm92SnhJYlotSWNGNnE4dy1tNHBlRXhLZlFZWlBjUHF2NXdpLVhVcHhuSWJGX3JkaG5ubzdmN2g1QWt3dk9adw?oc=5",
+          "source": "Euronews",
+          "published": "2026-12-14T16:49:35+00:00",
+          "topic": "chips",
+          "coverage": 3,
+          "score": 14.3,
+          "related": [
+            {
+              "source": "France 24",
+              "title": "Dutch PM urges Trump to fight US chip export bill",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORzhRSDFyMTZWMU81SlFNZm5Ha1dzMHVHcGJvTnNsTmVpNm9mRjQtT2VpY05QQVQ3NVQtWkVHWmp5V3dsbFpFcU5ndWdGUkFqcGcyUGNTRWo3V3ktQUZxdmlXLS0tdFRfeEExUFRQWUhMNjQya1Z4OW9CRnc3SkV0TldjbFAxV1REWHdTMk51UllVbWFQbEprU09FMXM?oc=5"
+            },
+            {
+              "source": "POLITICO.eu",
+              "title": "Dutch leader Jetten will lobby Trump to block chip export control bill",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYS1SQ0R5al85TXc1Mlh6RDVkRTRobVAwZ0d5c0FYTTV5QUthUHVnZEhTc2xzUkVCRENseGxiODJ4R09SbEVpU2hwcGg3N2tOeGY1UXdDeXAxd09LZ2lqTi1KRlgzVDhvMGJvVGNXMWVIZG91VmZsSU5DSXBSNTE4ajVJeXVMOGlpZGdoQ2F1cw?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "Markets & Big Tech",
+      "color": "#16a34a",
+      "stories": [
+        {
+          "title": "Anthropic Scores Fresh Wave of Buy Ratings as Research Curbs End",
+          "tr": "Araştırma kısıtlamalarının kalkmasıyla Anthropic, analistlerden peş peşe yeni 'al' tavsiyeleri almayı başardı.",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWnZxcDJxcjlaZW9zU0tIZzgtQ1VMMC1rZVF0VEhFVVVkdFNLNVRYQTlrYnQ4ZUxLckpveTZhNHdEZmxyY1NobElROTUwc3FLQmJOR1dpTDJQRGVJYVRCck0zZ1BRT2FfSnBnTHhYeklHemFkNVZxbFlGX1BhaFc2NThPVVlETE1NU3U5aEQ5Mm92WGlDMWRRYm1ydnkzTU1nS29tX2tCd0JXU0MyUFJacDEtem4wQQ?oc=5",
+          "source": "Bloomberg",
+          "published": "2026-12-14T16:44:27+00:00",
+          "topic": "markets",
+          "coverage": 6,
+          "score": 22.3,
+          "related": [
+            {
+              "source": "Barron's",
+              "title": "Anthropic Stock Gains From New Buy Ratings",
+              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE85eFM3NHM4WkxlLXBoZDNHYXpNczl2TDVYVUdxZVVRTFN3WlhkVWhPN2Fia2NGeFlfbURiUUlGNnBOT1lsZC1lNGtBbnppWTVVVEd4LVpHUTVEN2RTTlMxYVRtUlBZLXFiU0tHejk5NGdUakU?oc=5"
+            },
+            {
+              "source": "The Defiant",
+              "title": "Nasdaq-100 to Drop CoreWeave as Anthropic Joins",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNd0lBRGUzMmJxVlpyVHVEOVlCbkItRDV3T1ZwdzJwbXM3NWtOZkh4UTJydFJib0E1djBtZmJzeDJvYW5XWk93cGNKMDY4NGpVVDBCdmRUQndSN2Q3MzNRS1QzSGZ4M0NwQlJiSFh5MTNGWDBxaWJ5Sjdqa2l3ZHpJRk04VExHLTg1WUtueGx0aw?oc=5"
+            },
+            {
+              "source": "Coinpaper",
+              "title": "Anthropic Joins Nasdaq 100 as CoreWeave Exits: How Much ANT Stock Could ETFs Buy?",
+              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQczJBM2laU3Joamt1SVlZVjZrZjE4ZFI1dE1YcFVhaFlWRGpna0hzdTZWWFpLNEhRUVNUQm1OVW5DRnBWYm1mYm1Ya0IxVjF0QjBVUkNVWDJWbUc3V3ZtekdlM1dJbGEySUtFSVhHaVgxNVE1V2J6VzA0aGJUUGlkelp0VFltLTRVY0dCSEZ5M0JvWnBjMFRwNEVjN2lOWVBXRUVIUE5Gck9HYXhSN2c?oc=5"
+            },
+            {
+              "source": "Yahoo Finance",
+              "title": "Anthropic, GM, and Hilton stocks set to join the Nasdaq-100 next week, while CoreWeave will get booted",
+              "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQN3FUQmd5S3prTXd3ZjhXYzFsRmZTdDQ3TXlaXzJKVHp5ZzdrS3o2aW52Uzl4cEFUbVowdEZlRjN1MC0wLV9NZDRsNnB2R3JSQ1pxV1F5QXlOUUhFY29fYU9ObGRYTXFiZ0xUeDRXN293eXJhM2tEUTNIUEhmM1dSSUFYbXo5MTdldFlmcW80ZmJfeWFNR0g2VGljWXhGckNXbkJsbU9WZDN5VEZUNExJa1hSdm5NLWVJakRBMm9qcWR0WmlZR3FMVWdxZmhMOUV1cHZnV0pidllhQlZmYWUyMzN3c1V2R1hiVDRzYw?oc=5"
+            },
+            {
+              "source": "qz",
+              "title": "Nasdaq adds Anthropic, GM, Hilton to Nasdaq-100 index Dec. 21",
+              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdTVmYU5jU01rLW1KR19sajVLaTBIY3BGWTBkbi1WMngzZlFsZjhieUZFYVJxV21EUElrajE2bWVHQ0d1TG0ycmpBWDBRUDV3aTJPU0xfTHhjM1lyZDZfb21ibHhUQWJxVTZkTkdiOFNabFV4bGtBWHRhbW1XQVA4ZmNBLXpQRl9JOEZ5Z1NJU3lJN3Vxb3dpUEpvT3gxclM3aVA0anVDb1Q0Vkx2MFR2SEUzRGdXVDJvVVpZ?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "[New York Stock Market] Indexes Rise as Tech Stocks Rebound... Nasdaq Up 1.2%",
+          "tr": "Teknoloji hisselerindeki toparlanmanın etkisiyle New York borsasında endeksler yükselirken Nasdaq %1,2 değer kazandı.",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1qT3FWTnNmVjljd1BGTExBQnZ6Smw2bUJza0hnOVdyYThDLWJNenYyNkVxcjVYemY2NUtQVV9JQXJoNXZ4YkRZcEppSkE2anFYMXNxS1dhS1QtT3o3UzY1RmR0WGptUUdXLVZDWEc2bWFzblVBeFFVYzRpOWY?oc=5",
+          "source": "아시아경제",
+          "published": "2026-12-14T15:12:18+00:00",
+          "topic": "markets",
+          "coverage": 2,
+          "score": 14,
+          "related": [
+            {
+              "source": "NDTV Profit",
+              "title": "US Stock Market Today: Nasdaq Spikes On Tech Rebound; S&P, Dow See Muted Gains After Rough Week",
+              "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTUgxZFVkWXZPNFhRRWU2R0xhVGdnbDFER3dGRmV6R1pnWlFETzBFTHZRLThHYjZ6Rk84bzVDdFZ4SUhQWTU1ZkhhRDN1T1ZrSnB5TC1KNkdQWHJFd0piSERvVXBacUc0TmdmaUJnSDdiRTNIMU1ZSkRVZi01WU4zTm1fUS1walNRSVV1MHduQ2ZpVGlGeC10UzhzN25ITzM5czFjc2RxWXliY1hTTlZBYkdSRFNzckVtTE9Ib2MzaGlTOUotQ2IxZ20wcllFeERPZEHSAdoBQVVfeXFMTkdrRWh2NWtIV1lyc2R4cS1JdWVHVW5JUF95YnZxRF9kLWxYYlQxQnpNdENfRWNYZlB1NG5EdFM0ZHRFQ1diUVliWnlySmVZbTFZeHZwMjdoZlZJV3JIZTRjdW9MMUx6Tkxob3BtZmxZVUtwekstQ2xiSGhMcTVaRldBdnBYWXpweWNOVDZpdmhaNWxBTzk3RTg1QlBzMU1EUFptbkFFLWtFQ1VMMmFQM2gyUldpNDd2NHZDUVh1QUxGMHJ2WlRLN3hIdV84ZDJleXdoOG5rcEhXa3c?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Oracle stock pops on earnings beat and 80% jump in cloud revenue",
+          "summary": "Oracle headed into its quarterly earnings report with a challenging backdrop as capital costs are rising.",
+          "tr": "Oracle, güçlü kazanç rakamları ve bulut gelirlerindeki %80'lik sıçrama sonrasında hisse senetlerinde ciddi bir yükseliş yaşadı.",
+          "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+          "source": "CNBC",
+          "published": "2026-12-14T21:50:29+00:00",
+          "topic": "markets",
+          "coverage": 1,
+          "score": 11,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "software",
+      "name": "Software & Developers",
+      "color": "#2563eb",
+      "stories": [
+        {
+          "title": "Open-source project splits one GeForce RTX 3090 between four virtual machines without Nvidia’s vGPU license — developer’s tests show near-passthrough CUDA speed, but a third less OpenGL performance",
+          "tr": "Açık kaynaklı bir proje, Nvidia lisansı olmadan tek bir GeForce RTX 3090'ı dört sanal makineye bölerek neredeyse tam CUDA performansı elde etti.",
+          "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxPT09hQ1pxNUo1czBSdE5iTnFrNGZ3eFJTUEpMRXNmYXNnSE5SY1RwMzhUWEhRZ1daQjFEWHRSejJmSGVPWlBmVTBYc19yX19KVzlya1ZaUTZSV05LWnlibm94ZE9ienY2MjZocFN0SS0xYVVVQmNGb0E3eUNWRUVkYVBGVlo2aVZfd21RQWY2R0I4X1VxUUZwNjVfOFpaUTV3dUEwbWpjM0llYVJvaU5CUl94NVR0WXFlNHJ2bndsM19lYXNEZEs3ODliLWhVUFdsSEJkN251cEIwNTNzOW1ESGwza2xDQnI2UTZMbmh3UUMyc1RfQ05rZTdTN0lKQndJNGc1U2ZBeWxqNy0tdDFYZ19sLWRpdEEwUE91MnZZNmlIcUMzR016cHdFMHozdlNUYWNXWjhvSlJPdWEtdV9UU1JJVHdQTDEzQUc5ZDJmcmsxTVQtVVlvdnFJVXU?oc=5",
+          "source": "Tom's Hardware",
+          "published": "2026-12-14T10:05:00+00:00",
+          "topic": "software",
+          "coverage": 3,
+          "score": 15.3,
+          "related": [
+            {
+              "source": "news.lavx.hu",
+              "title": "Open-source Rust module splits one RTX 3090 across four VMs without Nvidia's vGPU license",
+              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSXdYc3ZOSjFWRUJHbHhVdkQ2R0hOX0FrUjNYdnVyZEhla3lkZlRxRFVaQjYzdW0yeTE4bVhzYXBJRTZ3VGVsQmtoYXhORjNaM0p3dkxKd1hyeW9aOVZFbzVHNkRLSXNHR25nZExFTXFtX3lJMnJaY3hmQ0d3T0NmbkYzemtmNEZvS3FmUkpnajF1ZzR3Skp4X3Viemhub0g0MXhoTElsdDFXUmFfZmtaYXViOVZJQ0dqTXc?oc=5"
+            },
+            {
+              "source": "MLQ.ai",
+              "title": "Open-source vGPU splits one RTX 3090 across four VMs without Nvidia license",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORWVqc1N1ZkVxZ2lUbGpwQm5QRXNkQlZ1RGJTUlcwRzZRQllvZFRnVlVLclF3TGZiY0R2RXdRT0hHaGh0X2gzNTJCVm1pUnllT215aEQ3RUI2ZlNvbGNKYTY2NFVnR0lUYnhPNEUtNUdiRVJGekhDTEtuRWNSY2pUazRfVUNtMVV5YWFxOHNhVGtvNUVLazJmVG5lVFY?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "FPT and GitHub launch a Resource Development Center to promote the development of AI application software.",
+          "tr": "FPT ve GitHub, yapay zeka uygulama yazılımlarının geliştirilmesini desteklemek amacıyla bir Kaynak Geliştirme Merkezi faaliyete geçirdi.",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNzVYQjQxRU5LQTBzcE5HbjlMSEN6YnBZSHoxVHN1T29sTW0yNTdfcWN6X1VZM2k3d2dBWEZBMVUtOEwxZnhaVFBfTUd1aU9XLUNkS1k2NkJ6MUw5VVpQVzNuUUlNbk1JOTVGR1lYN19KQTdCTzdfVzVSbzdSdjFxOEszdk9jS3JaRGtmVkVCQUpDX015WmY5T25UOWFfdUlHdXEyaXJTVFlzcVE2QU9Ib05VbHBNN0RVM1E?oc=5",
+          "source": "Vietnam.vn",
+          "published": "2026-12-14T05:39:36+00:00",
+          "topic": "software",
+          "coverage": 5,
+          "score": 13.3,
+          "related": [
+            {
+              "source": "www.marketscreener",
+              "title": "FPT and GitHub Launch Center of Excellence to Scale AI-Powered Software Development",
+              "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQS2IyWTVHOFY2dl9XMzZSMXNiNG85RVhQYW9zWXVBOHlVNkljWVlJNHFYdWttR2RDVzk2Ri1rSy13SC12NFI4MW1zWmdNcGFvaGg0cm9nZk1SRURSMmpVUDZtSU5SQzVEcG8wVGhZc29qNEpvVDVjTDdYcUl1ZkdYMUZpU21DWFRvck0wdTFfRmFZWDF6VlZxNnpKVkZGYUFfV3BQa21KU3ZuZWtaUm1kSjBfbmJIZkRCc2p3c2VCSVdSZzNZY0tFN1ByUnd2aTZHVU5KNTFiTEdzbkh4T2I1Yko4NGlqMVI5RndZcnhJMkk1MVlpazBqWVlja1ljZzYtcnFPYWJhS0JIaFRQY2g1ZHU3RUpReXd0S1pPTGN0cHRtRmd3amJqSVg4UWVFd1pfRmJQYkU0TE1iMGJaR1ByZHpqblpqdw?oc=5"
+            },
+            {
+              "source": "News-Press NOW",
+              "title": "FPT and GitHub Launch Center of Excellence to Scale AI-Powered Software Development",
+              "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQaktkc2JnYzU2b3QyQlpXd1RGUGg4ekhOaUpmMENEUGdKZ193R1phWUtwaXVOb1NObkt6bGpCbFIwX3dVN1RsZ1J2V19UdjVCVlVfakFpaW9sVi15dmlwVXRNczBKUGpFcnZVS2lEbG9qcmRkYk13anVfcXRjc09MMnpRR25XNnpVZzJxU3ZoT0o5UER2TDJ3bDA1cTZ1a2x6TWpQb3BieFJPY2Q3cFZrNTZOeDVwOUZValh0bUZaU1dPODdSbGl1TjIwem1Pc3lIME1IMWdNTUdwaUVNSHRMSmNka2NHZE9qVllwSnRKOG11eWY1WXJocUxVSVBxUjlMMndZb1NMOWViWGIySUtYWHFXMEpBNTFpU0E?oc=5"
+            },
+            {
+              "source": "The Joplin Globe",
+              "title": "FPT and GitHub Launch Center of Excellence to Scale AI-Powered Software Development",
+              "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQcTlGNkx6NzhaM0FjUHltMDNsUnQtTDNUNDJjNDNxYkJONUlpSndBeENWMlRmelJSejRBbDdoV01vaFhaeGpDdFV0blZhSXk5OHJvR18xaDM4RkVNYjhRczNCYWloLUpMbUdJVzhxWWJsbFBTSjl6c2J1SFk4UDg5RUpUT05mOE11aGZTWnB4TTBBVE93a2owLTI5aVFKOHlSUlFrMG9iUFlZMVVkNkhBT0pLUXE5WFA4LWhpeVNQQkpqbFVUblY2WTZubGlSZVZ1OEZXREZYR3R4dG9FOHJ3bHdfMXF6bHJCUjc2bnlqenFWdWNyOGhrdEZaUnFidE81cjNYelVVLXRWMGNxamtZVGlHbHM?oc=5"
+            },
+            {
+              "source": "AFP",
+              "title": "FPT and GitHub Launch Center of Excellence to Scale AI-Powered Software Development",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMDRGWjBjaXRsLTc1TDZXME05elhfbmtXM0FPSWlJZ1FBLWRmWWkxb3VxS3ZqbWVMMk1tS1l3elRvdnpNcXJhdXhwMjdUR2kzOFJDQU1hM3ZDazhHVnkyUXljdzgtUlRoZm50M3FtWEZaSmo1Z20zOWc3YTAyMlRuODl1Y2VQS25ubFl0bWlPOFpDd242cTM1RmxENXNPZWtOc3ZsOUVndmpJTlNFQURQdEpn?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Developer Boots Alibaba's Qwen3.5-9B From a 16 GB USB Stick on an RTX 3090 at 105 Tokens a Second, With No OS or CUDA",
+          "tr": "Bir yazılımcı, Alibaba'nın Qwen3.5-9B modelini işletim sistemi ve CUDA olmadan 16 GB'lık USB bellek üzerinden saniyede 105 token hızıyla çalıştırmayı başardı.",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPR0hyOGlrY3pYR0I3aHN5ckJzRG5aSVhvd1pyQXVQcFRrTjA3N3FRdkZwTXJ0XzZULUNmUksyRlo3MVI0NUdLQ2haTGxpVE84Y25YaVYwTmNfNmM2MTRwMDA0bHI0QW9oVTE3VUhVcUFQcG1qU0E?oc=5",
+          "source": "BigGo Finance",
+          "published": "2026-12-13T23:25:00+00:00",
+          "topic": "software",
+          "coverage": 2,
+          "score": 11,
+          "related": [
+            {
+              "source": "Wccftech",
+              "title": "Developer Boots Alibaba’s Qwen AI Straight From A 16 GB USB Stick On An RTX 3090 At 105 Tokens Per Second, No Windows, Linux, Or CUDA Required",
+              "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPa3poWHNPTUxJbHlVdlFMYnY2d2tGMmlrUmUxbjcyUE5rWGE3ZHB3TTBoOEZkekY5ZGx4S294U2RiRjJYSDFmWlotSGxCX2JPdVNhdGZ3dUd0THJONUJnWTVXbTF2ZnRsS2NWczlQUDdHQzlfcDVqZ1ljMERWS3kxM0tka01uXzY1U0M4WjhDRnduMWhkTjVjTlZCcjl2R1hpTkRPbzFGX1VxSmRUUU96QklyVTZhcjlZMmdERHhlOTV0cG9qZkxkVE1IdlBydlNuSVhsQzJxT053azBNdXczSXVlUDdjQjlyRVBPZ1ZmMW01QlpIYzdZ0gH3AUFVX3lxTE9remhYc09NTElseVV2UUxidjZ3a0YyaWtSZTFuNzJQTmtYYTdkcHdNMGg4RmR6RjlkbHhLb3hTZGJGMlhIMWZaWi1IbEJfYk91U2F0Znd1R3RMck41QmdZNVdtMXZmdGxLY1ZzOVBQN0dDOV9wNWpnWWMwRFZLeTEzS2RrTW5fNjVTQzhaOENGd24xaGRONWNOVkJyOXZHWGlORE9vMUZfVXFKZFRRT3pCSXJVNmFyOVkyZ0REeGU5NXRwb2pmTGRUTUh2UHJ2U25JWGxDMnFPTndrME11dzNJdWVQN2NCOXJFUE9nVmYxbTVCWkhjN1k?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "I rebuilt a five-year-old Android phone's software around open-source apps, and it's so much faster now",
+          "tr": "Beş yıllık bir Android telefonun yazılımı açık kaynaklı uygulamalarla yenilenerek cihazın çok daha hızlı çalışması sağlandı.",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYS13Ml9STkJIamJsUnZwVzByY2JWbDlMSzE5OXpnTXJidmxITHpKTk9HX0RwUVhfOWZhUjFERTVkMGRjTVo1cWtuX0tfUTZ4VkQweGE2WE9aWld2bVJkVXZUMnI5NmZKV05GOWNLWndsQWJFZ0NORkNqTHY0Y2pDN0VB?oc=5",
+          "source": "MakeUseOf",
+          "published": "2026-12-14T17:00:16+00:00",
+          "topic": "software",
+          "coverage": 1,
+          "score": 10,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "name": "Security",
+      "color": "#dc2626",
+      "stories": [
+        {
+          "title": "British leader says Russia was behind a cyberattack on the UK energy sector in June",
+          "tr": "Birleşik Krallık lideri, Haziran ayında ülkenin enerji sektörüne düzenlenen siber saldırının arkasında Rusya'nın olduğunu duyurdu.",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZ29KTEJ0VVRGM3FySUdGTWczYzZaN1UwVjdUYUl3Z3RCNk1HLVR1ZzBkZ3JmdWlPMGhfNzJYLWJCZ3c4ZDE0R3pVZkd6SWZjTmpmZU9Xc0VfXzBTem52N0VvSWhOM1RxcWM4b2lDbDdNQ2kzbXMyMWJQNzJna0JfclRtamFfWkk4UTBvOFRRUQ?oc=5",
+          "source": "AP News",
+          "published": "2026-12-14T18:37:00+00:00",
+          "topic": "security",
+          "coverage": 8,
+          "score": 21,
+          "related": [
+            {
+              "source": "WSJ",
+              "title": "U.K. Accuses Russia of Cyberattack Against Energy Sector",
+              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQzQzaUZXb0l6cGFzSEdiX3EyQVMya1lKRzBDRWFXNVJNd1hMZVVpcTJGb0lVYjhXY081SjAyY0tLZkVYUmNDVmItVW56Uk04UzBENURmdEEzVDlSWllzRk1KTm9rM25TenlmQzlLM0FCcUtWTFYwZm5YbG04c1FsakRxTjZzdEVyUVF1bkctTjdrZi1rZ21oemF1MFd5UQ?oc=5"
+            },
+            {
+              "source": "Reuters",
+              "title": "UK 'almost certain' Russia behind energy cyberattack in June, Burnham says",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPb2hBSjVGSHFhRVhjWHkwR3F6NHZRNGw5Ui1WY2xyVTRCOFlfVVozUW9vRUlWbllOMEdDNFJ2Sl9BQlJDa01DcllXZFFia2FlT1VHWi1yZkZJMzhacWpfNVU3TGFzQWdid1J3VEpYTWFMcGN1NVQwZ1JjTnY5T3Vhd0xWRW5waWxWNU5tRU1oM2wwS1pvUG1zNlJmYVdySms2dGd6UEFhREdsaU1p?oc=5"
+            },
+            {
+              "source": "Al Jazeera",
+              "title": "UK accuses Russia of cyberattack on energy sector this summer",
+              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORUpuS1ZGMjhiSTh6aHpwYVpwSXZPRVdLYVJVMnF4OG5NMTJhMGtvN2E2dWd0U0FueWdxbHdFR0lQN0JZUXB2WHdSZUZFVFhkeU12akxDRVdFZVo4c0gyVkx0VFNMX1pVaGppWFdnSXlaal9uRTR3Y01Od2xoWFZsYmJEWG9OckZjd3JpT0ZoTEhNV3gzNFHSAZsBQVVfeXFMUHB6cU1aUFhBUWFkOHhMamh6Uldidkd2U3dkbmFkMmVkejlVMVdEZllkbWVhNXcyeHZIeEx1UFdVWWt0QTdFc290ZzJqa2xDcXU0Qm5pVGpRaUxRbUZIRVladmh5T2dFM0tEdUhNcFlnOFRyVDhlSmhwN2RwZGdqOHd4WDBhUFg3RUg0VXJyNVpQdEE3akpiVi1YZ2s?oc=5"
+            },
+            {
+              "source": "GV Wire",
+              "title": "UK Blames Russia for Cyberattack on Energy Sector",
+              "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZlR3Y29DQ08zN3NrWmVtbzNrWkp1RkN5WFBLUGZUTDFPcngtWDJyMUtmWWlKZUU1MktVRGs1R2hkSWhoX2dwcDZqQy1XRDM3LWNjYTF2UVhWUU9mMUlKalV4bk03aTdnRDByYW5yMWZGS3g0aGxpal9lOGlLYlBxME96YWR1aWc?oc=5"
+            },
+            {
+              "source": "AFP",
+              "title": "UK vows to react 'robustly' after accusing Russia of energy sector cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQa0dzRGV0MXgtYVYwdHBCNW1ZVWxnZ0NEVU0tYnZvaTFGOW10OWN1eWFob1ZHdERSN3lEWWU5Y2o0clhLcGJiOFRub3ZWSHFjTmNaS3gyYlNEZkVvUTZNTFVmVGNaMG5WczNpRkJaT2ROOUZWeC1zNG9rY3hnblBZVWYtZVZaSnFZOU42X1Vhb1YyRk1vdWktcg?oc=5"
+            },
+            {
+              "source": "Taipei Times",
+              "title": "UK accuses Russia of cyberattack on energy sector",
+              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBPVlFQc0dzZmhJdU1tYTVHVnBTcmpFYkVXNGtZa3ZuanR2NXNiazZVc3J5aFIyQjEzaGZnenlBMi1WR0RXRTZHVlg3NEowYm1yeGoxT3BONXlKbHJjUmNSd1BjbGRvT3JXdWpkTUZqYk9qeTNLMXh5Uw?oc=5"
+            },
+            {
+              "source": "PBS",
+              "title": "British leader says Russia was behind a cyberattack on the UK energy sector in June",
+              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOY05WaXA3YkJTQzNXOTZPempXb0JOUldqRVFBczd1QkRBVmJ6aFRlTm1VcU5xWVpNQXFxUGxUa2J5LUNrc2dHVVNWQXBlNnkyUWVHaXctWVJkSTBYSnkxN3R6MW9uNWYtaElZeHVEaldxWFR3VE9LbFBMNlhOX0FBb1RNaWd0c2xabG9BdnFXUGNSazJSdTJ2aUp6cndOa1BKU2I2Q3lEaFVySnFOWDBuVjE2UWd0MlRiR2c?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Multinational operation disrupts Akira ransomware group, police say",
+          "tr": "Polis yetkilileri, çok uluslu bir operasyon sonucunda Akira fidye yazılımı çetesinin faaliyetlerinin çökertildiğini açıkladı.",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdkFMeDlsTjNGRUlBLXFNMFBPa201dS1QTmNIdEtqV252Sjk5eWRWcFBXX3B4QVNFSDVKbzBhUjM4cGRZWVVwZU14cEJBWWhQaVRpdGRyN2UxbmUxbk1IcVB3dmNLRjhaeHo2anhJS2NhdUl2Y295QkRtbmlIcDJ6d05aR2M2YmVZbkYtTXBtS0xDX0I4OW1QdEdTWnNJZ1dCWUZWTGppTzIzeVJyNXZWa05kQWZVeldCTlFwSGM5b3BmQW5VSXJNY3NaOA?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-14T21:05:15+00:00",
+          "topic": "security",
+          "coverage": 5,
+          "score": 18.3,
+          "related": [
+            {
+              "source": "Europol",
+              "title": "Ransomware group ‘Akira’ targeted in global operation",
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMHViMGQwS3F0cHdTaTR4QVJYbWNSc2x0S0d5YjVFN0VSY1BJQUk5VG5JMUtpNjdZYXV6Qi1QZGduOE1ndVNLRW5DdHhUeHF4aC1tcThFRHQ5WlBic19lTzJxZ2NXRlF4TlpjTllidkU2eG9oV3hhelEtZnNkTU8yVG9SbWdvWEF0cHdDTGcySzJFbTc1MDh6M2FqcW9aeXVULTN3M1BNbWZRMjA?oc=5"
+            },
+            {
+              "source": "Security Today",
+              "title": "Global Law Enforcement Disrupts Massive Akira Ransomware Network",
+              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbXlUaWN3MjlPUVctbGJjakVWMThyejg1amo1eDZoTm5pZVlKeU81RjdWOXpxUWZKcS14RlFSN191a24tWEdOQUhKLUZleTRrV3NaZ1Q1YVQxSDgxUjhfMGhYNUk5bm5DUVIwaXVSN2ZidmxtMWhKTFlnbHZlOFB6eWhZSmtNalBGTVBob2hyR2ZkS2FvZldSX2xaemtrNXlqUlhERW9jeE1xdUxIZE9BNlpMRnU4Zw?oc=5"
+            },
+            {
+              "source": "Infosecurity Magazine",
+              "title": "Global Law Enforcement Operation Targets Akira Ransomware Gang",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSFd2cWJJQ1RlTllkRURFeHpJZkJQYWVvdW8tTDNFd2FBMUJxUFFjZXI1WHFXWmpuU0NXbkdzaXpUcURPaUxCMWhCRHVTalpVY3JqUFBLTVI4WmhJUl9JVm9BakljeldUaXZDTlhzRU9mOS1hc1Y3QU1zYlljTERPaw?oc=5"
+            },
+            {
+              "source": "The Record from Recorded Future News",
+              "title": "International law enforcement maneuver takes down Akira ransomware gang",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zdjYtaDFodWNUTlZ3Zl84bk9rUUZVaWNaeUVELUNKQmhMQWhEYmVlMmhoVkFYQV9uOTJzRUVDYUwxd1BnbHpHbTAtRkN3c1VaSnVfMS1CaUJXSmt2X3c?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Graphic Packaging International Data Breach Exposes Social Security Numbers",
+          "tr": "Graphic Packaging International'da yaşanan veri ihlali, bireylerin Sosyal Güvenlik numaralarının sızdırılmasına yol açtı.",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9UWGRPdUJ5aHZJaF9rd1FOSjlnRkZMc0dULWRiYzlrTHZsS2x3UmVRVFNaeUpKY0ZLTTZQRmZ4YW5KemwwN2NrWWJnZzRhY3RnMEVOY3k0NU5oWkNDVWFXSkNOaEZJUVBIMG5acGxrY0dtQQ?oc=5",
+          "source": "Claim Depot",
+          "published": "2026-12-14T21:47:03+00:00",
+          "topic": "security",
+          "coverage": 6,
+          "score": 16.3,
+          "related": [
+            {
+              "source": "ClassAction.org",
+              "title": "Graphic Packaging International Data Breach Potentially Impacts SSNs",
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTjdxSE9DcVpxV1JKVEFDWjZldXc4NUtZS283WnFfVHUyZWU1TlIzaU95MDVuZ0V2cGNaYnF0TE5odlJLR2pkdldEalNvYWVxcjJtVDdESTR1WW8yNkVJZ205dUgwblZfMzVfOVU3Uk1WRElNNU1NOGRCQmgwbk1XYkVnb1FIeWd4TkRjUjF6djFnR1dmYW9LRU93?oc=5"
+            },
+            {
+              "source": "Claim Depot",
+              "title": "Evergen Data Breach Exposes Social Security Numbers",
+              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9KMHJQV3BIMVd4ZE1lMFVLRnZDdlNmQ1NUbGR5bGRTVlFkZkI0MTM1amZCTHlyR0JSSnVMa2Q3RWktWEFWc0FXYXFCcTdYRDdSOXF5TW1ib19SWF8tTUE1VENDMmQ?oc=5"
+            },
+            {
+              "source": "The HIPAA Journal",
+              "title": "Bigfork Valley Hospital Settles Class Action Data Breach Lawsuit",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZElWdENOMEp6Rnc0czRRMEh4RFFmYmhneDViSDBGTzRkbS0yOFZsWk1HdlFZVEFsTFBCbVRnNndsVl9mY1VvOEFhdC1PU09weWdoVk1PSGxKRDlycjdpVXZmdDFXTEVDZEl4VlAwUnA3ZHY3Q21sVVZXTUNxdTZKOA?oc=5"
+            },
+            {
+              "source": "SecurityWeek",
+              "title": "Deloitte Notifies US Employees of Payroll Data Breach",
+              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOalB0SVFLZUZIbFpONmFCMklUdFVDbzVsc0JXbFk5ZW1tQnBLOEw1S1MzdWJiTUxkQy0xSjF1eWlPaHN5V2lfVkJwVk52N3BvOVc1bGh4OVlvd3VobjFfbHh6YXd4Y2lpZlRkN3RlZzJPcllQd0xUZXhxYUdQWGJUT0g0ZnNQMVRiY0k00gGQAUFVX3lxTE1fd2tSUW9CcTBYdUU4UlMyWnRoOXhmLWNKQ3JJUW03YW1idExUanBTdE40QTJOOXVQZXktYVFEdkh6TE9JdFh6ekt6MFpDN2tmNkw0T1pMeGJYUlM4ZUJVam12V2k5Nkp4TkNHNDYtYjQ4Q2tGR0k2U1hCaU0ySUdXc2poWjQ5ZXdnRlkxWGtnMA?oc=5"
+            },
+            {
+              "source": "BleepingComputer",
+              "title": "Deloitte discloses data breach affecting employee payroll info",
+              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYkNaeklmbXRyemVCSTJ0VHJIZ0NGLWZmcUs5LUxBeWJCRThNREUwVGl5bXpvTkF2S1JJdEtuRGxPemNDcER5R2dQWGdQdlVJRTR3UXJBb09VUjVWWF9EbXVZMjBQcHB3Z2t2OWVrRnhoRTNRWVVnY2lkN3dWcEZaSVBFbHpkeFdLOWFpOUtQcmpidkdwSEFLR2VEb2NJVTBaZTIxcHdoSkl1QXVGcUFr0gG0AUFVX3lxTE1SSV9sVzhUdWpHUkVJQmgxSm1DVFYyWUlOcklYcWxMX1hzbEFENGxuQWlWOV9wT01xUk5rOUdIdWwzS2FmYi1Ob0lIRUNUOHVIMFd3MENhU3I2Z3k0V0d6NFFnMXN1X1RFMHp0MWFGdkhCRWVRdTlfdlUtYk1ZdVhvcWotYW5IcVNZNHNxamNob2hLTHdOLWJfb1BYZHpQWDVoaURmYUI2WTk0azF3b1Z0MTdZTw?oc=5"
+            },
+            {
+              "source": "Beinsure",
+              "title": "HUSK Wellness data breach affects Convatec’s wellness program",
+              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBnRW4wc3JralhMR0JSSmk2dG5yaDFWQ3dDeGlzbXRjel9uY3ZUT3g4QUdkUTZQR3ZCUmJQdUk5ZXNOc1JVTm5MTFF3SVo4eFFXN2V5SXljTFFrTmVPbjBNLTlud2pybTJ6cGR5M29rZ050MmVRZ1ctNg?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Mississippi unemployment insurance system shut down after cyberattack",
+          "tr": "Mississippi işsizlik sigortası sistemi, uğradığı bir siber saldırı sebebiyle geçici olarak kapatılmak zorunda kaldı.",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMWU0VGFKUnF0dUlXLTBXMmEtUk1acUFxR0xDRHlLZExESnRyYXBPLWoxZ08tbEtETUE1SnlGMzJwNmk0OVJsM2tfaE9RaktCSFI2b0V6dlh1NUMwNmsxdzVHRUVfelNrTmhvM01ERlhvSHBlQ1hJcVFSTVJoajU0elR1bEFOUWh4Rzg3QUtTNlZjUjhqTWgyNTBFRm8?oc=5",
+          "source": "Beinsure",
+          "published": "2026-12-14T21:41:10+00:00",
+          "topic": "security",
+          "coverage": 7,
+          "score": 16.2,
+          "related": [
+            {
+              "source": "WTNH",
+              "title": "Connecticut unemployment system shut down amid potential cyberattack: CTDOL",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTTY0b2hNdndYa1Y2VGFEZUU2MzBkeEhTcjJlaHI1Y1dYdGtZUjRfTkU2UmprVnNiU0oyNzJXUURqOF9GQXlOaEhKRUdRYS1lQWVhRFg5eUcyMGtQbXkwNW5uRkRBSzMyVjk3WS13ZzJoMm4yNTRBM2dxRC0zNGpTZEdsck9zd0JKTXl2TXBoeS1nN29fcHFwOGhzZDBROEozS1hUMl8xOEU0Q0NkTjU0VmE5QdIBuAFBVV95cUxPcm9kY0ZrODFtOHU3aFFmSVJZcTZBbElhRVdpS0xlUnBBdTdsc2hjS25iYzYtZlkyaUd3YkI5elBybjFFMEZjSmpjTWR0X2ZLQ3NSeDlOTlhXT3IxMHFQNlo5cGxGZkJDUW4zQmNDSUNRMmhMbF9GZWhVdTFaNkZuanBNLWRFb2oxUnpadm9nNzdlblpvZm5LWDlWR3NnQTNrczI3WmZDUm9oazN0eW5QYTJVT3I3eG9a?oc=5"
+            },
+            {
+              "source": "WJTV",
+              "title": "Mississippi unemployment system down following cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMjIyRHE1U2tNWVRTRlBYbjZTNEUyTU9BbnpiQmRMOGhUQ2RWeERiZktEWHdtNEF2R2ZjcWI0UE9xWHVpMFBycFAxempOWE1kWkJzQTZacndrR0RfV0lnX0dFTmlZaFJ6TXBuNEJPM2RzSGNJdUNxcFF0bE8yUlZ3eS1CdmtZVzdOaGNHMDRrcEMyRnPSAZgBQVVfeXFMUHpMbk4zaXZ2eHFpQkdUbkNSSk5EdzdzVmFLeFVtaVJZNEpiLVVKaTlYcEtzMnhCdy1YYk5KWVROdlc2R3lpZVREd1VEVkV6clpRaVdTcjFpdl9tdk9GcE1GSWdnZXNpVEEzOVk5d3Y5dm5rXzJJYVRaNlp2ckpBZC0ydFE1M0dXOUdEWEo2R0JTSWJLcW1MNng?oc=5"
+            },
+            {
+              "source": "The Clarion-Ledger",
+              "title": "Another Mississippi cyberattack shuts down unemployment system",
+              "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOYVlOeEYzTFh0NnJvVVpJR3VwTWE0YWRfWlNUbGJ2NW5rV1VvMFNaNkFicDNrTGxHSUh2RmRBenlPd3pSUWQ5aHlIeGFRTXU2WndUakVoSHdxOWhIdURVQWVOTi03dlBlbHFaNjhMWDJmZWxuRFVnLURjYk4wRDZZYUZSbXNnM0VQQUJGUVNfY0xHcjB5R0JDZF92cHRGNUFzMTNRQWZ4ZVN1bGc4cFQ5OUEwNVAyZ1BIc2JsWHQzQzFiaVhsa1gwOTNaYw?oc=5"
+            },
+            {
+              "source": "WAPT",
+              "title": "Mississippi unemployment system taken offline after cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSGV6bkdEQzlwWXR0ZjdwUlh6ek51T180YWRGTUxYM1Jwd3d6VC14WFhIYWZFMS1xc0hKZ3l0Q1FPWUFUYXppRURzcVB3clRVRXRuZnJmUnJ3UFpYMi10VmE2WkNTOUJmUjQxazNCaFdFX2Z5UDhEN294a2pkTy1BRFNfUHFyckVhLU5wamNFMGJUbTdhbHNDS2dvWDVJaEoydExB?oc=5"
+            },
+            {
+              "source": "Hartford Courant",
+              "title": "CT unemployment system down after possible cyberattack; payments on hold",
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZkZVbU1WSFFfZk5WMTJ1bmx6TnNVUXVCWVlNQmhsOGt2WWl4cnJrb3BjSC00SFhoY3FwNUM4d0NYOE12NXNhYVlpdG5KNkQtZk03WjRrcURoMURwRTVPbEtiZkZaaWZZMTlFaFo2aEk2QUl1dlk3Z3FpbHl4OC0zb2h4d3R0RURkQ3dLeFFZMGJ3anc1bVZqTXUxTV93OEJoY3hzV3k0UVBVWHM?oc=5"
+            },
+            {
+              "source": "WMAR 2 News Baltimore",
+              "title": "Maryland unemployment portal remains shut down amid AI-assisted cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOG90TGFjNlRocmtMeWgyb0lUR0JNNHZQaktnSHhoM09iU2JZWFlMWWgtMThiSFNxV01MMGd1d0F3T1FaVFNUZGxKRXY3cGgxLVNoVkFfOUE5SXVGNmlDRnRjajl3Wm5sRGJGeUxubTFNd3ZTdl9WS1hNRjczSmhwMVhuSGxzdWUxbjVFZU04X2hsc05LbUlMcTVfLXphbE0xUjRNVG1oZGktcGNsYVBCdjM0dmdjXy1adWFKUEU1ZFJCZEhicDBFdw?oc=5"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "outage",
+      "partOfSpeech": "noun",
+      "meaningEn": "a period when a service, such as electricity or an internet platform, is not available",
+      "meaningTr": "kesinti",
+      "example": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+      "storyUrl": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "word": "disrupts",
+      "partOfSpeech": "verb",
+      "meaningEn": "interrupts an event, activity, or process by causing a disturbance or problem",
+      "meaningTr": "sekteye uğratmak, çökertmek",
+      "example": "Multinational operation disrupts Akira ransomware group, police say",
+      "storyUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdkFMeDlsTjNGRUlBLXFNMFBPa201dS1QTmNIdEtqV252Sjk5eWRWcFBXX3B4QVNFSDVKbzBhUjM4cGRZWVVwZU14cEJBWWhQaVRpdGRyN2UxbmUxbk1IcVB3dmNLRjhaeHo2anhJS2NhdUl2Y295QkRtbmlIcDJ6d05aR2M2YmVZbkYtTXBtS0xDX0I4OW1QdEdTWnNJZ1dCWUZWTGppTzIzeVJyNXZWa05kQWZVeldCTlFwSGM5b3BmQW5VSXJNY3NaOA?oc=5"
+    },
+    {
+      "word": "crackdown",
+      "partOfSpeech": "noun",
+      "meaningEn": "severe measures taken to restrict or discourage undesirable or illegal actions",
+      "meaningTr": "sıkı tedbir, kısıtlama dalgası",
+      "example": "Dutch PM vows to lobby Trump against US chip export crackdown",
+      "storyUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWVNNRUlnSWdYdnRRanJ3Y1djaDZBRHNvem5oc0IyWkxtanZYcm1wN1dCaXhrbzFYOGxjUTF2bG5KUndHYlJKMmtFN3pZcW5Eel9ncU9VQW9PZ09Tb29wNm92SnhJYlotSWNGNnE4dy1tNHBlRXhLZlFZWlBjUHF2NXdpLVhVcHhuSWJGX3JkaG5ubzdmN2g1QWt3dk9adw?oc=5"
+    },
+    {
+      "word": "rebound",
+      "partOfSpeech": "verb",
+      "meaningEn": "to recover or bounce back after a decline or difficult period",
+      "meaningTr": "toparlanmak, yeniden yükselmek",
+      "example": "Indexes Rise as Tech Stocks Rebound... Nasdaq Up 1.2%",
+      "storyUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1qT3FWTnNmVjljd1BGTExBQnZ6Smw2bUJza0hnOVdyYThDLWJNenYyNkVxcjVYemY2NUtQVV9JQXJoNXZ4YkRZcEppSkE2anFYMXNxS1dhS1QtT3o3UzY1RmR0WGptUUdXLVZDWEc2bWFzblVBeFFVYzRpOWY?oc=5"
+    },
+    {
+      "word": "compliance",
+      "partOfSpeech": "noun",
+      "meaningEn": "the act of obeying a particular rule, law, agreement, or demand",
+      "meaningTr": "uyum, riayet",
+      "example": "Apple’s messy compliance with Russia sanctions hits developers who left country",
+      "storyUrl": "https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/"
+    }
+  ]
+}

@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated": "2026-12-14T04:04:18.3075982+00:00",
+  "updated": "2026-12-14T21:58:35.8528407+00:00",
   "days": [
+    {
+      "date": "2026-12-15",
+      "stories": 20,
+      "headline": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+      "topic": "security",
+      "topics": [
+        "ai",
+        "chips",
+        "markets",
+        "software",
+        "security"
+      ]
+    },
     {
       "date": "2026-12-14",
       "stories": 20,
