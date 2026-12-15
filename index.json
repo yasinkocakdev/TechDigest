@@ -1,18 +1,19 @@
 {
   "version": 1,
-  "updated": "2026-12-14T21:58:35.8528407+00:00",
+  "updated": "2026-12-15T04:07:02.6270907+00:00",
   "days": [
     {
       "date": "2026-12-15",
       "stories": 20,
-      "headline": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
-      "topic": "security",
+      "headline": "Watch OpenAI’s Skydive Brings Mac Voice Control, Privacy Risks",
+      "topic": "ai",
       "topics": [
         "ai",
         "chips",
         "markets",
         "software",
-        "security"
+        "security",
+        "policy"
       ]
     },
     {
