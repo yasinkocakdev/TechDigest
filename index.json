@@ -1,18 +1,19 @@
 {
   "version": 1,
-  "updated": "2026-12-16T00:53:58.7849367+00:00",
+  "updated": "2026-12-16T04:06:01.4256364+00:00",
   "days": [
     {
       "date": "2026-12-16",
       "stories": 20,
-      "headline": "MetLife reveals data breach as cyber hacks jump at life insurers",
+      "headline": "UK's Sainsbury's says customer data exposed in cyberattack",
       "topic": "security",
       "topics": [
         "ai",
         "chips",
         "markets",
         "software",
-        "security"
+        "security",
+        "policy"
       ]
     },
     {
