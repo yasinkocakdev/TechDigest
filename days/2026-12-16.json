@@ -1,0 +1,735 @@
+{
+  "version": 1,
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T00:53:31.5048755+00:00",
+  "model": "gemini-3.8-flash",
+  "stats": {
+    "fetched": 485,
+    "stories": 20,
+    "sources": 97,
+    "feeds": 14,
+    "feedsFailed": 0
+  },
+  "headline": {
+    "title": "MetLife reveals data breach as cyber hacks jump at life insurers",
+    "tr": "MetLife, hayat sigortası sektöründe artan siber saldırıların ortasında bir veri ihlali yaşandığını duyurdu.",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRnZ3Rkp4UW1rQ0ZCWS1qelFidTBkeGE4cGp1Z1BpM0xvcmRUUXdkOXltcU10Mk5Kc3gxc2ZDelpGcWZzbUhEeTZDN3BRZHFFUGF2QnY4QXlyNThxSFdxMjBRRGoycFE2WE9WWndpTVdsRXk1bzFNT3J4X1Z2WnNZTU1BZUxuZlhsdTQ4Z0FramhfMHRKM0oyeFE4Q1NkYTg?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-15T18:03:39+00:00",
+    "topic": "security",
+    "coverage": 17,
+    "score": 28.4,
+    "related": [
+      {
+        "source": "The Insurer",
+        "title": "MetLife reveals data breach as cyber hacks jump at life insurers",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQlpDbnNadGdpbjl6c2hJVEdlY1VmQlVZTi0wT1dQYWxEcTg4UEc3UGNsbVE0MlZrb093empHTWVJN21idFp5YXRDNDF0SmY2S2NfdlR3U2dJQ1RPdlhHTGVHdTIxSjA1UHVobWFzNFEzNFNSWHpRdzhKRDJaRjhXZWIxM3QxS1hkY3ZUVjBDQzZrd0hnR190RzJJODh2ZU9HeFl5cy1IMmJqYS1LaV83VTYtRGszUGVuZW84?oc=5"
+      },
+      {
+        "source": "TechCrunch",
+        "title": "MetLife confirms data breach after November cyberattack",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR01KTFExLVEzRklwMVVFbFl2S1hPOHFFSzFpZUwxSGVGdG5YUUF4bk1JdVhqT3lGVjBSOHY3T1ZHZ0x5endZMjdSQWpBYkk5ZnExdFJIazlUa2FUTi1xeTBDc1htajZvem5ZQmV3WnJac2EzUnI2aDNoNEt6Qmd6WnBDcU4yR1ZWN0lGaExiUXM2TXR3?oc=5"
+      },
+      {
+        "source": "Santa Clarita Valley Signal",
+        "title": "MetLife confirms data exposed in cyberattack",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVUdES0lPX3ZudEcxNlR3SE5Zd0dqZmk2OVVCLWk4X0lRMzJXU2RpelJMcWdmN2d4bEVqcFhWRWRsVl9CaGlvZURURGM0cWNYNGlMcTJiZi1mcmJPVWxYeVJCMEpENzF0SlJzN2dCOFBvcERxWlNkYlY2VXRVM29yZg?oc=5"
+      },
+      {
+        "source": "ABC7 New York",
+        "title": "MetLife confirms customer data stolen in November cyberattack",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMFRSaXRuWFR5Wjl4M01hMjJZTkJlQXZRSXZ5bkE3a1I3aFFDTFJISF91WUt4UjBMaGNpYkZWSzlUOHZhMEI3bjdjQnZZbG9KeFJ2dGU5bHo0MGNHVGZwd0lwMDY2NVB3TmpSUVpNcFZwbWQtbXJHRjhLT2ZaR19HTGVTN2V6dlpJczFmckNFRVoyTzk2bFZV0gGcAUFVX3lxTE4tQXc3Vl9fSW5xWjJEckRsT2VaaUZvR3JoZUhubFB3QkFLb0xsVmgxUi1sS04xcGxuMWJONE9GaW1BU2dZWjUzOHJGNzBDaDVNZ3l5UGhLenhNVDJBSFV4bjB5bHpNTUhZY0M4MDJzWXgwNzNIVE9WZGxoMVJSTjgyVTZmN21MWllkU194X3I5Ui12NFh4ZnNxTVpxeg?oc=5"
+      },
+      {
+        "source": "Beinsure",
+        "title": "MetLife confirms data breach as cyberattacks on US life insurers increase",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbGUtMk1jZ3BFV1h3Z2p5YV9rcWtzMk1lQ3lMSjFqRFZEZFhySnRudGhXS3NabE9LbUZ5VHlYQ1VEeVFXRzJZS0xMOFpnMVNUQmVOODVQeHB6a0dLNmpod21aYVBMUWRaX0MzLTR1UDltN2I2VFV1bDJIc0dDanNWMTh5YkZxRU5EOEtGeHFUWmE3SEQ5OHdsUXFBSUw1NUlkRXc?oc=5"
+      },
+      {
+        "source": "The Record from Recorded Future News",
+        "title": "MetLife confirms cyberattack that exposed data on employee benefits portals",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRzYtdVRfUndQZGUzaU5HRlViWU9JNU5zaFB3dU9tdDNZdVUweWdBVnB3eXFnTEVvMDNqdmljc2xGREZRam1sUS1qd2hNbTdleVd0MW1qWHF4UDItOTc1MWlxUl9oTnJDNGlKU29wSGs0VTEzeU0tS0hQLU9LTkVzbHE0R2RkVFFGMk5UQkJnU2ZGSGpFSXVsX0tDb2Fsbm4w?oc=5"
+      },
+      {
+        "source": "Anadolu Ajansı",
+        "title": "Japanese cosmetics giant Kose confirms customer data breach following cyberattack",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSV9KQWk5Y2dFWVNwTVQxMXVHR21yVE1aUGRuNXowN0NyMjVqYkNraUlWMTQyZ3Y4TlJPWWhib2lwUVd5ZkR6SlJzb1RnejFsY3BGWUFLU3o1ZHQ1TUVHcTdmYXZYS2VVc1hhYlctWEhrQXd5ZEZCR0JJRjFZR2ExcUZGbXoyelBCazNmTjB4bGF2WlE1dHNkZG5Vc1BWcEJZVk9qZzdvcHdJQmpyeHhXajdveEpJUXFxcUlJX2RJazZjQXY0a0E?oc=5"
+      },
+      {
+        "source": "Howl.Link",
+        "title": "Trend Micro Confirms Customer Data Breach After NemesIIS Exploitation · cyber.hendryadrian.com",
+        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFByMkc0NHFDM3RlY1hsS2g5MnJQa05DZkdtUnNRbHNJYlRTdGs0M1RnanhjSDFqay14eWdr?oc=5"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "ai",
+      "name": "AI Companies & Models",
+      "color": "#7c3aed",
+      "stories": [
+        {
+          "title": "How Russian Operators Used AI to Lure Foreigners Into War in Ukraine",
+          "tr": "Rus operatörlerin yabancıları Ukrayna'daki savaşa çekmek için yapay zekadan faydalandığı ortaya çıktı.",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYWR6WVNwZzRDZjd4VlV1ZDlEVnFzYUdDVS1vbThJUC1EZGZ1eEpqMXVCcVl3QjVOYUZpZFdwTXJqNUdUcFdreFF2WDNYbzhybzRrWTQtU2pOakItQ0I1dzYxLV9xdHM1UUtLZFNVekJGZTNsbG83cjljMWRiVUdMdjY2R2VNczRvR1NEdlJHUTBUM3YtR3lIeWREYXU1WlowMjhDcQ?oc=5",
+          "source": "The New York Times",
+          "published": "2026-12-15T17:46:42+00:00",
+          "topic": "ai",
+          "coverage": 5,
+          "score": 22.3,
+          "related": [
+            {
+              "source": "Anadolu Ajansı",
+              "title": "OpenAI, Anthropic, Meta say Russian network used AI to recruit foreigners to fight in Ukraine",
+              "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWkZJdjFOM09XZC1sYWpNMk96UlQ0dFFaLVU1VTE1eXNVeENaWnRKOERYVTM2SmdBMzYzOEtNUlA5dUxHQ1NSb3lFZWxBX1l1VTdiTGstTUpRMVAzZlloeDgyWmJ2YTNxMGpod2xwTXN4NGRKR0FfT2JEZmh5YWRXOHAwUXRqZzNkZHNwb011SWk3M1pNSDN6Q1JKSUJFQnFDbzhSOXMySFFDazZMVU92QzlKR1NTSFRSY3lMN2EzanA0dW5h?oc=5"
+            },
+            {
+              "source": "Semafor",
+              "title": "Anthropic, OpenAI, and Meta reveal Russian recruiting operation",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTTdGYldWQTVidDZ1X05UeWJ2SkdkSHhGbTNqbWtQU3p6eWUtY0IxeGpsdGFFcmdEWkk2U29TZVVNdk9oa3VYYlVhZ0lRdC1RdkNMR0laME1DaUJuajRYclVBU1d3YmdMeHRNUWg1TWZkR3JuQ3lXVkFFTW9URTY4SWU4X28tZkdHZHNMLV8tYkRqeDl5aHNVZE1QQkZ5cGs5bEh6ZkJhMA?oc=5"
+            },
+            {
+              "source": "Central Oregon Daily",
+              "title": "OpenAI, Anthropic, Meta say they disrupted deceptive Russian recruitment operation",
+              "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxONzQ0RW9hLXJfN3N5b0VfUjFHaU9nZWVTTkNEMGRRR3lyQy1nUHYzeVhfZTJsYlc1Z2FVY3Z4TEc0cDByQVk4ckJrdTcwcy0wTWVGRjRpX1BFa1FlTlB6TnFidURHelBEam5XMDdXZmpOSkZEWDMwMFo3d2dBdzFVVXNHUHJlQktvRl9sRllIVnhxSnM5Zlc1TXJVYWlkcVoxRGxWOHpmRlo5NnZRcGFOaVpTRkJSbzJrRG1XV1dTS1Z1dk1EbE5pZDJLcFFRcjY4X2gxeXRqMWhsSkhnNnpubUlJdHgwOG91Y183cTJnNkFrQXk1T1VVQ2FqX0hkZEJRWmtPa1NQMDlwTnhjY3c?oc=5"
+            },
+            {
+              "source": "Anthropic",
+              "title": "Disrupting a deceptive recruitment operation",
+              "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BRDZHb0E4X2VLY1lYM0RIRlZpYmtJV1VFeVJNcnRZdHlZV3AyWWRjWTFSeWFnWDFHSFlnbENNbzFnZ2ZYTjNIUzF0am40U0hIMmJmby1JN19yb1p1b1J3aFNzYmNVLTc4T2UtLVprV0xLZ1lzQnBweVRn?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "OpenAI’s leaders are pushing for a new federal agency to regulate AI tech",
+          "tr": "OpenAI yöneticileri, yapay zeka teknolojilerini denetleyecek yeni bir federal kurum kurulması için çağrıda bulunuyor.",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPODlrZF9hTHl0ZGJPSGVaR2lmaWZMU3U3OHpfZmcxdVRSbXFJLTMtQjNHLVM0dDlBTWRxUVFiQ0hGLThHX1pBS3k4UVBQcUNUX0x5cVZPUU9vcFg1VTlCczQ0c1VSR2FyMmxvOE9sZGNBSWs3TmJXM01BVWJDbHJ5Q2ozdHpQNkZ2MWlLYU5rS2dBZUdMSE8tSEZmaw?oc=5",
+          "source": "AP News",
+          "published": "2026-12-15T17:20:00+00:00",
+          "topic": "ai",
+          "coverage": 5,
+          "score": 19.3,
+          "related": [
+            {
+              "source": "Nextgov/FCW",
+              "title": "OpenAI proposes a new federal agency for AI oversight",
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTUdlbDA0bUU5dzRGV1RMZDNWMnE1NGNCMVhiaFpCMW9vbGNsMjJHYlJxcktFVEZBa2VCZ282R19McnlYVW1ONWp6U2Q1WXFBUmhtWlk2RWZFQlIzSjJyZlZEX2p3bElQaDA5TkFYMHRXRjBIS2F1bHUxYjE2b09STzNWOGZvTlRhUk1NT0tMZWExN25rTUdMcVo5UG8wZjhSVEFtN0N2MWNtMHJvVVEzOA?oc=5"
+            },
+            {
+              "source": "FedScoop",
+              "title": "OpenAI proposes federal AI regulatory agency, with international companion",
+              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNmc1MnV4QWNUNTNtTTBZdjN2VHRwaEd5dEZPQktmWUtEQUYwQWhFZ204akJLb2Z6dHBUSHZKUDF3ODd5cmVwS1dSVlBDX0lMOTdROGVydlhOeXdDQ25fNUVWZWJSQVlITmUtNUIzUkRsQUlqZU0xNS1HRkRTdlptZjBaY3pvdjlmZ0s3ODZQQXlIU0dQNWJDV2VqYw?oc=5"
+            },
+            {
+              "source": "KOCO",
+              "title": "President Trump opens door to AI regulation as OpenAI pushes for new federal agency",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTjFicXNmOTR2UmdwRHNCRkF5bUh5a3dka3BTOWZmcXlQdGJsaDJVd3lwaTZKWHpZSjhpUmFhalBEb0EweW44ODYtN3FOQ1FtYVZPRTd0UHgzR3ZSOW5nOGEzVVFGZzF1aXp4LTlWc1F0TzI3RmxiWHFfUnVUTHZPQXRCR3FIcUc4VmRXd1BmdXdVQ1o0?oc=5"
+            },
+            {
+              "source": "Dallas Express",
+              "title": "OpenAI Wants A Federal Agency To Limit How Powerful AI Can Get",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORDZsc3VSa3AwazhtcV83S2VfeGJOOGlWeWtrV1pIS0laNEpfNjVtQWh5cFNERXVYeVVJZzIxeWlsRzliME9KNGxmYXVHYkxha0hnc1JBU3g4YU9sd21PWVJJaThkZEI0MVV6d3dpVVlWaUNrYThKQ3JxQmlwVC1ZaHdWMGs3RHFhdGhpWHdtX3dqc2kzNzRhOGZHcGVGVVR2SURrcklQMA?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Explainer: What is OpenAI's Skydive, and how does it let ChatGPT run your computer?",
+          "tr": "Reuters, OpenAI'ın ChatGPT'nin bilgisayarları yönetmesini sağlayan Skydive projesini detaylandırdı.",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVjdJRkQtNDFjdGxQSElIR0lIbU1ZYUF5T1plekdra1NENG1OVVdSeGlveTNYT0FZYjREUHVBbzAxR0JFWVRzNTVZYjZjekRqc3hUN1BHWG9BUWNVRGFlMThBQnJibDNkMURtWUJUWnNZbFl4ckRwdnZ4dnpSZW5JOTQzN3h5X2F6TnU4ODBkTGJYMEMtZGREaGlyTFhqSUxKNmQ4aHhaWDFlYVA1RDFzdFdR?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-16T00:17:31+00:00",
+          "topic": "ai",
+          "coverage": 2,
+          "score": 16,
+          "related": [
+            {
+              "source": "Yahoo",
+              "title": "Explainer-What is OpenAI's Skydive, and how does it let ChatGPT run your computer?",
+              "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPejdOMGszcllFNHNMZFp5RmR0SkJEZU0yaS1idzZfOFRtblBuNjl6Q3Y4cG40dS12aVJuTFZWcXY3VUFQaDFVa1k0ZTNDZjN2czU5UGsxbFF6UzF1dVAzQVg3cldwMzctLTZQZUpuTlRsOVlJenZGWDNLVjlSTmh6N0lwd3AxdUNka3dxZVp3?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+          "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
+          "tr": "Birleşik Krallık rekabet kurumu CMA, WhatsApp'ın rakip yapay zeka ajanlarına izin vermesi gerektiğine hükmetti.",
+          "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+          "source": "TechCrunch",
+          "published": "2026-12-15T12:41:58+00:00",
+          "topic": "ai",
+          "coverage": 4,
+          "score": 15,
+          "related": [
+            {
+              "source": "Tech Xplore",
+              "title": "UK orders Meta to let rival AI agents on WhatsApp",
+              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1xZlVLcUdiYkxGcTg1Wmo5UV9STWJZdjVoNTdtZHQ2MzdZRjIxSXdmTk0xY0ZFUmN0X09wUzl1WHJZX3dXQ2hsRXVzNDM3VzlGaXB1bkt4MmhRZjJMRXU5Y19lZG9WUzhBeE1EQjB6RFhuQQ?oc=5"
+            },
+            {
+              "source": "Verdict",
+              "title": "CMA orders Meta to allow rival AI agents on WhatsApp",
+              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ldXJwVHZtbjlVRjVicks2V1diSzcyTDl4d3k5S19mdXlPRjZSRDJoM1ppU1FOSE8yTzg4a240ZUUyMWtLZXMyaXFJSDRiNnBfc1k0Vy1Ja1UyVWJTWnVITE1BaUg?oc=5"
+            },
+            {
+              "source": "The Indian Express",
+              "title": "UK’s competition watchdog orders Meta to allow rival AI agents to operate on WhatsApp",
+              "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOU0RrcHgzNEJoeVNBZDNjWmUyR1BlLVczYU16WlJJV05GZ3dXOFg3MzVxdHZGdTZfcTZmeDQ3Z0d5TG9PblhrenppNmp2MjQyRnZCaThpS0M4QU1EZk51dkNkTUNLVUp3MF9DeXFzejlvZHV3eEQ4OTBvcmlxXzF3aktqTFJCa0tSRC15ZFlvWnQtLTU1MkFaM1pnUG5CcXdFN2JyMWM1Z2U0V2gtalg4VVc4U3l1UjdOWFNLeTNMRDB6SGZDUlRWYS1TbnZtVk0zclptcUNleFVHeXhvLXlNVUNKRnNPQUgteHdFeE9zNmdLd9IB-AFBVV95cUxQME53bzNvOUctb1Z5eGMzM2hmYzhPZERlQTZaaFI2dlJuN0luVkRwbXB4VVQzQUJZN1phWXFOZnBaWENia3lUeUo3b1BnMmxJY1FpZU43OEtMYnEtTWQ3NUdrUHB4ZmlBYUVVTzlsd1hYMGFkSWRNUlJVeHU0SEFEdlJILVR0cDkzRmNCSkVIelNBZk04cEU1TXJNLXNxV0VFaXZTeE5kQU9BbXgtY1FERmhhZm84SVZYMVF4UzJ6VTMzSlRwVG13R1NKY3VnV3RqTlVVSG1GNE42R3h2YkZTRnFyY2puNnRTVklSRXRmYW9QaEJBbHVCQQ?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chips",
+      "name": "Chips & US–China",
+      "color": "#0891b2",
+      "stories": [
+        {
+          "title": "EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say",
+          "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
+          "tr": "Nvidia, ABD ihracat kurallarına teknik olarak uymasına rağmen Çin'e yönelik bazı yapay zeka çipi sevkiyatlarını durdurdu.",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNmRoMWVWS1JkVGpidHRvV2FVclBnbktER1FTdUJkMXZGNlI0bDdFWExqRkZoSmUxR3RkNEJwaTEzUkNKenZzbEk4eTA1LTNFbUZSYTlLcHZkS2ZoLWhDbG1WSzE2QnVEeXNTb1ltXzdhOEZxRUNJRENkMTZnbGJiZ01icjZlR0dDdmhXeTgwRDUzWmwxc1I0ZjJsTmtZMVhHTm1WWDEzUkRSaTUwcThrME5aSEh1MVFfQlhwVTF0dmNPb3lr?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-15T13:57:29+00:00",
+          "topic": "chips",
+          "coverage": 10,
+          "score": 27.3,
+          "related": [
+            {
+              "source": "TechCrunch",
+              "title": "Nvidia reportedly pauses AI chip shipments to China",
+              "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
+            },
+            {
+              "source": "South China Morning Post",
+              "title": "Nvidia halts shipments of 4 AI chip models to China amid US export scrutiny: sources",
+              "url": "https://www.scmp.com/tech/tech-war/article/3378176/nvidia-halts-shipments-four-ai-chip-models-china-amid-us-export-scrutiny-sources"
+            },
+            {
+              "source": "CNBC",
+              "title": "Nvidia halts China shipments of several AI chips that meet U.S. export rules: Reuters",
+              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOFNHdi16WDl1Z3Nna1V5dkZ1Nm03RnpoNzJHUTNNbHlBclFaY3NmWDA4MENtQjhyYzhYLUYxY0xIb0hOSFZLaUg4dWhEY2tLejBCY25NVlJKU3doc2pqREVCd1d1X1VXaWRfMzk0WnBkeWx3WGdYVHFLb0tfMXFkMksxaTBGNkRXZE5tQnFNQmtfZU1WQVdkVEdEVEFHa2ZRMWM3TmIzeU5lRTBUQm1PMFBZRVVrVWZZVlZXQmF0b9IBxAFBVV95cUxQUklSd1V0bW9iRWxtTFRWeTdQTW0zNkhCREVZUHJwSkVwWTJBNmQ0bWFCdE9SdW52b3BiMEpPYjUzeGJteURlWF9kRGNuUDdUVmFoZUU5Nk9HVDk5Sml1dkJYRW5qZ1VKUEo0TTNwRWNoRU0yLXpGdGRfU1UtRHk0Q1hKbXlvejlUVl8zODNjLVVPVmd0TkpoT1VJcndieWh4SGtoMjV5RVFKR05hM1RRakhFbHdmbVNIcU1XZXVGNkJIazlr?oc=5"
+            },
+            {
+              "source": "The American Bazaar",
+              "title": "Nvidia halts China shipments of AI chips allowed under US export rules",
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVG11d29vdmpSQWhuU29HMGJlaXJSeUdVYzQyUDAxeGtXbFdqanlsTnNkbW93a2s4X3hqaF9DR3g4RkczcEQ3SXlNN1B4RnZvbzNfbk1MVEEwdHVhT3kwUzE2VjhxbVcyTFg0bFBwdjA3cnNrbEhUQXEtclNxbHMyLWNDR1pIcTlvak54WV9yakI0RW5MT0xIQ3oxbG8wUThreUdJMWpjTko2Mzg?oc=5"
+            },
+            {
+              "source": "Decrypt",
+              "title": "Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ZWUQzVVFuUlJqQWNNbEhOaHJucy1kSHNyMEl3MVpoSEdpUDVaa0owcHRDUzVrYnprVGNxbHdkM292b1FTYkUtYURNWHBiNW1IajlLendMR19QYU5ELVpLWXZkQng1SF8xa0xkWmRiY04?oc=5"
+            },
+            {
+              "source": "news8000",
+              "title": "Nvidia halts several China shipments",
+              "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNmx2Vmh5MmJrOHpUODZ3Q04zQmlFVk5lUjlaZEQtM3M3RDRsNUNQN09yMWRabVpUcHRhdTI1d09yc0oybWNaNWpkd1VWTjB4ZWx2cmpZNHpzeG9ES3UxWVFLSnE2b3NjMW5aSTByd1hMcTZrbzlBTHJodzY0QWJtTmpxa0xKTEV3R01aZ2xLUG1MbnJsZjFnUWJlODVkX2poWXp1ZjM1UmM5amVETEhERmoxYklJdVZQRDNsWUpSTGFKTUNwN3Z0ckJLOA?oc=5"
+            },
+            {
+              "source": "Yahoo Finance",
+              "title": "Nvidia stopping shipments of approved AI chips to China: Report",
+              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVXZVVFZhZ2NDdlQ0NlRfaTZHMzFqYk1rakF5MDNDa0VvTnU2ZVFmbUVJaWRUU29KUzhWSF9wTTBIY191NWF3dTBFdF9sd1hXbmZnR2xQQ3plVmIwUFZWbFh6YzJiNUdMNUhvb2daQ04tU1lDUTcyeXpPeWdLTGMyVmMyaE5PWVpGT0tnNXRTWGx5SGwzWTB2RVpVTnBLcE9pM3gybzQzY29wWkRuWVktY0NmbkVUYkZ1NGpsZUVCTQ?oc=5"
+            },
+            {
+              "source": "Voice of America English News",
+              "title": "EU and US in contact as Nvidia chips reportedly reach China via Europe - VOA",
+              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbnRWenptc0JqdXpwUXFGTGR1UXpzWW11ejRsUjN2clQyMmQxemFJYXplQ09oeEpnYlF5aGdQdl9PWlVHWV9UYk5hNGxTczhIdGFNUzZ5eGtNc3d6T2tia290NVRKYklabWhzZXhZYVVNUUpzMGh1N1lERm1ldjQ0elhnSUlXZnFpNjlsYUVkUHE1VWh5NElpa3Y1NEZtU2Jrc3FvNWdCNDVOdUNLVXhwZVdlNXdBLWl0emfSAbwBQVVfeXFMUG5QUUYwMDZab043Q1I4M0drcXFjZmFYQ0pveGdzY2stUkN6LVVxbWJudkM5eGllUUxMaWQwSjNDaDktNnJnTS1vU29oSDVfeVY5Ni04LUNRQTlZLTRid0IxX2paZFc1dGYzYTUxY3BrV3J6eTlOaUtpNFlGNTBWVFM2emc3VlN1akhyRnVBbVBSdk9GWDV3SmRZS0tIakM2bElLVDBBYmQ0dUxacC1HWlFhbDVnYUVwcDE3NHU?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Orange's Ensarguet: Just using open source isn’t enough",
+          "tr": "Orange yöneticisi Ensarguet, kurumlar için sadece açık kaynak kullanmanın yeterli olmadığını ifade etti.",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBKTnZVdkhHcW1Db212T0N0SjU5eWp4Vm51SEFLRXhvenJPRkVqS3FYSVQ1VC1Jd0VIbnhMMTY1MWdlYUpLNHBYZE95d1M0UGxlM01EeVdtblZuYTBWVHNJZmxnTlM4OTlNdGtzWHBTeExqSzhxSmZpTExTOA?oc=5",
+          "source": "Fierce Network",
+          "published": "2026-12-15T22:26:05+00:00",
+          "topic": "chips",
+          "coverage": 16,
+          "score": 27,
+          "related": [
+            {
+              "source": "Daily Kos",
+              "title": "Open Source AI Defense",
+              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTUNBYnZWQldlekRrZDlmTjNveUFfb3k1VnM3LWtfNjFkUzNNSzdRT3VHdFJ5c1h3UUNudi1zVFVlMnFTUXFVcGtZdDlweE1sR0YxY0Q3TjZudW1vNDA4MVF3VFJGeV9nMFFndnA5bWF5WWdtZ3p1MXV6bWk3My15LXpjdERWQy14WWFJeUl3bzg?oc=5"
+            },
+            {
+              "source": "Linux Foundation",
+              "title": "Akrites Expands Open Source Defense as AI Accelerates Vulnerability Discovery",
+              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOFVmeTZweHdEaF9lNnd0cnJnakN1Z1hJY25UX1lva192cnJkbkhxM0czMV9XZEZUU0pibk5pYmFQZi1Bb0h4MEpmWmJXWTJRRVdKNzVhYWhOZllQcTF6MnYtOVZpVGctVU14bTJYZENuYVNFNV94RTh4NXVjd3dyaHRSdHB0SV9nZ19UckpWTkpCVFgtTEJ4eC1hLS1VZWpRN0FjSzNIbzdEWks1dUNNSnhPR1RjZ9IBxgFBVV95cUxQSTBBQ0tKMmZUVUt5cndyakpjS3h0NGJPRkstczNpSUFWSGFhSjlmc0VVOVI2WHo1OFRhb3JkOVUxQ2RCTEZuMDRTVXA4VEVEWFlRaFVQRlJ1WTlYNVpyTk5aWVEwOXVwSVZtWUJreENkQmVfZVNoQnU2QVQ0QW1jNG9kNlRTRWE5WlYtc29NNm9wMlRCRkNacGZjNnVyYzFJdjY2Q3VhRW9NLVZGZW9VLUt5cmRSSUxKRi1rZUR6WXBBWXZ4NlE?oc=5"
+            },
+            {
+              "source": "KarloBag.eu",
+              "title": "Eclipse S-CORE 1.0 and the Future of Automotive Software",
+              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNM2FMR21BSFkxLTJRWDFxMWJ6dDVGUDdDVGF6dHAxWFVhMWVNeUdscW1rZnA0Qk5kT0tkQjNEbFJLQzN3RnA0c05CUzVnZmdCNzBBTy1jeTBoNWRvV0FxeUpkQXQwV1YtX2U0RnQxcE1NbnNWaklfY1RlVDVhY3FhcDBGQXVBOFlLLXFKMTREZlpQWlA1d1B6MDlvanlKVTdEdFE2cjJRVmlQN0JFc21JdXYtX2ZtTzZNcy1lSHJR?oc=5"
+            },
+            {
+              "source": "Yahoo Finance",
+              "title": "Automotive industry delivers landmark open source software platform with Eclipse S-CORE 1.0",
+              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObWFvdGRFRlBmcmNPNUdMSlV0SzFzNFlEUEFjcmp3cF94eWJrSmlzSFFzdzJLaU9BUWJXMUg3ckVXQ19Mb01YOFJCZGxSa056U3QxeWpCRm4wWEFaeEZYSGRkUWlrLUpreVpKR1gzcXRKNVBPSEdCcVplQThVYl93YXhpQVhlYzdRX3hIeTc4Z1pNVmsydGRsbkxYY2tsQmcyWW9adGJR?oc=5"
+            },
+            {
+              "source": "news.lavx.hu",
+              "title": "DirectX Shader Model 6.10 ships LinAlg, WaveWorks 2.2 goes open source",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTzhKQ1Q0ZERyZS1TTDZ4RHY5U1FyaHpxbk1xb1FZUUtndUNmNzNjbXFUcDBPVHFVLWFhNlhnUTJRLU9aekRhTEZLSE5oYkMwRWNBMENVWjFHQmdHV3NwQlpRb3BGSFBHMlRYZnJDRUlGMWQyWXlvbHpjT1BEY25FUmZWNnN1SzZmQWhjelVILU9xUnk1VEJBWTFfa3V6c0E?oc=5"
+            },
+            {
+              "source": "How-To Geek",
+              "title": "I replaced $600 a year in paid software with 4 free and open-source Windows apps",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWWlMMHJiRUJYTTVjVHExSXFoNnVNczN3eEJtVkVSc2Zxd2hGcDlOcnpybEVkQlNEWXA4OU84MnNOdUpkUld0b04wQmJseUw0ODJPLVZUTjJqMzNlci03alhnY29Vc21leXVjaHBwNzJMQXpJcWttVnBfZFZZbEpuTC1tTGszako2T21zeXlvQTVRakhybWlVVktlbkYwYU9kNEQ5TEhfUQ?oc=5"
+            },
+            {
+              "source": "Sonatype",
+              "title": "How CI/CD Strains Open Source and What Teams Can Do",
+              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbzZWT3hnR0hfN2tlQkdLcjFhejlGMktuSHlVZ3R3akJzTl9TLVlfT1ZFX01hT09vZTRfRW9YaEwtczB4U19CbHY4aU9iVi1mb3FQRW9aUTM3Vm9Qb3JxNTUwTTh4bXZTcGxZTWZzUFA0LVIwN0F4a2djSHhuVjJScURQb21CV3JP0gGYAUFVX3lxTE5GTi1yeXM3LWEwTVRfUzZXVzV1Q3BWVFllaHJSZjl1TVEtQVZ1amxrdEJrY2llYTEzcmZ3VEpjd2piaXVmcnpwaGhINmdnRVhmY043VVV1ZkJqSDh3eXMySW5EYUtWdmw5RFpscnZkQWVnOGRITmVHVjBIdU9rRlBQNEI2RzhSUzhfQng2WkNCa2gwS09udHVT?oc=5"
+            },
+            {
+              "source": "9to5Linux",
+              "title": "Kdenlive 26.12 Open-Source Video Editor Officially Released as a Major Update",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeC1oNUg3OVdpcUE1OVJ6NUtINzVWOVVlRThVQkJIdDA1bVA3N2lUajBlQXduYnlKaU5wU251Tmx2SGg5SWlJem1JYWJ0amdWR3lYRWdlZThLUl8tcDVhNDhNNVhETG1Fd3RkS1pIS1hPRnBOdEo5ejJ1Q2RXS0RfQjNYeld2SnlkT3JVSXR4S3FWbkJoTzlMb1pQSU9FMThq?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Nvidia gives Amazon ‘buy now, pay later’ deal on chips",
+          "tr": "Nvidia, Amazon ile çip alımlarında geçerli olacak 'şimdi al, sonra öde' modelinde bir anlaşma yaptı.",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSGg1eUM0SFlpUlNkU241bkp6WW1nUHNFWUd2YUxhVGI0aUtSZ0dQYjFwWjlwSklZblczcDNBU3BRcmRaazBwd1VYRVh3eDItQ0t5R1I0VkhRaHprUmQ4ZU1faklUbTlXeG9TcER6YUl1LTlPZDdpOUNGeW1BV3JTUEY5ekc?oc=5",
+          "source": "Financial Times",
+          "published": "2026-12-15T11:56:46+00:00",
+          "topic": "chips",
+          "coverage": 7,
+          "score": 23.2,
+          "related": [
+            {
+              "source": "The Dark Side Of The Boom",
+              "title": "The Bank of Nvidia Opens a Buy Now, Pay Later Department",
+              "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdDdXSGtCUnpJcHJON083MXBhY0tLb2I2YkUxQlNlTE9YRUM4ZGR6aDYybjh6UHEzU1BEN1pfRS1IY1hwNW9GUFZXUVJ4WHI0Q2ZVemdnbEQ5N29pelNZbEhzalBCZWI2ZnNIY1VZTnVHd19iajFKZkxLaHpYczZLQ1hLOU4?oc=5"
+            },
+            {
+              "source": "Yahoo Finance",
+              "title": "Nvidia Gives Amazon Up to a Year to Pay for AI Chips, Report Says",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSDdNY3BHeFhxekNhek5UbkpCNFdJblB1cHRSelhCaU90TExkcGlmeVZWQWRPM2x2cnRWU2NORUVqbnNYNm9FUDl6ek5EdGVrWnVmdDRPNk1qOHYxWWNDR3NMWnljTlEyZ1BaNTRIemwtZHJkdWd2cVhuM2plaWNUejdoZ0tfdW9OSkh5b3EwMFMwRlAy?oc=5"
+            },
+            {
+              "source": "Reuters",
+              "title": "Nvidia offers Amazon up to a year to pay for AI chips, FT reports",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZWFmMmVRSFFHQVhoWVdwenplb2xZZUN0ZHdOcXZXbkxEWEdValdnQzBIZW41M1IzcnlTejk4STRHQWFHX2daZ09rNGFnNmVTcnZXRE0xdVpxV014WnZCekg0S2s5dzVlS2F5NS1EdUVVNnAtVmNnakhZSjZaN1ZRUEFtemJIYS1ZLVlSdnVBMC00RmhYUWRtN1ZqNDBXX3ZnUVo2QVZfXzBoNTR3OEN3cG9UNA?oc=5"
+            },
+            {
+              "source": "The Defiant",
+              "title": "Nvidia Gave Amazon Nearly a Year to Pay for Chips: Semafor",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQWloVk5sNmZydkF1TXFrbmN4WjUtRDhaRFpBWUFuaFZQcjB6QndrR0M3WDlYNXNTZmlnV0R4LTdndzkzU1ZyQTExN3pEVUVlbm9IQjk1eU9FMko4MlpRbmFXNmNQUmlTOGNJa3p0cVZSNnR6cFdDSnhiYlp6VDdQbnBrN2wtRFI1bEt4MWFPbXpiUHpXdWtHa25nOUFwYXdj?oc=5"
+            },
+            {
+              "source": "Firstpost",
+              "title": "Nvidia gives Amazon nearly a year to pay for AI chips worth billions; Meta gets 90 days",
+              "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVHZkTUFia0ZPRmZhUG9qVVp3N3hGVmRxdk5Kc0d6c1VEbnFfV2tpYl83bzdzd0FQWWVfVEdaVEdFQ1lVOXhkcU5EVG5teVVWNUh4Q2Z3MDJnTkF0MGpHUVN2eDc3N0xsV0RNb19uVDFNOHk5b1hZOVRKbHBORW00REQ0V2ZyV3VtS2ZHOGRudkMtRUttOThjRnB4RXNWc1h1WmM1SUtWSGFvZGV2YUwxT3ByamJsei1jOUoyTlBwOWIzekhuWWRQZWotb9IB0AFBVV95cUxQMGZ0bjRsaEdTMFV1U0JPT1B5dVVlMXd4eHU2ZUhJdEJPNHRjZVB5RDQ5bm1OdzJySVk0RGZlb3BrbWlYb0xrQ1RCaFZMZHpxQUE3X1ZFUnNrM3dzRERXNjBITERJcTZVZ0VOaVZmSkRtb1dCYzltVmZCOW9aTjJVcUxUZjlLX3ZRWXJ4UW5XazNGdXlBbGQ2SF9CQXJmS05fU05nSVY1bDVsQWd4TTFXbHFSdlBobHJray1RZFphR05pV19rMnRIckx0S21ELVdj?oc=5"
+            },
+            {
+              "source": "MarketWatch",
+              "title": "Nvidia reportedly gives Amazon extra time to pay billions for chips — testing the AI boom",
+              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNeXFtR0ZMem1HdUx5d1NsbWpMVmFPQTJfcEJJTmFzb2tsdjdqYVU3TzNBVU5zcWtfd0xja19oUW16bmtMSjZuX2ZyNTFYTmNFZF9zNmpORmltOW9jLTk4aXhHaUMyR0hlNl90dmxlckRBbkJIdTJmQ1hza3NZWl9KaXlWQTdxN0piNHV2TnY5UThRM0l5YURRUUN5RGRrdUtKZFdFRVRPR0UtLVVrUUZMTDdzR3FRQnZEdHMxSjQ5X0d6N09DSWNFSEhJR01BUQ?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "TSMC Picks Site for $22.6 Billion Chipmaking Plant in Texas",
+          "tr": "TSMC, Teksas'ta kuracağı 22,6 milyar dolarlık çip üretim tesisi için yer seçimini tamamladı.",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPd0s4dVh1VXlpbXFKc0ljMmd3aDZXemVYOUFodHVLaVdDVVl3VmVoY21pQ1IzdnFTOTRHN29WbnFwekFia3JaZjd2ZXlac0Mzdk9LMmNnV3lHcWhGLTMyalJJNThCY1dRZlgtNTB3T0tBbWNaN0l1eWg4Zk5sMmE0anYyc3pMdzZWaG56LUxOYVBWYnphMGxIeWx4OUEzdU5NMjBLTEJfQmtKTVNKVlE?oc=5",
+          "source": "Bloomberg",
+          "published": "2026-12-16T00:07:00+00:00",
+          "topic": "chips",
+          "coverage": 4,
+          "score": 20,
+          "related": [
+            {
+              "source": "Bloomberg",
+              "title": "Abbott Says TSMC to Build $22.6 Billion Chipmaking Site in Texas",
+              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQenV4aUlZMVIwN1U5cFN0OUsxekRRWkNxajJFNTUxbUFTSFNwQ1d6R3lfZDZ5aWNIYmU4UTljVnpJdGI1UHU4WHRfTlBiV2FSX3ZkWmI0bE5fRWxZR0dvMm9zdS0yeFliNUJVYk1HdlItYVBnX1NMNXhmSUVYWUY0RVBQR08ya0NjRXh4M3BRdVhWaFBtcTIzVDNmbnNsMk9LTm14NnZqXzJNcGE5clB6YWQ2ckQ?oc=5"
+            },
+            {
+              "source": "Startup Fortune",
+              "title": "Abbott says TSMC picked Texas for a $22.6 billion chip plant near College Station",
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRXJKNGZlSEthRTJFczZNa0h3THVMdUpsUVIyLV9HRG5xLUdpWWlFRXN6cnJZWjZnNVlBMVNBTXNCMFJLR2c1WlJDak5HTWNKQ3VzYWs2bk80NHpTUU96RnBMUFpVaEgwck95ZURMUW41QWlMdm1iQ2JmUXkxR05jWU5JTkNEYUgtUHFCMm1EZmdHbjNzV2xPLUh4ZkhtdE9kdGtsbGdUNHRHZjg?oc=5"
+            },
+            {
+              "source": "KBTX News 3",
+              "title": "Gov. Abbott announces TSMC has selected Brazos County; commissioners approve agreement to negotiate",
+              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTkY1U0FJTFk4SHgyV29pUzVyRDNWMHdNaFlxZXlVRTVtRmxfV0FwUmprSHlzRjR6Q29QSnNPUEZHUTI1enAwRUQwQ3A3bHZMbHVmNWJtTWlJTThGQnFWVFQ2MkhsaXJKcmp0V1A0UlZzN1dDZF82RmJMek9nVldPQ1dBcFpsQm5SU29DQkFmRXhOZDJhc3lQV3pXNmZWNGZ2dnBibXM4YTFROXRGNVJzcEJZNDc1RlRFelV5bVVNVmwyd2V1VlHSAdoBQVVfeXFMUFEwZGJHdGpGX2hLWjdtbGZEVVJOOWUwbEo0dmJxN2c2aF9HcE5oVUd3TE1VbEJZSUxhNGZieElLdGJsVUNDSnYzb0Z3QUZXMUlrOWZhZ0ItM0w3VmtrcWxvbklrUFRvdmdMNzFjVHV0RnhGMzBqOXQ3dDY4REQySE1MeGU3LTRwdTNwc1VEOWhudW5Pand6YWFLV3JTR2M4cDVPMzBMS1IwaUJ3XzdpNFhiVE9aZG9TenVvSzNHaVNhVF9RRW84NnVNRzdnZllSc05FTGZLRFhSTHc?oc=5"
+            },
+            {
+              "source": "KXXV",
+              "title": "Gov. Abbott approves $22.6 billion TSMC semiconductor campus for Brazos County",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZ0R2LUlacEZ5Q0VBTnY2UUdfRVBtangySFRzN3BTWm96RGtuSkd5ZE51ajB2dE5aLTBlSjNCWGpqcElwZ3lSdTJlSUd4cnZSWHZtaHZVWHRzYzN5ejlVVXFoU0YtR01iOFhNOWRQTmpQY0NzNmJQLW55c2RId0hLa05xTzBJNnBTRWFFcmVJdTlaZXhBQ0FCNU13V0RfSFFWZWZBVWhxTWd3ajZPTDhGVGZ6aw?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "Markets & Big Tech",
+      "color": "#16a34a",
+      "stories": [
+        {
+          "title": "Dow and Nasdaq Lose 2026 Gains Amid Tech, Inflation Fears",
+          "tr": "Dow ve Nasdaq, teknoloji hisselerindeki gerileme ve enflasyon endişeleri nedeniyle 2026 yılındaki tüm kazanımlarını kaybetti.",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRVB2dGJMVzNrdUpJeC1FWEJBMmN0S3FMbUZTcC1FWUl5aS12UUFuSWxuUGhaME13TVNvTm9FRUJ1bVRRQlF2WjNQYjJmYTNEQjJpeUhPc2ZxNmpnbnlEMG9HWk1OdjA4VUdJbWowWUdCcmxaQnZvMGJOQUdrMDJkeGdMX2l4OEJEWWZCUjVPQTJrYnhNaUdueVVrSjk0RFgxWWc?oc=5",
+          "source": "WSJ",
+          "published": "2026-12-15T21:47:00+00:00",
+          "topic": "markets",
+          "coverage": 4,
+          "score": 23,
+          "related": [
+            {
+              "source": "Howl.Link",
+              "title": "Inflation Data Drags Dow; Tech Stocks Boost Nasdaq - TalkMarkets",
+              "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5rSjBmcDc0SkxJX3BTTTFJREZtU2RGdmhKZTFPN1lFN2szX3pYX1R4cVBzR0psU0QzWVNF?oc=5"
+            },
+            {
+              "source": "Schaeffer's Investment Research",
+              "title": "Inflation Data Drags Dow; Tech Stocks Boost Nasdaq",
+              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbDRSU0pVajhPb09mZDdSMTNHY0NzeTVVd3luUEE4VUc2Ql9DYWNQMVVLbmkwWVl0Wkk4RzNNT01EQUFjQ0p5R0ZUMUhLNXNjdVZwX19EQzF3dGk1LUtuLTNvOXl1NC1IVWlRRU9nTmFIRklOdGpxeHBnWXFoR1pNaS1GMHRKQ1VVVzY1V000amljUGdvRmN0cTUxNC1CMDlBVUxuZTU0TmNVZjN2Ympn?oc=5"
+            },
+            {
+              "source": "NDTV Profit",
+              "title": "US Stock Market Today: Nasdaq Spikes 1% On Tech Rebound; S&P 500, Dow In Green On In-Line Inflation Print",
+              "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNzVSb255ZjVubERHNzJjWXVHQUY4cGxiYlJMOE5QekIzS09uZ1lIRS1LUEVVWFhOMjY5UmhnSGNHcmVneGMyMjQ4REl5TmZFZ2gzT0ViX2Jwbk94UnVyMDdoOGhoX1RiY3VIWW9YYWZrNFdPdDd2d2JneXF4Yjdyd3pFN19Cb0RKcGdKWGJMcjFqbUJBMWJWUF9rX3EyX1VUN0pqRUIxb3lOTUFMdWVGSTNJWkctNjhKVFNwcWpSOGdrM2Q5TjMtMVBwek5PWXJlR0tDMHhhUjJHcUVTaGfSAeYBQVVfeXFMTTUtdE5xeUxsYUtzYjNxYV9Tdy1YR3YxUk1Wak51VUVhazdTd0N5V1VnYm82c1JLR3BMOFlvWk14SUpyZGpQY2VfSmlJU0wwVzJab3dpdmpvdVpnUnJMbVFWYTlrWVdfbHpfY1c4YW9QTXBzNHBWODRLcWdoblBWS2tCZ1FndXdJS0k2OGxPa3hOWkQ5bmFDbXA0cklCOUtWTEhocmkwSDVQVHpybGlUVFRjNnhTOUZWUC1wYlJBY3hENjhkaWF3cnB0d1VJdElpc1dTZm9fM0ktTlc4dTBUcEVmY3RUQVE?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Wall Street bets on Anthropic widening its AI lead",
+          "tr": "Wall Street yatırımcıları, Anthropic'in yapay zeka pazarındaki liderliğini daha da genişleteceğine inanıyor.",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5NU2RmRTlxV3NxNTdwMll5Rmg1YTV4SXVDQ2diM1k3MTZtQTY2WGV4M3EwZ1Q5QUt3ek1ZMFRTa2gza1ZLWlNYcXhRb0taX0RhcTFUM254bDlRTUNRM2U0TmFDOTQxRTF0RFBnaXVuYw?oc=5",
+          "source": "Axios",
+          "published": "2026-12-15T18:19:49+00:00",
+          "topic": "markets",
+          "coverage": 2,
+          "score": 17,
+          "related": [
+            {
+              "source": "The Journal Record",
+              "title": "Wall Street falls as Nvidia, AI stocks lead market selloff",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQelRyV1JNYjAzeE9DWDU2eTRVdjUtY09nRnpELVpfZ0ZlYlB5Sk9DanRLeURGcTlEYjg1SmFhdm1MRUd6VEI1d1dyZjBNcnhkbEFFeHpjbmJtaEtFSnlVQmRUV2ZkOU9saVAxLUZUb1kzY20zd01pRWtobEVtTnJFR1JjQW1JUGFXV3JrMXJWZw?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Tesla's self-driving system approved for whole of EU",
+          "summary": "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns.",
+          "tr": "Tesla'nın otonom sürüş sistemi tüm AB genelinde onay alırken, güvenlik savunucuları endişelerini dile getirdi.",
+          "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-15T14:06:38+00:00",
+          "topic": "markets",
+          "coverage": 3,
+          "score": 16.3,
+          "related": [
+            {
+              "source": "CNBC",
+              "title": "Tesla gets EU approval for assisted driving system",
+              "url": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html"
+            },
+            {
+              "source": "Benzinga",
+              "title": "Tesla Stock Jumps After EU Approves Driving Tech",
+              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVmFlUXA4eGJ0eUlrRE9jN2luTVo1TF8tYUhOOHk2WEJ5MlNkRk1EU2lmM21WRGxGZkdKb0diNFdBRXhzN3Qxa21CcmVIYzQtWDQ0c25sUEpuMXNITTZpQVRBOWhndXRyc0ZXQjdSM2hlM2MwVjFrRWpqRmRXRm5sSjloT29oNmhLeEpIeHlpaXJjZ3N3TlJCdDhDWHNneENYN2dmM1VWb2lnVE1sTkE?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Nasdaq 100 dead cross — US Tech Slump Triggers Buyer Strike and Kospi Drop",
+          "tr": "Nasdaq 100 endeksindeki 'dead cross' oluşumu, teknoloji düşüşünü tetikleyerek Asya borsalarını da vurdu.",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5FSTZ3bFVpZmR5RF9kSW1RaG1lbmU5OFhiV3hNRDc0eHBCbUxPY3I1NktKWXNESzVYNjY2TlNGaGFscGlOM1hfVGp2WmREbk5HLTFoQWFiN0FLZG9wM2xqY3FHVV9ZVWQwejB0b0hCNA?oc=5",
+          "source": "The Korea Daily",
+          "published": "2026-12-16T00:39:14+00:00",
+          "topic": "markets",
+          "coverage": 4,
+          "score": 16,
+          "related": [
+            {
+              "source": "Moomoo",
+              "title": "Nasdaq-100 Forms 'Death Cross' in Worrying Sign for Tech Stocks",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNmVlYkp4b2dPM2pNX1dncms1ekcwWUVjZlMtaXNXYlpYTE81UUVWOUxvdVdLRWRtbFRFVlFINElISFJOcWFkVVBSWmVaQXNvYkxnajFobGh5eGREWVhZQkpWU3h6azZfZExuOGVkYXQ5R29Cak1Ta2RQQ2FpZXNCcVM5OVoxQzFTSDM5SHVlSE0wWXl2WVQ5VHp6OVIxZzQ?oc=5"
+            },
+            {
+              "source": "MarketWatch",
+              "title": "Nasdaq-100 forms ‘death cross’ in worrying sign for tech stocks",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMkhKY2JlLXR4NjNBLW5kd2lscllGam9tXzVQTVZGc2w0eFlZLXYtTGlYQTZpOE5OMm9kWVlEYXB1VVl2X0ZOMUh1TnlpVkE2N2RSWlhnc0dNNWJ1OWR4a3RiaGJ6Q0RJaVdEc0NTMEVIb3hOcXFsMVlBbXJheUwzRnJuYTBLRE1DTjZQOU43WkpPb0pqZmpiYTZaLXRpOFc5dXc0R0xpQQ?oc=5"
+            },
+            {
+              "source": "Yahoo Finance",
+              "title": "The Nasdaq-100 Is About to Flash a Death Cross",
+              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdENEcVRlV2hjWUFsWkpUZGVpVWxzOF80X3Y0X29wbU1TMVRteFgxOWpuUHlJdGdyYXdpeXViSWVnSEp4X1pwT1pUUGU2ZWtDZngxa1dsdXhKcFVkMldyLWZmTkNsWGdYWVMxM1ozT2hMdDBWZEZHcER0bjZCWnlLaDg0ZWphcndhMnBDekRTcFpiRThJaGdNaw?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "software",
+      "name": "Software & Developers",
+      "color": "#2563eb",
+      "stories": [
+        {
+          "title": "Apple expands the App Store’s business model by letting devs offer group subscriptions",
+          "tr": "Apple, geliştiricilerin grup abonelikleri sunmasına izin vererek App Store iş modelini genişletiyor.",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdTN6UVJoOU8xNXRxMFhFcy0tTVVhdVZCck9FM0ZEelF6NkZ6N0RtNDZibG9aZ1RSX0twM25oem41Y2cyNmV3cVhINTBrWFQzVTRDNDR0eVFQcWpwMTBIaWVUbUFPOExVdkxNT3BTR1g5aGY2ZnV2YktHVjFCUDN3X2Y4dDg2YVR5eW4zOW9nS3dNaDdDYUdkMkdIVzFWWEktZ0djQTkwV05DZWVQVnc2UkpTVHVGZ25mTFBmWg?oc=5",
+          "source": "TechCrunch",
+          "published": "2026-12-15T16:07:47+00:00",
+          "topic": "software",
+          "coverage": 3,
+          "score": 14.3,
+          "related": [
+            {
+              "source": "Innovation Village",
+              "title": "Apple Introduces Group App Subscriptions for Businesses",
+              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYXZQNm1qZDlUUmdwdHYxUEhmT0ZTWEc5ZlNaQlhYWnFIOWNMZ3ZzX2loTGpkZU5yZkZQOWFVUWhLZTdGc0Z4b29zZ2xCekk4TC1Ndm5rNFRYekhxbDBUQ0JmTDVoN29KRm1Pb3RCTDRPV0wtbHlzTG5aU3lBQ1lIa1lobU5ka3ZJVTBWUzlPTFM?oc=5"
+            },
+            {
+              "source": "Techeconomy",
+              "title": "Apple Launches Group App Subscriptions for Businesses on App Store",
+              "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE44d0EzQXk2U1k4dFlEa0pTYVZVZEVuSjdsaVNveEZEc19FRlkyS1AyUm1JSzJoRl9PaC1NMVo4cjNIQVBRV0t1UHA3M1RwcFA2RzZuYktNM0FmemN5V05NRDVyZGVlay1JUEZyR09YR1BobTNBekZMMnNGOA?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+          "tr": "GitHub Blog, Copilot Fusion'ın kodlama ajanı görevlerinde nasıl enerji tasarrufu sağladığını açıkladı.",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWXlUcFF4N1dNM1hwTlZpVXBfN3M1dmhsbzVuUjF5bG5FWEdfRUVxWlhtNXBEV2pBVmlSalMyTnF5ZEVvb0IzXzR1V0EzUU92bVNPS2lQVkowRkZLSnJLOGxvSzYyQWhZNlVBc0VXNktMMHpzN1djeVY4ejBMUXpoNE5LbUY5SFpfOUg2elNpUlRRLXhnZE96V0VTMDJkamZ5R2hIMUNPWnZMSHpXVU4xZ1g5RQ?oc=5",
+          "source": "The GitHub Blog",
+          "published": "2026-12-15T16:00:00+00:00",
+          "topic": "software",
+          "coverage": 1,
+          "score": 10,
+          "related": []
+        },
+        {
+          "title": "Researchers Say Bex Supply-Chain Attack Exposed Production Secrets in Public GitHub Actions Logs",
+          "tr": "Araştırmacılar, Bex tedarik zinciri saldırısının GitHub Actions günlüklerinde gizli üretim sırlarını sızdırdığını bildirdi.",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE0yLWVrQ1dSd3hrOVd0aG5FQ2ZuN3EwX3RLeEFuLUJCLUpHZ0xfUThDV2J6YVBkYjRjY0xR?oc=5",
+          "source": "Howl.Link",
+          "published": "2026-12-15T21:17:29+00:00",
+          "topic": "software",
+          "coverage": 2,
+          "score": 9,
+          "related": [
+            {
+              "source": "SecNews.gr",
+              "title": "Bex: 7 Commits exposed secrets on public GitHub Actions",
+              "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5SZ2lrcU1kMGllUG4zRVdpemwtdnZ4anFCbVp6QWlUU25OX3hJcXJNajA4d0stNXNld0pLMW1JU01NeldQWFhvTDVaWHZBOGpIN3RLR1QwSGo2ZmE4YmtxMmJYNHBsSlNHTTk5OE1ZcnhDblhOSkllcVltWjA?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "name": "Security",
+      "color": "#dc2626",
+      "stories": [
+        {
+          "title": "Microsoft Outage Affects Cloud Services, a Month After Major Disruption",
+          "summary": "Problems with Azure, Microsoft’s cloud computing service, were mostly resolved by Monday morning and did not appear to be caused by a security breach, the company said. Meta services were also briefly down.",
+          "tr": "Microsoft Azure hizmetlerinde yaşanan kesinti bulut servislerini etkiledi ancak güvenlik ihlali tespit edilmedi.",
+          "url": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html",
+          "source": "The New York Times",
+          "published": "2026-12-15T13:59:20+00:00",
+          "topic": "security",
+          "coverage": 6,
+          "score": 19.3,
+          "related": [
+            {
+              "source": "The New York Times",
+              "title": "Microsoft Outage Affects Cloud Services, a Month After Major Disruption",
+              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ3RFVmU4MUNVQTgxaHBPb2gwajZqZldxaDRfenp1bUFsZnJ5Rjk2dnNGdzNWSFVGdDNYX0NvSnUyZkJQNHNGcEZUdHdXWm1nZ1RtTWRsNmFLRC1TTEpSLWtPY0YwOUdxY2s5ckNTWGdtV1JRZTFoTkJMOGsteDhIYktlemJLaUh4T1ZjaWw0TVFSZkEybEkwTw?oc=5"
+            },
+            {
+              "source": "Silicon UK",
+              "title": "Meta, Microsoft Hit By Major Outages",
+              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB0SEFJQ3M5WmVsMG5XeFo0ZkhHSHM5UFNsWkJNSThpZ2U0WUMtX0dUcXRYZFJlbDlzN0FUcXA5X2NCamtmYVBwZE9PSDY1cWtiMjM3bW5tSVhJNnhkYmxPOWQ3dEF3VG0tVFVwUEFn?oc=5"
+            },
+            {
+              "source": "Houston Style Magazine",
+              "title": "Microsoft and Meta products, including Instagram and WhatsApp, suffer outages",
+              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZ2FDY243RTBRa2R4b28tajVEc3o3TndxQVhZSU5Tckd2d3dHY3o1NEpvU1RFc1NzX0JzcTJPMXVNTVkxUWtPZ3FORWRPeWdGTUdXdmNudjdZOUZYcTAxZFdQYV8yT1VoXzU5R3R5dW9WVDVWOHF1UDhwRW14dzVjRnNpWUlFRVVsa19LemtnWUt6bWlSd045eUhTZFYzcWs2RG5YOXNRR2ZERE11bHAyNWNrQ1pKUU9xVkRB?oc=5"
+            },
+            {
+              "source": "The Times of India",
+              "title": "Microsoft, Meta and others insist none of their outages were cyberattacks, so what is breaking the internet",
+              "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOdUZZaFBGZmltNFhFeEJXZDVSTHprX0tzTGphSUxXTFJZS1Q2Y1R4MXp1WDI4cHhqcmF5OXA0bEplMjdJbzN4ZzZKQTA3M25EdXc3VmdpZDB6UFR3X0VRRVlDa0pOal9vRF9XdGpxaEE0T21vd0NCZXhRWXVSOWdhX2pzVDJxYkdsVEQ1Smt4Mjg3VzRKRFk5ZXpJR2xrSkgxLU1sc1pqUTBvLWZfcDN6dUFFRW9nQURjT3Fnc0oyMTlzbzNVaUN0T09SQnhZU1NlWk1pY3EzMFk5U25yeFAwbzNpZUJ6TFBnc1RLM0s5Wndtb0xuUHRIT2ZNUjJlSTZLdWx2WkcyZG9CNXg3MEFPdkFBLTFqaVk?oc=5"
+            },
+            {
+              "source": "HR News",
+              "title": "Outage Monday: Microsoft Azure disruption hits IndiGo flights, Meta apps face separate snag - People Matters",
+              "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQTktfckFVUFp2aWl6MkxVMGtpN1haZXBJUDJWLVpCQjZINExpd1pXTjc5OFZDMXpHNEFvNWxWOGxKSzRFeEJBbTBFS05kSlktZGR4M2Q4akxBRUVxa2QyYXhzQTcxdlAzSGRsamk1ZF9BT2ZTdEJMQ25zbm10clZNQVBWaE1NY3c0RmlDNlpPY2t3ZVNQclRXQXdLYlU4djZxdjVhWXBPcWd1dDFlRGNVazNpcFQwd1NlT09WdlU4TUlucGFQZFBRMFl4ZnhUNk5MY1A4bTNvUnp1dGlxdDVCYUY2NG4?oc=5"
+            },
+            {
+              "source": "Vietnam.vn",
+              "title": "Microsoft and Meta simultaneously experienced service outages.",
+              "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5lSzNremJmNHhFSnFtWEwwVHZRX0c4cXViX251WEhNOHo0aTNCeFp4OExxTjVWdnJoUFFiLVd5R2tWc09SRmlUOUVpejJmOHBvR2pOekNQbkJMeU9ua0dQck5vbWc2aW45bDZrMVhSM0ZfdnJPbDNxV2pHdw?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Cyberattack Shuts Down State’s Unemployment System",
+          "tr": "Düzenlenen siber saldırı nedeniyle bir eyaletin işsizlik destek sistemi tamamen devre dışı kaldı.",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSXdQYzdZUGstQmJETkVOT21GWEo2Y2s5OHdsQnFsOVlCWFMwcmlsU1N2Q2IwTWh0bHI4cWZ6S2tBdVNKS2JTbkZXM21Wc09wb2o3WUhyN3FPUDB3N1BtMHFxMkFPYWp0VXlQQkVKaDJzS2h1cVlQeFByeVYtMVVmSG9FV1dxOW9VVHV2WA?oc=5",
+          "source": "CBIA",
+          "published": "2026-12-16T00:23:32+00:00",
+          "topic": "security",
+          "coverage": 9,
+          "score": 18.7,
+          "related": [
+            {
+              "source": "CT Insider",
+              "title": "Connecticut unemployment system may remain down for several days after cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcHUxbHN3MU9hSXBabTV4T09mbmRfcm9jUHJJdUFkU3JzTGw0NDNBaDJmRVJKUE9DRy1TOGktRnRkdE9NRDdnMVg4b0xwb1hyTnNyWklTZjRCWXNiakVjSTNUU25kRmhHNE4xc3BvQkFWUW4xclBiWGl1b0FOc05IZWtRRUZ5MVNLNmdFbndYdTlianpCNWdKUENNay1sSTU2d1FHWg?oc=5"
+            },
+            {
+              "source": "StateScoop",
+              "title": "Two more states report unemployment system cyberattacks as others ramp up defenses amid barrage",
+              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbW1vQ2tUYXpNS1FQMmJNMElVUGNWWC1WR2JfczF5d3BlTVlOZG1VTHlaQlhKSnR2OERpUFRDSF91dVV1cEYwbk9ldlhEbXJoRkUxRE5MNTlJSU1qX1N6MzdJclRxRzNJVzRvaVZ5Q1VhTkFWb1ZvWFZzQmZzeExCOFBKMVduOWVzUVB5OExlYThaOG5MMWM3UXBWa1AzQjVUTHA5NHU2eEh6Y0tUcVhWajctbXlDN0tDTWU0?oc=5"
+            },
+            {
+              "source": "sentinelksmo.org",
+              "title": "Kansas and 16 other state unemployment insurance systems hit by cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE11amtuNWxpdXFaT29aQmhDRG9tOHBXLWkwZzNzR01CenloRktxOGFOSzRyWnJ0TjlHdDhlYVRYU1FXQTR2XzcyVFBLbGJTRTItZWp0S2VrYklsU0xtdjJ3aEVFRFZ3U2tQaXZKTDl4MVZWZ3M?oc=5"
+            },
+            {
+              "source": "KSAL News",
+              "title": "AI-Driven Cyberattack Locks Out Kansas Unemployment System",
+              "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVjBuZFlJdDU3SEN0UXhHeG13YzZGVTNfQ3NkYWlMZFJyS1dMZ1RhdndnaEZ2NWlqMU96VmcxWjB6TWZabERadEMxQk1iSWVScEQyMC04MEtLTzhLUjFkUkVyN2twOU5DcE1NVXFPNzhtTHowTFlkVktOZTJkOGpDeGNzV2JoWkE?oc=5"
+            },
+            {
+              "source": "KSNT 27 News",
+              "title": "AI cyberattack caused Kansas unemployment system outage: KDOL",
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUkxONzRTMGlwZERNTFdRLWowcmdKQ3cya20ydTJzYi1RM09nQTJnM1BLeVFoeThCaUMwc0IySDdsRlNfd0pCOTRNcndwNF9kQ1BuV3JKVFp5cFBydnhacmdLejV2TW5BZm1rSU1LR3g2RG8wYVhYV1NhbFB4RWdqRzZaSE12T21FWjBNTXp2d1otNjIxQXZfZGV30gGfAUFVX3lxTFBmMWU4ZFhUUlNvS0x4bGhncDRDb1ZXSlZjWk5aaTFTOE5SUXhueHpNaVo1bUNtQXcwWHpZX3dCcFhlSWFCWHhPUTZYZGlUWHJjcks3VENPdjExZlo5UnNRMVBPTGZtQ3dfdFZ5Sl9DVHRaa1RTTThzb2hHU0Jsa0tCLThYZ0VDVnlFYjhDNWJiMV93TjFMRHBHNE1fclhOTQ?oc=5"
+            },
+            {
+              "source": "KETV",
+              "title": "Omaha IT system outage tied to cyberattack, officials say",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTkVXRjk4WTkzR1BsTE5LcldjemdOTUlSTm9RWmlfaTZoalhtMUUyV3QyUFN4Z19jeTh1UllWTXlFNWNOQ3FUdGdmeXZrdWhMRmhQV002OHZ4eTJFM2VJdkxuVDJtaFctZmNlWEpQX2VRaFI3c0Zhc01LUTBBSWExYjkxUVd2R2tWMDQ2Nw?oc=5"
+            },
+            {
+              "source": "WOWT",
+              "title": "Officials confirm Omaha, Douglas County system outage caused by cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaEJ2S2RuaDE4V1VoeGtwd2RtTmJua1VrVkQ1VzQ4dmZXLXBCZE9nemdMS3NPN09Baml6Mmp6WWhyZm1kNFRXM1QtYW9EcDdZbFQwQkFDUTBEWDFfdnFOTFNZWDZBdEVpZ2d0dHNKWkpJTDVaT2pCbnUxcnpTa3FTOFR5QTZBYmpUd2Q2Unc3WFdBejE1clFiZnBTaUtoVy00TU9oOXQzX051dEk?oc=5"
+            },
+            {
+              "source": "Omaha Reader",
+              "title": "FBI investigating cyberattack on Omaha, Douglas County IT systems",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNME85QWUwclRiVWR0VV9SS3EtT0lKOHN0eHBlbWdSS3JwRW1ZMXhEbnc2djVBV3JmYzE1dmN1TDNiLVIwZjBfUUtwdXgyS1JjLTVWWDRLUU9WRm9rX2lDdDdjTUQwUVl0ZEhaOWlSQWlBR2NCUXI0MXdhS1JiLXBQUDdzWVNhZGVBMF94enRacUxET2N1ZXBPTnBrN3ZoZ00?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Akira ransomware group disrupted, DOJ says",
+          "tr": "ABD Adalet Bakanlığı (DOJ), Akira fidye yazılımı çetesinin faaliyetlerinin sekteye uğratıldığını açıkladı.",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVEJhMkdfbkFHWHc0Slk3ejNoaUJMVnJyTnNkTVJYMmlyU1lsLUpfaUROUEliQ21HaFJzSzJIYUFJS1NWdmRPTWRSbVBTUE85bmFTRDA1Nm4wTUlTYW9vSFJFS0VSTzRFSDlQbUVRQ09sZlJDWTViY2VPeHhZM3BxQjFpVlFnbTdlOUg4Nko2OA?oc=5",
+          "source": "American Hospital Association",
+          "published": "2026-12-15T21:48:53+00:00",
+          "topic": "security",
+          "coverage": 7,
+          "score": 16.2,
+          "related": [
+            {
+              "source": "IT Pro",
+              "title": "Akira ransomware group disrupted in global operation",
+              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOUtpQUFVUDFETm9MR0VPSU5yLXVGYi1SMEtnb28wdk1ybjlUVWdnUEVLUHZPUXFHamhTcENCc3Q2azl1VnV4Ri1sdVBrcERPRWdITTdZMXh1NG5YZE9KOFNGcm12NWZSSDk0aGpOQU95MEdRQzMxZnVEaHc1WUsybm9tejJqTHpEOWJUa0hURzEzUnpyVnhLcEtVeHlPWUYyYjItTg?oc=5"
+            },
+            {
+              "source": "CSO Online",
+              "title": "Akira ransomware infrastructure crippled by global law enforcement",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYVZNdHNfYkhyY2FIRHFfTmVrRUFBbUFnS1VUeDBWUmM0ZzcwSDRzNFItNk1xWXJQUlF6NUdZcUViVzEtZVpRcTVJTFBXVU9XekRUek5Sd2VCc1N5QkVYNnNOSHRhUUd2T0haMXcyLUpNU09mR0tEejJVcE1tSUNmRGl5NHlhdDh4bW01a0FKWWlPZzhqRU9FMXBaZTUxYnE1SEpySkdDUkhWaFhJeGdZOE5qYw?oc=5"
+            },
+            {
+              "source": "The HIPAA Journal",
+              "title": "International Law Enforcement Operation Disrupts Akira Ransomware Group",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UY2s4d0xHOEc5OTJldlJSZjBSLWdQVWtNQzFzYjRmcVRBWFpQOGxGczVURW41bHlFRmZhT014UHktTjZQM09KSS1Ra3VNZkpiN3NENE5mMHZxVU1VWFFiaElwdzZSV0cyeFdVbDkxUHQ?oc=5"
+            },
+            {
+              "source": "Scripps News",
+              "title": "FBI shuts down $400 million Akira ransomware operation",
+              "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNS0F0Mm5YS09wQjRvdFhmS1ZFVjVJeXNHTkpBMlU3WjlpRDVMZ3FQaXlNNGtnU3BPTjJxc21FOW9LeHlablk2MWZJUnhjdGNNLWp6ZFdFeEVqdE9mRUJyZjFWZ2VWOF95WlVUTTVmdXo4THo1elM0NlAwU3VKazliWW5mYzh2Y1FzY2h6WkVrWTNxMXA3el83bFNMYkFhcmduR2g4TktmYTZuZnJzTGltYU5jZDVjV0x2UG9xMFFXS1Bpb1JQTEVYbQ?oc=5"
+            },
+            {
+              "source": "Industrial Cyber",
+              "title": "Europol-led operation disrupts Akira ransomware infrastructure, arrests suspect in Romania, seizes over €3 million in crypto",
+              "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxONGhGY0VyRFRtRzVUN3NPSEhhVDVJelotaEl1OVloTGdiME5LeEFwNWpvMTVUelJWUEswM1ZFaG1NN2pKcDRzUEgxOFhFejJmRnZVWThNUWl1bVUwOU9oY1c1eDdfTWJCQzFOQ0RmQUV0eVJqbElrMGJRcnN5RDlMWE9HTHA1OGVLYVAwTHZlMnlFeHhaeGdBbkdfa2c1dkprLWNqcFNJY1BCMHAyRXZJc0lKYTdBcU5zRFRYOUNuMVJkbkdTVDIxYVV4djlhdHJXeXZwdTRTNHg4YTVUWW5vTW5oMzRIRC1zMVBsSktJWlZZd0E?oc=5"
+            },
+            {
+              "source": "SecurityWeek",
+              "title": "Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested",
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTXZNNFBXLTlyVFlIYkZqU0V1azVERjdlQ3hRR2NIMlpHRlZ6V2FaSHBCNWZEeVRyQmFZY2R0U3VpSlA3VlNkSXNLVTRSTHJiUUNkNkJRaGJOdVBxWmd4QjFzWUNzaTdJeGlULUVvN3V5LTNqNklPdDlyaWpaRTd6Q0NBNG5GZy1DQUJJUktlVm5KRk1xU2wtNGJ30gGfAUFVX3lxTE5Vd0VsLUpoLXhIcjNseTRsNjBSTExHZVlDMWVETVo5em9nZWk4RzRsNGNNbUtUMEFtRnA5R0RSQVZTWDVsNWdET19jQ0lNMTVWVTFVX2czeVBnTDdlSFd6VXM4ODhDYXFNbGtWVTJTV2FFcXFHQWM4Y3ZpOFR0M1V2a0J0TmFXYVNqQkVLYy1MS1MycVFJb1dJUklIR0k3cw?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
+          "tr": "Avustralyalı perakendeci Woolworths, siber saldırı nedeniyle rafların boş kalması ve siparişlerin durması sorunu yaşadı.",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaEJaS0EyX0UzNTlyUU1nc09KZHJ4akF6b0FuTFlPR3JQTkM2d3J2WkpHTkZEOTNMcjRzN19uUGp2MkJHMjZRM1AzSlljM05lSHRlSGVGVWt0MHQ0MjNya0FpalhOclhjSXNfSjJ4WkpzS3JkUkExLTlpWkRMd2pIamZjTk1QNS1rNk9QaWQyWFdYNy1QRWp5aDNuUmhveDJ4a0NlZ204M2ZobWRqa2VxNWp2bF9JUTlES2tjV1AtX24?oc=5",
+          "source": "AP News",
+          "published": "2026-12-15T20:33:00+00:00",
+          "topic": "security",
+          "coverage": 3,
+          "score": 15.3,
+          "related": [
+            {
+              "source": "NBC News",
+              "title": "Australia’s largest grocery store faces some empty shelves after cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPM1BuMktIRWFzT3JWN2VleGRHS2R5R2loR1ZjS0dkcXlPN1NxSTlWMUJYMXZObHNVMktUanNkS3hLSEgxcHRiVTROYnVpSVZmdTRLTXBLek55bXVkWWg5UGY3TUZPWC1YUUJFZmlfTFVtMEdpTTk1ZF9wV0dpbC1LcDV5SUF1NGNJNHF1MGYtd0dBNzJsTkJBaVFGRGNFTFVzNzRwLVVET0hMYmFmZHdaLVlKczBvLWl5d2s4?oc=5"
+            },
+            {
+              "source": "NewsNation",
+              "title": "Cyberattack on Australian grocery store leaves empty shelves",
+              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNFlyTXVlNVBtLUZUQnJtd0xSMUkwZmhKRVlQclppLXdHb3BMUWdRSGs1UHFaYkJ2WnRVZXM3dXFmc2trS0hEdTl0TUlRTGhYMW4xR2luR2xYZ3pqVlhnTTlpVzE0azNlYXBDdlNuYnZUSmRVMGlmOHlqaFNMU2lLVkQ3TkZIbnp3WVRCT1FIQTZDdk9DMk9z0gGcAUFVX3lxTE13ZXliRHRhT09YeFF1cFhHdUlMNmlKcjVVWUplYzFxWEVKaGNERmh1V0FtVFRSSk1GOXNrOTg5ZThqSVEtbWNyN05qU3BxQnFzRVBtUkRMNW1zM0FUS3MycnhFSjJJRW9Yb2txclpGNE15WlBSbmh6N3JlaDFMZElvc0xCRjZyZk5BZ3RDMVhrcERhcFRaalVyZEFQVw?oc=5"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "halts",
+      "partOfSpeech": "verb",
+      "meaningEn": "to stop or pause an activity or progress",
+      "meaningTr": "durdurmak, askıya almak",
+      "example": "Nvidia halts China shipments of several AI chips that meet US export rules, sources say",
+      "storyUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNmRoMWVWS1JkVGpidHRvV2FVclBnbktER1FTdUJkMXZGNlI0bDdFWExqRkZoSmUxR3RkNEJwaTEzUkNKenZzbEk4eTA1LTNFbUZSYTlLcHZkS2ZoLWhDbG1WSzE2QnVEeXNTb1ltXzdhOEZxRUNJRENkMTZnbGJiZ01icjZlR0dDdmhXeTgwRDUzWmwxc1I0ZjJsTmtZMVhHTm1WWDEzUkRSaTUwcThrME5aSEh1MVFfQlhwVTF0dmNPb3lr?oc=5"
+    },
+    {
+      "word": "lure",
+      "partOfSpeech": "verb",
+      "meaningEn": "to tempt or entice someone to go somewhere or do something",
+      "meaningTr": "cezbetmek, tuzağa çekmek",
+      "example": "How Russian Operators Used AI to Lure Foreigners Into War in Ukraine",
+      "storyUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYWR6WVNwZzRDZjd4VlV1ZDlEVnFzYUdDVS1vbThJUC1EZGZ1eEpqMXVCcVl3QjVOYUZpZFdwTXJqNUdUcFdreFF2WDNYbzhybzRrWTQtU2pOakItQ0I1dzYxLV9xdHM1UUtLZFNVekJGZTNsbG83cjljMWRiVUdMdjY2R2VNczRvR1NEdlJHUTBUM3YtR3lIeWREYXU1WlowMjhDcQ?oc=5"
+    },
+    {
+      "word": "disrupted",
+      "partOfSpeech": "verb",
+      "meaningEn": "interrupted or caused disorder in the normal functioning of something",
+      "meaningTr": "sekteye uğratmak, faaliyetini bozmak",
+      "example": "Akira ransomware group disrupted, DOJ says",
+      "storyUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVEJhMkdfbkFHWHc0Slk3ejNoaUJMVnJyTnNkTVJYMmlyU1lsLUpfaUROUEliQ21HaFJzSzJIYUFJS1NWdmRPTWRSbVBTUE85bmFTRDA1Nm4wTUlTYW9vSFJFS0VSTzRFSDlQbUVRQ09sZlJDWTViY2VPeHhZM3BxQjFpVlFnbTdlOUg4Nko2OA?oc=5"
+    },
+    {
+      "word": "concurrently",
+      "partOfSpeech": "adverb",
+      "meaningEn": "at the same time; simultaneously",
+      "meaningTr": "eş zamanlı olarak",
+      "example": "Anthropic Says Its Internal Platform Ran 43,000 Agents Concurrently in October: how 9 outlets framed it",
+      "storyUrl": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQV0h1VUlXUmVJVC1nbFpCVk9OV2ZaVDdvZHJxQ1c4NlpQWjJtLXFqSzJ3UEZJdU5GVnRsa1NMZzdrLU12QWlveUFoSm81R2JocTk0QTNFSmdYN3RxR2lrLS0tQjFreDFmQ2M1a0FIZlVQcXYxUzFSZlR4WVBCbzBjdjBkd0JDbExKNEUzTTNhU3FUVFU2ckFaSmhGZzRYSWRYUlg4dXJEWHZRTUFJZE5fVlJsOV9ybFVjWDZReUoycGU0ZVFVclJ5UnZTamtMcGhLcjNOZlpRalV5dENCV1htYlNNT01kUQ?oc=5"
+    },
+    {
+      "word": "reassure",
+      "partOfSpeech": "verb",
+      "meaningEn": "to say or do something to remove doubts or fears",
+      "meaningTr": "içini rahatlatmak, güvence vermek",
+      "example": "2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang",
+      "storyUrl": "https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html"
+    }
+  ]
+}
