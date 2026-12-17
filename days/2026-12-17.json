@@ -1,0 +1,560 @@
+{
+  "version": 1,
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T04:01:17.1726988+00:00",
+  "model": "gemini-3.8-flash",
+  "stats": {
+    "fetched": 326,
+    "stories": 20,
+    "sources": 53,
+    "feeds": 12,
+    "feedsFailed": 2
+  },
+  "headline": {
+    "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+    "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
+    "tr": "ABD eyaletleri, yapay zekanın yaratabileceği zararlardan şirketlerin sorumlu tutulması ve zorunlu güvenlik önlemleri getirilmesi talebiyle OpenAI, Anthropic ve Google'a dava açtı.",
+    "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "published": "2026-12-17T01:19:32+00:00",
+    "topic": "ai",
+    "coverage": 21,
+    "score": 32.6,
+    "related": [
+      {
+        "source": "BBC",
+        "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82RUtkY1ZiYkc1aUhsXzJJSWJnTEtmWm9yYXhjdUlRV0U3ZUZjVHQ0MWpNekstT1JfcXZYcllXQktwamg4X3BaVk51bGlONU1qSU56S3RES2pvNjA?oc=5"
+      },
+      {
+        "source": "USA Today",
+        "title": "States sue OpenAI, Google, Meta to stop high risk AI models",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWjU3T0N6bnJtbnFCNmhXdDJ0NHg5NlJmYnM3NWk1eUswNTVCQ2FCeThmWVotdk54aG5jNTZ3N2FUOEdPY0hoMGEza3llMUs0QmlQSm9KVXktV21wbjhkR1NvamZkVTVxeVIyV2VrMnh2VnkxdFRJamZDREVkV0pQSlF4SWQyV3Axdl9zYnJzNGxCVHY2czRuSmZ3?oc=5"
+      },
+      {
+        "source": "Interesting Engineering",
+        "title": "US states sue OpenAI, Google and Anthropic over safety concerns",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObThhSjlGOWJYdVBFcFRaRzg5cGFmdEtoLXpFbE5TY1Z5ZWFidVU3MHg3X2JGYjZGamFONHZObUVDdUxicThsWVNaQmdLd3FZZFVzandka0xseW9SdDRXY1NwWmpGcHRad1llRzZQZzJldHI2LU1ISDVCaW1RVGhnTXo0RQ?oc=5"
+      },
+      {
+        "source": "FOX 10 Phoenix",
+        "title": "Four states sue OpenAI, Anthropic and Google over high-risk AI models",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE42bU5PTVhDX0tiS0pRb2xRbGVaN2FGOFpSdmVTajZkZERsNUI1SU5yZ3JHQ1ZzMm9LZGJwNWVpYS03YjJYOFB5SFBfMlFsNFpMSC0yY1FqdVZIVUt0Z1d6cmhPejNpZ9IBa0FVX3lxTE1ZbkFPTnhTdUFWRlpSQ2pLdlRTc0hBRlRDdzlSQWxnQkxxbzg5b0ZObG1FU05qWmJ2SU92emRYbVVZM3k0SGdoTzhMTVUtVjlrRnZhMWNxTUg0eG4yRm1sYVFOd2oyWXExMi1R?oc=5"
+      },
+      {
+        "source": "Fast Company",
+        "title": "4 states suing Anthropic, OpenAI, Meta, SpaceX, Alphabet over AI safety concerns: Here's what they're demanding",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOGxRdzlsLVFnOVhSeXcxYVpabER1UFlkWUFRVG5oUjcwd19KUVpiOElmSTgyM0JnT2xUb0xfeEhMb29mUDJOeVhXWjBZbFNsOWRVVUUxOGwyWDlXUGlxdmxOeUdOWGpZWmVIV0MxQVVKV3A0WmIxaTNpUEtqYmQzdXlqMUFKT0VoaFJuSHBwcUEtbXlRZ2RUYU5NM2h2NXZ3c3pvd0Nqc0NhWmIzQjJtQlllWlZUNTNjM0JVZUtLclBmUW5KekFILUpXUFN5dw?oc=5"
+      },
+      {
+        "source": "Texas Public Radio | TPR",
+        "title": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOXlHcjNHSjh0UERxbmJIeGg4SEJIS3IxWm5mUkp2Z2lWVEJZZmVDSkh3TlR1ZEVnTzlzeUZ3Qlhuc1dsVnhGYlNsZkFadEFiTVQ1aEZKcHIwV0F0NGpxcVgxQzdoV3EwV2hIaW5nZ2ZQY1JQdEY2cDdZb0QySU9HMkRGQXEyYUN5SHkwSGthcUNfaVdGcld3RUljSUUyZzhqbWZBN09vSXRxS1U1eTNxRy1KWGt6NzB1VzJ6eUNDRDJ5SjZnWmc?oc=5"
+      },
+      {
+        "source": "MacRumors",
+        "title": "Four States Sue OpenAI, Anthropic and More Over 'Catastrophic' AI Risks",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBHYVQ3VjFUcmdiOEdsYU9lb1FRSUh5anVaT0QyeW9xYV9EOHdLcXNpbEdIMmczR1J4T2paNmVTTXZvbW82Z1R3VURURVo1cm5HTWFRTXRsZWRDTkZWWUtfMWEtRXlodDh1b3pNQQ?oc=5"
+      },
+      {
+        "source": "CIO Dive",
+        "title": "4 states sue OpenAI, Anthropic and other AI makers over safety",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQ2VhUXh5eEZ5QlV1dEphNFBaUTA3RElkR1hHM3JqaUlpVnZZUjNVa2Y5Y04yM1pEcTlJRTdOZkVtd2pyeVZmZlJBVUtDUUtkOS15VnpDRThPdG1YOGlBZzhvX1lDc2dPMTFfUVdJclFUYThSRHNYSnVwdFZUWVY0dThn?oc=5"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "ai",
+      "name": "AI Companies & Models",
+      "color": "#7c3aed",
+      "stories": [
+        {
+          "title": "OpenAI Says More Websites Grant Access to ChatGPT AI Agents",
+          "tr": "OpenAI, web sitelerinin ChatGPT yapay zeka ajanlarına erişim yetkisi tanıma oranının yükseldiğini duyurdu.",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSjZ2cUs2TjNicXhhYjhoMTBjTl9pRzNzRm02RVhvZm4zX2dFRExwRGhIWTM4RGk1eU5LREk4enpfTWhsOGlEYUxtM2RLUlJyNU9wYW9Lb2c1T01jNlNLRmRfM1BsQkNFMWJzcUdWQnNRc0ZmMmdmbllqWWpjM1NUcWJTZlpVTmtNNFhkUC1pSzdlelBfOVRIYjNQOEVVeG85RzhCbU1DT2hqN1FkLVpn?oc=5",
+          "source": "Bloomberg",
+          "published": "2026-12-16T19:33:31+00:00",
+          "topic": "ai",
+          "coverage": 2,
+          "score": 18,
+          "related": [
+            {
+              "source": "PYMNTS",
+              "title": "OpenAI Gets More Websites to Permit AI Agent Access",
+              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWXRqbHRVWXRDaTVVaHlqQzR3OXRuaGVCTVY1RDY3aWg2N3BwLXdfLU93SllDV0FaaHJteGY5VktxMENkWlc3Tk04c2UyeVBhT2ZHQjFVTEc5NkstVnZqTXh2cUV2ZVRBNFJHMmFaSnFBU2ttWXUwRGt0RlN5MnFwWFVtRXBCd3RDRmp0S3VyQUVfb0liVGI1cGg5c2VIUkZTOUJqZXNVS3JsX09YN2c?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+          "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+          "tr": "Eski araştırmacılar, OpenAI ve Anthropic'in yoğun ticari rekabet baskısı nedeniyle güvenlik standartlarını esnettiğini iddia etti.",
+          "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+          "source": "TechCrunch",
+          "published": "2026-12-17T00:21:58+00:00",
+          "topic": "ai",
+          "coverage": 2,
+          "score": 15,
+          "related": [
+            {
+              "source": "TechCrunch",
+              "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+              "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPb3BwTW9WMmNRR0d5ZkJyb1o2LTlUTzJTMUlVODdkbnJDRG1VS29FY0RmOFhQZG5rT2FPa2U3YVRWc0NMTGZPWEpBTHUyRDRpSE42NXJKUFJhdUpNeEgxOVU4S2VNcFlMa09URFBsMkRFUnJGZjhXaEo2cG84c2lnOG11cXF1R2ZfamE4SU1zQ0FYLWs2d3FXR25fSVBiZWN6b0x5eUdEdTl3MGx2QWJyTWVFNGdRRlNiUWllMDIzTXAwNUdV?oc=5"
+            },
+            {
+              "source": "Cryptonews.net",
+              "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5MTRFRTR1eEs1UXJxWlR6LW9hODNURjFDaThoSkhyak1LWWVZbmNYRVF2OFRhMzdrcjR2d2dCQ1VoVUhzOTA4cEpaQjNjUG9iWFppanR3?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Google Debuts Gemini Titanium, a Restricted Cybersecurity AI Model Distributed Through Wiz",
+          "tr": "Google, Wiz aracılığıyla dağıtılan ve siber güvenliğe odaklanan kısıtlı modeli Gemini Titanium'u tanıttı.",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeXhhQjFKVUQ0dGtPcklQWndwLWV6TTRTVTFGbUU2X1lBU1NEd05yRzZTSE9iNC02T3JMUy1XYkdhTXZ5Y0N1UmQwX0F0VmFGc2h1UU1ia2ZMeWp6QTFObFAwU0FsSVFoTEIyMFBkZ2w2QjBjMEtTTG5tMzJ6aGVNSmdaeWt0ajA1S3Jjamo1M2YyZzBmV0xEd0ZyVHhsUjg3Q1JqR3lPMmxGUmMwNkt4ejdOZU56MzQ2U3M3SXk5NFljUWhqRjMw?oc=5",
+          "source": "Security Boulevard",
+          "published": "2026-12-17T03:11:15+00:00",
+          "topic": "ai",
+          "coverage": 2,
+          "score": 14,
+          "related": [
+            {
+              "source": "CyberScoop",
+              "title": "Google debuts Titanium, a restricted-access AI model for cyber defense",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZ2RWVVNNZDc3QkFjaWk3NTZGZXJ6a0xwMjE1Q3hXUjFGekF1T3h1U29aN0gtU1JxT0k4XzV1WWNzX3Rfa1E1Qm5fZUxoN1F5UXV4UmMxTmRBTHpSRnA5X0wzWGNSTUZsc3NDaWNBZjZhZDUwTmVIUzhqTU44MWVWTlhvXzJwYXVWRF9HNUo3OA?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "‘Russian roulette with the lives of every resident’: The attorney general who won $25 billion from Meta is going after OpenAI, Google and Anthropic",
+          "tr": "Meta'dan 25 milyar dolar tazminat kazanan başsavcı, yapay zekanın kontrolsüz risklerine karşı OpenAI, Google ve Anthropic'in peşine düşüyor.",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZ1FXSzNyRTk2SmR5aXdxVHQzd2hqUzBfWTMteF9oWUxFd1duTzhuWUMtY0xBX0NyZ0dtRnZKbTBTSEFCcjFaUFh6Rk9pOGJCM1dleUJ3SFM2Uk5ZOHpvZy1DSWJLejFJdmFIRW5xZlZKa0tSWk10V01oVnp4SzFhU0tkNktfYU1aUkZBei11XzlWaEtIUUxLU2xpSzNONnRyMVJ0R0dLYlQ?oc=5",
+          "source": "Fortune",
+          "published": "2026-12-16T22:01:00+00:00",
+          "topic": "ai",
+          "coverage": 2,
+          "score": 13,
+          "related": [
+            {
+              "source": "Tech Policy Press",
+              "title": "Who Got What, and Why, in Meta’s Settlement with State Attorneys General",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWjhPam85VVI5SG5iN1AxeDBJQV96Sms1M1RBVVdSUDVzcndJcjNlenk2WlMxM1Q3TnlYLUw1U2lacUs2eGktVVFRMGtYUEIyRDQxdjNsRW55eU1XREdQdU1WcU1SdmJYVFJQckNESzA3ZjBqUDRNcjVLVkxUbC03WXpWM3g4Y0U4TWNNMnYwNFVZZTh1RjI3Y3llQXdsdWlP?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chips",
+      "name": "Chips & US–China",
+      "color": "#0891b2",
+      "stories": [
+        {
+          "title": "Watch Anthropic Seeks $17 Billion For Nvidia Chips: Sources",
+          "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+          "tr": "Anthropic'in Nvidia çipleri için 17 milyar dolar aradığı belirtilirken, Nvidia CEO'su Jensen Huang'ın istifası ve göreve iadesi sonrasındaki gelişmeler yakından izleniyor.",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQVNmeEc4UUpvczEyRnVZUDY4SHdvU2VRbFg1ZTZXMWRCWm9jTTc0UTlrSDRRSkE1Z0M4NlItVllWS2dReDFCM3RkaDJ0V0JhZWRMQlhES3FwNlJFMl9scXJKWVMxX3E3RlpjeW1LdFZMMlN6R0VfY25BX09hbWFLa2lzY1E3VXBpR0VMeXhYNGN6RUNDWXJFaXM1Yml0enZXWGx0UlZqWTBxdw?oc=5",
+          "source": "Bloomberg",
+          "published": "2026-12-17T00:00:00+00:00",
+          "topic": "chips",
+          "coverage": 6,
+          "score": 25.3,
+          "related": [
+            {
+              "source": "Reuters",
+              "title": "Anthropic in talks for $17 billion financing to buy Nvidia chips, source says",
+              "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY1VaeFg4RjUwaDBiQ3I1TTl2VGFXNzh0enBhbk03Vm1EUEFIcXkxazE5aG5xNnN2VmkxY19mOGh6MHVJdjU1T08wckpVek1sQ3ZHb1pWUG0xdDZPYTFMMWMyNU90MldvTHZsMFJ2b2k2VTQwc3pELUh5M3VyQTh4TWE2V2FMSjQ3a2RCYjRxTVR5UzZwU1lHYkJTNnFzNGxrTUR2SDBkTXZkekJoYnJ4MjF5aDZRUmJBaklWa2FZTnRFRjJrcHg4a3NGZS1FdDJrN1E?oc=5"
+            },
+            {
+              "source": "New York Post",
+              "title": "Anthropic in talks to raise $17B in debt financing to buy Nvidia chips in wake of Jensen Huang scandal: report",
+              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSFBZQ2lvdmNxVDVRZngzRVRUeVM1LXBWZTFWMGlQU0JfV0M1bWFiRVJDLUg3ZFN1VGtnMURZN3dCeGFyaDRFX1VMVk9GVXFMbW1pZ2p1ODVNMFp4cjB0RmNrc0JBUWZscnFsVTZWRktPUExNYV9neW8xSk03TEFQeC1BUHE5ZnRuOFhjNTFUUTBXVUVhclE?oc=5"
+            },
+            {
+              "source": "investingLive",
+              "title": "Nvidia eyes $17 billion Anthropic chip deal, but the stock is still below key levels",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUWY4WkpSbm4wRFM5YTdvOG5WUjVTRkx4UFRSTkJKSXNMdG43bmNDblcyaWQxemFKdDlCY2dkd3RFd1dnU3owV1dqVXlLNUZKaGhuTWdGQjBVanZqZ2Q0VTdMN3NEQk1FSUpBS2Zqdk1zNlV0ZW43ODl5NHNCRk5YQjFyTlRCWFJlZjJNTG4zRlcxbnowTkYtb3F2Ynhkd2RidTA5RnFIcW9wT0JvekFFS01yS2pndTQ?oc=5"
+            },
+            {
+              "source": "Yahoo Finance",
+              "title": "Anthropic in talks to buy $17 billion in Nvidia chips",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZjJlRTVOclVzUnZESXpPbDhodk5kUEFEcDJRWHFCUmRKODBVdmhKN055T25jU3M5NXdfNE5MalJveDNGeHJlRXVEWURnMC05cS1Od3dmeWFuN1FsS3JVZk1TUTVrMU1mei11MnB4S0lFc2JUSFh4ZERWXzZNcWl3S0ZKb2RhU2NVMjgtaWhfREV5VEdJQVlBOWVOcVA0NlIxYzdBZEpUd1VsZ19ybXhOSF9nZlJQZTQ?oc=5"
+            },
+            {
+              "source": "Bloomberg",
+              "title": "Goldman, Apollo Weigh $17 Billion Chip Debt Deal for Anthropic",
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbks0TkZ0cE5QYUxTcFVxbTNPSkU3OFdkYnBZRERNTzZfUnBnbzdCWmFFckRGcm5PeS1fV0k2TldDcjhXck9BNEpyVndGeDRmb2o4QzhrUHhyV1o3MmxPM2FmeDFNOGVqWU5sV3ZXU1NJdndsYjVveDcxNVRnMFZtVmNTdm5KTjEtNnZjTjdmcVhIdzJUZXBHQmZIODNvN2liRnE1QlpaMXZTTWRKdGxHag?oc=5"
+            },
+            {
+              "source": "TechCrunch",
+              "title": "The unfolding Jensen Huang scandal: a timeline",
+              "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/"
+            }
+          ]
+        },
+        {
+          "title": "Texas Flexes Its Computer Chip Muscle With TSMC and Samsung Expansion",
+          "summary": "The planned facilities are the latest milestones in a long-running effort to move more semiconductor manufacturing into the United States.",
+          "tr": "Teksas eyaleti, TSMC ve Samsung yatırımlarını genişleterek ABD içindeki yarı iletken üretim kapasitesini artırma adımlarını güçlendiriyor.",
+          "url": "https://www.nytimes.com/2026/12/16/technology/texas-chip-factory-tsmc-samsung.html",
+          "source": "The New York Times",
+          "published": "2026-12-16T22:37:16+00:00",
+          "topic": "chips",
+          "coverage": 1,
+          "score": 13,
+          "related": []
+        },
+        {
+          "title": "Cut Off From Nvidia, China’s A.I. Companies Fear Becoming ‘Cannon Fodder’",
+          "summary": "With domestic chip design and manufacture falling short, businesspeople in China lament new U.S. restrictions on exporting chips.",
+          "tr": "Nvidia çiplerinden mahrum kalan Çinli yapay zeka firmaları, yerli üretimin yetersiz kalması nedeniyle ABD kısıtlamaları karşısında geride kalmaktan endişeleniyor.",
+          "url": "https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html",
+          "source": "The New York Times",
+          "published": "2026-12-17T02:54:58+00:00",
+          "topic": "chips",
+          "coverage": 1,
+          "score": 12,
+          "related": []
+        },
+        {
+          "title": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
+          "summary": "Nvidia is already facing questions from Congress about the distribution and sales of its AI chips in the wake of the Jensen Huang scandal.",
+          "tr": "Kaliforniya'da çalınan tırlarda 200 milyon dolarlık Nvidia çipi ele geçirilirken, şirketin çip dağıtımı üzerindeki Kongre baskısı devam ediyor.",
+          "url": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
+          "source": "CNBC",
+          "published": "2026-12-16T23:11:24+00:00",
+          "topic": "chips",
+          "coverage": 1,
+          "score": 11,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "Markets & Big Tech",
+      "color": "#16a34a",
+      "stories": [
+        {
+          "title": "US stocks rally, powered by tech shares",
+          "tr": "ABD borsaları, teknoloji hisselerine gelen güçlü alımlarla toparlanarak yükselişe geçti.",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObWJZSE1KUmZuVF9nclFsaDZkZHFESThiVjg5VXBseHIyVmVSTlFUd1ZSRHZ1V0RZaTYzRzFyYldxMEJiX1NjZE9RRXk3SFY3YmE4MUwtSGZfdVk5TmYxaG1qQ0VFNEJ4Y3FjMDlNNnRGNExFT1pFQWRqYkR1dGJZVVBMUl9ja3NyOVBvTy1IYVUzdVlFLVd0aA?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-17T00:14:49+00:00",
+          "topic": "markets",
+          "coverage": 6,
+          "score": 25.3,
+          "related": [
+            {
+              "source": "Bloomberg",
+              "title": "US Stocks Soar as Improved AI Sentiment Boosts Tech Shares",
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLVE4WGJUY0Z4bFQ5NlF3TkExSUZ4VnRhdVp3bHE5SGNULUFUV3VVRjNHSVdtQkZyZWpEV1pJTkh1WEJTZExMZEtSa1BSazhZWlZ5cUl6LUVFeENvaUNmZ1NBcHFybGs4NDZBQmhqLVBJbEV0bTZEdjBvSTZlQUE2OVczNS0tOUtjLXVTckRXaUhsa3ZUVkdMcW8zSjNWbFpRc1JWLS1wQnA2LThpQ21QVg?oc=5"
+            },
+            {
+              "source": "NDTV Profit",
+              "title": "Wall Street Highlights: S&P 500, Nasdaq Soar As Improved AI Sentiment Boosts Tech Shares",
+              "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRnh2b2xxcVVING5zQVYxVVpmTTZvTkxqM1pBc0xITy0ySi1aakxuV3lfX2RFTFljNlZmQm0wcm9ZWTNMeVFEWklJYXVCRkJtS05zZFZESFNBZUFSN3RhdFo5WElJOXNUZzJCV0E4Z2tWMHRSZlcybVRvalZtY0l5TjRoeGg0TWZRZlViTHUxN1hrQUVMYUpubG1xNjZWVk42aVpFeG9nRFN4eFRQOWl4Z2FEMDJNclN0MHg5bUlScHl5eG5Lb1k0MXh3LS1hQ2c?oc=5"
+            },
+            {
+              "source": "Yahoo Finance",
+              "title": "US stocks rally, powered by tech shares",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaEQzR19LWDJER3ljZUV5MG1lYnZxOHRFZDZhaUQtRGJyVDlncDIxeWVFZWhLX29xTTdUUy1KdUFuLW9oQndCSjJqRm55NmtST1lzVm5ZUUgxM1Vxb3Y1R29ONlRaWDlLMzVTTVduOGZ3OHRtbUNULXdJVVFRUmFMSFRNaGdJRGxPcVBNb09KOGRzYTA?oc=5"
+            },
+            {
+              "source": "WSJ",
+              "title": "U.S. Stocks Rise as Tech Bounces Back",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVDJyU3dWTGtXUjNRYVhmSXdUMGotOE9sNTBUU0lvM2FoWUZjYk1KTjB0Q1NNdlBwdTNfVG9NcEtpSXpMOV80LTE1S2JZUzdGOUFCclFkRnFfNFF2UmV0MTZCTHlRRlVkSFRtOERmcTh1U0oxd2ZCYXVZU2tiYzlzVThhSkIzOEhBOWJaMWhiTUIwOUpxR0pMcldzcFpZMTh4R1V2M21FN2t2aEVNQnM0UXlR?oc=5"
+            },
+            {
+              "source": "Upstox",
+              "title": "US markets open mixed: NASDAQ and S&P 500 rise, led by tech stocks; Dow Jones dips 100 points",
+              "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOeWl4ZFpacU9GekNuMTA0T2NjT3lRa0dTbjZ4X1JVS1pnYW5uSW9FeFN5N3NZYXdpZGNUVUdfMFIzajJsbGpKdlpzeGt6SExsbV9tcWpmYjNSSFZSaDdvX2NEMzRLNkxpdVN2N2ozN3ZIRVRsZE1sTEc3OUdkYy05T0dCUnFyQ2FiQVYwRUh3bXVIa0Z3eV9tLV9hcVJFYkZtZkNSMVNDVTRaYms5S0V6NGN2ZzZHVk04cHN2NFQtNGU2am9Lak5kUlozZHhxakVnRzlaQWxNeHJZZFNzVkdORF9GNWh5RkFnNWxiRw?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Dow, S&P 500, Nasdaq Futures Edge Higher Overnight After Tech-Led Rebound — BB, LEN, JBL, SCHW, SNDK, LEN In Focus",
+          "tr": "Teknoloji öncülüğündeki toparlanmanın ardından ABD vadeli endeksleri gece seansında sınırlı yükseliş gösterdi.",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNcUhyUHpxMm5CUVc4SkIyYzZfbEh5LVZIdkZMNVZfSkQtNTdfR2JDRC03V1cxVmd0SGh2aWNSUndjb0otc2w4ckNuUXNjX0JwNElDYnZWMzA1cGNFNWlOb3E4VFh3SVFtUDk2UXV0MFlLMzVGTTNqUWNXVnFURjBsTmo1d0JOeFlLcnhIX0tQU2pIQWxKUVoxc3h2WXRQaXktcmRIenVpRmRXOG1EY1NPV1I0UTE0X0ZZMXZDVy03R1VZcWxCZThfYlJyWmtsWXBQVTJyV1praXFMLTNScThLNTZ2N2tkYVNBblQxVHAwSTFlUExya2hGRml3?oc=5",
+          "source": "TradingView",
+          "published": "2026-12-17T03:44:00+00:00",
+          "topic": "markets",
+          "coverage": 3,
+          "score": 14.3,
+          "related": [
+            {
+              "source": "StreetInsider",
+              "title": "S&P 500, Nasdaq climb as rebound in chips leads tech higher",
+              "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYmdNNVJjNW1UYzVMZm1oR3FQN0pjT2R1QjJfYkxhRS1mU1RqcW9LZk1Scjd3bUFQVFFyUGJyaEtEMG51eGVKSjdRbUN4V3BBRjJLS3N5bTlvaF9rY3oxYlIzRXZBOEtIaWRxRVk1MjU1STRoNGhGOXFVRVBjd0JWZUdRY3RfWjctcUpEcy14YTVFQ2pVTUZsdVF6RVZRd2hYc3JDb0s0OHhJbFhOYlVqekVoQldQa0xZdS1UZQ?oc=5"
+            },
+            {
+              "source": "TradingView",
+              "title": "S&P 500, Nasdaq climb as rebound in chips leads tech higher",
+              "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPOGRmRmI5cHBWdzFrVHp4OUJIeG9rMXo1eHZuU3JYSGVMdVBtTGJSd2ROMjF4U183dHRuYXVjOGphM1hsa3dEb3pPdkl3TDY1ckxvQW9oWnV1WnZ0NDI5N2hBQm1RMXFxQUN3QTBDUDBuU3BPeHBKRmJmNzVKRFc3bnEtcF9Cd2FPUmRYWV9LNkxEWFN1WEtjWXI0UVJFYVF5Y28xem1uOWMxOGxVSS1RdkNKMW9DMm52MVNMRGVpVnNHYVVLZDFB?oc=5"
+            },
+            {
+              "source": "KLSE Screener",
+              "title": "S&P 500, Nasdaq climb as rebound in chips leads tech higher",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOV1B2alA1cEpSQnN5Sk1Xa2V5a3RRMF9jZ3NmcEpsZ2pJSVlBVjdSMlFnZXhkSEJNV0lrcENzVDNXR2Q2YzZqbFJlU2ZPZ3lPNnZrcklIcTYxQ0tUelREVmFmTG9DUFNHcGZidDhmMXpNOU1sUzVCXzRHOXo1NTdRdjl3ekc5MkRlSUQ0Q0U5dnNETEJ1ZXJIWHBlOXZncEQtUmdjQ0k5SDQyMVc2?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Nasdaq 100: Nvidia and Micron Lead Tech Stocks Higher After Sell-Off",
+          "tr": "Nvidia ve Micron hisselerinin toparlanması, son satış dalgasının ardından Nasdaq 100 endeksini yukarı taşıdı.",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMjJrM0Fna1ZoWEdsZTNqRVUyNEp3MWtQUlJpQTR0QllHb2FFN1NpelM4Z0tqaDVXRDZyV1BsREJ5WllZS2wxd3hxN3VTQW9nU00xQkFsX3ZlcUkzTkVWWFpaT1pvMVBXUXhTbWRiSzAyV05weThlMEw4UmdQUGszWVM0NFhTdENxeHUzZUFaUFRCNU5IWTFJTTZ0ZzNJZEd1N2t5NmJ6WnVTNkZ0TnlUZU1wQQ?oc=5",
+          "source": "FXEmpire",
+          "published": "2026-12-16T15:07:55+00:00",
+          "topic": "markets",
+          "coverage": 2,
+          "score": 13,
+          "related": [
+            {
+              "source": "Invezz",
+              "title": "Nasdaq opens higher as Nvidia, Micron lead tech stock recovery on Wall Street",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcTRGRFlBMjUyY1VRTU55djduV3JUaWFvSlFYMGF1MGFlYUc5OVQzSHo2M2QxdUVxaHplcWZGdXJCWHA4OGMycjFhdTVZdkRtSkRGVnVFbXhHWkl2Tnc5TEc3b1JseVdwM1ZlU3VNWktWUkVIWjhxc2ttRFVxMHV2NlJpUVZTQ2JhMS1FY2JLYzNaQUJMTU82TGZ4dGN2SnlPYVJiXzhFX1d3VU9aU2lXbkdn?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Uber snaps record losing streak as robotaxi pressure drags on the stock",
+          "summary": "A string of analysts have downgraded Uber in recent days, citing pressure from robotaxi players Waymo and Tesla.",
+          "tr": "Uber, Waymo ve Tesla kaynaklı robotaksi rekabetine rağmen hisselerindeki rekor düşüş serisini kırmayı başardı.",
+          "url": "https://www.cnbc.com/2026/12/16/uber-stock-robotaxi-pressures.html",
+          "source": "CNBC",
+          "published": "2026-12-16T22:45:46+00:00",
+          "topic": "markets",
+          "coverage": 2,
+          "score": 11,
+          "related": [
+            {
+              "source": "Schaeffer's Investment Research",
+              "title": "Dow Snaps Losing Streak as Tech Powers Nasdaq",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeEVrbWpsV2xGR2NRTTEyalJHcUp0R1F0TjU0VW5mZklWOUxtM2NNd1NNUFRMOVY1YXdrV2pURnEyejRtU0UxanozYzNJRFFjQ3FqVUlUVVRXakVIVHcyLXljQl9veDZBTlhxRXlrMHNqX2VKUWZQQVB3Yy1vOFBqdm1YMmtvcHcyaHpfTDBHWmZ4UVRIX1JzVlFubU51Z2h1MTQ3Q0xINUZiUQ?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "software",
+      "name": "Software & Developers",
+      "color": "#2563eb",
+      "stories": [
+        {
+          "title": "Security through obscurity is over: All software must now be open source",
+          "tr": "Güvenliğin gizlilik yoluyla sağlanamayacağını savunan analiz, gelecekte tüm yazılımların açık kaynak kodlu olması gerektiğini vurguluyor.",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWWtBWW1wVVlpLU1aSEFzUVF6ODZQMkI0ZHdYalNGeVRxakNjSTJMRjlwZE1Pemo0M1BRQUNRT2dwSHdQckpKb0p4WVBCUWxPMEt3R04xeDM3NmQwTWtqT2dtMWNMREp5MGt3NVhNUHR6ZnA4SGpwUU5xM1plOExld2ZMdkRvU0ZFZGpZOUQ1eVQ1blJheE1naTdJOEM2aXpTQjQ1RTVNVWwyV2xCV0NWQlNPY1Z3M2pfc2NLQjVBVzBVMV9OOFE?oc=5",
+          "source": "The Register",
+          "published": "2026-12-16T08:32:00+00:00",
+          "topic": "software",
+          "coverage": 4,
+          "score": 17,
+          "related": [
+            {
+              "source": "Superpower Daily",
+              "title": "Replit buys Cline while pledging to keep the AI coding agent open source",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPa1VpWHNaUGlkcDAxUzVBYTlrRHBxYXlGNTlDelBrYU00S05JNkJZazNMTnN4WWF3Z1BKQU14dzRjcmJpYlNqeE9icXU5VlczLTFrdzlLaVBNdl9yYVJfcW5uZzNlTXNSeXBoVENENEd6QnN0cXlET2dWaTJNeVBMZVZtcWFUOC1YWWt5OXp3dzJXb18takRNWVpMeE9sclBLWUhrdkdTNDRQQQ?oc=5"
+            },
+            {
+              "source": "Help Net Security",
+              "title": "0security: Open-source AI security agents",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSDAtcmFOTi1EemVGSzlEXzI0OTlLVklacUtYYV9uWDNZejZhQUNFdHpjRFJibzk4Rnl5WGt2bVBKbzBicGNjb1hzVmswa3NwUEhXcjFpNVRGUzc4YzVjbGltNlZONEUzS3lXUHNEcEx3MFgwSkVCeFJBelJqSExsc2ltZ0hDVUx0alVQaA?oc=5"
+            },
+            {
+              "source": "SC Media",
+              "title": "The shift toward open-source software as a security necessity",
+              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPN2NTQmhFN3Z3UjJWclk4cjF5amFEeElfSXFnOWdFVE5oLXRxejVWdlRyVXNBLW84eG9KSDEybEF5d0stOFpPMGExR2c1SVg1U2piTEJyV2kxcEdVejNkWld6Rk1YT2diVUsxUlNQdjNwWl81RFpKODNmZHJTUENUTVZ2VjZLWldiUmVfdnpBVFBPb1lFRXc?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Broad industry alliance unveils open-source software for smart vehicles",
+          "tr": "Geniş kapsamlı bir otomotiv ve teknoloji ittifakı, akıllı araçlar için geliştirdikleri açık kaynaklı yazılımı duyurdu.",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUGp3dWV6SjJocFRxQWNCcUZUT052T0Q1UkNYbWFZMGJlQzZyQ3FNNjVGR0FnSU5jWUV3bHNRZkxpcW9yZGJYY3FIS25obWJOQ1U0YU9KZkYweVRnRGVjRjV0ZGVJOVdGTUN1bFBnX0pJOG9vSE1VTUMzd0hxd0xfV3RHaVpQTzhLUV9ZSHhXekNhS2RJQVJ6cXBWTkRkdlhFRUR4dmFmdTVZWVhBN3c?oc=5",
+          "source": "electrive",
+          "published": "2026-12-16T15:23:19+00:00",
+          "topic": "software",
+          "coverage": 2,
+          "score": 8,
+          "related": [
+            {
+              "source": "Mashable SEA",
+              "title": "Meta unveils 'new industry standard for teens'",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPU0RNaVg3OWNWX1NLYnFYOG5oWHU5RER6UzJEZGliUTdHSWs4OTFKeTdVUUlKSmZBN00yUlRDdWpUVGdWTGhUYjZXd3FQWGs1TTEtYWlvUHJCdVkzWWpYRTA3X2xvTS1TMzd6bjEwZmlYS0lDRnM4TTIyblpmSEpfWkhJSTBLQldOMmM2ZTRSZXl5UGs?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "name": "Security",
+      "color": "#dc2626",
+      "stories": [
+        {
+          "title": "How to Protect Your Private Information From Hackers",
+          "summary": "You can’t prevent data breaches, but you can try to limit your exposure.",
+          "tr": "Veri ihlallerinin tamamen önlenemeyeceği, ancak kullanıcıların dijital maruziyet ve risklerini en aza indirebileceği belirtiliyor.",
+          "url": "https://www.nytimes.com/2026/12/16/technology/personaltech/passwords-digital-security-tips.html",
+          "source": "The New York Times",
+          "published": "2026-12-16T16:11:03+00:00",
+          "topic": "security",
+          "coverage": 1,
+          "score": 8,
+          "related": []
+        },
+        {
+          "title": "Australian retail giant Woolworths says hacked websites will be down until next year",
+          "summary": "Dozens of Australian organisations have been hit by cyber-security incidents in recent weeks.",
+          "tr": "Avustralyalı perakende devi Woolworths, siber saldırı sonrası çöken sistemlerinin gelecek yıla kadar kapalı kalacağını bildirdi.",
+          "url": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-16T07:42:40+00:00",
+          "topic": "security",
+          "coverage": 1,
+          "score": 8,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "policy",
+      "name": "Regulation & Policy",
+      "color": "#d97706",
+      "stories": [
+        {
+          "title": "Google to pay US$1 billion, let schools opt out of AI mode in US settlement",
+          "summary": "Alphabet’s Google has agreed to pay US$1 billion and let parents and schools use its online search engine without AI mode to settle claims by the US Federal Trade Commission, court documents filed on Wednesday showed. Google came under fire this year when it announced it would turn off AI tools by default on school accounts, but provided no way for schools to turn off the AI chatbot interface embedded in its search engine. The settlement responds to a wave ‌of criticism from parents and schools...",
+          "tr": "Google, FTC iddialarını uzlaşmayla çözmek için 1 milyar dolar ödemeyi ve okulların arama motorunu yapay zeka modu olmadan kullanabilmesine izin vermeyi kabul etti.",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378384/google-pay-us1-billion-let-schools-opt-out-ai-mode-us-settlement",
+          "source": "South China Morning Post",
+          "published": "2026-12-16T20:13:58+00:00",
+          "topic": "policy",
+          "coverage": 8,
+          "score": 18,
+          "related": [
+            {
+              "source": "Japan Today",
+              "title": "Google says it will let schools using its search tool opt out of AI following a $1 bil settlement",
+              "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOS0Ywa1BkOEQ3eEdqUWRsMGdpN285c2FoY3p2bTZ0MGRRUHkyY2JyamhiYUx4MVdILThhY0NHMWNyTjVFaW5LdVZlNFdobzhrc1hDVVAyUU9DX2pJbTAxRzN2SF9mai1rY0M4bVFiT05TUVpISkIwck9VVGFJUXFJMFViR0xYWEl0ZVV0Q2FyRFlBYWN1ZklsWTZpVTRqaWNsdEYtY3V2U2RFY3NCRXBQem02QzVoTTlKRW5UU1F3bkV2bWZFazdhd0hnUlBIVExaWXNMYmVBMHY2X3d4c0NURTRtZzQtZXpvS1E?oc=5"
+            },
+            {
+              "source": "Tech Xplore",
+              "title": "Google says it will let schools using its search tool opt out of AI following a $1B settlement",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5pazlQWXJkN3EwUFlaalpkYkdzMG8yWDBBTU9OdTFmUVNaZmFpRTFmRFkzT1JQV3otam83WW01cUZtMUZGM1ZYYWFQajJrdVFzVnVSZWozMm9KYV9HTHRFa0ExZjZ3QnlMQi1ya21HR2czM2E4S3c?oc=5"
+            },
+            {
+              "source": "Yahoo Finance",
+              "title": "Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaWowZDEyLXlpcDJHUXhLdmFNUTViVUlxdmlodlBoR21ETTNmc0k5ZmVlRVVNY2E4M2hqMVpEcFpLU3NHbzdhR0luRDQ5V2JjaFhELUFvT19YTDZGQmM1N1g3WU9NbFZZNTdfa0xIWnA0Nmd5amlzd0ltdW1BdTFHbVNrcFF3Uzg4VzBJUzkwVHNKV1FmM2lRNFB3?oc=5"
+            },
+            {
+              "source": "TechCrunch",
+              "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+              "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
+            },
+            {
+              "source": "BBC",
+              "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+              "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "Al Jazeera",
+              "title": "Google agrees to $1bn settlement over AI use in schools",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQM1JjYl9UNGhlNURzRkdza0xCYngwVmp5Rm1Od3dyZDMzcllSb2JZVDZVWXhPRndoVHRkTUt2d1A2SkV5X3drRkFJN2NQcUdfZ2JoZlVXTmhuV0RwN0lBS09GWm0tLXhLaE15aERhajRCdE16cFRkYjRNVkx3dktTY08yZUR3azN1YlJ6aW5nYUVfSUtUQVlKRnc4eWlKc25w0gGmAUFVX3lxTE80ZGFHN0hCWG45Tk82OWJTekZKWXR3VWJ4OUNXSXRpZUZaQVBMRVZFcTdpejFBUFQyQWNXMFVCN0dZYmpIanp1Nnp1aUIzMWlONWI0WmNUVlo3WE9CTGNGNVNYMHRYdHlHOG1kR2JqMElfNkxrVjJ1U3pXUDYzQUtCbmtiR3YwLXJkellsUmY5b1pkNENjUjRGWEN2d3o5S0pES2JleFE?oc=5"
+            },
+            {
+              "source": "The Verge",
+              "title": "Google scraps plan to force schools to allow AI summaries to use search",
+              "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc"
+            }
+          ]
+        },
+        {
+          "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+          "summary": "It comes as Microsoft boss Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
+          "tr": "Siber saldırı risklerinin arttığı bir dönemde Microsoft ve Amazon, Trump yönetiminin yapay zeka paktına katıldı.",
+          "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-17T03:28:01+00:00",
+          "topic": "policy",
+          "coverage": 3,
+          "score": 14.3,
+          "related": [
+            {
+              "source": "CNBC",
+              "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
+              "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html"
+            },
+            {
+              "source": "Yahoo Finance",
+              "title": "Amazon, Microsoft Join Google, Meta In Trump’s AI Safety Pact: What It Means For Big Tech",
+              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbm1wMjBPTWM2WXprLWdhQzNBUE5pTW4wX3VNVnpDaFB2bl9HQzg1LXVMdzFKZnBWUkVjM1VSU0JMR2lUSGFiTlR2S19CdjNBWG5ETlJ1eHRGd2N2RmhlWnl4Y19ZVGllQ1lROFBYM0ZwT1pZanVGejl5eXhOT2gyUlFzc2ZSSzZ3V2hqaEV5UmJtYjFyWlozUE91OVc4UQ?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "$1,300 VR Glasses, Ray-Ban Smart Glasses and AI-Powered Wearables: The Best Meta Tech Launching in 2027",
+          "tr": "Meta'nın 2027 yılında piyasaya sürmeyi planladığı sanal gerçeklik başlığı, Ray-Ban akıllı gözlükleri ve yapay zeka giyilebilir cihazları detaylandırıldı.",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9wTUl6ZkZxMk5WNUg3cWg4R0F1UFY5aTZmWkxhUEpwTGNNRjU1aGdHMWxuMkszUzB1cnFkWUlvSEtpLXNmNlpWRWhpRTVBY18zLVI4?oc=5",
+          "source": "شبكة تواصل الإخبارية",
+          "published": "2026-12-16T19:16:34+00:00",
+          "topic": "policy",
+          "coverage": 2,
+          "score": 8,
+          "related": [
+            {
+              "source": "Variety",
+              "title": "$1,300 VR Glasses, Ray-Ban Smart Glasses and AI-Powered Wearables: The Best Meta Tech Launching in 2027",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOVJHVGZGNjdFNnRhOHFvb0pPRXRPWVpJVGktcWc2MEJXRXVzZHRLdzBrN1FhaHBJQUlzNXFELUM4emUzbDItdUxLNTZtdmN1ZzYtUmVCb0JKa3lNR3EwUGJOMjF1cUxPcFpjZzRIMUhLUU1pdzJTTTVFTlVxNVdBUEJXalFVenJmSm9vclpXUVk3dVJL?oc=5"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "slew",
+      "partOfSpeech": "noun",
+      "meaningEn": "a large number or quantity of something",
+      "meaningTr": "çok sayıda, bir dizi",
+      "example": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
+      "storyUrl": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "word": "undermine",
+      "partOfSpeech": "verb",
+      "meaningEn": "to gradually weaken or destroy someone or something",
+      "meaningTr": "baltalamak, zayıflatmak",
+      "example": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety…",
+      "storyUrl": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+    },
+    {
+      "word": "lament",
+      "partOfSpeech": "verb",
+      "meaningEn": "to express great sadness, regret, or dissatisfaction about something",
+      "meaningTr": "yakınmak, hayıflanmak",
+      "example": "With domestic chip design and manufacture falling short, businesspeople in China lament new U.S. restrictions on exporting chips.",
+      "storyUrl": "https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html"
+    },
+    {
+      "word": "scrutiny",
+      "partOfSpeech": "noun",
+      "meaningEn": "careful and detailed examination or inspection",
+      "meaningTr": "yakın inceleme, detaylı denetim",
+      "example": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
+      "storyUrl": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "word": "exposure",
+      "partOfSpeech": "noun",
+      "meaningEn": "the state of being vulnerable or unprotected from risk or harm",
+      "meaningTr": "maruz kalma, risk açıklığı",
+      "example": "You can’t prevent data breaches, but you can try to limit your exposure.",
+      "storyUrl": "https://www.nytimes.com/2026/12/16/technology/personaltech/passwords-digital-security-tips.html"
+    }
+  ]
+}

@@ -1,7 +1,21 @@
 {
   "version": 1,
-  "updated": "2026-12-16T04:06:01.4256364+00:00",
+  "updated": "2026-12-17T04:04:51.7893149+00:00",
   "days": [
+    {
+      "date": "2026-12-17",
+      "stories": 20,
+      "headline": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+      "topic": "ai",
+      "topics": [
+        "ai",
+        "chips",
+        "markets",
+        "software",
+        "security",
+        "policy"
+      ]
+    },
     {
       "date": "2026-12-16",
       "stories": 20,
