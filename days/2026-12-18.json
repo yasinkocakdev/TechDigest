@@ -1,0 +1,515 @@
+{
+  "version": 1,
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T04:01:35.0529547+00:00",
+  "model": "gemini-3.7-flash",
+  "stats": {
+    "fetched": 292,
+    "stories": 20,
+    "sources": 63,
+    "feeds": 11,
+    "feedsFailed": 3
+  },
+  "headline": {
+    "title": "Stocks surge, Nasdaq leaps more than 4% as tech powers rally",
+    "tr": "Teknoloji hisselerinin öncülüğünde yükselen piyasalarda Nasdaq endeksi yüzde 4'ten fazla değer kazandı. Bu gelişme, borsalarda güçlü bir toparlanma dalgası yarattı.",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTg2ZmNGOVJIOHk1N1VlZ19kc0FnX2N4d0ozU0JQMUY1eHA3TDgwa2hTRjhLeDA1NE1lcXVaZmp4MGV5Tm5Ya0NoU0dsd3ZOSHZxNFZ6S1Vpc25oeEx3Qm05Z3FWWi0xYUR3Q0F3UU56OFY2azY0WFg1dlBaMHhnZExFSHZYVENMc204YnNLYnBaVHJUdTNSUWdBaW1hd3pibHFwTVYyWVNyTWs?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-18T00:17:31+00:00",
+    "topic": "markets",
+    "coverage": 26,
+    "score": 33.8,
+    "related": [
+      {
+        "source": "Reuters",
+        "title": "Stocks surge, Nasdaq jumps about 4% as tech powers rally",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB3N3AyVlJYRWhna2Iwd0didFBfQ3R4alMzdUViUEdQX0d0UGl6MkpuVl9UUUZQMm5hYmhONkIzam5NcHI1aU5oM0RORk9OWHFrNGNEVENkMk5RTlhPb2dGS19uazB3S2M?oc=5"
+      },
+      {
+        "source": "Malay Mail",
+        "title": "Tech stocks ‘go bananas’: Nvidia surges nearly 12pc, Nasdaq jumps more than 4pc",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPN2ZlYVNCd0tnczVpc1NoWFJnWm1qbVA1WGFvY1ZGNWY0bGtjN0wtWFZRbGphUS1lNDlNLS02MzNxQTRyMXlsMXpFU1RuV1IzdndYMklFM0V3RzZEQzJzc1BWeHAzakNNdlR4WTFMX29fX0tSQzRKa1VLZmtJQ3R4enJrZnhxdnpMa3dCRHVFNUh5MVFXYTlLcE5lU0NfejVCTWQ2ZFBwdWZEaGJZekd1SHpGMlZIVTlXRXgwdlhnLURCTERtWnQyODV30gHPAUFVX3lxTFBJcktCU1YzSERSZWZyaS1GNTNsdEJDTWFfTWk1VFNrMnhsMmdKMUJWRDI0Q3F0U0FTMl9Oam5IQ2NWc1pWNnNYVU0tNjZ4bDlCc09PaXpmZXdTcW5iWHk3ZzJYZEZKUjBsZHJlZTNlc1MyWHhFR3FMQThxMmtkMjVuc1JHX2RXS2xlWjlPYk9ZQ0dOX2hZaHd1Q1ljT2haSEI1UmcyWjdCSWlCUzdLN3FWM3RKcTRVLUphNld0d0tXRGNMXzBtRjdVYlliOF85cw?oc=5"
+      },
+      {
+        "source": "KLSE Screener",
+        "title": "Nasdaq jumps over 4% as tech leads rally",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUVpZZkRHYTJWY0g1TXUzWExKWHhzc25FSHhtSXNybmhHQ0l4ODlubjRBY3hHQ2E3YldUek9HbUxHaWNISnRsb1dTWkFCbjZFLXVLMER2QzVYV3daUlBzUDVXOW9HamZzWjV6YnBVZlgzb28ySXR5VmZhdW9TYzN0bUZFUUNpbi0zX3JJLXE4ZFAxc1k?oc=5"
+      },
+      {
+        "source": "Yahoo",
+        "title": "Stocks surge, Nasdaq jumps about 4% as tech powers rally",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPM3hMQVdUTGZsMmMwWTNrbmNIT21kMHU3NVE2WWRnRFFVejg4RmVMZnNRelgtUDF5eVAtR1pKcy1XOHdsaXRvd0NwblRlS1U3RnhxUGFKQUN3aTVRSFpBNzhXR1F3Slp5dXNuc0ZCdk9iTEtvMEF3ZGZPOExtX3R4ZVdR?oc=5"
+      },
+      {
+        "source": "Virginia Business",
+        "title": "Stocks surge, Nasdaq jumps about 4% as tech powers rally",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQ2ZvU2tZU1ZTUmtlOHZESkQyR1J4OVlJUDlnQkJIa052ZnhERnhna3AzNnpoMnVrWXlXWE85Qzl4VHBtaFdhUGVqXzl6Tm5lLVU5ZkJiMk5oRVF6aG9zckRrSWFiOTZvZm5oVW1GX19zSEFOc3MyaTI2NXlpRHdWTkNXZHRFZTVqV1JTZDdCbUc?oc=5"
+      },
+      {
+        "source": "TradingView",
+        "title": "Stocks surge, Nasdaq leaps more than 4% as tech powers rally",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMW9OMklGa3ZsMUtMWnVfb0dRUUVlQ0pwSTFMTHMyWnlzazdKaUxxX3V4VmFYLUdieHNFSFoxY0thSkdnQUN1VWttTE9UeUtYcEdneC1jWU0xeWpOcGYwTHQzcVNnaDB4eFNad3hQNjhNQkQ1X3ZFdER6c19xcV9EZlV4YThra1d3SW5ROThVaVVMYkRZS1JkLXRrQ2x5SW45bGVKV2tUWGtyS3FZbTFyRjJ6OHAwVXhOMXdYUE1QeW9haTZBN0tV?oc=5"
+      },
+      {
+        "source": "The Straits Times",
+        "title": "Stocks surge, Nasdaq jumps about 4% as tech powers rally",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQd3VUNnZQRzNjT2ZwMGx0UGYwWVdWT2pRU0Z5WVUwdUZNXzFKSUZDYXZ6OHdtNDExY2JIbk90bVZaZDFvX04tRFhBNWxZZzZjb2FKeEVydThfT3h2VWRVR0d5TS01SE9qckFGb2NnUWVGalpidXYtUkFuMUE3eklCXzd0U05OQjE2Z19JZGUyYkhOSEMtZC1xMzZRWGNwckVrcWRWM1pVQTdEYUVOSjAwdzBiNUhGU0ZmMjdRWjBn?oc=5"
+      },
+      {
+        "source": "CNA",
+        "title": "Stocks surge, Nasdaq jumps about 4% as tech powers rally",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPanN2a0E5MDJzcHRrQnQtek9RTlEzVXNLRjhqTDhlQUd2NV9NaS1VM1c0MWpNanRzMHQ1Q2k3RXN2ekphUGhuOEwtRXNmbjVsWGluYjdzaEh6YllfVGdsSUZ1emFGWTRkZGpxaVY0OXNsV3BoR3BPNy1LZEtheUhtTXgxQks0ZUlzX3dKMWlaemk5WXZQLWpqZkFXcDhrLVB6TEE?oc=5"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "ai",
+      "name": "AI Companies & Models",
+      "color": "#7c3aed",
+      "stories": [
+        {
+          "title": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.",
+          "summary": "Google agreed to allow students to use its search tools without its artificial intelligence features, part of a settlement with the Federal Trade Commission.",
+          "tr": "Google, FTC ile vardığı uzlaşma çerçevesinde 1 milyar dolar ödemeyi ve öğrencilerin arama motorunu yapay zeka özellikleri olmadan kullanmasına izin vermeyi kabul etti.",
+          "url": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
+          "source": "The New York Times",
+          "published": "2026-12-17T16:08:49+00:00",
+          "topic": "ai",
+          "coverage": 3,
+          "score": 12.3,
+          "related": [
+            {
+              "source": "The New York Times",
+              "title": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT1VqZWdhZ3h0NXJCUGlsa0tPRHYzZDZQZ3RVLWJjd216LW92dkctY1FrV1NaTTU0eWFuaDBiSWhtZ3dNdkhGZmFkQUJ4VlRFNmNkNi12dUR5ckNiUXZXSXhJVkZzdmR2M3pBd1Zlbk4wbmcwODJLdXl2bnZ4c3lZNw?oc=5"
+            },
+            {
+              "source": "Facebook",
+              "title": "Google agreed to pay $1 billion and let schools remove AI features from its search tool to settle claims that it violated children's privacy laws, the US Federal Trade Commission announced. | via ANC 24/7 Link to the full story in the comments section.",
+              "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUnBUTjBSRmpBN0ZjdGtzY3dKRGpyYmVqMWhWU0k1ZTU0Z2puaDFaay1GQnFNUTVmVDJnRTdlU1EzbFRYNmc0Ui0xOEZOOTJ6azE0R2RENHNZT2liV2JwRzBvQ1U4dUJPTllleE9pa3lsSTJzY0FOd2pSYkREQ05PNjA5ck9KeG5Qdkc5cW9mZFVxMFBxZkwybTZNbG5QaXNvdW5rU0Exc1VBQU1aaUpoTUZJem1XVVZNYTlfam54dnBDNVpRNF9LejZTeHFRel9VVmx1MTIydnc?oc=5"
+            },
+            {
+              "source": "gHacks",
+              "title": "Google Search Without AI Is Coming to Schools and Parents in a $1 Billion FTC Settlement",
+              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxON3F6bTBneEF1RWdBOUk0a2YxQ2NVZzN2NUlySFZabmxsZi1RQlFtSjN5SU1Zck9Ud213M2tZSFpTUmU3WlI2QkhoejlLcTdyVmtFVzlTY1JpMno1WmFWeEt1WkFVV3dZR0VrSWdfUGtqUElRUUtNbkwxWDUyalVaOWtheHdpMDRXWkhqNDdMM1hsWWlvMVFmRG5KVjJ4OTBWN1BHazFaV1E5cUduYVE1elNXQkllSHFtUFFnVUFYWQ?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+          "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
+          "tr": "Anthropic, yapay zeka destekli yüzlerce potansiyel biyolojik keşif duyurdu ve bu bulguları araştırmaları için bilim insanlarına 100 milyon dolara kadar hibe sunacağını açıkladı.",
+          "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-18T03:17:44+00:00",
+          "topic": "ai",
+          "coverage": 1,
+          "score": 10,
+          "related": []
+        },
+        {
+          "title": "Baillie Gifford Raises Anthropic Stake, Stays Bullish on Nvidia",
+          "tr": "Baillie Gifford, Anthropic'teki hissesini artırırken Nvidia hisselerine yönelik iyimser beklentisini korumayı sürdürdü.",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaVVjS0s5a3o5cVpSZzhTbjJxU1FCUmdDVGZHQU4tdkpXcGt4c0tIWUZ5UVo1OTB4N0RCMHc1VlRxUlJjb3g4TjByRzFYeVd1c1VkcGFwNk0tMFlCY0F4em1PN2c0VFNwanVBRjFTTlZqbjhxbThpek9VUkpOSE13NnA0VS1UUGhBNFFyN3lHeGFqV2pmNDdSaWJtVDR0V1BlOEN0LVBEbVg4bDR4RGxjNHJvOA?oc=5",
+          "source": "Bloomberg",
+          "published": "2026-12-18T00:45:00+00:00",
+          "topic": "ai",
+          "coverage": 1,
+          "score": 9,
+          "related": []
+        },
+        {
+          "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+          "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+          "tr": "Murati'nin Thinking Machines girişimi, çalkantılı bir yılın ardından gerçek zamanlı yapay zeka modelini sınırlı önizleme olarak kullanıma sundu.",
+          "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+          "source": "TechCrunch",
+          "published": "2026-12-18T01:32:25+00:00",
+          "topic": "ai",
+          "coverage": 1,
+          "score": 9,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "chips",
+      "name": "Chips & US–China",
+      "color": "#0891b2",
+      "stories": [
+        {
+          "title": "Senators Skewer Howard Lutnick on Nvidia, Chips and China",
+          "summary": "Commerce Secretary Howard Lutnick faced a grilling from the Senate on Thursday over his treatment of Nvidia and technology sales his department oversees.",
+          "tr": "Senatörler, Nvidia ve teknoloji satışlarına yönelik tutumu nedeniyle Ticaret Bakanı Howard Lutnick'i Senato oturumunda sert şekilde sorguladı. Bakanlığın çip satışları üzerindeki denetimi yoğun eleştiri aldı.",
+          "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html",
+          "source": "The New York Times",
+          "published": "2026-12-17T23:09:06+00:00",
+          "topic": "chips",
+          "coverage": 18,
+          "score": 29.7,
+          "related": [
+            {
+              "source": "The New York Times",
+              "title": "Watch Live: Lutnick Testifies Before Senators on Nvidia Chips and China",
+              "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQXBDS1NQXy1GRGQzM3FaNzdxZkhJQ1Fqa3lSUXR1dzc0SThYa252OTdoTWFWd3VNbnYxMEQ3Wl9BVldWRmFxR3M1NlZsVi0tSTF0c0hoNHpHdVY5ZWlObkFJVFB2Wk1HdGFQOXR3aDk2RDFSalh4bTA5TVZPTDY3YjJENGdiQkE4VkhlNmdHQ3BCQQ?oc=5"
+            },
+            {
+              "source": "DW",
+              "title": "US Commerce Secretary Howard Lutnick denies wrongdoing over Nvidia chip exports to China",
+              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMC1mcGdsNTVKX3kza0pDTDRIdGd1b0c5TklsWVdya0lIWEdRUlB5eXVhaFh4cVdzNjhCWUJjalJGdGwxWk1OWUVKNHhOVmtVdjVzdWZBWGJxNVRCM1Y1ZnNrM2FRb2xUdy1vZEJIMmRSQ0QxQldtSzc4ZHNwNnFqc0pjV09FYzJpSW1zai11Y1AwRXgxREpOa1E0SmhJN1ppR3gzVdIBpAFBVV95cUxNTERBVkhaNzdNY3QyVTNiUkt6RjBiVlFLLUpNbzl1MXZWTnZYWTRXeENCa1FMNWRqUktyaGd1ZU92cjRJVzRkOXQzWG40SE5qalAyakhJNlF0V212cWV0aVc3aWV5dVRVb1BCV1hwYmxsX2FaTTE4ei1Sd3lMbmdYT2tudWRCb2FXZXp6QmVOVjhSamY2Y2xjN19OZjF6OXhGZVhreg?oc=5"
+            },
+            {
+              "source": "WSJ",
+              "title": "Defiant Lutnick Dodges Blame in Senate Showdown over Nvidia Chips",
+              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWlJhVmJ2bFk1bDBQdnVsQnRRV1p5NmRTNmNLRDJZLTRCOEhHc1ZCYl9sc1VQS05IN1NERU5wWkF0UGVNVFVwQmxlaHU2cm1zRzVWVmZTenduaVplanpKOG11LW55dEVmR2x3djR2MVoyLTE4QzhKMndKVldkTmcyNUJsSkFfT0ZabWNDWlY0SW9NUXlKQWloVXhucS1uYkdMOHhWWk5fRmNGZVV5SnJj?oc=5"
+            },
+            {
+              "source": "AP News",
+              "title": "Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales in combative Senate hearing",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWwyYkNQZ1lTNmN0cENRQ0RyWXJ2dnZLdVl1SG45U29XMWloMDNZNjJycWlqbnhpY0c4c0F5elBjb09LT2FDNFRSZ3VtOEctZU1feWZPUlhQYVBBOGJqWGhscEN3UEFxdXgwSkVuaFBjakNZZWhXdGZ3dDJwRmlpNmp4cWFDSVA1TEpoRWlqcU1SR2N5clM3cXFiaVhKaW1NS2lSck1hZw?oc=5"
+            },
+            {
+              "source": "Politico",
+              "title": "Lutnick’s Nvidia blame game backfires in Senate",
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNY2VDMmdmd09mSHd3MDVwNkd3eWpiNEp1U0Y5cEhJNHg1SlU3cEQ3Q2hRaGtxRUdVTlllbFZnSEZfck04ZEpvZmduYmtBWGw5OFExQjFkZlFtclVSa2oyV25OWUlXcnFsSV9pQ3pmTkNsY1NMVVU2czhMRFRzN3FmTl9Bd3dkTzM0ODdubHRyQm1xckw4VWZnT0tMYUY2Y0FzX20zb0ZaN3BSZDR4RzJvTQ?oc=5"
+            },
+            {
+              "source": "NBC News",
+              "title": "Commerce Secretary Howard Lutnick grilled over NVIDIA chip smuggling",
+              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVGxEd241Y1FqdXp4NXVZMGpsbWZtQ3EySVRHRkt2VDNTTEt6ZmdOR2tid0cyakhmNTRUSEFMOE9iTkRCVjRfbE5ScjBldG5iZXVYRm9GQ0RsX3ZNX1FqQkNhbzdRcGJqdi1VVW9KNXdsTXBSWk5YNlhFdUt0cHUxckVmS1ZnamFlN1VMRHRqdjRlWDA0YmFCdDNBdzBXeUtDV2VqR0tudkN6Q19YWkhGQi1hVmJtMlNkYURVazVFdnJ6UQ?oc=5"
+            },
+            {
+              "source": "CFO Dive",
+              "title": "Lutnick shifts blame for failure to limit Nvidia AI chip exports to China",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORmJJOTN0WFF5em5zSVhVSVdNdkFFdl9lTlAtZU5hOFU3M3ExZVVhS19UWkpwY3R5LXIzOVQxU0RpY0R0dGxBNEllWTlXd2NoWnczYUM3VHl1WTBrcWhyb2prMlZZcUhzQ2ZlSnlLaW4yZnk5SThTQlh4eGdZQ1YxbXMwNDVseGw2ZnlMNjBPNi12R1NNVWIwUzBQR2pRTi13MzhLSWF5ZDRZdw?oc=5"
+            },
+            {
+              "source": "Business Insider",
+              "title": "What smart people are saying about Howard Lutnick's Senate grilling over Nvidia chip smuggling",
+              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZ043NnRWUTdDNFFHc1hIQXgxY05sTXEyQzdzNFA3aW1jQVA3cWxHVHhsT1lDNlljeWFMZ3E3UDNvb2xoX3A2cnFKNXdsN0R2VEdCWkN5R21HWVdhelNOS2JwVDROMEkyaExVUXVWalFfUG9SbVQzXzhLTTg2Wi1oWEpVM1hlZDlNaHVIeXVWQXVmTHBFQ3ItUGZSRWdLaHJPUzNTUUM1dmhFT0o3QWc?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "What are the export controls at issue in Lutnick’s testimony?",
+          "summary": "The restrictions have been used for years as a regulatory tool to protect national security and American economic power.",
+          "tr": "Howard Lutnick'in ifadesinde gündeme gelen ihracat kontrolleri, ulusal güvenliği ve Amerikan ekonomik gücünü korumak için uzun yıllardır düzenleyici bir araç olarak uygulanıyor.",
+          "url": "https://www.nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony/what-are-the-export-controls-at-issue-in-lutnicks-testimony",
+          "source": "The New York Times",
+          "published": "2026-12-17T13:16:36+00:00",
+          "topic": "chips",
+          "coverage": 5,
+          "score": 24.3,
+          "related": [
+            {
+              "source": "Reuters",
+              "title": "Nvidia shares jump as Lutnick defends China chip controls",
+              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONmJLemlPaE03SzVpaGVvSWNBaGZ3SDZ4MXZMa09fc2pjVW9FZ292WGl5aEZlQ3hQNHVOSTB6REdoNUl3MGIwMFNXN2diZG16eFM0WHdMV3ZMWGhMd3FydU9VWTJlR3VUTVA1SVhHSmVfOHRCYWJyRUloWHgwdE5ZSkQ1T0NhRk16RzgtZEJvNlhaZFpzYmlWM0RkcXZzOFE2N2dBb2xfSVQ?oc=5"
+            },
+            {
+              "source": "Nextgov/FCW",
+              "title": "Lutnick defends Commerce’s chip export controls as senators question Nvidia oversight",
+              "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYnJrQVFfRG4tZGtueEQ4LV9mTVNaYzI4MkpoMkFkVXZwaEh6ZjhGX3psdHBseWRKX2ctZERoN1NvOFl1OFRfZXIwZmZpVFI1N1A0REJFX25kdlZVTFJQclRVM3pNVVdCQTVCTjZVVjAzWU5XREdZR1hENFZTWlNsVy10VmI3TUYwRF9EWUxySG1HMS1laktoa25lOEU4TnNhcTZhb2FEN281OV9vMER2QXdKemdfMlJBeE0yWGJFRkpnbmJEZmNJ?oc=5"
+            },
+            {
+              "source": "NBC News",
+              "title": "What senators learned from Lutnick's testimony on Nvidia AI chip exports",
+              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOa3dWQXJ3N1RyRDFXMzhGdVhacF9LcnpmZ3gtZGZUVlNqaThxdjR6Ti1qY3hDSHY4c19haGZWc2VjR0xvQzZpVkxJbmk3TGl3aFJXVTFuY1pTWU1zTUxXUE9xZlRaN0M3blNBNy1XUzVqdW44MDRjLWRuRWpSZkl2SE5LakxCZndYU3hic2trNGJFVFg5VTV2YjA3LTFaVVdYbk9EMVFzbVM4RTNGX3E0T2pUYkZEZw?oc=5"
+            },
+            {
+              "source": "MeriTalk",
+              "title": "Lutnick Faces Bipartisan Scrutiny Over AI Chip Export Controls, Enforcement Delays",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUU1qLVdRMFVfWFhlVERTRGRxUW1iMUxwU2V1R3E5bmZFUEZxdUZRa284b3dlTGV6S3lZM3dXTlpJUUEyWkk0dndMWmN5MEU4TTZKTzhobTVHcG9HLWVnNHctcDBPcjB0X0ljc1kyUEtqUDk2TFhVNF9GYmFqVFU3dlJoazNJMFczUUZHRF9PbUZGS2lnUjV2NEdFRDlMbnJUQWtOQ0wxbVQ2MW1VNVE4aXJJenNGdzg?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "CA: $200 million in stolen Nvidia chips recovered",
+          "tr": "Kaliforniya'da çalınan 200 milyon dolar değerindeki Nvidia çipleri güvenlik güçlerince ele geçirildi.",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTnR0Qy1pSWhoXzJyLUdRZFA4TllhRG53RG9uZFNGVi16QVVTb3NPZzVQVFdMN0RFZk1Pc203NlQ1V2k0SHQ0X21ZSUFEVWFLUGdTUFlzeWFSbmFteWY1TVRENXRzMDZlVjdhNkswdDFWTnRiUWJuclBLTEVpQWN3UWljQThuX082QUhZ?oc=5",
+          "source": "WSMV",
+          "published": "2026-12-18T03:25:00+00:00",
+          "topic": "chips",
+          "coverage": 8,
+          "score": 20,
+          "related": [
+            {
+              "source": "WRDW",
+              "title": "CA: $200 million in stolen Nvidia chips recovered",
+              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQlRXeDdPaV9BSjNFRy1rbEFuY1pBWVdwaElYLVFqMWYtVW5WLWlrakZEc1RSeGNfWnY1dUU2YzZvUTBhc2toS3BTTFJqenlEX3l2bjY1Q0NXdmgtZHVZQVdCWTZmZGZnRkNJQzJsM0Z6d0tpZjFfU3VBZjRQQ2lmTGlBWXU0TGFmQ3pJ?oc=5"
+            },
+            {
+              "source": "Atlanta News First",
+              "title": "CA: $200 million in stolen Nvidia chips recovered",
+              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeXNiU2dSNHhQR3NXa3V2RHFERkt5QlB4SUdSVl93ZUxySGk1clJrQldpSDE0VlVkRlVGSTBtRGJ1ZjZWN1cyY2gzMHZPaVBSUkxjSTBKbkF2eGpFQ2RURmNVVGlJNldnV0hBUHB0ZU4zbE1icV9DM3FCcnFFaG42UmJ4dkVMTk9ZNzVXMFRGeU1QRllrdGtYWHpSbw?oc=5"
+            },
+            {
+              "source": "WEEK | 25 News Now",
+              "title": "CA: $200 million in stolen Nvidia chips recovered",
+              "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZEhlbVV5NFFKLXRKSjlXUy1famEtZUVhX0lzTUlnM0xEajN0VXZPTGZ4UUpxamNvSG9NUWhGRmo3dUI5VGxDSHItY2lyV2x3ZWUyelpUMDZKR0lFZE1veEl3akQ2UjUydmZTc0FWY0NtSllRVTRuazlTY3NQZ0FwUHh3M0dSYXpYSC01emhlMEdnZw?oc=5"
+            },
+            {
+              "source": "Action News 5",
+              "title": "CA: $200 million in stolen Nvidia chips recovered",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVWJJaEpFTV9TYmFJWEpvUlVLSGw4LTZvRFc3TlFhcWVkWjU2Nmc2X1g5LVpsM1N3R295cjB6eTlpNFpBTjI3YmdHWk8yYVpUZkttN054YTQ1bmoxdExCcHV5YUxTSVNZQnI3NmNaem1QendjN1pvSXl0ZHA0YjM4RlZqRkFPNTJkS203NXBwMEdnQVhO?oc=5"
+            },
+            {
+              "source": "K8 News | Jonesboro, Arkansas",
+              "title": "CA: $200 million in stolen Nvidia chips recovered",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPclZLWjRJbldjZXhlTzZGYzlna2xZR2l6Z2VhZXM5dUE5OWdCSmJiZUVRY1ZpNkxOckl6LW12V042TFpCZ1lKTTVhWTdiRk0xaEhJZFpqS2UyQjBfX05CaS15YXRlT1FwT3V1UHRvRDFnRXNSZ25yWElzdzM0ek9CV2poZGppQzVBRnhfcA?oc=5"
+            },
+            {
+              "source": "FOX Carolina News",
+              "title": "CA: $200 million in stolen Nvidia chips recovered",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNODBHWVFseGJrVlJlMnVZdlBTN2VuU1d4RTIzM1lPWW01dzhYZEwtMXljM09vSks0cFJQblVVdGpaVi1kdkVYdS1FcGhBMm5rTkhpQmRJUmpQejVUZEVxdDl5QVNjUnVZWWFJOUVLQ3FBaXhlSnBCWDFaSXhKcl9nWDFPejZvS1lUZHFtclVoTzY4LUlk?oc=5"
+            },
+            {
+              "source": "ABC7 Los Angeles",
+              "title": "$200 million Nvidia chip theft highlights Southern California cargo thieves' shift to AI tech",
+              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWHI0VlV0eV94REQ1RTB1cmRKYXRSd0IxVFQ4UnFEbjRnSmNfUTNuNWNUTUxpa0lkTnhKUkZjYXMtMHlfdUlBbjhYVmpGb19WeGEySGVYUHFyYk5rUDVZWVRwaU0zQmFwSnB3SVVnSzMwS09VczNMaHQtUHVtR2sxbnhLU0ZfNk5VeVRlYmtxTVNuenBVUXYxNVZGYnRtQlBxMDlzb3ZoMFFMN3MwVnR1TWZHNHV4ZGxQNFdocGxR?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China",
+          "summary": "Sen. Tim Scott is set to ask Commerce Secretary Howard Lutnick if the U.S. acted fast enough to stop advanced Nvidia chips from reaching China.",
+          "tr": "Senato Bankacılık Komitesi Başkanı Tim Scott, gelişmiş Nvidia çiplerinin Çin'e ulaşmasını engellemede ABD'nin yavaş kalıp kalmadığını Ticaret Bakanı Howard Lutnick'e sormaya hazırlanıyor.",
+          "url": "https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html",
+          "source": "CNBC",
+          "published": "2026-12-17T12:40:35+00:00",
+          "topic": "chips",
+          "coverage": 3,
+          "score": 17.3,
+          "related": [
+            {
+              "source": "CNBC",
+              "title": "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBDMnVrSzRUdEZEMlpVSDJRRno1WHc2aWsxbDVkbjI0QWN5cWxGc0tsRHhLTS0tR05rZS1LUzVwdDR0Vi1SdG45Y0syRWxHVWt5dWJPOFBSVXJ2NXB0UkpVNVdqTGk0OGFHd0hqR1F1bVVhMlNRaHBCdi1yQUhYd9IBgwFBVV95cUxOTG11dTJ2c3NQNVZjXzg3TUJyamJydXBaTHVOcnFsZi1MYVFmQkQ1QVdfUjRVdUdERjZnT01uN0twUE1td1hNQUxSMHQ3ZngwdkxJSnYwQ0I3WWx4UjduTXVFMHVIcDJ2ZHZUUTdkSFFReGFfc2paOTFGdGd2dHFmVEtaWQ?oc=5"
+            },
+            {
+              "source": "New York Public Media",
+              "title": "Lutnick grilled over Nvidia chips reaching China - THIRTEEN",
+              "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMkFjVS1UeVN1bXBFMUNzSmx2UElxT0xucDd6V1RuTmxkVGRGaDhXazZ1RHBieFctR1dKWWZIcUY2R2dlMkFtaFZTVFdJTTd3dF9iWjV2YUJzYXd0Q0JDOUxhWXR0QUNiZ2R5eTVWb2RZVTY5LUhkNjc0N0E3bkRYZmlaY05HN0trdVE?oc=5"
+            },
+            {
+              "source": "PBS",
+              "title": "Lutnick defiant as bipartisan scrutiny grows over Nvidia chips reaching China",
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWnp4dlJrbURBNjA0LUtrdDgyaVdRRjRYdU10QTBFbzU1VGI4Q2NYVWxTQmd5WGt3X2xTVW05dFB1QWNlNEl3SHd3M0V3Ry01aDJuRjNtV3BmQVUyb1dlOGVQa1NibVFaVDJSZzJ2VTkyM0hsRl9pd3RBUFMxVlpQQ0lueXVOemNxNjBudFpMVUkyc0MxVEljNjY2UTdrZjdLYjdRbEJsTl92bDFNcVhPZQ?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "Markets & Big Tech",
+      "color": "#16a34a",
+      "stories": [
+        {
+          "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
+          "summary": "Micron is in the midst of a growth surge due to AI demand and price hikes for memory.",
+          "tr": "Micron'un gelirleri yapay zeka talebi ve bellek fiyatlarındaki artış sayesinde dört katından fazla artarak beklentileri aşsa da şirketin hisseleri düşüş kaydetti.",
+          "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+          "source": "CNBC",
+          "published": "2026-12-17T23:21:06+00:00",
+          "topic": "markets",
+          "coverage": 1,
+          "score": 11,
+          "related": []
+        },
+        {
+          "title": "Asian Markets Today: Nikkei Heads For 5% Weekly Gain As Wall Street's 4% Nasdaq Rally Lifts Tech Stocks",
+          "tr": "Wall Street'te teknoloji hisselerinin öncülüğünde Nasdaq'ın yüzde 4 yükselmesi Asya piyasalarını destekledi ve Nikkei haftalık bazda yüzde 5 kazanca yöneldi.",
+          "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOdUdwQzBWVldOcVRfQmFmRjk0RGRsdFd2dy05bGU0NEVKTlRycTdqczVzSENLM1pIYTBiM3VXdDRQWkx0U0tYZ1A3UGxmTy16a2p5S0doQ2Fub25JNml2LVNFOXpWcmtKbFFtdHMzeTdURXYyY1VWSFlFeVQ4YUpVQ3NDcHIydHVwekg0QXhHX2hvaWp3Z3pRMklOdG1BUVA5OEF5dFlRcl9zS3BtanhVZDBBTkFUSmNGZlptWlJwXzdTdnNSQ0czczZqQjBxTWVCaW5YemxtX3NoTHBZbEY4OFRGa01CSEtoUUxEbENHRFA4bmhJV3AwRU5PS3RQcHZ6OGF3ZTVFbHl0U0QzZkRwRmpaN2Q1cDJ4bENMWTQwQdIBpwJBVV95cUxPS1NnUGlGNWpMTWZDWGJzU3Q4aXFlaDdiVHZQNjdoT01Wbk05Tkwwei1ORUxuT0hBeVhBcFZGMGhXcHZlOWZkZGh4dFI4dzF1ZDNfQlJadHlndHN1WGpxckw5TmNfY0Myc3h3QUZjckFQQkdacEZqNnlqUG1tcjFhVWJ0TXpESUFGV1JUbEpIQ21lek04OXhYbFpfSlJ5VmxOd2lyWDNzZ0NSM2sxczkxQWwyQTE2aldHRHRaUlhYSk1VMFZ5dTNxaGV1TUZOWl9YS0J2TVB5eE5KVk4yanNlZXdWZENZT0x4TjdEODdyY19QMzdjbmJlYW9UVG5peUJYN3Q4TGI2enZaZGZ0cHNPOWRYcVNMbXNrRk9RQ0ZCWG5ZWkQzbWZn?oc=5",
+          "source": "NDTV Profit",
+          "published": "2026-12-18T01:03:55+00:00",
+          "topic": "markets",
+          "coverage": 1,
+          "score": 11,
+          "related": []
+        },
+        {
+          "title": "Stocks Rally After Weeks of Steep Losses",
+          "summary": "The rebound comes as the S&P 500 index was on the verge of erasing all of its gains for 2026.",
+          "tr": "S&P 500 endeksinin 2026 yılındaki tüm kazanımlarını silme noktasına geldiği haftalar süren sert kayıpların ardından borsalar yeniden toparlandı.",
+          "url": "https://www.nytimes.com/2026/12/17/business/stock-market-tech-ai.html",
+          "source": "The New York Times",
+          "published": "2026-12-17T21:13:52+00:00",
+          "topic": "markets",
+          "coverage": 1,
+          "score": 9,
+          "related": []
+        },
+        {
+          "title": "Nasdaq jumps 3% as investors push tech stocks higher",
+          "tr": "Yatırımcıların teknoloji hisselerine yönelmesiyle Nasdaq endeksi yüzde 3 artış kaydetti.",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQX1lCN2dXTFpINEJiRkQ4azdXRVlGRDlmSjZsZktvUTNFMUhhNy13bURkY2VNZFZrVFdwUVJXOWE1UWxxNTd2YjRsRU5zbGZCY1dZU2xuNE1KUzZGMnFQWWNYZGZBdjVRVldsVk5ON1Z6aDBWQ1NpTjhXZXMxeWU3WE9DU0V4T3pkOFBLTG13dDdLek9DcGhQUGxuNkFURHNraEdqRnlGRHRhWG5XaFBGYzBzeDg?oc=5",
+          "source": "TradingView",
+          "published": "2026-12-17T15:27:53+00:00",
+          "topic": "markets",
+          "coverage": 1,
+          "score": 9,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "software",
+      "name": "Software & Developers",
+      "color": "#2563eb",
+      "stories": [
+        {
+          "title": "Lovable now lets you vibe-code native iOS and Android apps",
+          "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
+          "tr": "Yapay zeka uygulama geliştiricisi Lovable, kullanıcıların doğrudan Apple ve Google mağazalarına yerel iOS ve Android uygulamaları geliştirip göndermesine olanak tanıyor.",
+          "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+          "source": "TechCrunch",
+          "published": "2026-12-17T18:09:35+00:00",
+          "topic": "software",
+          "coverage": 1,
+          "score": 10,
+          "related": []
+        },
+        {
+          "title": "Googlebooks are getting a new Apps Lab for running Linux apps",
+          "summary": "Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going through the Terminal app. When we tested several Googlebooks earlier this year, I found running Linux apps in the Terminal app awkward and laggy. Apps Lab […]",
+          "tr": "Googlebooks, kullanıcıların Linux uygulamalarını Terminal yerine yerel Android uygulamaları gibi bağımsız pencerelerde çalıştırmasını sağlayacak Apps Lab önizlemesini sundu.",
+          "url": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
+          "source": "The Verge",
+          "published": "2026-12-17T17:00:03-05:00",
+          "topic": "software",
+          "coverage": 1,
+          "score": 8,
+          "related": []
+        },
+        {
+          "title": "Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app",
+          "summary": "Microsoft’s Rust-based Xbox app cuts startup times by nearly 80 percent in our tests.",
+          "tr": "Microsoft'un Rust ile yeniden yazılan Xbox PC uygulaması, testlerde açılış sürelerini yaklaşık yüzde 80 oranında azalttı.",
+          "url": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/",
+          "source": "Ars Technica",
+          "published": "2026-12-17T14:10:45+00:00",
+          "topic": "software",
+          "coverage": 1,
+          "score": 7,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "policy",
+      "name": "Regulation & Policy",
+      "color": "#d97706",
+      "stories": [
+        {
+          "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+          "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's […]",
+          "tr": "Meta'nın Louisiana'daki dev yapay zeka veri merkezine enerji sağlamak için yedi yeni gaz santrali planlanması, enerji maliyetlerinin yerel halkın faturalarına yansıyacağı endişesini artırdı.",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+          "source": "The Verge",
+          "published": "2026-12-17T21:01:55-05:00",
+          "topic": "policy",
+          "coverage": 2,
+          "score": 12,
+          "related": [
+            {
+              "source": "The Tech Buzz",
+              "title": "Meta's Louisiana AI Data Center Tests New Federal Law",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMlJPNjdHUEFRWU5xWWFjTEZNbzl0OEpFdHZVTF90WVN5VUlJU04tTF9CSXRfaUdjM0Ewd25Sa3BZQjhYTzVheUFvMTZuZzN2ODBtWVU3X3BfaDlwQjdvLTkxU3RNT09GV2JMR3B2RXdkY1FDNnVpWG5UdEs2dTg1WTBUTzYyd1JTR1NlRF81TQ?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "TikTok fined $2 billion—largest yet under strict EU tech law",
+          "summary": "TikTok plans to appeal the Digital Services Act ruling.",
+          "tr": "TikTok, Avrupa Birliği'nin Dijital Hizmetler Yasası kapsamında 2 milyar dolar gibi rekor bir para cezasına çarptırıldı ve karara itiraz edeceğini duyurdu.",
+          "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
+          "source": "Ars Technica",
+          "published": "2026-12-17T18:46:25+00:00",
+          "topic": "policy",
+          "coverage": 3,
+          "score": 11.3,
+          "related": [
+            {
+              "source": "South China Morning Post",
+              "title": "EU slaps TikTok with record US$2 billion fine over alleged ‘addictive design’",
+              "url": "https://www.scmp.com/tech/big-tech/article/3378518/eu-slaps-tiktok-record-us2-billion-fine-over-alleged-addictive-design"
+            },
+            {
+              "source": "CNBC",
+              "title": "TikTok fined $2 billion by EU over ‘harmful’ addictive app design",
+              "url": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html"
+            }
+          ]
+        },
+        {
+          "title": "Congress Sends Bill Banning Chinese Cars to Trump",
+          "summary": "The legislation would keep cars from Chinese companies out of the United States until at least 2042 in an attempt to protect domestic automakers.",
+          "tr": "Kongre, yerli otomobil üreticilerini koruma amacıyla Çinli şirketlerin ürettiği araçları en az 2042 yılına kadar yasaklayan yasa tasarısını Trump'a gönderdi.",
+          "url": "https://www.nytimes.com/2026/12/17/business/congress-china-car-ban-trump.html",
+          "source": "The New York Times",
+          "published": "2026-12-17T19:21:57+00:00",
+          "topic": "policy",
+          "coverage": 1,
+          "score": 10,
+          "related": []
+        },
+        {
+          "title": "Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide",
+          "summary": "Elon Musk and xAI co-founder Jimmy Ba are each named as parties in the lawsuit along with SpaceX.",
+          "tr": "Elon Musk, xAI kurucu ortağı Jimmy Ba ve SpaceX, Maryland'li bir kişinin kumar bağımlılığı ve intiharı iddiasıyla açılan davada sanık olarak yer aldı.",
+          "url": "https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html",
+          "source": "CNBC",
+          "published": "2026-12-17T23:33:36+00:00",
+          "topic": "policy",
+          "coverage": 1,
+          "score": 8,
+          "related": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "skewer",
+      "partOfSpeech": "verb",
+      "meaningEn": "to criticize someone harshly and severely",
+      "meaningTr": "yerden yere vurmak, ağır eleştirmek",
+      "example": "Senators Skewer Howard Lutnick on Nvidia, Chips and China",
+      "storyUrl": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html"
+    },
+    {
+      "word": "regulatory",
+      "partOfSpeech": "adjective",
+      "meaningEn": "serving or intended to regulate something according to official rules",
+      "meaningTr": "düzenleyici, mevzuata ilişkin",
+      "example": "The restrictions have been used for years as a regulatory tool to protect national security and American economic power.",
+      "storyUrl": "https://www.nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony/what-are-the-export-controls-at-issue-in-lutnicks-testimony"
+    },
+    {
+      "word": "embattled",
+      "partOfSpeech": "adjective",
+      "meaningEn": "beset by difficulties, criticism, or conflicts",
+      "meaningTr": "zor durumda olan, yoğun eleştiri altında bulunan",
+      "example": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "storyUrl": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/"
+    },
+    {
+      "word": "egregious",
+      "partOfSpeech": "adjective",
+      "meaningEn": "outstandingly bad; shocking",
+      "meaningTr": "kabul edilemez derecede kötü, fahiş, vahim",
+      "example": "It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new…",
+      "storyUrl": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
+    },
+    {
+      "word": "recoup",
+      "partOfSpeech": "verb",
+      "meaningEn": "to recover an amount that has been spent or lost",
+      "meaningTr": "masrafı/zararı telafi etmek, geri kazanmak",
+      "example": "when utilities try to recoup the costs of building new…",
+      "storyUrl": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
+    }
+  ]
+}

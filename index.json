@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated": "2026-12-17T04:04:51.7893149+00:00",
+  "updated": "2026-12-18T04:07:44.6294087+00:00",
   "days": [
+    {
+      "date": "2026-12-18",
+      "stories": 20,
+      "headline": "Stocks surge, Nasdaq leaps more than 4% as tech powers rally",
+      "topic": "markets",
+      "topics": [
+        "ai",
+        "chips",
+        "markets",
+        "software",
+        "policy"
+      ]
+    },
     {
       "date": "2026-12-17",
       "stories": 20,
