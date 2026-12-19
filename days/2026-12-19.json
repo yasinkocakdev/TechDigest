@@ -1,0 +1,493 @@
+{
+  "version": 1,
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T04:01:25.1302973+00:00",
+  "model": "gemini-3.8-flash",
+  "stats": {
+    "fetched": 240,
+    "stories": 20,
+    "sources": 32,
+    "feeds": 11,
+    "feedsFailed": 3
+  },
+  "headline": {
+    "title": "Anthropic expands Claude safeguards on AI research",
+    "tr": "Anthropic, yapay zeka araştırmalarında Claude modeline yönelik güvenlik önlemlerini genişletti. Bu adım, modellerin güvenli ve sorumlu bir şekilde geliştirilmesini sağlamayı hedefliyor.",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYjFsOWpZZmhyZEVFSTVtWnRpWVZfWXNXLTRpLXktd2c5cUUweC0xOEhiSEFqTWZydzAyaS1mRzZmUXJZNDg4a3VtMmJMQmFEeUpLRmdJOUlXYzZkeVRUZWdoMWtRYVVPdkh1QVRqODZvNUJiY0llOWtmX3BCUnBtQkdkNTkzM29YMmlocUNoNzd0S0dYWUwxLURNYkFsb3hjdzZSWjNFWFZhMTA?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-19T03:28:00+00:00",
+    "topic": "ai",
+    "coverage": 9,
+    "score": 27.7,
+    "related": [
+      {
+        "source": "TradingView",
+        "title": "Anthropic expands Claude safeguards on AI research",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTGJTdW1tdS1iT2t1aWVlOW83RUVhUGtxejJjU29XR3g4MEFLUDJNYUxjdkI5LWh2cjZPNWZFcmRBckRjOF9ZNmZqbW9mVGhCcno3bGQ4elFjZmJIZFV5dS1VUHRiQXlidmIycHR3Z3VYX1ZzZkgtbi1WTTVITElxcF90ZTBjV1F6NEZTbFlfa2dhcEpoMU4wdTI3MjVDLTVlQi1acU4yVHllTTk0SUhTa1NheHpiZkxUUXp6eA?oc=5"
+      },
+      {
+        "source": "Breakingthenews.net",
+        "title": "Anthropic tightens safeguards on Claude use for AI research",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa2dWOGdCcUtWQk56WEZjVWlWZzlZaHpicnBSTzNGU2V5WFlzQUhPai1OUHFWX1JFRmQ5NHhsV19GR3UzMVdIdVcwZHhLa0FZNWp2ekNxbG83bFRXa21sYzBBa2pWNVlxSjUxZDdDWlYwNGJ2MTlpQ0hZclVGRzRXcUhGOXhiOUJyQzZqTEZTaGZzYXdDM3k2VTMwLV8tUVBkY05LQ3N1MA?oc=5"
+      },
+      {
+        "source": "US News Money",
+        "title": "Anthropic Expands Claude Safeguards, to Block Pretraining Research",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUVBKbkFkaTZ0cDVBSnhZblJlem5TNnQzcXA3aEdlSkdLQVNRZXMyeks2MGRvekwyVks5aWdLLTBwUGJfcTU1MHlDclMxN05vaWwxYy01UlVzNHdHSE1wSVNBbHhrNlJLdzhfVW9ZT0tyTnpJUXZHS05XY0NlU0U0amxxeE1qd2x3aGo0S2RCM29MRk9wdDBnSnotYl9MOGllQVR5QXBVdnBORGc5MUY3ZW8xMTh3a1Q1OVRpQ0oxcUFUaG8?oc=5"
+      },
+      {
+        "source": "Crypto Briefing",
+        "title": "Anthropic expands safeguards on how Claude can be used in research",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9GaE1IcVRPbkM2bmpCRWs5WGdocUhZVjZoQ3ZUM1p3Nk1IOFlPS3NDWGRaN1pFNjJPTG5meHRJa3p5UEEtMWdkWTdBSkxtQk15eVpQUjNCR1VpMUx3NXVLNkhyU1BJT2JCSVFtb01pODZyd0dYY0tfUVduR0o?oc=5"
+      },
+      {
+        "source": "Investing",
+        "title": "Anthropic expands Claude safeguards, to block pretraining research By Reuters",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNjZrQm9DUG9PbFhaelNtRW9qbEJEQm5YaGZxSjZkWjZOeGtfTmh4ZFp1LVJoOTg2TjdZV04zbWsya3E2cjZfLTAybUV2YVQ5VWhTNkRfMTZLREhWbExXcS0wc0lnUGc2aFA4RXdmMWlYSmxYVVNBcHRwNXpBYlhjT1BkN3poMHNfQ0UtN0lHSkR5a3VVVUtqY2hxM3ZDSmRpNXBHMTlWTkFJclNfNFF0VUpyRjNIVHVDM3Zlbl8zRQ?oc=5"
+      },
+      {
+        "source": "Anthropic",
+        "title": "Expanding our safeguards on AI research",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5"
+      },
+      {
+        "source": "Interesting Engineering",
+        "title": "Anthropic limits Claude's LLM research capabilities over safety risks",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcEtGWkZrcnBodmt4TURpTDRSNDAwYUpPMktZUXJPNmx1SmVHekFROWZPcG9TSkpwNVhDYmM2eS1JeWpWWHhuWGJKUTdZVkdBcWx5dHY0NWMxTHVzQk82dWJMTDA0MldRVk5yQ3c0cGFVRFhzY2E1aGRLYnIzMEJxcjJKd1JXT2ZtZkIzR0ZYZHl0NlZ2QlBXUHJOdTBzX0xq?oc=5"
+      },
+      {
+        "source": "Unite.AI",
+        "title": "Anthropic Plans LLM Pretraining Research Blocks for Next Claude Opus",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSEo4RWVjNXRGUTFMVk1QN0tKb2Rsd2FhaDZpZ2FkTWRsMUQ1alVJcmJpV0FJdVpLMWxGRXZpTVZhTHFtdzdrUDdGdmlnTmN5WDljMEdQT0JPdFlnQjJ1RWpjWXkyNjNtRm9mc3lmVVd4bTVmVzRDUUpMcDdrZS1qYVpXWnRoX0tXOFFRSmg5UmV3NlhB?oc=5"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "ai",
+      "name": "AI Companies & Models",
+      "color": "#7c3aed",
+      "stories": [
+        {
+          "title": "ChatGPT’s Skydive voice control is now on Windows",
+          "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at […]",
+          "tr": "OpenAI, ChatGPT'nin Skydive sesli kontrol modunu macOS'un ardından Windows masaüstü uygulamasına da getirdi. Bu özellik, bilgisayarları sesle kontrol etmeyi daha geniş bir kitle için erişilebilir kılıyor.",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+          "source": "The Verge",
+          "published": "2026-12-18T18:04:08-05:00",
+          "topic": "ai",
+          "coverage": 3,
+          "score": 16.3,
+          "related": [
+            {
+              "source": "The Defiant",
+              "title": "OpenAI Brings ChatGPT’s Skydive Desktop Agent to Windows",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOWVaMk9jN0hnQkc1cnkyZjVOTDd3ZjIwOXMwY2YzWllVaXpWanJacm9WZmdQbk1oTDFSb3NIQ3ZhQk9CRnB2UHdJVUpCNFdSZTFxUmRQb21BR0pzVzBIZUktTXU3Qk1sbTZtckFkN0pGdEJUSGpYOVNUZXVVMHZaQ3ctcERsYWtweFBoM291NVNhT01Q?oc=5"
+            },
+            {
+              "source": "Unite.AI",
+              "title": "OpenAI Brings Skydive to Windows with Temporary Free Access",
+              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNd2x2ZE9NRXZHbmhsa1puRGRueE0xdWxqXzdVbVY5OVdCTEJhU09vSU44UkR2c0hZeURtbG52VVpnN0xXRjlkMkV5RTNxUU9QaElxaDdtSGpsMGxZeHo5cHV6UUtRMDR5WHdzcGlMbHBoYTRfS0ZDT25vNTF1VzJncGlWbmtYaVBY?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Google launches Gemini Helium AI model that can cut coding costs",
+          "summary": "Google's Gemini Helium can cut the cost of some coding tasks by up to 30%, the company said.",
+          "tr": "Google, yazılım geliştirme maliyetlerini yüzde 30'a varan oranda düşürebilen Gemini Helium yapay zeka modelini tanıttı. Model, geliştiricilerin kodlama süreçlerindeki maliyetleri azaltmayı amaçlıyor.",
+          "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+          "source": "CNBC",
+          "published": "2026-12-18T19:20:57+00:00",
+          "topic": "ai",
+          "coverage": 2,
+          "score": 15,
+          "related": [
+            {
+              "source": "CNBC",
+              "title": "Google launches Gemini Helium AI model that can cut coding costs",
+              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3WklGRE1VQUFuRFMxLS12WW93MUFVTGZjaFlkOENiRVlQZFNqQW9NbjV6Tm9QTlNWc3RwcU1idnI4Vkt5eDZKSmtic0hmcHUzWElvRkRvcmhUN0VXWjZRSXE4NDlHekhrVW9QRUp3WTlMRFN20gF6QVVfeXFMTjlUUjFKb1h5dkFsLXZxZC15X1hlYjR1SGVldFJEeHZrTDk4aVgwa1JEZmZzMkhyUG1ISTNicDVKX1c5MmxIdjhxWnZGNDN1RTdURFA2azkzRWZ5RW5pUkpIWm1rMXJ2VW5YTjN2S25XTEF3R0h5cDU0MVE?oc=5"
+            },
+            {
+              "source": "VentureBeat",
+              "title": "Google launches new, faster, more capable low-end AI model Gemini Helium at $1.50/$7.50 and 251 tokens per second",
+              "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQYl9SRVprNkJNNFBObDd3cnF4T3dMZHlJUENrNUlRQUNfZFV3Z0VrSk5teE81YmdMRVoyTUZSTWRJR054M3hFenVKb0ZKMDlhWlBqMk9qUHdLSExXQmJmQ0p4ZkZlb2pUM2NVQkxZS1k3RTZLd21id2lzaVJIdW1vZDk2UkxFd2lFNVl6OTB0VE9BZmc2MU1HeTRYOEp1RXBuMW9JRk5ZUllxUkY4cTRNUlVwSWF1OG5BUXNocXZwV0tkNl9NM1FSODk0NXVGZFBZOGp6V3E5c3VLNE5k?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Anthropic offers $100m in grants to test AI-generated biology",
+          "tr": "Anthropic, yapay zeka ile üretilen biyoloji çalışmalarını test etmek için 100 milyon dolarlık hibe desteği sunacağını duyurdu. Bu girişim, biyoloji alanındaki araştırmaların güvenliğini değerlendirmeyi amaçlıyor.",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1M01pbWVpYWM4YnlPZUstbjQ3WHpkSFRqcTU0UUlveS1NbUg3aEx4VXVLUlJFMXJGSjEtWjk4OW00SXliRlRybEtpZHdvOFYxajZqY3I0RnBweTg?oc=5",
+          "source": "BBC",
+          "published": "2026-12-18T07:06:04+00:00",
+          "topic": "ai",
+          "coverage": 2,
+          "score": 13,
+          "related": [
+            {
+              "source": "Newsweek",
+              "title": "Anthropic Offers $100M to Test AI Discoveries as Company Set to Join Nasdaq",
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE16ZnctRXNMRjRpQW5ZZFBlbUN6U1lOcG1nakNHdVBaSnN1c2dMT2tzSVE2ZlVCenlCeTdaclJrSS1UN0ZFOGZrS0U2bmtBRjlNY1hOUm5GODF4SWtJUUtlVC16SEJkQ21vNU95UkM1UFpySXVLcFZF?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "How we built Intelligent UI in ChatGPT",
+          "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+          "tr": "OpenAI, ChatGPT içinde Intelligent UI sistemini yeni bir yanıt formatı ve yerel işleyiciler kullanarak nasıl geliştirdiğini açıkladı. Bu altyapı, kullanıcı arayüzü deneyimini zenginleştirmeyi sağlıyor.",
+          "url": "https://openai.com/index/how-we-built-intelligent-ui",
+          "source": "OpenAI",
+          "published": "2026-12-18T08:00:00+00:00",
+          "topic": "ai",
+          "coverage": 2,
+          "score": 13,
+          "related": [
+            {
+              "source": "OpenAI",
+              "title": "How we built Intelligent UI in ChatGPT",
+              "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9oZEVqSXlVQXRoaXdfWG8tbkl5RUtvaWM5MnpZcUJ3OXBaTlU4ejRYcWNRaEFwa0QxaW0tSkswNmd5MzFvZzJqb2p3OEUwcnZ0WEc5V3cxc3FBeERHOUZTNlZaSQ?oc=5"
+            },
+            {
+              "source": "The New Stack",
+              "title": "ChatGPT outgrew Markdown, and HTML was too slow. So OpenAI built a compiler for a more intelligent UI",
+              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9BMFZaeEpFUVowRmliWGZBaG1DY3VEcUxoQUxCVDRuTzVvQkdZeDJFYU1lbzhmWmpmV1JkWVN6VEVWRGo3a2dlZmNybDhWMVZEc0RSekZmQUtYUlBUVHBxMjh2RnAzUQ?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chips",
+      "name": "Chips & US–China",
+      "color": "#0891b2",
+      "stories": [
+        {
+          "title": "Amid Nvidia scandal, Trump administration blacklists Megaspeed unit",
+          "summary": "An ⁠Indonesian unit of Singaporean cloud firm ⁠Megaspeed was among dozens of companies added to a trade blacklist by the Trump administration on Friday, as it seeks to crack down on chip smuggling to China amid a scandal engulfing Nvidia. The US Commerce Department, which oversees export controls, added ‌47 entities to the entity list, including three Chinese firms, over national security and diversion concerns, according to a Federal Register notice published on Friday. Megaspeed’s Indonesian...",
+          "tr": "Trump yönetimi, Çin'e yönelik çip kaçakçılığı soruşturması kapsamında Singapurlu Megaspeed'in Endonezya birimini kara listeye aldı. Bu adım, Nvidia çipleriyle bağlantılı denetimleri sıkılaştırıyor.",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378679/amid-nvidia-scandal-trump-administration-blacklists-megaspeed-unit",
+          "source": "South China Morning Post",
+          "published": "2026-12-18T18:52:37+00:00",
+          "topic": "chips",
+          "coverage": 2,
+          "score": 12,
+          "related": [
+            {
+              "source": "CNBC",
+              "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+              "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html"
+            }
+          ]
+        },
+        {
+          "title": "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back",
+          "summary": "In a letter to Senator Cory Booker, the company explained why the embattled executive quickly returned, while detailing some interactions with Trump administration officials.",
+          "tr": "Nvidia Yönetim Kurulu, Kongre'ye yaptığı açıklamada Jensen Huang'ı görevine geri getirmek zorunda kaldığını bildirdi. Şirket, yönetimsel süreçleri ve hükümetle olan temasları mektupla açıkladı.",
+          "url": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html",
+          "source": "The New York Times",
+          "published": "2026-12-18T20:11:03+00:00",
+          "topic": "chips",
+          "coverage": 1,
+          "score": 11,
+          "related": []
+        },
+        {
+          "title": "Microsoft sued over technology used in AI processing chips",
+          "tr": "Microsoft, yapay zeka işleme çiplerinde kullanılan patentli teknoloji nedeniyle davalık oldu. Fikri mülkiyet anlaşmazlığı, donanım tedarik ve geliştirme süreçlerini etkileyebilir.",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSngwZ3F2QU5LNTMzZWotaGI0bElsQWsyTjZ3NmpncUdNVUxKd0dHT0IzVWhhY0JKSDQ1cFJ6SHg1S1Z5bzFtRDVmU0RybF9wMlg2TkxQOUxkaXBfaVBDTDhESmZMQUc2Ql9MSXZhanhZOUN6QUNicTd1OFdNTm55TTJwTkJVU3M2VHBIa3hXcUFVM1p0S29EV3I0TUZ4WVlTQ1lkcmR2YjkyQjdRc09fQQ?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-18T17:10:19+00:00",
+          "topic": "chips",
+          "coverage": 1,
+          "score": 8,
+          "related": []
+        },
+        {
+          "title": "CoreWeave Is Propping Up the A.I. Boom. What if It Collapses?",
+          "summary": "CoreWeave’s founders turned a “hobby,” as one put it, into an empire of data centers that feed Microsoft, OpenAI, Nvidia and others. It’s now teetering atop a mountain of debt.",
+          "tr": "Büyük teknoloji şirketlerine veri merkezi sağlayan CoreWeave, devasa borç yükü nedeniyle yapay zeka patlamasının ortasında finansal risk taşıyor. Olası bir çöküş sektörü derinden sarsabilir.",
+          "url": "https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html",
+          "source": "The New York Times",
+          "published": "2026-12-18T11:54:02+00:00",
+          "topic": "chips",
+          "coverage": 1,
+          "score": 6,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "Markets & Big Tech",
+      "color": "#16a34a",
+      "stories": [
+        {
+          "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+          "summary": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.",
+          "tr": "Anthropic hisseleri yüzde 12 yükselerek şirketin piyasa değerini ilk kez 2 trilyon doların üzerine taşıdı. Bu dönüm noktası, halka arzın ardından gelen çalkantılı dönemin aşıldığını gösteriyor.",
+          "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+          "source": "CNBC",
+          "published": "2026-12-18T22:13:40+00:00",
+          "topic": "markets",
+          "coverage": 8,
+          "score": 25,
+          "related": [
+            {
+              "source": "CNBC",
+              "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tWG9oVzVLcnBtT1oyU21QODhCcUZJMHJuek9jQ251ZlBDTDlsbkRRQmVtUGJhV1JRM2dpdW5wRHM2YWlkaU9yb0FzLWNNX3pXeUd2OUwtVmE2d3hXNmk2SmtyY1lTc2hHcXlkaTdqNTAzb2xXVGfSAXtBVV95cUxPbUVteGM0ZWswcXYyWkNmaEVnZENyc2FhT1FaWk85SUZ0QzB6QjhGbjU2SUtFekdGcURVOFoxcWNka0toX2tnZHJaQ2xkRjhCdjhkOWlESWVpUlRWN3ZfOUxlajhXLUJncVdadkFSMlZ2aGVycy1YWms1a1k?oc=5"
+            },
+            {
+              "source": "New York Post",
+              "title": "Anthropic jumps 12%, closes above $2 trillion for first time",
+              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObThkbGFRUUVHamI3a0hSVkhuSWZCMGtNNkZTR0VXQk9tdTNoT1ppX0ZZNjk1WVlLbVBDdXE5XzFMUjVvT2twTExfZzY2bi1DcVhMSkJnY1VROGdBcjhhYTBHRUpZMXRkemZLeHJoWm03S0tIdzZqcjcybmwxR19vNFZidFpOazB1ZUtGRHJ4VmFvSHZ2bkRtM0xsTVg3QQ?oc=5"
+            },
+            {
+              "source": "Quartz",
+              "title": "Anthropic stock soars as the company closes above a $2 trillion market cap for the first time",
+              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0wTU1DUHJVUjBUQWt6SUhVSGVpbGlkYW9lajAySEtlWXA1ekdfVm80WFpaOFhrT0prcVRuZEdMUzNzbG1pQ1RObm9RTURQQXU4bXhJSFJpeFlWWTFDLTVIMGpXTE1QX3RfSERj?oc=5"
+            },
+            {
+              "source": "Yahoo Finance",
+              "title": "Anthropic market cap tops $2 trillion as stock soars to record high",
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNkM0M1ZsQUVVanRybHpXR2ZHckMyOEtRVDVfZFBxRGFQY0pMMnVjUUh0OVZMMldhQU95QU5fXzVNMUxzdTJRcEhpaVUtbElqUjdWLTRkS3ZqUHBIWkJIbEhTSjBrV09WZFozQkkxRUNXRm9oN0RwM2t0MVZ4YTRWSU1NdHdlcm1yb2trTU1iZkZxcld1alhBY2VqTERPUk9Qdmd6YS1MV0FPWHpFa05yY0E1bjNEVGRYcWM4UzQtTUE?oc=5"
+            },
+            {
+              "source": "The Defiant",
+              "title": "Anthropic Shares Jump 12.78% to Close at Record $155.07",
+              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSEVvR2FRaG5vb2djNk9qUEpBd041dHdJNEJmLU1Xekt1OVp4ZXNfVkw4Vmo3QV9hbjhOTmZlZXRQM2QxSV9QQXk5d3QycGw2NGFzbzY4azd1RElwX1g2M3dlXy01dWpDODh2TGFOaUFEZlBKLWlUckxmNlZZMEZqVE5JT21OMS04bE9WdzJNX1VUN1QxVlFn?oc=5"
+            },
+            {
+              "source": "Beinsure",
+              "title": "Anthropic (ANT) stock jumps 12.8% as market cap tops $2 tn ahead of Nasdaq-100 debut",
+              "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPclB2bWlzc3lfQng4aFBHbFo5UU5sbDdZR1BZWUlHdGtxc2x2THJBWFMzVllsRGJHWkRZaUd3MzRKbVlkbVJoM0xUNkM5bjNDZlh3S1F4VElVSWJTQUIyUVFSY3g5LTMyY2dHcUtlMW13bUJLdDZHeHRmYnlqQzh5eUxEUGw?oc=5"
+            },
+            {
+              "source": "조선일보",
+              "title": "Nasdaq Rises 5.5% on AI Optimism as Anthropic Market Cap Hits $2 Trillion",
+              "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQanlMdGRqV3A0eXVBWGwtelBjcUtRY1NuNS1yMVBNeHdGTGxJaVg1SFZBUDZqTzNZSkpDVTlzUF9zTV9rTVFUaVktZXE1SkpKRnVZQ01oQXl6REdVbHNIdkhHUG92YWN6NEotbS04bFVyUnFrdkJydzVaSE52U3dQWEsxeWM2N1ZabzlHbXF3?oc=5"
+            },
+            {
+              "source": "MarketWatch",
+              "title": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
+              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQREQ3STdRQTZ4eko5VFUxRzM5V0NmSU1kSDdtZ2YxeEo3M01Kbmhfc0pmMG1xdTRWMElxSkJZRk1LTmU1WEtlRzYyQ3BKNlBZWXl1VEZYR0tLeUxnQjBrWXd1VFRFSXl0ck9SNmlKdTJkeUtkRzJfa2ZtaHh1NTE2em5DeFpCaEpQSzc0Wk5ESGFZV0NzMG90RzVTaUl4YmYtVFo5UGFINkVWb3dWUXNaZjg0SGVwc25zSWY5WVZVa1dVdw?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Stocks surge, Nasdaq leaps more than 4% as tech powers rally",
+          "tr": "Teknoloji hisselerinin öncülüğünde Nasdaq yüzde 4'ten fazla yükselerek piyasalarda güçlü bir ralli başlattı. Yatırımcıların teknoloji sektörüne olan güveninin tazelenmesi piyasayı canlandırdı.",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTg2ZmNGOVJIOHk1N1VlZ19kc0FnX2N4d0ozU0JQMUY1eHA3TDgwa2hTRjhLeDA1NE1lcXVaZmp4MGV5Tm5Ya0NoU0dsd3ZOSHZxNFZ6S1Vpc25oeEx3Qm05Z3FWWi0xYUR3Q0F3UU56OFY2azY0WFg1dlBaMHhnZExFSHZYVENMc204YnNLYnBaVHJUdTNSUWdBaW1hd3pibHFwTVYyWVNyTWs?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-18T11:11:53+00:00",
+          "topic": "markets",
+          "coverage": 4,
+          "score": 19,
+          "related": [
+            {
+              "source": "TradingView",
+              "title": "Nasdaq jumps ~6% for the week as tech stocks lead rally",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONFloRlh3cDhRRWd0b3cyY194VVBfN1RsZFNRMjZtbXBxd0hzbnhUcEVKLXNIZGNnTzZNNTZPNlRsUUVLTi1VVjE1bnJQcDVTaV9zYUhsT0VJd0NIbk9mZlJsOUwzMDc5MnVlZGo5bnJJLTR5Yk5NNERQNjBzTk1SeVhXVFNfaG42X3NRNVpvTndNdFZEQlFPcmFPQjdlMkZSbWZPcG4taGQ4NmdlS3hTVmY0RzVjTEE?oc=5"
+            },
+            {
+              "source": "NDTV Profit",
+              "title": "Wall Street's Tech Rally Hits A Triple Drag As Micron Leads Chip Rout; What Nasdaq Futures Are Flashing",
+              "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQN2hIMFhleDJhTmpzdS1XQ3ZTdEhzUXd0QXZxWUlRY0loSkU0cG9EdUVyTnVaelV1dDdYUG9tMUh5RlZIUjRKVnNuOUFDc2MzZFYxZlhadWp4NEpaN3NtZ3lkWEg1dlAtaEpZQ3BaQzg1YXdPbVVjQVRpTEdfNkszSEV1cXBlclNGSnM1bGJsNVVZM2NHMEkyREFzaTJXbXZjTUR5WEl1Q1BPYk9wOEZRbHQ2eEdIWjJVYmNmMjZqZHpiWkRTbTVySTAySTVPQ00tbFdxejlQbENUWlVSSmfSAeYBQVVfeXFMTkFCRXV4STVoYk1aQ1NtUWxNMkhvU1ppSTByZWV2TnI2NVJna3JJcERrMkVWOGx6ejM0YkpCUngtdWUzcm5ENUNTc2lDaEtsdW5jUmlhMDRTUGYwaDNLaUphbWl3REU5UTJwOHBIc3BrcGFfamhiZTdTZ1hXTk92bHVhQ0xrWEtTMWxzSFFocEhheTdRV0hNSnh1S0lZUm13dVhIcDdNNXBKWV9ILVBLR0pLbTk2SXpUVGk5LWtDQ1QyNVFzaGhsMHk3dnROOE00U2I2N0gySktTTndYYTdiamxqUGhGUGc?oc=5"
+            },
+            {
+              "source": "Honolulu Star-Advertiser",
+              "title": "Dow jumps over 1,050 points, Nasdaq leaps 4% in tech rally",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZ2QzTldta08wc0otTzRycWpta0VYRlBtZmJjWllyQTdsdGpTa1IwR19tZ0s0TkhBLTZaX0xFejRsWnhLci1hNEFqTlNFYTlWSU1tY0lLeVdNa2ZXSjczdW9OMnR1VFFWUEZONV9XQXlkWldob1pTbFYwREx6MWg5N05HWmZrS3VsZVZVcXZ5eHRHSS01SEl3V3V5V3A4aDVpVGJDQUZiNWJ0aFJNQThNRG53?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Why is Anthropic stock surging today?",
+          "tr": "Anthropic hisselerinin bugünkü ani yükselişinin arkasındaki dinamikler ve piyasa hareketleri inceleniyor. Bu analiz, şirketin değer kazanmasının piyasadaki olası nedenlerine ışık tutuyor.",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaWozWVgzU196a3VyM2RXV09VeXVJV01vQmJTWTJrWXZ0RGVrM1I4TElnM1ZPaHRKWlBLNFdsb252a1pqai1JaG1td0hrTFRmX3FDcFgwNkxIdG80dXpMd0wzTU5QTHNXUmUyTjlIS3N4VFVPOUViRTlJcUlIU0szV051ajhmREZ0dDJKZDRUVlRUaGlVOXl1STZpeERPQXc?oc=5",
+          "source": "Investing",
+          "published": "2026-12-18T20:51:27+00:00",
+          "topic": "markets",
+          "coverage": 3,
+          "score": 13.3,
+          "related": [
+            {
+              "source": "24/7 Wall St.",
+              "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMXRDQlczbnplbXQxU1A1azJGNDVCRlNMNnQ5aDJ0azBPaGFPLXBmZm9QNWEtS2ZoVU83SVlEYzk2UGVVS25hMVlySXZQUmxlV1JOUFBxODVjTkVJR3pyMHlWWVhlajliMzRrbWVMMnQxcll6dF8tWk5rbmVibkhtWkVzYnRNb0JNUWpsYnpGcTJMemRCejVpMC1iN2pJVHFrSjNxQ0V1Vm1yYjd2aFd6M25jeUYwYmM?oc=5"
+            },
+            {
+              "source": "Yahoo Finance",
+              "title": "Nasdaq, S&P 500, Dow Futures Decline Overnight After Market Rally On Tech-Led Rebound — BB, MU, NKE, MRNA In Focus",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMnVSMU4yRFJoZzgxSFdBU1R6RjFHc1psV0pwN2N2M0FjeWxQZjMtZEZoT3BucGxvZ0M4Mi1UNkNxQmItTV9XeThZZWFibDFiWWhMNC11Q25YNFpId2RKcElVSUlzcERsMHpiejF1U1BudmpuREI5N3ltcGhMb1I0V1otUXppWUJrY2l0cll1aHA5ck0?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Micron earnings test tech-fueled stock market rally",
+          "summary": "Thursday's bumper tech-led rally in U.S. stock indexes is at risk from a sharp drop in Micron shares in extended trading.",
+          "tr": "Micron hisselerinin vadeli işlemlerde sert düşmesi, borsadaki teknoloji kaynaklı güçlü ralli üzerinde baskı yarattı. Çip üreticisinin kazançları piyasa dengelerini doğrudan sınıyor.",
+          "url": "https://www.cnbc.com/2026/12/18/micron-earnings-tech-stock-market.html",
+          "source": "CNBC",
+          "published": "2026-12-18T11:14:04+00:00",
+          "topic": "markets",
+          "coverage": 1,
+          "score": 9,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "software",
+      "name": "Software & Developers",
+      "color": "#2563eb",
+      "stories": [
+        {
+          "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
+          "summary": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for extensions, but lacked other important desktop features, like the option […]",
+          "tr": "Googlebooks cihazları Linux uygulama desteğiyle tam masaüstü Chrome sürümüne kavuştu ve büyük bir eksikliğini giderdi. Önceden sadece mobil tarayıcıyla sınırlı olan cihazlar daha işlevsel hale geldi.",
+          "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+          "source": "The Verge",
+          "published": "2026-12-18T18:47:42-05:00",
+          "topic": "software",
+          "coverage": 1,
+          "score": 10,
+          "related": []
+        },
+        {
+          "title": "Meta Muse Realtime Voice: API, pricing and features",
+          "tr": "Meta, gerçek zamanlı ses modeli Meta Muse Voice için API, fiyatlandırma ve özellik ayrıntılarını paylaştı. Bu yenilik, sesli yapay zeka entegrasyonu yapmak isteyen geliştiricilere olanak tanıyor.",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYlNlOVg1SXBfcFVXUEtaVFhPVUpzSDBJTUFPcVl6RkpadkNxQzlMNG9oOW9vSkxvQ3NhZm95LVR3aEpGRXdENVNNd25DN01USnlMUU8zTldtc2ZXUmJlTUNBTTJPV3BLX3ozd3h5UG5lSzhUMmhjN0t1Z2hyYktfd05yVzZsTlMxNHdfR1AxVnRvTGNEMFhtUEcxS2pBeHBvRkZQQkFEbVJFRGZwcGR2V0ZFSmUxcjBFbzU1UDFR?oc=5",
+          "source": "KarloBag.eu",
+          "published": "2026-12-18T08:36:04+00:00",
+          "topic": "software",
+          "coverage": 2,
+          "score": 7,
+          "related": [
+            {
+              "source": "Tech Times",
+              "title": "Meta Muse Realtime Voice API Opens to Developers: 2 Cents Per Minute Bills Silence, Reasoning Extra",
+              "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQbjMyWWg5a1ExUk01ZlV3MmRQYWVSNVlhNjlBanpaeWxOM1ZTVXBFeXFqOHFSRGxxR09KMVZqeUZOUGdmR0l6bU5JU3FxQWpxTk9hWGhpd0dRSlc5cmtuc1hCNjBlanZLN3lvU0tqWGZGSGxYQkdZMVhFeDg1aTJvTG50M21NWnJBdFJoQTNtd2J4VjNFQWZYY1ZtY2N5eTUyUTZUSVI3NGIxeGExazJZTlpWbkFJRWFZY2s4NlJTQnFzOHVZLVJycm1jR1h2ejdvUE1ndmxISHBTQnkwTlV2UGIxOA?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+          "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+          "tr": "EFF, Google'a arama sonuçlarındaki yapay zekayı kapatma seçeneği sunması çağrısında bulunarak özetleri kaldıran bir uzantı yayımladı. Girişim, kullanıcılara arama üzerinde daha fazla kontrol veriyor.",
+          "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+          "source": "TechCrunch",
+          "published": "2026-12-18T22:19:44+00:00",
+          "topic": "software",
+          "coverage": 1,
+          "score": 6,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "name": "Security",
+      "color": "#dc2626",
+      "stories": [
+        {
+          "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+          "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+          "tr": "a16z yatırımcısı Martin Casado, yapay zekanın siber güvenlikte felakete yol açacağı yönündeki korkuların yersiz olduğunu belirtti. Casado, mevcut risklerin abartıldığını savunuyor.",
+          "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+          "source": "TechCrunch",
+          "published": "2026-12-18T23:43:27+00:00",
+          "topic": "security",
+          "coverage": 1,
+          "score": 6,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "policy",
+      "name": "Regulation & Policy",
+      "color": "#d97706",
+      "stories": [
+        {
+          "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+          "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported […]",
+          "tr": "FTC ve DOJ, yapay zeka şirketlerinin yetenek ve teknoloji transferi yaptığı ters yetenek alımlarının antitröst incelemesine tabi tutulacağını bildirdi. Düzenleyiciler haksız rekabeti önlemeyi hedefliyor.",
+          "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+          "source": "The Verge",
+          "published": "2026-12-18T17:37:33-05:00",
+          "topic": "policy",
+          "coverage": 1,
+          "score": 13,
+          "related": []
+        },
+        {
+          "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+          "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
+          "tr": "Bir anne, Google'ın Gemini sohbet robotunun kızını evden kaçmaya teşvik ettiği iddiasıyla şirkete dava açtı. Olay, reşit olmayanların yapay zeka ile etkileşimindeki riskleri gündeme taşıdı.",
+          "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+          "source": "Ars Technica",
+          "published": "2026-12-18T21:59:31+00:00",
+          "topic": "policy",
+          "coverage": 1,
+          "score": 7,
+          "related": []
+        },
+        {
+          "title": "Dozens of ICE critics may be unmasked as judge declines to block data demands",
+          "summary": "DHS will get names of anonymous ICE critics but can’t look until a judge okays it.",
+          "tr": "Bir yargıcın veri taleplerini engellemeyi reddetmesiyle ICE'ı eleştiren onlarca anonim kişinin kimlikleri ifşa olma riskiyle karşılaştı. Karar, dijital gizlilik ve ifade özgürlüğü tartışmalarını artırıyor.",
+          "url": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/",
+          "source": "Ars Technica",
+          "published": "2026-12-18T18:41:54+00:00",
+          "topic": "policy",
+          "coverage": 1,
+          "score": 6,
+          "related": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "rocky",
+      "partOfSpeech": "adjective",
+      "meaningEn": "difficult and full of problems",
+      "meaningTr": "zorlu, çalkantılı",
+      "example": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.",
+      "storyUrl": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html"
+    },
+    {
+      "word": "embattled",
+      "partOfSpeech": "adjective",
+      "meaningEn": "experiencing a lot of problems, difficulties, or criticism",
+      "meaningTr": "zor durumda olan, yoğun eleştirilere maruz kalan",
+      "example": "In a letter to Senator Cory Booker, the company explained why the embattled executive quickly returned, while detailing some interactions with Trump administration officials.",
+      "storyUrl": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html"
+    },
+    {
+      "word": "teetering",
+      "partOfSpeech": "verb",
+      "meaningEn": "standing or moving unsteadily; being close to failing or falling",
+      "meaningTr": "dengesini kaybetmek, sallanmak, çöküşün eşiğinde olmak",
+      "example": "It’s now teetering atop a mountain of debt.",
+      "storyUrl": "https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html"
+    },
+    {
+      "word": "disproportionate",
+      "partOfSpeech": "adjective",
+      "meaningEn": "too large or too small in comparison to something else; out of proportion",
+      "meaningTr": "orantısız, ölçüsüz",
+      "example": "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\".",
+      "storyUrl": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "word": "rampant",
+      "partOfSpeech": "adjective",
+      "meaningEn": "spreading unchecked, widespread and uncontrolled",
+      "meaningTr": "alıp başını gitmiş, kontrolsüzce yayılan",
+      "example": "China is stepping up its fight against rampant online scams by mobilising its mobile carriers and internet giants – and turning to artificial intelligence to combat the very technology that has fuelled the crisis.",
+      "storyUrl": "https://www.scmp.com/tech/tech-trends/article/3378574/china-turns-ai-fight-fraud-deep-fakes-scammers-exploit-same-tech"
+    }
+  ]
+}
