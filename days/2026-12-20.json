@@ -1,0 +1,609 @@
+{
+  "version": 1,
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T04:01:14.2384764+00:00",
+  "model": "gemini-3.7-flash",
+  "stats": {
+    "fetched": 376,
+    "stories": 20,
+    "sources": 66,
+    "feeds": 13,
+    "feedsFailed": 1
+  },
+  "headline": {
+    "title": "Anthropic expands Claude safeguards on AI research",
+    "tr": "Anthropic, yapay zeka araştırmaları üzerindeki Claude güvenlik önlemlerini genişlettiğini duyurdu. Bu hamle, araştırma süreçlerindeki model güvenliğini ve denetimini artırmayı hedefliyor.",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYjFsOWpZZmhyZEVFSTVtWnRpWVZfWXNXLTRpLXktd2c5cUUweC0xOEhiSEFqTWZydzAyaS1mRzZmUXJZNDg4a3VtMmJMQmFEeUpLRmdJOUlXYzZkeVRUZWdoMWtRYVVPdkh1QVRqODZvNUJiY0llOWtmX3BCUnBtQkdkNTkzM29YMmlocUNoNzd0S0dYWUwxLURNYkFsb3hjdzZSWjNFWFZhMTA?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-19T05:19:09+00:00",
+    "topic": "ai",
+    "coverage": 12,
+    "score": 29.3,
+    "related": [
+      {
+        "source": "BigGo Finance",
+        "title": "Anthropic Blocks Claude Pre-Training Research, Citing 'Emergency' as US-China AI Gap Narrows to 6-12 Months",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TN3ZqTXJzbm1SZmZNMEpNRF9sdGZwWFR4UHMxOEJfQTdkWDNYVEh6WmJmZXdCS25yM0xaVnZsa2xDWi1DN2JFbzlxbEFXb05rUmRvd0dHN01ZVUo4ckFPMG5YUE5BVkR2cWFnajlMR2E0ZGc2Z0E?oc=5"
+      },
+      {
+        "source": "Arageek",
+        "title": "Anthropic to Block Claude Users From AI Pretraining Research, Exempting Its Own Labs",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaGt1Zk50YzhKUHpPQzB6UFJ6RkdXR2hrdURUN21aZ25aTlRYd213cnhxNVY5bVpFbEZPbmZIQzRmbWRJazhrU0NOWG0wT1Rkem5oSGFRTHJxSDZXOUphNzBURUpnanYxV3VUNjBrYTBpU3Q3ck5DTFFmWlZmVWRTTVNYSjJWX2dhLXU2UFVFcjIyVFNEeDVPMXoySlBmMFIwdGxqV0JGaHJLcDkxN3Qw?oc=5"
+      },
+      {
+        "source": "Anadolu Ajansı",
+        "title": "Anthropic expands Claude safeguards to prevent uncontrolled AI development",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcmxUSmphdGF4V0JpQllZdEY0eVc1a0lSZzk2SjJZcHpoS1dvZzYwNTJFSm5FV0RzZG5kTG51SmxqZHdseHFPdTZEM1lzVlMwMzhqQlNWbDg1Vnpfcl83Y2NrRTdKVnR2Y0I2MXR3YzlxTWlxTFB3YTVvWndCbklWSHpZeHR5Skc3Rl9sWTVEc1BwZFJsdXRnd21DUmdINEdjT1hCUUN5M2NnT1RpNl80VnlvTTFUZXNraGZvWDZtZkFJREFPV1U4TFNxYw?oc=5"
+      },
+      {
+        "source": "The Decoder",
+        "title": "Anthropic to block Claude users from AI pretraining research while exempting its own labs",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdEF1cmQ2cFlxSlQ4QWdoLUlwNlNtY3MxTzBqSTVCVm4zSlZkQnhCckh5RVJYWDkzVEZwZGtfeUNqcldaODlZN2xUTnlaUDd5aFA0MlN5MXBILWVVVGQ0ODZPQ1c5SzNvOTY1NEE4R2I3dUdSb0FMRnhIUlJEdEVWZmplcU9yTEljTHRPdnNVMW1hUmpJMk5aZk9lekhBdGZjZlhMMEJ2RU5sOUdQN0gxRV9ac1Y?oc=5"
+      },
+      {
+        "source": "Business Insider",
+        "title": "A new tech backlash is erupting over Anthropic’s latest Claude safeguards: 'Very bad decision'",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNzdBSzRhRnZySV9tODROTFFYWm5BZHAzR2FfZU1wNlJoZm1uV3RRd1ZWcEw0TF9wYVBPT2hjbGl0WDJlSXo1RGpMaUFGcm1fblEyLVptWGFKUmU1Y2ppZHBjbnFnaWlzdHBUWlhrMUhVNWx4MGI3bkdnT0NWWEdLc0FEWFJFZnN4YWxDZU5ZcEZIcEVqZ0FHLUNPT0tUdkduY2ZVN25yNS1jUmdlT2c?oc=5"
+      },
+      {
+        "source": "The Defiant",
+        "title": "Anthropic to Block Pretraining Research on Next Opus",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSk9BRWwtVVNsNE9yYk1TSjVTQ0dnTGpHOExJMkJDVDY3dVBiTW0wZkZVVmdiVEhWQ0pGMnoxenQ4blg0UTUyQUo1azZVX01Nd0s4VF95aEFrbjRVOTBmSVlDY3B6SGtmaF9TaXA1bHVyRk9YajRiMjVqTDV5dUd0VXJBVEMtZFlYQ0J5bmk5cw?oc=5"
+      },
+      {
+        "source": "iClarified",
+        "title": "Anthropic Says Next Claude Opus Will Block LLM Pretraining Research",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSks0Mm5nWUl2RVBFSEN1QU83NnVnVkI0cFZUVEh6cnBSeGloX21aLUJtcERqeFRRVzQwUVFQRm9FLWg0QzR4Q2pJQUFjOTlBdkhpaF9BZkpNNTVlRzR6N0lyTy1nRzZpOUh4SnUwUDBmRUhncUlFeEl0Q2ZjSEJUT2lscHJTaEIzajRVLVJfNkpfOUl5RzBnWVJRNmlWQ1dZY2o0?oc=5"
+      },
+      {
+        "source": "Dealroom",
+        "title": "Anthropic to block AI pretraining research as $2T lab faces backlash",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeFhoQ205UlVUQjdKV01zMEVSY2tlZmFScmZjOG9FakRLeXZOTS10WnpIZkozTFJEcllxVllsV0JmRW5wUjd4MXJaNUU1YnhPUWQ5U3FEX0Jtb3BqVmVSOXdkOEMybUp5N0I0YjYtR29Pb1hBNzlpbnRZV19nR3BBTndKT1lCdkcwWnNad3JyeU80RGN0UTJJdXNsOU1TQzExQWVj?oc=5"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "ai",
+      "name": "AI Companies & Models",
+      "color": "#7c3aed",
+      "stories": [
+        {
+          "title": "Fake bug fixes in OpenAI Codex and Claude Code GitHub issues push malware",
+          "tr": "OpenAI Codex ve Claude Code GitHub sorunlarında paylaşılan sahte hata düzeltmelerinin zararlı yazılım yaydığı tespit edildi. Geliştiricilerin açık kaynak depolarındaki güvenliğe dikkat etmesi gerekiyor.",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOWlgyNmR0SU9IVGhUUFJEZnZkM2stRjVHVVZtTzE5WkVVMVhyWDkyWnJxZ1JpMEhWcDVPbWtfNi0yT2M0eHpUaG9PeXkyaFM0RzNKcEY4NHRKZXU3Q2I5Y1NYTzBRd0NuU3JZMVNkbUJHMUJuRDA5NXh6LXo5VUVYalU4RVlBUlFfTE9nbXJUcmZLSHpNMDBCdmo0b3hhd3FnTmJpRWd6ZS1QNkNabnV1emxTX0l6U3R0RXNwMDhma3ZXcUVYZGlHU0RhZm1wSzJsTEFqU2JkR1JFaHNQS3gzT1JKb21vUHd5c20yR2NIb2hZMEppUnltNVZvVdIBxAFBVV95cUxQdC1VVFJnNVdJdnV4cnB4TkZCUnZzaG1mNDhtcHYyR3JxQ0FkQ0RvLVJ3LWpoWnBkWVpWXzl6NDFHTE9DOHRHQWJlUUtPdHd0RFRNQTI5bXc4eFk0cHF1Rkd6cmNfUnlFQnBJRndVLV9iM2NwR0RhRlNaYmFCcjJaUC1QX0FMWDJOZmxCNTBIMW5wR3BXZmdrUmRzdDRsY3RUZ2x3bFZ0RHBSSHk3bU4wNkJQNnJlSnJWaUhTYjBfQzllQlVy?oc=5",
+          "source": "TechGig",
+          "published": "2026-12-20T00:04:18+00:00",
+          "topic": "ai",
+          "coverage": 4,
+          "score": 19,
+          "related": [
+            {
+              "source": "AI Weekly",
+              "title": "Fake-Fix Malware Campaign Hits 45 GitHub Repos Including OpenAI Codex and Anthropic Claude Code Issues",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSHV0WHJVbDYtclpoTldCenlWSWFST0ZKQlZIUTZGZy1kMXRFOG10UzRta3JqUTNjcDRKRE1rXzBUY3ctNkp5ZXk1LXh3SmdvZ01jREdNNGVIWDNILXJmSFd0dGJBYlVDT3UwQ1FDYWlQU1Vxek82Ym5fNUpHRXR6VU95N0dhYTg2bnBheFE2SEc0TDhBNi1sU2Q2MVJLbUtaeVE?oc=5"
+            },
+            {
+              "source": "KarloBag.eu",
+              "title": "GitHub malware campaign targeting Codex and Claude Code",
+              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSk1zTUdRalF4TXVtcU5QaXZXaVU1RGFPbW5IX2dGUDF6WXJlUE91OVBabjNFekxMVmpVVERKT3YzcWQzdkhzeENZVGUyOS1TQllHOGM5cEtnTzJFMVNIVW5TdkNsWjJLM3R2UlFuT3pnN1hYaDNJWGRMTEp2eU51MzlLbUNPVm01YzQzX3RjaVItMVF0U05HczdfNHRwMmZGM3dRdmUwZ0pnNlNVUmpxblByQkFyZ3A0QnNSeVh3?oc=5"
+            },
+            {
+              "source": "BleepingComputer",
+              "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbWRFcFljZW9XR3hHczZzQWR6NlMxWmZWbHZNMTQxSkdXdEZoV0p6Mk52aVc4M3c3SGs0a1g2eVBUb19KNjlLcVpqZXBvTFVJNmFlT0l5cmxLX3VPY0c5ZnFwczBQZldLYWcyMXZZRW1aQjJkcmxWcXF1VFE4eHYzTE9DeFBrWGlHQk05M1FIb00yWUxRekxnLVhLUTJYckNJWFY3Z2xtMHJuQThTTW1tVXZ2VdIBuAFBVV95cUxQZ19UMXU5eEpPY0pXVWZfYkhHblg4XzNNS0NRbzN5QUM3ZFpENEMyejR2YnJMeFlFMThfNnRMWjhLODVKRklJV0JuU1Q3b0E1UjA3TmJwREt2RlVYZjlGdlFUbllfNzI5SkQ0ZFl0d3N0WFBZRm1heWU1eE1TcWVQeUx0bGM3MERrMnRTb1B6MVpKSUFEMWRSVVY4RjFHOWt3bEJia01VbkdNZjQwTUU2bF85dnFaOGZS?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "OpenAI study finds Codex made 16 times as many research decisions as researchers lost track",
+          "tr": "OpenAI araştırması, araştırmacılar kontrolü kaybettikçe Codex'in 16 kat daha fazla araştırma kararı aldığını ortaya koydu. Bu bulgu, otonom sistemlerin denetimi açısından kritik önem taşıyor.",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10YS1JY05VS2pWTlVmRXdOYTB0M3lFZm01NUtXVGRmbTQydUE4LWFJd2RqWlh3dXQ4WGtqRS1DSXZmTjRZelRuSmhGZWI4V2FlRkluWE44c0c2Tng4eGJHVnJmNjdKaGVzUFpza3czNDh0YWc?oc=5",
+          "source": "Crypto Briefing",
+          "published": "2026-12-19T19:04:21+00:00",
+          "topic": "ai",
+          "coverage": 4,
+          "score": 16,
+          "related": [
+            {
+              "source": "The Decoder",
+              "title": "OpenAI's AI agents took on more research decisions while humans lost track",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNemZ4ZEdqVDFRWEdGZHQ1N01BTlFROFZlVzFIcHZIQjY2SFFUczZtRzZQdXMyYkNHdDRBdFBpbWN5WFdrZWs4SnYtU2plWklQeURCbzZvdjJhaUcyeTNyRzlyUE00R09oRWFzdHFkeDBkaXVxN19SVTZyU1hiT1BuVVFQSFBxc2RxcnhJNVN4Yl9WRkJVczV6TUJQNGN0V2s?oc=5"
+            },
+            {
+              "source": "Digital Trends",
+              "title": "AI agents built by OpenAI are keeping its own researchers in the dark about decisions they make",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOajl4SGdtNTRUUWo5ZGxSVUpxTzkxbXU2UnhsMHlWaUZSdkt6RHZOd2paTmlRc3J3d2NWTW9uUEVaU1ZvRzRSbjRsU1d4WE40ZXZWV0hRRHh1V3pqMk1xTk9QOUgtVHZuTWdQZy1CeXluVDlRa1NXQl9tR2JLS2x0OVJLZFhWSi1reHdscm1ZYw?oc=5"
+            },
+            {
+              "source": "Anadolu Ajansı",
+              "title": "OpenAI says its researchers struggle to understand decisions made by AI agents",
+              "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbjFIcGNRaVFiZDFYQ2dpY3BuMkMtZkNHRHNoSUtFajlKRl9zNUt2TVc4bHR1TFZkQkdfNmtyaWlKWWIxcExPTXRWcGk5aUlfV3lTVnJfZGxZYTRwbnJJZU1EMFZhVVBBRWhHS1RRbDNQMU92LWoxNk5DSVFzSV9OODFMOVVMY3pUc012eEcwY2ZNemlpamU5VGtRdEF0M015UlRQdWRXV0RCODcyVWhLRVFDTzZDdmxCLTFuSTZOcmxhTElUMkVtZmdlM3B4TExm?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "OpenAI says its model proved the BSD rank conjecture, and no one has checked it yet",
+          "tr": "OpenAI, modelinin BSD rank varsayımını kanıtladığını duyurdu ancak henüz bağımsız doğrulama yapılmadı. Başarı kesinleşirse yapay zekanın saf matematikteki rolü için bir dönüm noktası olabilir.",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPckVVblU0czI0WHZ1TDlibXZuTTF2cEVUWm03RlhfTWpKc0t0Xy1nZWVEWjc4d0JYNzItQnV2eWN5dlpydGthNjZPQzdqV003QUNSUmd5RGNPdVZfVzZ1RjFvVGJZYk91TS05U1QtVTMtbWpVTi1GeFEtY1NQWm92SWhBdmM2SUJxcHJadjB4T3htZl9UTlRKdWVvSjNiNVk2V1lUTWlTMndubS1EYmt3?oc=5",
+          "source": "Startup Fortune",
+          "published": "2026-12-20T03:37:28+00:00",
+          "topic": "ai",
+          "coverage": 5,
+          "score": 15.3,
+          "related": [
+            {
+              "source": "Unite.AI",
+              "title": "OpenAI Releases Model-Generated Proof of BSD Rank Conjecture",
+              "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUVNaUXNNMHBCbS0zRUhMMnpodmdXQ1Y5Qm1zTDFQZUJFekh1NF9jcndJNnNNUE8wX09mTDVqRndMQmIyWlp5aUEtTEQwZWdMV0FwMHhyV2FjcHFmVmp5S2xrUmVQUnd3OWFGMmxrZ3hIeDZqT25PZWtmaFF6TGZDZHFPZmhVVkxBV2c?oc=5"
+            },
+            {
+              "source": "BigGo Finance",
+              "title": "OpenAI Claims Proof of BSD Rank Conjecture; AI Has Now Touched Five Millennium Prize Problems This Year",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4wVnVKVTBPaWZNQ0dQNXRnN1EzMTlEWHd0NndKSFA3cllGVWNkUVgwQ1lGTjNTS093b2hVS3VkNXZfczFnZC0ycWZrUWRQTXZ6M1Q0QkhDbmNwUUFSVzJsU203UFoxMmZUdWJ2TXZOZl9TT2hmSUE?oc=5"
+            },
+            {
+              "source": "The Defiant",
+              "title": "OpenAI Claims Proof of Birch and Swinnerton-Dyer Rank Conjecture",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUTczREpMaW0zUEFYQ0FDQm5YMmFrQUZLWHM2aUdkV2hPVnBuS1BreWptaDdodjJrbHBaY1NEYmZvazNwVmF6MDBZM2lHdEFPWl9pZVpkT193bUlTRkxDYW5XRHBHaG8tZmJOQURYT1RnYlJKVGRZSEc0WS1aM3J0MHJHYm1NcmVFdVJBVDdUbTN3TVQ1aER2V0NKMURManM?oc=5"
+            },
+            {
+              "source": "explainx.ai",
+              "title": "OpenAI Birch and Swinnerton-Dyer Claim: Claimed vs Verified",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZDJBNlNVdkJ2YWRPSU5zVXAzOUUtWm01QjdMRmRkZXpGTEFjZ2dxUl9VYUlSeHctNENfVi1qazVVcmRDRkEzbm01emI5aWQ1YkJTUUVkRHZUbENkMDBaVV9idTFKaGUxbkNLblJta2lfbUllZnp0LUNvUmNjZGtNTU8yeXpBNVRoR0hOLU1TM0FkUkxJQzVZdjNXeG1MdzZKcERQQ0h4SlA4UXNkSU5YTC0yOA?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+          "tr": "Eski çalışanlar, OpenAI ve Anthropic'in güvenliğe kıyasla rekabeti kazanmayı önceliklendirdiğini iddia etti. Bu açıklamalar, öncü yapay zeka şirketlerinin güvenlik yaklaşımlarını tartışmaya açtı.",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObVRwNFJPTzZWeU1KTnp0MXJuZm5ibWJHQnloQlR2S0Z1d19pQ1pzelY5WHRlLXR1elRpblU3THdzM1d0bXJxSWlnVmdIREkzeGlXU1Jsb2ZKVk02bEJnWmRhc2tFSElaT1Y1amRmN01oSHVUY2twR1JwckcwVHRwXzlNcUhwNnNoUWRvZVBkWC1Td01hRGJCZg?oc=5",
+          "source": "NPR",
+          "published": "2026-12-19T10:00:00+00:00",
+          "topic": "ai",
+          "coverage": 2,
+          "score": 13,
+          "related": [
+            {
+              "source": "Grit Daily News",
+              "title": "Employees Say OpenAI: Safety Concerns in Court Filings",
+              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92TzVyVE5Wd3hHZkxsSndjWmNoS3hLMXg2WXhkN0hBTm5mWHdBbUMtOXJoQUktdHloSWdaOVNsdFBMQ3pHVHM0YzlDdkY1bjU5VmE0VE9PSWZla0lDSFYwUkpwMG1BVEoyWjQ1Mg?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chips",
+      "name": "Chips & US–China",
+      "color": "#0891b2",
+      "stories": [
+        {
+          "title": "Nvidia brought Jensen Huang back as CEO. Why give him a board seat the same day?",
+          "tr": "Nvidia, Jensen Huang'ı CEO olarak geri getirdi ve aynı gün yönetim kurulu üyeliği verdi. Karar, şirketin liderlik stratejisi ve kurumsal yönetişimi açısından soru işaretleri doğurdu.",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTHFXcWI2eVdCSzkyWFdQVm5WUGlreGlxVzhEdEJLaGFUZWFkeVlwcHdCdnpXbmx1VkVUYTl2WVY5anRVTDN5TjFKMUxwWEdzUkdmdGNtX2tLd2JHeWVNNUt4SXk3dzNPd0ZjZTNIWk1Va3NzVG1VUVJ2cmRHYVVpOGVZS2Q1Z24wd1g4aWlfNjgxdDFB?oc=5",
+          "source": "Fortune",
+          "published": "2026-12-19T11:00:00+00:00",
+          "topic": "chips",
+          "coverage": 8,
+          "score": 23,
+          "related": [
+            {
+              "source": "Mashable",
+              "title": "Nvidia cuts CEO Jensen Huang's pay to $1",
+              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1STk5LV0V0RW4tZ0FDRDZ2dDRkRjVfbV9hbGpfNGF4RzdwZzRxZEFWeEo5aC1wVFpPbUlMSzh3S1o1VTlFY0tLZ3dHN0VIdzdTdXkyQVk3S0I5TjdLZ1U2SFN3Vjh1bHF0MUJpeGxDZw?oc=5"
+            },
+            {
+              "source": "news.sbs.co.kr",
+              "title": "Nvidia Board: 'Bringing Jensen Huang Back Was Unavoidable'",
+              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Tdk1VNzBYUXhpdjBiU3lvc1JIX1dHa25OcGk4X2FtM0ZSVXpVejBmZDBqRWV0Q2tpQmNHVnFMUlh1dFFvVE4yeEF6X3BUNkVHRlo5YmpKZlpYUXplWE1pUTdLX0tURUJHS1NwRFRB?oc=5"
+            },
+            {
+              "source": "Hindustan Times",
+              "title": "Trump invited Nvidia CEO Jensen Huang to China despite Marco Rubio’s spy warning: Report | Hindustan Times",
+              "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOd3NXdGdZZUFUNjNyYkluWmpINFluTkVNRXJPczdTWDBVUXREcS12WnlYTVl4WGhEaE9WN1F4dDR4NjgtUHNsX1JGVW5ObkgyY2MzWk02MzJFNjQ5SnRTb1cweU1JWHFrYnF1QklqVzBWQTRNc0pmNWRlT2JBZFZEVWI5VnZubnJuU0N0NzZZdU1xaUxYNmgxdkV0V3RnQzVRQ1FMVjVJSXpzSVBpbU5GNkhMbU5OQkdCQUVZWEpqbXpaU3p0Q2swRjJNZEE0RS1nUjVXQU05b2RWVnhSdnJaM2hXeGtnb2_SAewBQVVfeXFMT2I0LTE2NTRsMUpHajhWZlVNaEc4TlBQemNnRE5ZUUlqWlhIbW51djQ5cndSd05VdUZfWFVlUGpOS3dtc3NRY0lFT0lVY2FMZ2FqajhGeloteGhiSUNVRXA1elRmV2F5VXBMSEZ2MnM5U1FqQWpvQml3eEpaQWhnY0pGMThHZTU5SmhNS3o0ZXkwQ0o3QURFR1JCVGNhcDJIVWd0VExMQjN3UW9zQXJiRGoyYnNBbndDaWdMWnhRWlFVNmhlbTVadzJiWnI1d0FmWHl4emRiTkJvY3hLbm9TVVBMdktoQWFDalMyTnA?oc=5"
+            },
+            {
+              "source": "WHEC",
+              "title": "Nvidia shares some details and faces more questions on Jensen Huang's reinstatement as CEO",
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNd29HVGZWWHM3ZTgySFVSRk8xVDhhOE5LNHk2TEkxZ0toZFo3TF9OYnZDTEVpT01BVlV0akxsV3hMcVN0WkxpeUZHd3VMWWxyVUpydmZHNktlLUwtV2V3MU16clhua2xrdWk2UlRKQThRX1NJcWhwR2xDemJmV3Q0c0d5Wm1Bczg1N1FrM25WTDBaS0NwQ1pfd3I1dHhfYXVVMm9ibUVVVkJlRDhpSUd4dU1Sdm04TXZXNHYteVFUWVA?oc=5"
+            },
+            {
+              "source": "AFP",
+              "title": "Nvidia's Jensen Huang faces Congress: three big questions",
+              "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE03ZW1LNEp1enRZbU1walM2YTFJV0lOYWRsN2NocWdFTFZhdDdodW5rbUdMYTJDY0lia01LdmhZMFlJLXhWb0J3X3lkYw?oc=5"
+            },
+            {
+              "source": "Yahoo Finance",
+              "title": "‘I Was Blind’: Jim Cramer Remembers a Dinner Incident With Nvidia CEO Jensen Huang and Advice to ‘Distance Yourself’",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU1lFTk12QmtaQ3JORUtyR21VTURXblB3MmZFeFFWU0hsVWFqU2ltT3hSTVI5WlVpLWZTYnAwTXZuQlBVNHRGdEVfNy1FLUlKT1NUWV9IYjBMcXRYMDdBMnFwZmNYWDZuaFZBaXNiTnpBak5qSlQ2aGt1NEFkSS1QcElMWV9kbGpQc3VpUWs5SFNMcjlaMDNjYm04RmlSeHc?oc=5"
+            },
+            {
+              "source": "Livemint",
+              "title": "Nvidia consulted Trump administration officials before reinstating Jensen Huang as CEO: What board told Congress",
+              "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQeHRmZWRXU0ZoM3c4b3JlNEhGdWJhLXc1NGJvelg3N3FVY2tiQ28zT1ptOGpkekIwY2l0MW9mMVd4aE5xZ0s5V1hCY19zYXhmMnZjQ191amgtNl9SQUZrRzM1RGZPZHpoWjdQOF82NDBCRDlHa3M5bExoNWtqa2JBVUhxR2FYQU1MRG95NExWVFN1NFNYNV8ycUhfODdEV2t1Yjc5MHV1RlBQaFJLeDFGY3l4M2RhSnFsaGhJcUhzYk5jU0RMYmhaRUdIYjBkdVNLUmlmRHRkRHQ2a2J5M3JTTVNBdlIyVHlXeFk3a1pEV3N6b2s4NEtWTUxXOXVxUmNo0gGGAkFVX3lxTE92b1U4Tzd5cG5jMTNQa01tZXdyYnEyMHdsWXdmQjNmTWtkdGY0Z2RHbm95NDZuNHJGbUdPWXJ3RFVyQ29nNTZWeW44TkdtS0ZwVVdKcV9hRVhqQXNUYlJjdEo5OENscmwtODYxSFNQUWhDcDhZQmxTNHpKTEIzRV9abE1pSUlVWlNDNV9lWW1ZTzlFZGxKTnpHeGxjaVl4THVwTHQ1dmx0S0liREdsQWRDazc5OV82TEtJcU9Xc1RmUlVhV1piRWFjbWIxUEJyQ0I2REpkRHlGWmE3TjZKbHVSV1ltamZJUEhfejBhbm1PNk8wVi1pUkpTLWttck1GdDd0NzRCQmc?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "US blacklists Megaspeed arm as group faces Nvidia chip smuggling probe",
+          "tr": "ABD, çip kaçakçılığı soruşturması sürerken Megaspeed kolunu kara listeye aldı. Karar, Nvidia yongalarının yasa dışı ticaretini ve teknoloji ihracat kontrollerini sıkılaştırmayı amaçlıyor.",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB5M3F6d1oyLVRYbm5LOThOM3ZCVEJybnFSRlBBOG1ndnBNTGRNYnQ5VEM1TFJQN19hU0p0anQyVW80aDdHOVplRC03cWdQajNGZU1LUDd5ZndSOTFhOEpn?oc=5",
+          "source": "Nation Thailand",
+          "published": "2026-12-20T00:45:00+00:00",
+          "topic": "chips",
+          "coverage": 2,
+          "score": 13,
+          "related": [
+            {
+              "source": "The Times of India",
+              "title": "Bill Gates mocks US curbs on China’s chip access as Nvidia faces smuggling probes and tighter export cont",
+              "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNU3RiNzlmYTdramp5Y0V0QURJcnQ5SVMzWURxbTRiTWpiNm5NZEtKU09GR3BqUlk1LXY2Y1JRLVR0OE1pMnJyazgwS2xSa0RaX0NVRTlDTnBqYzRPZFFEYktReUpFbGhyQUVsVkVyRm01c1JlS2hkSVVPTUxyNDJVd0FWNDRsSGtiZ1ZHQ0h5SXdzSmo3M005ZU9ONGxJQ05iX191TnBxX01GWTZqX1Z5bHEwbklyUlA2UVV1QTZEUUpTR0gzRTVPSmR0ZG5vM2NZRkFWdWp5ZHJVbUlabmpOQXFLY0pJRDMzdGdGQzFYSU1mMHFSeEtVTHVLc1JGeXlZNHRxVGU0cUZGRVoxSzduQXBIS2lYc0swclNTcF85anZRajBvRVFLbVFabEhZUWlmNVBOckpuSmhnQdIBvwJBVV95cUxOYkJiNS0wbHU3ZzJ5clNiVXM3aXMxSVR4WHJVMXFUWVA0SVpGQzFYYVlWR1hiUWsxMU85M0RJbUtadG5PV09NNnJzRUxJaUxJMnk1Q3BBWlZ6WWR4eXo5TnhEc1MyN1VGazV1U05ZY2l5TzdwR29WbUlsQm5zX1BYYzlLdTZXUHp2bXRwbUpJMDJJaDZXaXhQYTZjczVNVVp1RzZ4LVF2cm9VcndrUHRpdlh1SkRMdjRacEFwNjd2dXpSY1J5ZE9uSEp3c3I3bTBnV21wQnFpbmlDLVYxTENDQ0Z4cHF3Tzg0SERFQ2RtSU80dUpjQmx2OTNtQ2lzMzVreVc0V2FhcVk0dERCOFF5dFo1NHd5NnJkeGs3Rmt1NVVfaC0tUk1JekJ4eHFrNWNCR3BabGVRU2Itc183Ul9z?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "AMD vs Nvidia GPUs: $549 Tie, $150 Gap at 5070 Ti",
+          "tr": "AMD ve Nvidia GPU rekabetinde 549 dolarlık seviyede eşitlik görülürken 5070 Ti modelinde 150 dolarlık fark oluştu. Fiyat farkları tüketicilerin ve geliştiricilerin donanım tercihlerini etkiliyor.",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcTRFQlZYdHJjdnpaTDExY3R0bEg1RTZKZlhGUzBHUFExZmlLZTZOLVZmZ21ZN0xaZm9uVEptNXVsOExBQ3A1bUFEZEpoWlRtRjBoRk5OTy15c2NCM25QZzJ4U3MxM0RCdjNlazdSMUNqWnhBSUxLLV82LUpJUjRLVGU4Q0RrbWROaTVRdUJIR2N0NG42QVRTTQ?oc=5",
+          "source": "shattered.io",
+          "published": "2026-12-20T02:52:28+00:00",
+          "topic": "chips",
+          "coverage": 1,
+          "score": 11,
+          "related": []
+        },
+        {
+          "title": "GPU Comparison Chart: AMD vs Nvidia Price Gaps",
+          "tr": "Yayımlanan GPU karşılaştırma grafiği, AMD ve Nvidia arasındaki fiyat farklarını ortaya koydu. Grafik, ekran kartı pazarındaki güncel fiyat-performans dengesini anlamayı kolaylaştırıyor.",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMDBnM0pVdVhLRjFHazZwRDVFUHFpWFFoeEsxWXI1QWtWTHF5VEpEV0xwZnR4ektEMWl4UDlSUVdoNU13TTdhUEhGWVJwWTVTckxZeTdGYnFvSTZBbHhuV0RUSHN4bDhPSklQX04zUE54cFlQT21LR0lScmhYN2ZhYmd2NjJKTmFJQW5KWUVvZ2lQTnV1dE9SdTVjOXNUUQ?oc=5",
+          "source": "shattered.io",
+          "published": "2026-12-20T01:58:15+00:00",
+          "topic": "chips",
+          "coverage": 1,
+          "score": 11,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "Markets & Big Tech",
+      "color": "#16a34a",
+      "stories": [
+        {
+          "title": "Anthropic Just Surpassed $2 Trillion in Market Value and Is $19 Billion Away From Dethroning Elon Musk’s SpaceX. Here’s Which Stock Has the Edge",
+          "tr": "Anthropic, 2 trilyon dolarlık piyasa değerini aşarak SpaceX'i geride bırakmaya yaklaştı. Şirketin bu hızlı büyümesi, yapay zeka sektörüne yönelik devasa yatırımcı ilgisini gösteriyor.",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWl9HbVNkLUV1Ym9CVkhLREVjWUVCanNTNWhlNnhLTFVTaGsyODRhWGM4NXRveTVVTDBDaDN5aVhrRE1xdlVmV2lUc3B1S0ZqdWdrNV9qVFVyY0FtdlU2VHc3NXROeDVpOHlMQU44dXlaOG9pS3hFbnRGSlNybk92aUprMHZwaExGeno4LUk3Y3V2TWtoYTlGRkhYNG5xdXRJcXc?oc=5",
+          "source": "Yahoo Finance",
+          "published": "2026-12-19T16:47:54+00:00",
+          "topic": "markets",
+          "coverage": 3,
+          "score": 13.3,
+          "related": [
+            {
+              "source": "24/7 Wall St.",
+              "title": "Anthropic Just Surpassed $2 Trillion in Market Value and Is $19 Billion Away From Dethroning Elon Musk's SpaceX. Here's Which Stock Has the Edge",
+              "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNaFB3OUdCRlpzeXAxMUVCbWUwLV9DVktsYTFBNFBrY0dONVBScE85eldDbWl2LVBRSTdkNVlWUFl5THZpSXZaYUxubTNIVEtSbUpYRG1hZlFxUTRKN1RUeFB0Q2tvb3lvaVlnMTZEd3poX2xXaHRiZHU3NHhUREpLNGdKOV9BdjgwbU9aejl2WVhyYWdWbUhnbjRSWTExb1dta0s1UDFrd1FUWXp0emxJenlvMlNrZHN0a09LcTBnNFdxRlItUDNNeWNIYmVZejV0c1VvS1RFUm5FWTFQRm1oMlZlR1pULWhnekhmanlrT3pVVzE0clV3T3JDc1RWZHN3RUg1VElKTlVlVmp2NkI0cQ?oc=5"
+            },
+            {
+              "source": "Coinpaper",
+              "title": "Anthropic Stock Hits $2 Trillion: What Would It Take to Reach $3 Trillion?",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdXROQ3ZQbTJuVVV1R1dpamRCeWt2SW5IVWpURGFtZDdUQmk5M1h2T3U1OWRudkhoRXVxOHV6QlhKXzZ3ZTIybkxYVzhZNnJHTmVtU0dYdFI0VHVDLXR1TlNWaXF6ZVF1SHJQNDE0V0JodXNFNzNVNG9hYWRabjZvSHZBNHI4RnlRNjFrUTcxdjhiYmFMQ1JCYjgtSnhScEU?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Nvidia, Microsoft, Alphabet stocks stumble in 2026 as AI spending outpaces returns: What lies ahead in 2027?",
+          "tr": "Nvidia, Microsoft ve Alphabet hisseleri, yapay zeka harcamalarının getirileri aşmasıyla 2026'da geriledi. Gelişme, teknoloji devlerinin yapay zeka yatırımlarının kârlılığını tartışmaya açtı.",
+          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQaHZqZzBOM0gzZkRNWk5kN1VUMS1rWTk5YzBHR3J5M1ozaURNa3ZpVEVKaE1fSXZ6bnprekFha3Z4RzZxR2xMaFVCU0V1MW9wZjB5cmU1eng2MEVfRGktZnVZWU1takM2UlkzdU5uUXRZdEV5SU44OWx4ZWlzWmJpaENUM0k1QXYxbHZ0d3duM0NLQ05MOXRfWHRMS09hZmhucjFHSWdDRFFpSmROaTRXc1J4V3c0QjJaRTZ6TXpZWFlvT3RVd3FqSEh0NzA3TEprRDJrNFlBNWtMaW5hS1BScEMwM0hjYUpuSWExM1lGblFBaXJKWmdoM1llUGdsalJEanpqU9IBigJBVV95cUxQdFlQdHR3bG0zbFhKLU80SDM0cGFrblp3OTdpdlV3bEpxdHV6Zmo0UUk0bnNIYzR3LUNaRThlMDRNUEdMQ2Z3WmhJbkhrakV3eDVjVTJ0ZkZfTHBxaTl4UnpUc2hGb3lVT0lwR2RFOEVxdXktbDVXWC1jTmpSc3RMb0REOVhpR0FPNEhSUHRlYmlscmN0UHJpbmotUGQ1YXloNG9YVTBLMU9JZ005ZEJROVJKVXdMVk1NeGhLdVV5Zm1oMi0zNjZaeElvLWhqcTlQd1JuaFJqTWRsdGNreW9yQkx6Rk13ckVzd3prdDBLdkc4QjhVZ2RSUEN4YzlPNnBmSkt1eVNVWDBCQQ?oc=5",
+          "source": "Livemint",
+          "published": "2026-12-20T03:22:35+00:00",
+          "topic": "markets",
+          "coverage": 2,
+          "score": 11,
+          "related": [
+            {
+              "source": "The Globe and Mail",
+              "title": "Better AI Stock for 2027: Nvidia vs. Anthropic",
+              "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNS3RDZ2h2cElxdVdEbGc3b3hFYS1lNGtEcDg4Y2hDdzJsY3FRUHRCbWZadTNTVXJuQmRHNU9oYTVnZVg2eDZIWTQtV004RDlEZmljSWpzaU5NemFwVDNYVmdIV25kekQ5eXpDWmtvV1dTYjBxZzFyNjhJZmJGNXhET0tuVlhXUy1lWDYtbHlDWGtvR3BZcXg4V3AwV0NxMEozRkV0VmdRT3pVRVIxcExXLWpIX3hfWHdNYWplaHNkUU9DWHE5Q3Y1VDZ3?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Anthropic, Micron, Oracle and More: 5 Stocks Investors Couldn't Stop Buzzing About This Week",
+          "tr": "Anthropic, Micron ve Oracle, bu hafta yatırımcıların en çok konuştuğu hisseler arasında yer aldı. Şirketler, teknoloji pazarındaki güncel gelişmelerle dikkatleri üzerine çekti.",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQT2FvSUNUNGswMzVubEdZWnJ4Mk9FelhhMGFjbXM4d3FXbnNQT1FQdFY5Q3FmWlNQcGdtX0o5akVydXBkOW5Ia2dPVllqSEpNRWVxaU1OV3ZuWTktY1NwbktEYnVSZnhkN1hZbXBrdUdseHJWaXpMTWNFdnBXWnJNUlgtWnBxN2JTSk9PY3g3M2ZqVzJTQkowcFpkaFgzQVAyWW13WUlEUUF3dEVJckFoX2p1UTZQZ3pXRkhmODdPTi14ZC0zemJPT1NSRGpCV0FVblV5dU1qYXZDZ09HeHRCQWNn?oc=5",
+          "source": "TradingView",
+          "published": "2026-12-19T13:30:05+00:00",
+          "topic": "markets",
+          "coverage": 2,
+          "score": 10,
+          "related": [
+            {
+              "source": "Benzinga",
+              "title": "Anthropic, Micron, Oracle and More: 5 Stocks Investors Couldn't Stop Buzzing About This Week - Micron Tec",
+              "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcTI3aTBaTzFtaXdjb1E3WF8xLUd2QXh0ZUtPVFZLZXY5YWdnM3A2NGlPY2FqQVlUaUNUSkZuOTFxRjJZYWJPSm9NLTZ1Ym5CSElteDBmZUJOME9sMlk0VFpLWXpxVnRVNkxqNHMzWlV3WXNXMHhCdEl3TnEyUW5HVks4MUU1VDdRV2hZaExPX1VZN2RXdnUtQjFxNWlDbU5ZRDVuekZwNkhJTno3RUI5RUYzSjAyay1KZnc5SnpheFF2Ujh3a0Q4VElueXJLZ25xTWdMV1hybUpXWWs3a1E?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
+          "summary": "Last week's volatility reinforced the value of maintaining ample cash and having the discipline to deploy it when others are selling.",
+          "tr": "Wall Street'teki sert dalgalanmalar, nakit tutmanın ve kriz anlarında disiplinle yatırım yapmanın önemini gösterdi. Piyasadaki volatilite, yatırım stratejilerinin sağlamlığını test etti.",
+          "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
+          "source": "CNBC",
+          "published": "2026-12-19T18:19:58+00:00",
+          "topic": "markets",
+          "coverage": 1,
+          "score": 9,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "software",
+      "name": "Software & Developers",
+      "color": "#2563eb",
+      "stories": [
+        {
+          "title": "Spanner code graph helps AI coding agents use up to 50% fewer tokens",
+          "tr": "Spanner kod grafiği, yapay zeka kodlama ajanlarının %50'ye kadar daha az token kullanmasını sağlıyor. Bu yöntem, yapay zeka destekli geliştirme süreçlerinde maliyet ve verimlilik avantajı sunuyor.",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNjlvTVkwYnotWThMLUZvdkVwajhpeC1XT2Rza1pHRGJabzhwaVktdUIxNk1TUkloOTZ4MDlMTnBFTk9hTlYxb0V0MEVoV1FhTmFaTDBkWUtEdHBUWVJaWmNybHZRSDZMbGpKbkZNTjFoak4wTHVWbHl0REcyRXQtbTdWZGQwYWJ4cFVmaHJSbVJWQzI0SmxZR3FvNTk?oc=5",
+          "source": "news.lavx.hu",
+          "published": "2026-12-19T18:31:04+00:00",
+          "topic": "software",
+          "coverage": 2,
+          "score": 12,
+          "related": [
+            {
+              "source": "Meteora Web",
+              "title": "Google SpannerCG, the open source tool that cuts coding agent token use by up to 50%",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdXRRSU81ajdRZC1HNHd5ekZsZ0NCX1VKX056QzZrODZueDVTcVNBSGpReUFGQnlLckV2amx6OG1qU0k3d25NN3hDd25OSy1JemNObUVxaEJsUnBWTnFyZ0FVNVF4SXloa1kwWUt4U2xyVUEwU1JZOGpsNElManExeWhaSUt6V3dzSk9QUng5VXJlQkdheGprN3FkWDd4VWJyVmc?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Ripple’s Schwartz Backs Open-Source Fight Against AI Coding Limits",
+          "tr": "Ripple'dan Schwartz, yapay zeka kodlama sınırlarına karşı açık kaynak mücadelesine destek verdi. Bu adım, kodlama araçlarında açık kaynak özgürlüğünü ve erişilebilirliği savunmayı amaçlıyor.",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPME5XOVM1VmNBMTBfRElrazlnSFpSX0hzV0dPY2xQMXNDRGVTWE1iZWxMQ1Z0UnNvcmpEeFlYMzkyU1VZOEpYd3BDMHJMclZSSVVnWkxHSS1oTWZRcGVlSE1BeHNvM2I1Z1JZTTdwNGtvOFBVVmpRQ0EzZnd4ZzNzbGdkZExpczJGTjdnS0RFbjM5SW5EWTFlTHF6TVFUTFg2bk9VaTJfNkY5SFZBMXJSRW1KbThqNEhEUEFSYXRZV2JzTHpnVWxXZjBja2M?oc=5",
+          "source": "RS Web Solutions",
+          "published": "2026-12-19T17:00:00+00:00",
+          "topic": "software",
+          "coverage": 2,
+          "score": 11,
+          "related": [
+            {
+              "source": "BigGo Finance",
+              "title": "Ripple's Schwartz Backs Open-Source Veteran's Push Against Blanket AI Coding Bans",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5TY0VKSEdXNXdoNjVzWUJSRER4N3FoT0ZuZmFHaXE2S2Nmb3B4aVFqc2tySWJwMFRaaDFzMmh6U1llWnZnUnF5Q01XTE1ZNFdidjR2aGxlWGVBdGxxY0RGQ0YwdkdmZDJOLU15MFpKaXlIQlhIV0E?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Google's apksim Opens Android Apps on a Mac in a Second. It's Built for Developers, Not Your App Library",
+          "tr": "Google'ın apksim aracı, Android uygulamalarını Mac üzerinde bir saniyede açarak geliştiricilere hız kazandırıyor. Araç, genel kullanıcılar yerine doğrudan yazılım geliştiricilere odaklanıyor.",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBCTUhyUWI4Y05EM3NDOWRrbDhfMU4yenBoNThmb3haOUlHV0tMWE1qbW9qd1Fzcl9rZ2FsUDkwa2Z4SlNGMkh0SVZhU3hMQ3FaUVhZWHdCUzQ?oc=5",
+          "source": "Memeburn",
+          "published": "2026-12-19T12:18:46+00:00",
+          "topic": "software",
+          "coverage": 1,
+          "score": 9,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "name": "Security",
+      "color": "#dc2626",
+      "stories": [
+        {
+          "title": "Spain’s rail operator hit by cyberattack, compromising personal data",
+          "tr": "İspanya ulusal demiryolu işletmecisi, kişisel verilerin ele geçirilmesine yol açan bir siber saldırıya uğradı. Olay, kritik altyapıların veri güvenliğindeki açıkları yeniden gündeme taşıdı.",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNXhXV2FCSTdBVW40NnR4NFIxSm1RV1BaeUt3cmU4RnlwMnJpeFM3cmtHNDNCNXZwOHF2QXpLVUhoY0FnQjNBS001WDRJcWl6Z1ExVEVYaWpWbFJUMjZWY25vVXFCRHZNTzQ1dFJudG9xamlsLXU1N002UFlzRTRaMThBcWxpMTB5bDYyd2VoY1R2dGZHV1YxbnZ1Mkp0dXA3cEcyTFE5cmhGUU9J0gGyAUFVX3lxTFBMZS0xR0l0Z19WekF2VWVCSWpNbVljbkxNNFlhLVVacUJwbzNGM3BRYnNWc3ZzODZQcU8zWGpHb0VtVHJjVkFSM2lIT05ac2w0WVBueDRmaUt5MkRNLWR6TnNHZFI3N1lFb3E0Rm84LVhadDNIbGtYcGQwLTVLdDVBV0J0eTJUaVFIaVV2VlN0REFhdnBKM2dlVDMyejFhdjFtb0c0R19uamplbWwwLXRNWWc?oc=5",
+          "source": "Al Jazeera",
+          "published": "2026-12-19T20:33:49+00:00",
+          "topic": "security",
+          "coverage": 8,
+          "score": 22,
+          "related": [
+            {
+              "source": "AFP",
+              "title": "Spain's rail operator hit by cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9hNU9QbWNJYkxYLWVib2syU3VWaDYwOVJ2cng3OWRPRUxNaG1ueXJYd2xPcG1VOWs1b0ZJRXk4aUpXUlprbXJQZVpEUQ?oc=5"
+            },
+            {
+              "source": "Times of Malta",
+              "title": "Spain's rail operator hit by cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZDE2UlkteUJuRzlpNGk3djVjblpSemtGdkRZb0Fsam0tbjh0NzgzcTNpdTJPSTJvbUx4REFBazVLY2xyT05rSE40YlZSZlFnT2tEeWVDVzFkV2NQc284TlhqenJjNDgya1FqUU9XZWZBNU1RX3l3MENsYVBQTUQ2SGRR?oc=5"
+            },
+            {
+              "source": "联合早报",
+              "title": "Cyberattack on Spain’s state-owned rail operator exposes customers’ personal data",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPM2ZibEhLVGFmZzFXSDR4VE9rbHlsWUM4RlM5ZUpJNW01VTJ6R3ZtU09TbUFLV182cXoxWmdCeXFoLUZBaXVqd192Y2dtRU5hNzZvVTVtWlVHMmR4akluT0k1LURpdDJtMXpPc01WbExDekNuM09tdFhOMElnbjhmc3dMUHJBOEpLUmdFU0RaemtrVXBoTURnbVpBbWtRWF9wcU5nUi1VeEJiYzJremRBNVRsc1YyQ00?oc=5"
+            },
+            {
+              "source": "The Straits Times",
+              "title": "Spain’s rail operator Renfe hit by cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSXZ5YzI3Q2NhaXNLamRZaDFSVjhPb3Jld1F4UmxuR1oyQjFWd3N6VEVNQ3hMc1JwV0p2VzJQRGJwM01RS0VCdUx5cVloUGgwdFJiVlFvV3NJczc5WnJqZXlkQklpM2dvMEYzYVFJNGFPc1JRU1poYUh5SnBZXzJrbW43cWNUS29WZEpoSEtoU04?oc=5"
+            },
+            {
+              "source": "CNA",
+              "title": "Spain's rail operator hit by cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeW96U05saDlSa2szbW4tN3lDUVNzOXFBYUZVSWNKbENRWTFPYno2LW95dEpORWc0RjUwd0IzMnRoOVNLeHVYWjNnaVlWTndDcy13aDlUV3JEZVlMcFgtRUhiTklzODZqbDhEX1FvVUtyQmx2Ymo2Wjh3UmVlWjlLNU42ZXBpYkFOdHo5V2FHamUtcnM?oc=5"
+            },
+            {
+              "source": "El Constitucional",
+              "title": "Personal data of Renfe customers stolen after cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSDFYTTRwbks2ZFJjaHJGbU9JMDVGZVNDcC1LWGtmZVFYS1Y4ZzFZMnZud3FsZGwzaFZuajY3clcwNC1JdGFiT2lDMVY2a19DQ29pUlJZOTlZdFdIcWpBVnU5UkFnNkZ5X0pZVDN4eEo4UGNTbTlYSDEtUU9Ha1Y5S3pDSnMwNFFneHdHdXp3S05nRU9salZ4UUg2SjdNamR1US1qY3RrVHR6YW1zVFRJbkhDTWhSMHM?oc=5"
+            },
+            {
+              "source": "NewsCord",
+              "title": "Hackers Steal Renfe Customers’ Personal Data in Cyberattack: 14 outlets compared",
+              "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxON3VqekFvQVRkcFQxUzMzODV5S1dNdkxtdWtXSHBXS2xIcEZYRkNFNVhhOWNYaUgxRmhNLUdlbWJxR0dmbXdTX3B2Y3pzaHlvTmhxN2xQU0NHN1ZJbllKQVlxMzlrdE1iSDRjZ0R3S3VxbXdnZmZPeTkwbkdmR095RUhncE5lcmVoV3lpUjJPOFZicllZUmRYc3oyNWFOVkRkdFZIczNfWHktN09DVVFHZjdra1dIN3FIaXp1LTY0SS1CU05YbU5UaVFEMFY?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Cyberattack in Alberta may have affected 350,000 people — Anadolu",
+          "tr": "Alberta'daki siber saldırının 350.000 kişiyi etkilemiş olabileceği bildirildi. Saldırı, kamu ve bölge sakinlerine ait verilerin güvenliği konusunda ciddi endişe yarattı.",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPX2N1Z3hYQVViRVdydmVjTlFvSW8ycWRHTEs3RlRyMFZleGVhQTJsdHBpeWRQTDFSSzVVSWRwQ1FySzd0bS1kR1phYjE0YXdad05FTjBVdVVXRUNSXzZvMl9JRE9feGpXc3J3dWhZRFVMZWpEV1Rmc0ZmN3Y4blpaa2k3ektTenpYVUpNYU10VkdHRDR2RlFCNnJFRGw?oc=5",
+          "source": "UA.NEWS",
+          "published": "2026-12-20T03:43:01+00:00",
+          "topic": "security",
+          "coverage": 11,
+          "score": 18.8,
+          "related": [
+            {
+              "source": "Anadolu Ajansı",
+              "title": "Cyberattack on government systems may affect 350,000 people in Canada’s Alberta: Authorities",
+              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSEVpMGNBbWxzUHJzaWdQQVNtRHFOQ1ZkVjlaQnNLaUFvcWFWa2FxWUp0V3laMV80RUNOdDlMRHR6Y1JjeEpockFpa1F0eFdWa0RhWlR4MEhONnk2OGdjcGUzajlOSlh3MTBsMWU2aXV5SEVmU21aMmpRZUdEYzBUMW5mcDJvZmlRQ0Z5TXJoMGxsUXJMUVZud3BjQlFBOHUwemt1WllNWDN4ZVdjR3dwem9zblNaSHJoNmhlOFNGSkdTOXNucmFaXzhlV19Jdw?oc=5"
+            },
+            {
+              "source": "MLQ.ai",
+              "title": "Alberta says about 350,000 people may be affected by government data breach",
+              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbkhENjd0V2JhQmRjTUJ0VjdPMWhPZHlZOGhFM1RxWUlIWnBobHB2c3FLWVV4bTRtdm1tak1lcWNjaW1nZGYyQUdvbVZ6c0JpSlhxV2RIRW02S0dmcE1sR3RwX0VpSWV6T21zSDY0S1h6VlFnR283U3RuVDE3VW1hcVozTVBZTHI4REdQYlNxSTh2aVJkQmRjVjNsTQ?oc=5"
+            },
+            {
+              "source": "CBC",
+              "title": "About 350,000 Albertans may be affected by cyberattack, province says",
+              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSFNZbnZWSElXQWJWckUtNGp3MUlXd3FoNEJTQWJXSnNab0ZYOGs2Z2ZINnJkSGZIdHc3NjM4SVQ1cy1HbDRraWxyNlRjc2cyU1oyMWxyQWhiZHhKTEVfeVdQdzMwZE01OTZoWEpScElhRHdLMmt1NzJRbURHQmRzMEc5aWhmeTEyUUtFSmVySzBvbkw2Mmc?oc=5"
+            },
+            {
+              "source": "Castanet",
+              "title": "Alberta data breach may affect personal info for 350,000 people",
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdTFkUHZwMVRqbExHR0FXV3A1YTdqZFREdWpiRDVqcUlzdDBEM3VudVN2MW83cTlZaGVQV2pIQ0x3eDhGYVNkWXJ0ZU0yZW9ZSnZrRzh5XzNVYzBOU0lDc1hVUHF0ZUJGdlM0ZnBhTVVoMEhTb0VnczlDT1NXLXJSdm5ta0tpUHRfMFUtT2MtcHZLUFk2R0V4R1NWQWJNTHF2d0E0Q0h3RVIwV00?oc=5"
+            },
+            {
+              "source": "thecanadianpressnews.ca",
+              "title": "Alberta data breach may affect personal info for 350,000 people",
+              "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPeDNWc3l1ZjhmbjZjT2Q0SkRsdEdJdzdwZlZ5cHRlMjFiTmV0cnNDeEJ2dTFyYlFKS2E1cEFlMm9EV3FBYU1OdnhTNHVmT0k5Yzk0NGpyZkxqZXpFcGV0YXkxOW5waVhhdUVBZE45M2dQclgtdUwyTGNNLUVHanJsYUo0ZVFtbzcxdTUycDdRV3R1a3N5RmZWYXBTYkZhZEZzV2N6SVBrZzJGNDVhYlI1ZkFLZGU5dkhWaHQ1VmJIblhJTlBpZmhObGg2VWhHMW1qZ1p1Q3BrLUJ4UV9IV210WjRsalZvZGVaRG1wLWRla0NHcjZiSjJnLVZpM1c3Zw?oc=5"
+            },
+            {
+              "source": "The Albertan",
+              "title": "Beyond Local: CP NewsAlert: Alberta data breach may affect personal info for 350,000 people",
+              "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeEJnMnk2b1VvdGdTeVhSUFUwTE5pZGJzR05MQ2Q5RHlLeHBXbDVrdF83bFRvNHpTbzdiZXVBemxpdGtpR0d4UEdmRjJrTU5lNkRnUzVlWFFkSVl0dEc0UDV1ZzNHWk02M0dDYkgxUVJxREhodVVuSW50MjZ2MUh2ZS0teWdTc0FuZ25DRld2X0I3enBxN1Azc0RKU3JULU9HSW5oSkdPVlA3SHg4dU1vbWRldVRzeWlUQUtteGJMX0Ixb1k?oc=5"
+            },
+            {
+              "source": "The Globe and Mail",
+              "title": "Alberta data breach could affect 350,000 people, provincial government says",
+              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZEZ1NTgwa0ZfZU9NNkFyblIxcjFXbG82TlNValFpYlJfc3ltb3JtaXJla0RoT0NsSlZfLTRHNVZQNnBVb0JnQ1hVYnlZUVdkQTJxODhlMkxlbW9qYU85a2c4dl9scEd2TzlIeEw2Si1qX0YwMXRZVXpSQjhHUDJjVWpUZTdiUE5VUGFrZmtOeXNtX0FSOWJ1amJpWnA1dw?oc=5"
+            },
+            {
+              "source": "unpublished.ca",
+              "title": "Approximately 350K people impacted by cyberattack on Alberta government",
+              "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxON2hyQk5RckV5N3Zsei1LLTZGczQ5RXFnSnVPbVhJNENBRjA3MFF6c19vbklsREVRbk1reGpGNHJhdUk2M3BCMTVZRlJFYjg1djJOZTNpdFVYZ0FrUXBqQkpTdFVxTVBnQnF0Y0pvNUxORVFNMFo2dWJUcEU1eGQwVWpGWkxqS1dsRDJ5REJiS3U0NXhsWnVYeDZVaV9MTTFaNXBndEM0blFWeUNoX1FtWVlNMTdDMDJXWnNZSg?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Cyberattack affects online services of Australia’s Department of Home Affairs — Channel NewsAsia",
+          "tr": "Avustralya İçişleri Bakanlığı'nın çevrim içi hizmetleri bir siber saldırıdan etkilendi. Olay, kamu kurumlarının dijital altyapı dayanıklılığına yönelik riskleri ortaya koydu.",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVU5oYk83ZGV4cjBEMTVhY0l5YnktTGdwVEozaGd2T0JQelI2dVh4S0Q3R0hQRGtsNkI5U0xOcjk5RW52UTFnTmJKWUJlcUc1U2JydGlqQUNsT1lZNHdoUE1lTlBvb1B6aDA0VnZQc2c4U1hyZmw3OVlfemdyWmhqdWF1MGJjd09RcjFYTzFhLVFaMVFCTjNSdmxscldQekEwb041UUcxUnhHWmh3ZnpFYWx4aUc4QW9jd0k4WFZWVF9wXzR0alJV?oc=5",
+          "source": "UA.NEWS",
+          "published": "2026-12-20T03:23:02+00:00",
+          "topic": "security",
+          "coverage": 7,
+          "score": 16.2,
+          "related": [
+            {
+              "source": "CNA",
+              "title": "Cyberattack hits online services at Australia’s Home Affairs Department",
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVFFKMS1lMXJZaFVPZGZ4THdTbWc0RXNGdndEVDl5Z1FuUjhvd2dfTlF6OGpnR3BaQlhDV2d0eTIyZUJZLTBGeDN3cmYxSWlUSDRNamkwV1JORW9HMHR1WFZDcXo1QnFpTTZoWFh5WDdUWmM1NkZESEx0cWdOcGwxYkZYeUlCNWhqQjM4Y2U5ZTMzMnNoYldpdS1Od1VKay1VS2ZkRjV5TmlYS1k?oc=5"
+            },
+            {
+              "source": "The Straits Times",
+              "title": "Australia’s Home Affairs hit by cyberattack on online services",
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNd05zSWc2WjVkRjBmcjlYRXpvcnczSGpnWlpvWTVsQl9BNGFRM2lZaFdSVHdYem8ydjlyOFBNcWZSNDFEb0s2NXNmdElrU0JKQXJhcEM1cERzUjFfc3B2Q3Y3OXB6X3ZkaW12dkxMMFFPckt2czJMNjJpTVJONl9TR08zeEJEbkJRMEJqYUlobjJxcXVXbDZMTmtCUGxjQmNlbEJBWVBiclRWdFU?oc=5"
+            },
+            {
+              "source": "The Economic Times",
+              "title": "Australia’s Home Affairs department hit by cyberattack, takes online portals offline",
+              "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOTTNwck9UdjVPWmc4dFFDaUFJd2xrOEtYVVlKX2RmZ0hyZGlmVE8zaXQ1LXQtdGx5M21kSnFHa2Jya3Z5RzhjMzU2Z0MwVGp3QmNZOGxKakRCNEZtS3ZTWWJfUnRFRjNpdmM5WU01ZWpMRXVVaXRaRFVBX192VXdCaDcyOThiSWEzSG5Bc3AtSHNMdDBwNU41WFZWcVNQR05QZnFET01BUk42NXlpbUwwV2JmTlZYbkhzRlRPTUJ5TmpHUl90TzE0U3V4elZkSlBJVlZNZ2t0cVBFYUk2Q01wRTQtSzNJQ21aZ2hUTDBwOFI2Ylo0OEJsZkVB0gH_AUFVX3lxTE1jdVZMTWJheXptb2syTG42YWpTNjhNQVNKX0JEN2RiZlhMcWlMYXVKcEtIMjFCZ1UwZUZaYmFfYlVUdXl5Z19LV29oZWdVVnl3ay1QeHN1Vlh1dlBYY0JwRFBPUWNJUnRhZ2ZNVlN4Z0F3QTlqaE5sdjMyS0NZM1RlMTJ3cVZXSVJndlBUekE2THBKdGZYT2JyWXZ5UktfWHpwYVRiYnp3VEFPX3BmUko0b2JSRFJrY0JIWjlXdzBRWXppLXVVdGw4aEVjQl9xY0FFMXdEQjBQT00yMDNDaGRRaG1fMlAyNmxTX1JwMGFsNjdsRWlDWVR4REczeFQtYw?oc=5"
+            },
+            {
+              "source": "The Times of India",
+              "title": "Australia’s home affairs department reports cyberattack, several major firms targeted",
+              "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNZi13TXVGQWppUldVcWVCdS00cHlOVHJNQ21jY3o3eGw2SEtOWG4wRWhhNmF6c0ktOFpFZmFYZVpjdC1Tb1RwM2tFV01YX1g1NXViVUJLSHpTWGVLRG1DVzZFRUxHazhxM2dRMHJNRlN0Qm1fbmN0Ylltc2FwYzQtY3I1VC1MRmhhbW1yT2cxR2xKZFZaWFN6S2JJMVlmY3JBakpOTE8yM3B2dVNhSVhkWDVxTDhzZDhRcEJrcXJJaWlFSzRiOUVLd2RsZUE2cG1LeWw0ZUM2dlJoT1lPV0NYRHBMS3R6eFdXdFlRVlN2TlFhQlp6Ynp3Q1h2ZUJFWmItcjBn0gGIAkFVX3lxTFBlY2dld2g5Q1YxRXJDMW1nYnhWQ1lNUWdlQ2RsTmx2eU9hMlVYendiaTllbHc5ZjBDdEk3Q0xNNjFKcmZmSVhuVGVxdnY5MThrbkF5QmVLNnVGUks0OFhWS1BVWDBuTjc5UXVtbkdYeUtaWS1SU2dSMGF3UHJmMy1mSEthSXlVelFIWV9ZZHpMWUFjcjN5RTI2czdWV1FhcjJZODZSYlZmY0ZQaWhiY1cwMDJGeXM1Q3ZXd0J1elVxQTAzRTJEX1dhaDhTTXV3M1FoR0szVnRkMFJmQ2FzUkkwYThERG56OWNaUGE1NExEdzdOZUh5NUc1UzQ3alhOcEJ3YW1zZVFrZQ?oc=5"
+            },
+            {
+              "source": "Breakingthenews.net",
+              "title": "Australian Home Affairs Dept. hit by cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbjN0d21qVGRyUFQ1YzRmSmRXUXh0aUM1ZWNSeW8wX1lXelZOX1lHbEJaSnhRbTVZa3g1YUdjaE9IWng4ZzZJRlp5dFFyUFh1WFJvM0lkRTJ3NFptTjBTa2h0VXhFUnZEeW1lOE5sMUVobzM1OURaUnktRUFUS2JXWXkzUlNoVThiTWpSUlVISEJPM3V3Nmp6cw?oc=5"
+            },
+            {
+              "source": "Bloomberg",
+              "title": "Australia’s Home Affairs Unit Hacked in Non-Stop Wave of Attacks",
+              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNR0ZhNTdsdGJ5V1VVYlZjREl6UE1td2JLSF9ubEFSaURmNGFjMzJmWmxzRHNMRmtEQUpNcC1aYnBrb2d0cHZycmFpWGN5MGFWczJiUHhHbF90MVk4a0tzMTBiUXFfVThTbFB1b1NwNDRrR3hpYnlUU19yUUYybXdfcmR6V21YZzlZSjBOSF9raFpTY3UtaEplZ1ZoWTg4T29tbTlhQ0NscTg2SXAzYVVxWGEzLVQ1Zw?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Coinbase Drops AU10TIX After Customer Data Breach",
+          "tr": "Coinbase, yaşanan müşteri verisi ihlalinin ardından AU10TIX ile olan çalışmasını sonlandırdı. Karar, kripto borsasının veri güvenliği standartlarını koruma politikasını yansıtıyor.",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaGYxTDR2YURBRElEMzVTLU9ZX0dIR2FoWFZ3SFpzZFpEZEpkLXBFNTFMMUdEeHFwQ2hFQ2FtZVk5X0piOHFSSEN2UW9GN3ZIazdvdlRMLWl3UXptTXZUbFJCc0lCOVZHdXh0SERlMGpCbTVWd2R3bGtUSjVxd1FlMVhnSzFEV0pLZ3Q4dmJmR2w?oc=5",
+          "source": "Briefs Finance",
+          "published": "2026-12-19T23:30:00+00:00",
+          "topic": "security",
+          "coverage": 3,
+          "score": 11.3,
+          "related": [
+            {
+              "source": "WEEX",
+              "title": "Coinbase Cuts Ties With AU10TIX After Identity Verification Data Breach",
+              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTjduOGt6TXhVUWh3VWRQT09ESExBR0c4ZE11UmV3R2pPX0VDM3JQVEZJWEp0Xzh1b2UwYnJkdXhZNGpFRUpZZ2Q1V2xScWlibTUwQ2NOX0ltWEU4VUZKSVozX1lQTUhmbDJCYVJFS2Frc0F0VXd3QUZSdWpqMk52Qkw1ZXJ0TVNON0xYeFREZ0FWTnNRUUg3WFdla09obzhNVWJVSlZCUTZNNlFFNXlpN3JNS3lGZHJ4QjhhanZDakQ4dElta0dOdDdaeEFxZw?oc=5"
+            },
+            {
+              "source": "Crowdfund Insider",
+              "title": "Coinbase Severs Ties With AU10TIX Following Third-Party Identity Verification Data Breach",
+              "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPX044dENVU0xjYWg0eHU3XzJZZmJOT2FfSkk2Ty1Wdy1CaEVwZ2RtUGtOR0xSNFBuVXZ6TlRLTDJyQzE5QU5KUWdFVDI3YXJZS3c3V3FHZDhiQXpUTUhUQktWbFVFWE9JYkU2VXJ1YlZnSzhzUF82ZWZucGE1Mnl5YllSaThFczBlZVRVUzhkY2lVSUw1Z2pTNDViM19LakhKRTA3YVVVeFR5aldxMFJMNWg0enJVWXU2Y0hEd0NyUm5PZy1BRWkwQ3pnOEtaeVNsM2tONA?oc=5"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "safeguards",
+      "partOfSpeech": "noun",
+      "meaningEn": "measures taken to protect someone or something from harm or damage",
+      "meaningTr": "koruma önlemleri, emniyet tedbirleri",
+      "example": "Anthropic expands Claude safeguards on AI research",
+      "storyUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYjFsOWpZZmhyZEVFSTVtWnRpWVZfWXNXLTRpLXktd2c5cUUweC0xOEhiSEFqTWZydzAyaS1mRzZmUXJZNDg4a3VtMmJMQmFEeUpLRmdJOUlXYzZkeVRUZWdoMWtRYVVPdkh1QVRqODZvNUJiY0llOWtmX3BCUnBtQkdkNTkzM29YMmlocUNoNzd0S0dYWUwxLURNYkFsb3hjdzZSWjNFWFZhMTA?oc=5"
+    },
+    {
+      "word": "compromising",
+      "partOfSpeech": "verb",
+      "meaningEn": "revealing, exposing, or undermining security or confidential data",
+      "meaningTr": "tehlikeye atmak, açığa çıkarmak",
+      "example": "Spain’s rail operator hit by cyberattack, compromising personal data",
+      "storyUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNXhXV2FCSTdBVW40NnR4NFIxSm1RV1BaeUt3cmU4RnlwMnJpeFM3cmtHNDNCNXZwOHF2QXpLVUhoY0FnQjNBS001WDRJcWl6Z1ExVEVYaWpWbFJUMjZWY25vVXFCRHZNTzQ1dFJudG9xamlsLXU1N002UFlzRTRaMThBcWxpMTB5bDYyd2VoY1R2dGZHV1YxbnZ1Mkp0dXA3cEcyTFE5cmhGUU9J0gGyAUFVX3lxTFBMZS0xR0l0Z19WekF2VWVCSWpNbVljbkxNNFlhLVVacUJwbzNGM3BRYnNWc3ZzODZQcU8zWGpHb0VtVHJjVkFSM2lIT05ac2w0WVBueDRmaUt5MkRNLWR6TnNHZFI3N1lFb3E0Rm84LVhadDNIbGtYcGQwLTVLdDVBV0J0eTJUaVFIaVV2VlN0REFhdnBKM2dlVDMyejFhdjFtb0c0R19uamplbWwwLXRNWWc?oc=5"
+    },
+    {
+      "word": "outpaces",
+      "partOfSpeech": "verb",
+      "meaningEn": "grows or develops more quickly than something else",
+      "meaningTr": "geride bırakmak, daha hızlı büyümek",
+      "example": "Nvidia, Microsoft, Alphabet stocks stumble in 2026 as AI spending outpaces returns: What lies ahead in 2027?",
+      "storyUrl": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQaHZqZzBOM0gzZkRNWk5kN1VUMS1rWTk5YzBHR3J5M1ozaURNa3ZpVEVKaE1fSXZ6bnprekFha3Z4RzZxR2xMaFVCU0V1MW9wZjB5cmU1eng2MEVfRGktZnVZWU1takM2UlkzdU5uUXRZdEV5SU44OWx4ZWlzWmJpaENUM0k1QXYxbHZ0d3duM0NLQ05MOXRfWHRMS09hZmhucjFHSWdDRFFpSmROaTRXc1J4V3c0QjJaRTZ6TXpZWFlvT3RVd3FqSEh0NzA3TEprRDJrNFlBNWtMaW5hS1BScEMwM0hjYUpuSWExM1lGblFBaXJKWmdoM1llUGdsalJEanpqU9IBigJBVV95cUxQdFlQdHR3bG0zbFhKLU80SDM0cGFrblp3OTdpdlV3bEpxdHV6Zmo0UUk0bnNIYzR3LUNaRThlMDRNUEdMQ2Z3WmhJbkhrakV3eDVjVTJ0ZkZfTHBxaTl4UnpUc2hGb3lVT0lwR2RFOEVxdXktbDVXWC1jTmpSc3RMb0REOVhpR0FPNEhSUHRlYmlscmN0UHJpbmotUGQ1YXloNG9YVTBLMU9JZ005ZEJROVJKVXdMVk1NeGhLdVV5Zm1oMi0zNjZaeElvLWhqcTlQd1JuaFJqTWRsdGNreW9yQkx6Rk13ckVzd3prdDBLdkc4QjhVZ2RSUEN4YzlPNnBmSkt1eVNVWDBCQQ?oc=5"
+    },
+    {
+      "word": "volatility",
+      "partOfSpeech": "noun",
+      "meaningEn": "the quality or state of being likely to change suddenly and unpredictably",
+      "meaningTr": "oynaklık, dalgalanma",
+      "example": "Last week's volatility reinforced the value of maintaining ample cash and having the discipline to deploy it when others are selling.",
+      "storyUrl": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html"
+    },
+    {
+      "word": "warping",
+      "partOfSpeech": "verb",
+      "meaningEn": "distorting or changing something from its original or natural state",
+      "meaningTr": "çarpıtmak, biçimini bozmak",
+      "example": "How AI is warping the job market for software developers",
+      "storyUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcmhtbGNlLW1uTTUzaExyc1NMT0xwZGhIN3JoZURITUNPZ3podVd1clpJWlBMbU1hdUJ2V2RFbXJpYjBCMmJrcnFsWll0UXhTT1QwN19kU01BbG1MakU3aFJHS3l2VUtnM1RVX0ppUy1uRXV3RExILXJxYXd1SGtrUnRVMVI?oc=5"
+    }
+  ]
+}

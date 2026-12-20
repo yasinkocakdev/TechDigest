@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated": "2026-12-19T04:02:35.775926+00:00",
+  "updated": "2026-12-20T04:07:28.569371+00:00",
   "days": [
+    {
+      "date": "2026-12-20",
+      "stories": 20,
+      "headline": "Anthropic expands Claude safeguards on AI research",
+      "topic": "ai",
+      "topics": [
+        "ai",
+        "chips",
+        "markets",
+        "software",
+        "security"
+      ]
+    },
     {
       "date": "2026-12-19",
       "stories": 20,
