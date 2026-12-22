@@ -1,7 +1,21 @@
 {
   "version": 1,
-  "updated": "2026-12-21T04:04:23.1728238+00:00",
+  "updated": "2026-12-22T04:02:07.2851651+00:00",
   "days": [
+    {
+      "date": "2026-12-22",
+      "stories": 20,
+      "headline": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "topic": "chips",
+      "topics": [
+        "ai",
+        "chips",
+        "markets",
+        "software",
+        "security",
+        "policy"
+      ]
+    },
     {
       "date": "2026-12-21",
       "stories": 20,
