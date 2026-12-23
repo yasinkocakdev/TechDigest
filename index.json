@@ -1,7 +1,21 @@
 {
   "version": 1,
-  "updated": "2026-12-22T04:02:07.2851651+00:00",
+  "updated": "2026-12-23T04:04:53.0441891+00:00",
   "days": [
+    {
+      "date": "2026-12-23",
+      "stories": 20,
+      "headline": "The Morning Risk Report: Congress Passes Chip Export Controls",
+      "topic": "chips",
+      "topics": [
+        "ai",
+        "chips",
+        "markets",
+        "software",
+        "security",
+        "policy"
+      ]
+    },
     {
       "date": "2026-12-22",
       "stories": 20,

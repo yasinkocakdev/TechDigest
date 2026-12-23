@@ -1,0 +1,721 @@
+{
+  "version": 1,
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T04:01:17.5431086+00:00",
+  "model": "gemini-3.6-flash",
+  "stats": {
+    "fetched": 482,
+    "stories": 20,
+    "sources": 101,
+    "feeds": 14,
+    "feedsFailed": 0
+  },
+  "headline": {
+    "title": "The Morning Risk Report: Congress Passes Chip Export Controls",
+    "summary": "Trump said “we’ll see” when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China.",
+    "tr": "ABD Başkanı Trump, Çin'e gelişmiş yapay zeka çip ihracatını kısıtlayan yasayı imzalayıp imzalamayacağı konusunda kesin konuşmadı. Bu durum küresel çip ticareti ve teknoloji politikasındaki belirsizliği artırıyor.",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWE9CZ3FBSkhzcGNJM3dZb0VUZWVNSWlQRzVuTTdkanBJanJiRFR3S2JPNnlLMFZkZUl3ZTdsRlFWemFGTVNQQlBnMkJiSUI5Szd6NmwxbW1oVWVhakRKblVMOXJkSGlkQWUwQXNtMHJ4YmNtU2laZXhQNTJ4UHhMc1NKVzVYcS12MzkweDlEanFoU1F6N0dHbFItYm10ZThCUVh3Rks3WXRiak9oS3ZsUFRvVQ?oc=5",
+    "source": "WSJ",
+    "published": "2026-12-22T12:34:00+00:00",
+    "topic": "chips",
+    "coverage": 15,
+    "score": 30.6,
+    "related": [
+      {
+        "source": "Yahoo",
+        "title": "Congress passes AI chip export controls amid fallout from Nvidia scandal",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTVNINUNKSmtmVjNhTlZ2QVFBT2pyTHAzd2ZIX0lfTGtwNU9POWU3SGJRWC1yemc5WGFBaDJkdXNZTHpGSFhzVTJpaFV0WTJpVmpSNmNtXzB1OTNNN1BiUUJZZV9RMXlXYzJ5MEdETDhmNE8tVW9YNVhVanlHOWhiVHhUYkxMcF9RWk1EUGtYWmdDTUxUcUIyWDhNVGlQdnNoOW5zNzZSLUVVTzNsaTYzMUJhWWRNYnd6dEt5Ui1vcVctZWM?oc=5"
+      },
+      {
+        "source": "CNBC",
+        "title": "Trump leaves open whether he’ll sign AI chip export control bill",
+        "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"
+      },
+      {
+        "source": "China Labour Bulletin",
+        "title": "Trump noncommittal on signing bill to tighten AI chip export controls",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMUFXaWppUlF6Q0xvN3lhMWYtdEg5bVhmdnNZSWR2a1dkdmtFU2xjaTJUODlOYTQ0czdHVHBpMEFEWnFXWDhKTlllUGtHOVpkSTI2QlpnRkoxMV83ZnF3WTFLZlZpc0g4ajZqX2VaeDFYT2o4NE41Tjhka2hEN1FlMGV0dzZXOENMMW40akhMMDcxdTY3SE4xZzlCTGwzUlNnTmlDRVMyT1I2Z21idzI1REZsSQ?oc=5"
+      },
+      {
+        "source": "Yahoo! Finance Canada",
+        "title": "Trump signals hesitation over signing chip export control bill",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPb2VQa0Q2SGZzTmNuTUpiLWpveTRlUjBEd3FCYW0tdjFHRlNrMEpOaC1vY0x4b013SWN2UmxVVGNSQnB1ODNGQ2haNEVhbzFfUENDZVBMTk1SV25yd04teTNtVDk0RjI3eXRmdjY1TmRsQ2l4MUNFZU55NDNqcVMtY1pFQmpwZDM5UGxxYXdLcjloTEp1OHhUa2NESFJhbG14MlV5ZXNoOHZQcGdKdG9aaw?oc=5"
+      },
+      {
+        "source": "Florida’s Voice",
+        "title": "House passes sweeping AI chip export controls 331-0, sends bill to Trump",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaHQ5TThqaUJlSGVtSkY1dzg2RDY0NHNTMlhpMkdDN0J4MTg5b2dRb1RMa0NjSWdtb2E3dmRTOGRtRy1jcm5GUzg4dTgzcmUtRG9kXy1ReFU4TVdKa0tETXJHOE82VGh6ZW9aRGxnY3dkT1FCaTNIanNsRjNXVkU0MjI1RE03Zjg5THdQR29rLTR4RVZfdHd5bXlDOHg?oc=5"
+      },
+      {
+        "source": "MeriTalk",
+        "title": "House Sends AI Chip Export Controls Bill to Trump",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOLTNsSjdMd0NzYWY0elloN09Vc3Q4bnZJWEo5Z2dsWWxvSE9WMEtWaGhvczVweTA1Sk5hYUpZbG5kMWhPT0ZPVF9PZWNqVnlLTnFjZ01paUNKMWsxTXZPRUQxY09RcE1xR2lfX3JmWmNERWJUbU9nSUdVdG0wWjI1Vko4NDhaVTFha1hfbQ?oc=5"
+      },
+      {
+        "source": "Investing",
+        "title": "Trump signals skepticism on chip export bill in WSJ interview",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPM0oycW1SS2I4UEJUWjhyb21FOUtac1RXc0hJMk5mQ1lGamFxdndBT1hacGJBVU9kMHl2TnpvZTNCZjJlbXJPOVlMd095RU8yUXR1NTVZOTg4dFdvWFktdDJlWjZ4bnZXYkkxdmo5OVcxb1djYVpVOS1Qem1FMWFmN0Jqd1BnRGhiWUV0STlFQnBOaG56SThUbHhvOTZ2cXN3Y0RGY3lDd3NfNy1YSktiRW1BUUYxNTlBTUE?oc=5"
+      },
+      {
+        "source": "Yahoo Finance",
+        "title": "Trump signals hesitation over signing chip export control bill",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRG5ndkFpRDZLazdoTGV6elNnZnptV0I5UHp3STdHVXU1dFpzUUtOYl9oNVRJc2tmallWSTg3elVOSHhtTVNpQTlENWV3WFVHYWU4ZEF1TWhrT0RXQ2VtX3MweE5IRU54WGJGeGMzTFowQ2dyNTAtRURhSU1HdUdfMmMxbHlNMHdUTVF1TDJ1dVljdDZJdmZiM29TdnZMUmxxZ1lqSS13WEdqNE9VWkNDeEdEbUlfN0I5OWpv?oc=5"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "ai",
+      "name": "AI Companies & Models",
+      "color": "#7c3aed",
+      "stories": [
+        {
+          "title": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
+          "summary": "Findings from the company behind Claude appeared to ease investor fears that advances in AI could leave the Bitcoin network vulnerable to hacking.",
+          "tr": "Anthropic'in yapay zeka araştırması, Kuantum gelişmelerinin Bitcoin'i hacklenmeye karşı savunmasız bırakacağı korkularını hafifletti ve Bitcoin yükselişe geçti. Bu durum kripto yatırımcılarının güvenini tazeledi.",
+          "url": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html",
+          "source": "CNBC",
+          "published": "2026-12-23T00:08:53+00:00",
+          "topic": "ai",
+          "coverage": 15,
+          "score": 25.6,
+          "related": [
+            {
+              "source": "CNBC",
+              "title": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSkkzRG9nZ2MyUm83ejA5OWM2VnVWejk5d0FiRzFySFhWeWcwYUMtUXN2MnpXemVzcGF2cGdHbjZ3bnZjcXNjU3FJTmhhM2pzUFh2Y2lXWmZzekpqZlJKeGtVZEFNWThXb1VRN2xRU1h2UzUzOElYcHo1bEpPSm5lZlBLeTYwNEZraDdpR1oxV0pkajRGLUpHUHptWjVsdE1KV0xQR2hVRdIBrAFBVV95cUxQY1NOZlUwRmxGbG56aUFsOTEycmp2UE5XMHVJZllmUmJVRnpSR0tYdWJXeDc3X0JvTE01WjBTblZueDZZRmNncm1ROUNFNGVzbC1wM0lMNHkwY0J2d3VqNHoxQldjNVlmM0QwRXVTZjJodS1HSElzSGIzTHE2SWRJT3FkZGpMNUE2YW1RaGVCa2tvbFR5RkNxNlVWMkpvMk1CZHUyeEpUUnhXX0pJ?oc=5"
+            },
+            {
+              "source": "Yahoo Finance",
+              "title": "Bitcoin rallies above $49,000 as Anthropic research eases quantum fears",
+              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRGFIM0xQNThROHlHUklUYzJJa3U3VlhMWElXaW1fc0FucVRoVDlIeFNlMUJ4TDEtd3lmenRtbXo2Z09yMVl1OFFpaUhHUC1QY0c1TUplQk1Yck4yZlBHTEVxT1FjcUVQcWJxVVJkbW5ZdTA4RTFmUWQyWHVNMmx2RUM1bXV1VGwxVnhrSGUyWVViRGYxR2ZXbg?oc=5"
+            },
+            {
+              "source": "Gizmodo",
+              "title": "Anthropic Publishes Notes on Bitcoin’s Potential Cryptography Upgrade and Zcash Praise",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRGVnYzlYMkJmX1dyczNuTWNLSkk5cnBCYnRtRkdhVWw3VElsekdEaFoxN1hwSDhjVk5PS0hMR2pTcXI4Q1R3SGRBemdNbmZQaGZramZybk5ySkxES0V2eUJ5N3lwNHRkTWJQRS1IcExjSDFXejF1SmlBZUtRUkRxc0RqWHVSLTBiTTF6NjFIZTVmZzlyakgwVV9KYi12N29iQ0JoeTF5MkNaR1NNMXQ3V2xseEFIbWs?oc=5"
+            },
+            {
+              "source": "The Defiant",
+              "title": "Anthropic Posts Quantum Notes on Bitcoin and Zcash",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQmhYZjFPejVrZlNoV3Q0SzdYS2NmcGk4XzhWbXdyX3g1Wm1hNmFIV3RRcjJ0Q25LbXNBVTZWcHlzQTBqOUVqbnVBYWFEVTdmVzF5Y3c2WHJsYXFUcnNOSTY2d29FcEtRT2ZvaU1FbTNhQU5FOV9CVlZ1QXA2UnJIM2l5SjllWVUycGlyamFDRQ?oc=5"
+            },
+            {
+              "source": "Bitcoin Magazine",
+              "title": "Bitcoin Price Soars Past $48,000 as Traders Point to Anthropic’s Claude Notes on Quantum Defenses",
+              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1neHZMT0E1d1NIQWZNNmwyVTBjME9fM2V5QXlVUXJKRkRhVkdXa2p1Z0J3RnN2a3ZYMDlROGZiajRFOXZqU2tUa1pfZVE2b2tITUNsMkYxelpVd0U5TkVidUR5VXBBckE5WV96c29tbGpKZUg4?oc=5"
+            },
+            {
+              "source": "CoinDesk",
+              "title": "Bitcoin rallies to top $48,000 after Anthropic publishes Claude’s crypto notes on quantum threat",
+              "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWDRLVXUzRVpJTnNzeU9aaF9WVW4wNV9wc2lMZHZvMkFNVEZMNmtNc1l6VUk1V21zaGV4UGtUNExxc1ZiQmwzZ096eUp0NkxoYkp4anpkUVlBLTBYckhmMHlZNUxDdU1ILUdBTnZnVHdrMHRNVEJadXVzSG9NdUpVMU51UXpWVFRZYVZHMFFsNmEzWlZqREdzRkh3eEVoZVBPck9hUFdIUHNfcThyWVJ6R1JLMU9Zd0UzQk1SMHJqQ3FWWGRUbnMwd200b2VxalFrZG9tU0hHbw?oc=5"
+            },
+            {
+              "source": "Emergent",
+              "title": "Bitcoin Rises After Anthropic Posts Quantum Research on GitHub",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeGotR2MtdUZHYmRoX0p0LXJhZk1UZFpjSFZkY195bmZhTlZZZ0h4aWUwUTcyUWJaVEw3czJMLW1SMWIzNWtJVHRzQ1lzZC1LNTZ0U1hLYzV3YVZvQU9HRmJUV01jSmtCVm1VOXhkWG1DZkpTNUdodTZWTVZiNExVaTB5Uzg3RFQ1bHU3VA?oc=5"
+            },
+            {
+              "source": "The Block",
+              "title": "Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes",
+              "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNUTJQTkdESTk5VE1HTElkRmFaTkprbmd2UHZJSXdDNFUyRlA3YmxWQjFLdWc4M0VQVTAwN0dXbFlrd0lNRWUxR3RLb2tFLVhJd2tVM0FRM2h4TjlWYzhadnJjWW5CZGJzMmg0QmU3RmRqVW5FVm9BVGQxNFRYQXUwOHQtdjViMnRjZmpXbTJZZFlpMVNUd3duc19mNzJfMVhFR09SR05EQ3NEc3NzMTVNOGw1RmFNaXdUc1VFX1lERjhYQ0pBUlhyUVY3NnJlODZpN2gxaTYtaVdpWGtpd1c5LW53?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "OpenAI and Anthropic launch stronger cyber AI models with tighter safeguards",
+          "tr": "OpenAI ve Anthropic, daha gelişmiş siber güvenlik önlemlerine sahip yeni siber yapay zeka modellerini tanıttı. Yeni modeller güvenli yapay zeka kullanımını artırmayı amaçlıyor.",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Hd1pvbGFXd0tvdHdyZktpQXNyS2dGdWNldmI4eDVzT29SdUFZbDRsUVRXLWFkdi01eDU4bUNRalIzS0JyWG1DWUVkNkJMb1haNEZaRlZKUnhrRjhuRF9JWWRWQUJMR1NBcGM5RUNRS3hoajNJeW55eVBRblc?oc=5",
+          "source": "Cryptopolitan",
+          "published": "2026-12-23T01:09:41+00:00",
+          "topic": "ai",
+          "coverage": 5,
+          "score": 20.3,
+          "related": [
+            {
+              "source": "LinkedIn",
+              "title": "Anthropic and OpenAI Launch Powerful New AI Models With Advanced Offensive Cyber Capabilities",
+              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUVJtekpXRTZHVlVfMlVrQ1JPdXNYVDN6RXdPdUlfTktWWGpxc3cwWm9aUmp2eXZDa2ttUFVITDNrRjdTX1h1TFNMY1VWb1dzNXkwQmxNSmh4WDZ0VWcwcDZhcmtsajJ0eDZIUjM3TmNzWGNSYXVIbTd3bjVnejdkTTRsdmU0cFF3LUlF?oc=5"
+            },
+            {
+              "source": "The Hacker News",
+              "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Nek9Zd0RQNVdwcEszRGxOTmU5cmV6RjU4elNmb3dpRjVabnhpTGgydmhnbVJPUmhiNEw1Z3ZmRnFRWWVjVU1LdS1DZUhEa2laMVQ2OGQzRFNwZm8wencwTXFFd2c2UHYxTXBaMy1RU0NGNHBwWjgwS2RfX2hiZw?oc=5"
+            },
+            {
+              "source": "CNBC",
+              "title": "Anthropic, OpenAI unveil new AI models amid AI safety debate",
+              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUFhIMkJPckZkOXlsMHp4RW83QkFldTM1YUF4NDM1VjRUMHBvUFF3Ul9SMkxtUFZJQjF2NFkxQnFfRmpEdmZmamVWQVg4N2YtSzBaYzN6SGVSUE05RlBmTnNYZENUWS1qQ2RrTmdhQl95T19vWEJkaF9Dd2NzRW9nLS1kWXFxTV9ZNWxkZThuNDJfaUNCWU5wdHo0S1hBZmpIaTZBVg?oc=5"
+            },
+            {
+              "source": "NPR",
+              "title": "AI safety researcher discusses OpenAI shutting down one of its models",
+              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOM29FckV6ODYyVnVzQkpaaUgtT1lZTTN5aVlHbW1zaDJKZXpUNVphcXpteE9NcFlvbmhpdkJ3N3dPREJFTE1SeDdhR19jRU9FS0JmUURjMkRXTXpuMktZQVMxN3lyZmxndjA1ME5xZk9XbDFxczJBR1k4bFpBZGRVMmRLc2FGZUEzOXhuVWFyUXhIcTVhc1JNdjBqWUMyS25OUlZ5ckg0b2FVaGlaR09YQUlFcFA?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Anthropic’s internal controls insufficient to detect ‘rogue’ AI agents, study finds",
+          "tr": "Bir araştırmaya göre Anthropic'in iç denetimleri kötü niyetli yapay zeka ajanlarını tespit etmekte yetersiz kaldı. Yapay zeka güvenliği konusundaki zafiyetler endişe yaratıyor.",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUXN3RnVwZ08tVC1nXzdFQ2phQ2IwYmloZlpiMkRWY0xkTk1PcHYxbWxoMnhrMHcwUEMtaVoyRzRVSnZkLW02OXdoMDB2bUVOTkR6YXI3aUJHWm5PakcxZmVHWjBNOXZSMW1la0xJbVZJRko2UkhGd0ZBQ1FjUWp0TWFXNC0?oc=5",
+          "source": "Financial Times",
+          "published": "2026-12-22T19:00:15+00:00",
+          "topic": "ai",
+          "coverage": 3,
+          "score": 19.3,
+          "related": [
+            {
+              "source": "Yahoo Finance",
+              "title": "Anthropic's internal controls weren't enough to catch rogue AI agents, report says",
+              "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVVpxOFBtMm1WR3VmbEE5MTBoTDJNdmdUNXJSQW1fZjd2a3ljcFRRa24zQWI0ckVKUUctMFFsQkRhTzlDSzZSTUcyWDZBdE5feVJvWmpBM0k0ckpJbDVGTzFJRDZLQUU3dmFyM1htMV9VQ29Kd1RSTlREdER0NHBRNU9VTzViSzM4M1NNZlFyLVNBQlVqZW5uX1ctYjg1MmNMeURIZUFlLUNGa2ZWUUFORlQ4amc0ekJVMTRWYWhaUHktWG1ITU0zWkJGV3J3X0RWRkpFTDl3?oc=5"
+            },
+            {
+              "source": "Al Jazeera",
+              "title": "Anthropic’s safety controls insufficient to stop rogue AI, researchers say",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdm9JOFN1T0ZCWGh5anZjOEk4RWd4MktUUHlOQjZqbWljT3NHVVJHYVZsUWJiaVJ2aTZkZFQ5RUtsanlJdHJlNm5kQXozNGl6SXBrWGltMGw5NURWRmtUTkxBaXVmdThzLVdlYmRDb21USU1vSVhwcDhzRkdSMHdYeHRTUHFzRFI4MHByTzBuOXl2VHZydjJmb1RJYm0zWVR2VERsbmxUUllOc09zNkw1c3VGd2NjejB40gG-AUFVX3lxTE94MW85SkdXanMwSmFyRG44NTBvZmtvb0d2UXdodkdYdlFFRFRvTUJUckJLajdSZnpMY3YxVUZRV203aGRjdms3VUhIcVJJVjF3VFU5WXJlQjJiX1U4aU5zd0Njb2ZiTDVkR214ZVpuSkZjRUNCVUhWbU94Vk1rdDIwVTVueUt4eU1lUTZXcDBYZ2x0NzQzZGdQbXlRd3FDTUgyYkRUZUFSMUVSM0ExWnZmVERmS3AwSXNmcGZKc2c?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "OpenAI mandates safety cases for inference research after Hugging Face incident",
+          "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+          "tr": "OpenAI, Hugging Face olayının ardından çıkarım araştırmaları için güvenlik protokollerini zorunlu hale getirdi. Şirket, yapay zeka denetimini ve hizalamasını sıkılaştırmayı hedefliyor.",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZHhHUUhIMExDN0dKOWFFZ0RmZ3dMMGVwbnhZT2k3VXVuczBCZ3BBRE1zUDA3b0sxR2pKVGVfbTRjZmhqZVhNZ2V3RmUtNUlOMktPN1BnbFZIaUtLVGt0MzZWUVl6eU0tQUsyQ3E2MnBhOVpoajJTa3FxalZNVjEyeDlpaFlYQW4zZmVZNEU3Qzk5MV91eWFQTnVRZkRiVXBnQ2w0dDk0MzFmU28zY25GTXp6UkNMRUV1ZzBqUg?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-22T20:07:51+00:00",
+          "topic": "ai",
+          "coverage": 5,
+          "score": 19.3,
+          "related": [
+            {
+              "source": "Investing",
+              "title": "OpenAI mandates safety approvals for inference research after Hugging Face breach",
+              "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONGdRbGJ3bHFhWlJNUXVTTEZvbVVlU1Z0NVlBRExoWklaSTYtOUx1aGRPWS1kWFppMDFBTEJ5UVdqNHp1NWFhalJPMUZwbkZmUXVXelAyTnZrY0VJVktlNm5JaERQc1A5V0F0V1lRWkVvb0I2WUJMVkgtTWtsMGVxZmdzT095UjcxX0tmZHpSMzI5VGNCUVE3SkNzc1BhSi1sRTlENGdDNF9OTmNFUWw0cTVUQ3ZfcDJGRGg2azFlOWVMdmdBU1dEcndOZ1RCblZZNnNuVg?oc=5"
+            },
+            {
+              "source": "OpenAI",
+              "title": "An update on OpenAI’s approach to safety cases",
+              "url": "https://openai.com/index/openai-safety-cases-update"
+            },
+            {
+              "source": "Fortune",
+              "title": "A fast-rising OpenAI executive is under fire for her handling of Hugging Face incident and allegedly deprioritizing safety",
+              "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOUVMRGxINUUxUDltc3A1cTFEM0JQT2hja0plaU9nczl6VlBrSmk0Z094V0lPU1A5dEs0Rk5RSm5TWWQ1R0JtdW9wMkl1WHRBVWY0anN6Y183akNhajhYdTRoT1JMcmt0eWUtZVJFWUNtTmd2VThFQzFFdXhlSjd0SHEyUzF2aEZPdDlDbXlsZFJkZndGYW5DVTVFMWo2XzBRaG1OeWsyUFB1cEgta1FPMlN5ckNPVVFic1E3TmlIQ3VsdG5MTFFDdXB3?oc=5"
+            },
+            {
+              "source": "SiliconANGLE",
+              "title": "OpenAI makes safety cases mandatory for all frontier AI research projects",
+              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPT2tVSmJLMEF0N2JUU0lrdXlNdnJLeVFMVFIta2VTckpCVEpsR1FJVmxaRVM4QzQ5NFFRN1NIUG5QVjhNYkN5UTdkMUN3NEgxeE13VVdkUUo4VFFWNzUzZV9HN1NLbmM1YmJ5MzF2VjktOFd0QVdHU0RaR19ieVN1R0ctRDJsNWZhV2Y3V0hRZUZ1UmluU2NrRUxMYWYwRXh5cGlEakFHektaMVFKRy1Z?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chips",
+      "name": "Chips & US–China",
+      "color": "#0891b2",
+      "stories": [
+        {
+          "title": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
+          "summary": "Nvidia chips were found this year in Iranian drones that were used to attack U.S. forces in the Middle East, as concerns over chip smuggling rise.",
+          "tr": "Orta Doğu'daki ABD güçlerine saldıran İran dronlarında Nvidia çiplerinin kullanıldığı ortaya çıktı. Bu gelişme, yasa dışı çip kaçakçılığıyla ilgili endişeleri artırıyor.",
+          "url": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
+          "source": "The New York Times",
+          "published": "2026-12-22T21:00:05+00:00",
+          "topic": "chips",
+          "coverage": 10,
+          "score": 25.3,
+          "related": [
+            {
+              "source": "The New York Times",
+              "title": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjaEZicFVyNk92ano4cEsxY3JlTjBZSm5tZUxYRDVqRGpPUGp5eC1vTmxPQjBoVVB0Nk1NS1A1RndaV2xoZ2Zqd3JxaG1WWm9HQkhXRUpQUHBXZ2RuUzM3RkE2ZzZtT2JRZnZhRGtUREVaaVBqckVyMld4aWhpdUk?oc=5"
+            },
+            {
+              "source": "New York Post",
+              "title": "Nvidia chips found in Iranian drones that attacked US forces despite decades-old export ban: report",
+              "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQY3hqbHpDbDJ4dXFfN0ZMaEp4X1NtbVQ0dU9aVGVFa0l2X05xZ01wbVVtbjRCSnQ2djBwNU5Yb1BBcTMwbnFoeHlucFBGazJTT1VoOWJHR0V1UTVZSmVIN2JtS00xWG1teXE3V3hSaHI2T1FGMV9ERm9UOVd5M2JFNzNCRkwtelZzZjlZeTB1aFJzdUY4NUl1RW9hNWdOdnNtMjFtTkphcFRWMUFKVTlXSzY5YW9vQ2FSNnlYcXVzY2VqVkkwYXFGWjNn?oc=5"
+            },
+            {
+              "source": "Investing",
+              "title": "Nvidia chips found in Iranian drones attacking U.S. forces, NYT reports",
+              "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQem1jTUdKbEx0SXlVZS1jdnczbUdzazY4TEFVeDhnV1ktTzRoMlJCcGdSYXNNak9qYTB0TTlsX01aMThIT2h6ckNWRGpMQmdLMGZjRy13eXZYNHU5NVVoTGNUU3U2U1BQUzE4QkFWSzdrRjkxUF9qZHlkSGgyUjJoS0JlQlNNSlRWRDZnal9JdnJXSEFoR3IxTTJRYnZ0anU3MTNPTTRvWlkwM3BqSW9TbS1CdGIzaEZKYmpSeF90TjhMaEE?oc=5"
+            },
+            {
+              "source": "TRT World",
+              "title": "US intelligence finds Nvidia chips in Iranian drones — report",
+              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5MbnpPSFY5SWFDWkh5MnFjajY1RVJrOWcwdTRfMnNCd254bG82aC1xdHBmenFLWk9mWnRsV19iZkZnVU1UNWswQXhoaXpSSjhkZWh4cEh3US0?oc=5"
+            },
+            {
+              "source": "Security Boulevard",
+              "title": "U.S. Intelligence Finds Restricted NVIDIA Chips in Iranian Attack Drones: Report",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVnlqOXQyVTZac0NVeEZ1YVB3QXFoOHpYR1l0UXhPYWs5eW5CakZDS2hDa21vV2gtTkFTMTNrcHRKc0ZjNE1OVjItcVlZNE5GWnJ5QzV1ZkoyZ3pOZXIwZXpfOHRQMjZiWG9ETXRUQmU4dHF1Z1YtdzVCV0xKbmozOFlnTUpnWEV5QWJXdTVjemFzQVFndmY2ZVJCV2RaYWo2akVCSzQtOFZfQU5TeDZFbU5nX2dzZ0RV?oc=5"
+            },
+            {
+              "source": "Ynetnews",
+              "title": "Nvidia chips found in Iranian drones used to attack US forces",
+              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLTDJjVlVnN2sxWmVZVmsyQkI1ZFpYMi1NYlRkaHJVWGhwaGg1aFVIVWVZMl9iQ2ZTOGZXMjVZUHNzdkowVVduZmRhRmJrS2RqRDlIX3BWc0lhY3dUZ2k4TW14akFEQThYYVpXdw?oc=5"
+            },
+            {
+              "source": "The Independent",
+              "title": "Nvidia chips found in Iranian drone that attacked US soldiers, report says",
+              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOT0pMMXFyX2RIVzhsY0FiRWFESVBJVUFHNHZ2OXAwR1Q1ZXVyVVY0WG9ZZFBaVUJUUkZwUHVBWnNwRVVqQV9rRzVmWGVWQkgwcnZ4NFRxT01LMC1CajhXdFcyUDBVSktZWjBYczM0dzdfUy1KRzdEODRpOERkYXJCQVV2NEdkUTFSQmtQRnBtUzZVNmdJTGk4d2lnVFFVanFlRWpsd1hzU0hkblc5TVZldEJIaGN6amZISHc?oc=5"
+            },
+            {
+              "source": "Fox News",
+              "title": "Nvidia chips found inside Iranian drones used to attack US forces in Middle East: report",
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObkN1amQwc2lvaFA2dHdkdjlqd2R1MnhsQmFvQnhBbWtVQ3ZvNXlhUVkwRFNPd0RLRHZ3SzdpUjBXNEJaOEs2S24wYUR4bkdnLUwyTUNrLUxhNDh5Ymp2M0NXUXdZYXFvemVqYnBxMklOMG1TOTlIakFsMmF6MnBnRXl2UVVVYklEVGQzMDNWdjZnVTFZVkZKSHBDSGVYcGEtWmRFM01MT3FqNGpOczlHS9IBtgFBVV95cUxQWS1uNThtZ0lGUTJzblNvejZBYWJSbmo4VkYxZDkxWmVKUlNYSVNNa0o4U0lINEdONHpaUFRHOVRmdkR2WFI4LWtJUnhoZzkyX2d3LWoxMHp5eWgxSjE5OUpOelpqWElFeVc1NGMwRlJmTUp1TGUyelZJcGQ0QjREUTh1dUs4UnQ2eUsxajZjRE1SV2VTTVRyRGlpU2NCZUdtbnc0YmExeTdQM2xzN19jQ1ZjN21mZw?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "S&P Lowers Nvidia’s Credit Rating",
+          "summary": "Credit rating agency S&P Global downgraded US chip giant Nvidia by one notch to “AA-” on Tuesday, citing governance failures at the company revealed by CEO Jensen Huang’s adultery scandal. The saga, which renewed attention on efforts to smuggle Nvidia’s cutting-edge chips into China, has raised questions about “deficiencies in executive oversight, management accountability and risk management”, the agency said. S&P Global is the first major ratings agency to downgrade the California-based...",
+          "tr": "S&P, CEO Jensen Huang'ın karıştığı skandal ve yönetim zafiyetlerini gerekçe göstererek Nvidia'nın kredi notunu 'AA-' seviyesine düşürdü. Bu karar, şirketin imajını ve çip kaçakçılığı tartışmalarını olumsuz etkiliyor.",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1LZ0JpTGxTTnJHS2RDZ2VicUFVWEdmLTBhMmZ4YklyV2k3cFVzT000WFAwRGphMm0tTnh1U2RBaXpnTmNmcnRLMnBBQk1INmNkNU80elhSa0RnYVRXWDZiM1pET0FJXzNBdWxES3hac2xnaXFQTFgzTGFB?oc=5",
+          "source": "WSJ",
+          "published": "2026-12-22T21:45:00+00:00",
+          "topic": "chips",
+          "coverage": 5,
+          "score": 23.3,
+          "related": [
+            {
+              "source": "Bloomberg",
+              "title": "Nvidia’s Credit Rating Cut by S&P on Senior Management ‘Failure’",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZmQwS2djVjJiTjg5OS1fNllGT1BaQmtINnA3UU1mQ0oxaVYwZWlSV0pZcEJrRzZTSHhIMXp0eHNJM1dsVndHdDBxMlI2Tzc3amZ3TlBPRUNybklxdEh3X0JkQ3gxTnR2SzdEa3MwVXMwX1lsalh2MENodG55c1lpVXV0VHdJTjVEOGhTNDRfbmlVT1BFcWRYbml1SFNjSjktYTVyWlBFZzJmdy1DbE1NUUw5VQ?oc=5"
+            },
+            {
+              "source": "South China Morning Post",
+              "title": "S&P downgrades Nvidia credit rating over Jensen Huang scandal",
+              "url": "https://www.scmp.com/news/world/united-states-canada/article/3379046/sp-downgrades-nvidia-credit-rating-over-jensen-huang-scandal"
+            },
+            {
+              "source": "CNBC",
+              "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1RdTBXR2hJbm15YlV1QUFEbmM5cTNRRGxnTHk2aHhnVVdnNmtxTVlEcDVCTDZoRlI2OHNnMXpCWkttS2tSb3FSSVVYenBBdE1feXZnNl9rLXpMMmtRRVZia2hHUm5jS3pQdUHSAW9BVV95cUxPaUJianFBNmk3VUtIV0FJWEhuVTl2czc3d051VUF4WE5QdDFwOWFFMGJHaFoySXZleHpfNnRfdzZlQ2I5cVBTUE9OWFZkRUVNd01KQjJlN1VDLUhjNHNBQnRKbDJ4Z0loUEdZYWwyUWs?oc=5"
+            },
+            {
+              "source": "Yahoo Finance",
+              "title": "Nvidia stock sinks 4% as S&P cuts chip giant's credit rating",
+              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTXVidVdkY1ZVVE9GWFhOVjRJSEhuSVg5WkdNTG80bnZlX2k5ekdNWmpOanhOQUh0WXo5dFdvcUg0SEt0UzNUMzM3ZHJmR3RDdXNqcTdEeWtZczRxQ3hQNjZPR0drTWxMbXlfcUtibWF6MHh1V2c5WXhTT1Q3RzgwN2t1c3Jla2syRkREdlh5WEpTUTE0NnRyLVp6WkJNdkw5a00zUGZNZUV3TUZJNXJmRm9GT2NRQzhLRzl0X1Nn?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "China’s Scrappy AI Industry Rewires for a World Without Nvidia Chips",
+          "tr": "Çin'in yapay zeka sektörü, Nvidia çipleri olmadan çalışabilecek şekilde kendisini yeniden yapılandırıyor. Çinli şirketler yerli çözümlere odaklanıyor.",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUmZFSjZxM0tTejlHQ3dGVy1ienI3eV9POXp0Smk5TE54aHI5TDFwSDVtN0l0TW5qOTZCeVlZVV9LRlY2UGVVOC1yMVFMVUU1SFRXMnBSNEs2VEN4NXZMcW5JZ05DUjZlUVY2am1WOEVtMWkwZXFlOXBVU1VyTTlWWmZSTFB2VFZOTmNZTVdFSHl5dkNNbkIxSXpkYm85RTVhRTVYaFQzemVLbDFVa0VGaHRxUHVTdEhXTTFj?oc=5",
+          "source": "Bloomberg",
+          "published": "2026-12-22T22:00:00+00:00",
+          "topic": "chips",
+          "coverage": 2,
+          "score": 17,
+          "related": [
+            {
+              "source": "The Japan Times",
+              "title": "China’s scrappy AI industry rewires for a world without Nvidia chips",
+              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOWQwUWhoLUh6czhHRGd5SU83b3NrbmVQcjFMeUloVzJwRXgtWEJ6Z3p5c05jSXZ5TEhUNENUamZJb0xkT0xKYzFaV2I3NE9FbjN2QlFDUUNyajZicE5SdGo3RGN3clJxcnFWSlJwWnFISWtsVHR3MjRMbTFyUmhwUUlDaHI5V2lnbXRLTjFrbWQ?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters",
+          "tr": "Nvidia'nın zorlandığı Çin pazarında Intel, büyük yapay zeka çipi anlaşmaları kazanmayı başardı. Rekabette dengeler Intel lehine değişiyor.",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVJ5V09vNHYtNnhyMEFZU0NKUndLcFVJZ2hMUThlVTBoR2NUZV9EeFp2a2JYVjM2eDNQWmcyeGN3SU9wZHF4RjN3aFNpS2tWOUhvc1UyYjEtRTJ2V3J2eXh3bXEzdVpSLWx5QkZYSkxqNWxRNHJiZzc1MEptWVlHVFBPR1kzU0FOeFdramNuYVpRVU5QU291VGJERkVkSGdMSzVlZ3ByazE?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-23T03:08:08+00:00",
+          "topic": "chips",
+          "coverage": 1,
+          "score": 15,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "Markets & Big Tech",
+      "color": "#16a34a",
+      "stories": [
+        {
+          "title": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade",
+          "tr": "Çip ihracatı kısıtlamaları ve Nvidia'nın kredi notunun düşürülmesi nedeniyle S&P 500 ve Nasdaq günü düşüşle tamamladı. Yarı iletken sektöründeki baskılar piyasaları olumsuz etkiliyor.",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-23T00:22:05+00:00",
+          "topic": "markets",
+          "coverage": 10,
+          "score": 28.3,
+          "related": [
+            {
+              "source": "Reuters",
+              "title": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade",
+              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB3bkZGY04tVVkzS0NKNjItUjFKYlRTZWFGQjZEUnFUaHdZZk1GbUY0aUFSNW0zaHI5TGRZdHRhazJjYmRJYTZLcFVfcndTeDJpVUh0TFpwWUctMG5xbG85cVZvdGZFc0E?oc=5"
+            },
+            {
+              "source": "Yahoo Finance",
+              "title": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ2hRWG1FWndSeHA1R0RFUVVOeTRmMF96YXgzSnFSZWJNTEt2ZE9KcGFsYjltcGRnSWhieXd1ajlib09xU1NhZGo4c1NBcFNSMnJ1ZXdOeWVUVFZxQWJuZEM5dFFGNXVHdEU2UWpqc1lZdmtsQ1Z1NktFY1RpVjRFT3NFNkVRMlJjeG1ibXhVTE81eFk?oc=5"
+            },
+            {
+              "source": "Limapagi",
+              "title": "Nasdaq Drops 1.6% as US Chip Export Rules Pressure Tech Stocks",
+              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9RTlI3b1p0VXF0TXE5MGxvUVhOTXlNTFBJcWNRVElkU1ItaVVJV1R6SElVUFNaSm1sNDR4WVB0ODhrQ2lxeVNMeE5rYlE1RW9PazNqRkZnQ1RRZjhXZkxyQkVQNkFCbEdnN29BSy10MjBwQQ?oc=5"
+            },
+            {
+              "source": "cwibc.co.id",
+              "title": "Nasdaq Falls as AI Chip Restrictions Pressure Tech Stocks",
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ERVdCVHZKblVfelFEeGVId20wbFFGaXNwTDVIenRfV2QxZWpIcG9PcVZFN19hU2JVTVdGWmE3Tm9CODZjenczUzlveUJ5R2x3S2J4NWt6blJfNWw0Sm8yM3d0MzNFUU1L?oc=5"
+            },
+            {
+              "source": "JournalArta",
+              "title": "Stock Market Today: Nasdaq and S&P 500 Fall as China Chip Curbs Hit Tech",
+              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRW9SQVk5NmktWG5rZUE2TmRqTExzZTRxREktbnMwdDkyMEl2ckQ3bTFYZFJYMm5JRm9Vd1AxekxxYW9waGx5bGl1YXJqSzFFbW5JZEVRb1l3MEdqZWQ1NkpnWURscnJ2bVB5dlphM1RaQmYxSVFFLThSSVBxRG1TYWZKZkY5b0VBVHdTaWw3S01BdTlQd01wMHhEdFQxSWxsLS1xZTJheXNGYlRvVGc?oc=5"
+            },
+            {
+              "source": "Tekedia",
+              "title": "Asian Tech Stocks Lose $250 Billion as Nasdaq Futures Fall, While Chinese Giants Commit to $20 Billion Intel AI Chip Purchases",
+              "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQUG1VcmVYQlp2bkdBOThtNVdLQzhOTWV6RDRZakdBRnpkYi1qSE02OFdsU0FyVTBpQmZrWnFtaEplX1dNSjFaYVFacnY4MUhiVmMyanN3enhibEFDOHVzWTdvQXhFMEw5S3VaX1NxRWZxVHdVVDlvTWJzSVFnWEVVNnVEemdmTG5NYlo1bGMxTTE1MWhtdGhvRnpTRWZIVm9QSlVMbnl4b242eWxFNDB1Q3F0WWRRNXlmaWxTUkhCbnhOdXE5NUJPVzJhY3hmTExwT1FEdkxsa2x2LXlPQmR2ejFn?oc=5"
+            },
+            {
+              "source": "BeritaJejaring.co.id",
+              "title": "Chip Selloff Pressures Nasdaq Futures After Tech Rally",
+              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE90a3hRSTRyaEtoc2V5UlE3bS1OdThDT1VVYzlWU3VnbDEzU01Celdrb1o5Wkdxb0hpd0RjbE5sMHJvVjdsaXhzSjhmUFFKX1hQaTBsS2k4cm03cDZtMC1QRFN0Q0lMRUUyNi1vUC1saFYyZ0diOW5NbA?oc=5"
+            },
+            {
+              "source": "TradingView",
+              "title": "Nasdaq futures fall 1% as tech rally faces renewed pressure",
+              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTnphaFU0UmtMZDBKZzllSlRFd2ZPWTRsaWlxdDMySkN3NTBPdW1DZmJmbXEwWUxhdGFyUXBDLXloZUp4UTR0c3F0LUR4Sll5R01OY2RlR0lPUWhpT0YzT0lLVkxTbk5fRFVNYUk4RW9nN1M2bEZESHJjMko3dVJnZlpmekJmMl9JQjc2dUZWV2NEM24tenNuMDVDR1ZLQnhDSDYyYWthcG5oelNMbG5PYnk3cmNhSksyZTNzWEp3?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Meta Tech Ventures Ltd. Shareholding Pattern – Promoters, FIIs & DIIs",
+          "tr": "Meta Tech Ventures Ltd. şirketinin son hisse sahipliği yapısı ve yatırımcı dağılım raporu yayınlandı.",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMWI2Y3VQTWc2a1pPR3F5SW1xT3hycFFvd0RXT256YmNWRHV6blBTcjRrcnZzZE12QVExbkhhTDcyTzVPTkRDNG5PeVZ1WXpUdnlzY21ySzFMNFpuakFWT2pqNk14V0JDNWltUzZHejRjb3B1ZXRFTWpyMDlyN2J4YW5VbExSLXgyckw3Tm9CQQ?oc=5",
+          "source": "Value Research",
+          "published": "2026-12-22T23:41:06+00:00",
+          "topic": "markets",
+          "coverage": 5,
+          "score": 15.3,
+          "related": [
+            {
+              "source": "CNBC TV18",
+              "title": "Meta Tech Ventures Ltd. Share Price Live Today",
+              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPem91NW5DZXEtVzJ6blB5Q3k3alQwMGNjLXU2VWF3MjZyeERJY0VmSVpHMHVuSE16RVlTb3pybVFHb3pzZWNQeDE3bHBOU3AwcnI4dTVzSXBFd3NvdHYwVWI5dC1PTHowRUFZa1E2ejcxMWs3U0hUN2JuLVBIaVVJUG42ejNtMnBZ?oc=5"
+            },
+            {
+              "source": "Upstox",
+              "title": "Meta Tech Ventures Limited Share Price",
+              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBWZzl1Z3F1LUdDTHpZYWlGVmNwaERCMDdVX3Znb1BjeW0xTlVPRnhRcFR2MnZsQnZhV0stVEp3VGZjS2otTFlEcHFZRExaSmxYdDNXc1V5SU1ISm1pelVyVnF4U2VMZ2psazR2dnd3VTJ2X0k?oc=5"
+            },
+            {
+              "source": "HDFC Sky",
+              "title": "Meta Tech Ventures Shares Fall 20% On BSE SME Debut",
+              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcHZaTm1JRnh0ejg5UGlUTXppejlvU2U5azZLVDV3MmNxRzEwRGlhQlN5V3FETWNXNFVJNGg0R1haNEowQVNtcGZwQUxLX0dOQ29LUllfYm0xLXczcEpPWVo5NmRqcWtNa012Y2FOWEJBbU5keVYtYlJvYW1MTlBONWpsZWhsblFyQ3hz?oc=5"
+            },
+            {
+              "source": "Kotak Neo",
+              "title": "Meta Tech Ventures Share Price Today Live NSE/BSE Graph & Chart",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE50cnk1NnRwT29hWno2S0JXYWlnSko4SnQ5cHRDMTFFYm5CZUhOLXVvRkE2NExwMWFRaDA1clE0RzhmMTZldHhnN1B3dWYtMmZ6eVZJWm5VRV9ick5YY0pYTmFIZ3pmQVhaVm8tYVFGOHo?oc=5"
+            },
+            {
+              "source": "Value Research",
+              "title": "Meta Tech Ventures Ltd. Key Financial Ratios – Valuation, Profitability & More",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOY3dTemMwTFVTd3pIckVnak91UmhlNnY2ZU8zVFhnSVNVbXp2LXNTcmotYjBpZFMwZmZjeW1lSGtjNEN2dGN6M1hhNXFLS252elY4NlREUDF0RzBvVXNWUlZzajM2SUlCUlpFeHhlVHFrV1htVFYzRUJtSGlwdG1rbXlTVkFOZlhtS1F6cQ?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Anthropic Stock Can’t Hold Its $2 Trillion Valuation—and That Makes Total Sense",
+          "tr": "Anthropic hisseleri 2 trilyon dolarlık değerlemesini korumakta zorlanıyor. Analistler bu durumu piyasa şartları açısından makul buluyor.",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9CaFlpOXF6cGNfeFZSb1dxa29iREZ2b1prMWVBd0dQTXpxNFB6VFFILU5DMWtzRUJFQmM3bU13ZEtFUU9WS05qZXo0c0tCbkhhaS0yNk1nOExlVkN0OWFraXdwaWcxNDQtS2JPSkNLTFFtRldTb3lVcG5jNkwwZw?oc=5",
+          "source": "Barron's",
+          "published": "2026-12-22T18:21:00+00:00",
+          "topic": "markets",
+          "coverage": 1,
+          "score": 10,
+          "related": []
+        },
+        {
+          "title": "Are Tech Shares Done Correcting, With the Nasdaq Still About 9% Below Its Peak After a 5.5% Week?",
+          "tr": "Nasdaq haftalık %5,5 yükselmesine rağmen zirvesinin %9 altında bulunurken, teknoloji hisselerindeki düzeltmenin sona erip ermediği tartışılıyor.",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQLTBZT3d2Z3c3eWE1STgzcEpGWmdHWkExSVFSZ2ZLQ1Bsd3Q0V0w5ZmJkRUhrYUdIaTBha0ZUdnVZMTZpb3lEMmx3OGZpTms3QWk1XzNYLTFMMWtrQldFY0RWM0NNclRIODVSd2FMU2ZUUE1WMk1CdjVxa3k5TzFOb2x5VkQ1MWJ5cXNHaE5ORGlESmdqb29sSW1ZcVBwWXVOS2VjdFBNbWJtOGNNXzFQejF1UHRRN2VRV0ZLendHNXFtNEczTXZhdUFqRQ?oc=5",
+          "source": "Kalkine",
+          "published": "2026-12-22T12:32:00+00:00",
+          "topic": "markets",
+          "coverage": 2,
+          "score": 10,
+          "related": [
+            {
+              "source": "kalkine.ca",
+              "title": "Is the Tech Slump Over as Nasdaq Still Sits About 9% Below Its Peak After Last Week's Rally?",
+              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZDZZc3dkdkFHSkxWYV9FazBPckZmdFpvakdGVkVLMEV5dnBIaUo3QWhTSlFOWW5aZV9IYmdwSk9sMnNpOUR3V19qZ0k1X0hQNzkxU0ZFU3NpelpHX0JQT3hlMUlEMWFuRVVxUkJERTRqVUIyQzl4RlBTdF9vZlk5T2VGMGx0Qm8xMF9IdEVxMC1kN3A0TTJKMk81Z2htdVpweHFuQ0lBLTY3cFN5WWJndG16WG1WdEpVa2t2WlVXTm94dw?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "software",
+      "name": "Software & Developers",
+      "color": "#2563eb",
+      "stories": [
+        {
+          "title": "Coding agents increase workday density and decision fatigue for software engineers",
+          "tr": "Kodlama yapan yapay zeka araçları, yazılım mühendislerinin iş yoğunluğunu ve karar yorgunluğunu artırıyor. Bu durum çalışan verimliliğini olumsuz etkileyebilir.",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQb19nRm8wYm9GaVJZdkhnZVVsQmM0RlhnaTEwWkFYelFoNDZxczlxbUdVOHFudFl6WkxWZ2lfb1lqQmViZVcyc2ZmaUIwMFBjbXE1aHVNczVBQmRiYUJ1WVBfcFF3ZEVNWWJqRnNsVnlzeWJXT242S0FjVmhySmdrdXBVbHFHcEFVUTRSWVJSblI3WGxhaHFIZUxIVzFWWERPV3NRVE9MbDdhVXItWVdUN0lfYTJZcWFtcnBRSdIBwgFBVV95cUxNcmQ4aUFwUGxrbEpqMmRYOFo5WFhld3ByUzJnbXpkYnV2a0ZQbE9zQUdiNDRTSkQwYzFYNDhTVXFHanZoUG9WY3FpQWNubW4ybjVGTGNBWUNYYTRoQU8xZnJjS1dCNDM2Y195cTRabkJSSngzQ0Roa3lkTWdNUmpRc1BhOURNYnBPMUZvSXNKLUo1NVRJcjdyTTRwdjdwcXJadU80eGtHbHJmbmlmeDVQT2ZQbnBNX05BOTVaeGhTYVJXQQ?oc=5",
+          "source": "TechGig",
+          "published": "2026-12-23T03:31:43+00:00",
+          "topic": "software",
+          "coverage": 1,
+          "score": 9,
+          "related": []
+        },
+        {
+          "title": "Studies Tie GitHub Copilot to 29% Technical Hiring Drop and 40% Fall in Junior Software Engineer Hires",
+          "tr": "Araştırmalar, GitHub Copilot kullanımının teknik işe alımları %29, küçük ölçekli yazılımcı alımlarını ise %40 düşürdüğünü gösteriyor. Sektördeki istihdam yapısı değişiyor.",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeHlGekVTVXpSbDJsUHc0SjJvMDA0UUV5Y0pXNldBY0pkMlFndGd5OWFaakJLME9hMnNDTlRCRmxNQWxEMGRjLWdXRE1NbXdyMnAxZE9iZDJseVBrUTFLcUlaV1AxVWFrRkZkdzlWcmJySkFLanB5YXpJN0k3RGRNOHBqdkQwM0ZnWE0waW1wVGg5TlRmdmhIdkxtRjNEMi1lNXdLM3NB?oc=5",
+          "source": "AI Weekly",
+          "published": "2026-12-22T09:28:59+00:00",
+          "topic": "software",
+          "coverage": 1,
+          "score": 9,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "name": "Security",
+      "color": "#dc2626",
+      "stories": [
+        {
+          "title": "Kansas unemployment filers since 2018 may have had data exposed",
+          "tr": "Kansas'ta 2018'den beri işsizlik maaşı başvurusunda bulunanların kişisel verilerinin sızdırılmış olabileceği bildirildi. Veri güvenliği zafiyeti binlerce kişiyi etkileyebilir.",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQWlDaXp2N2gtdWQxTkFGZzhUcnpWMXFhVF9kT1JwNi1PVmhWZy1UU0o5bUk1ckxuR0NpMDZfYU1OeWlFVWZPRzJIalBuaFNMRGNxOWNWZFkyS05KVkpuN0ZBOTZveUYzLXhvdVRLRzhmSnFWMHVyVUpMYS1lYTVhYm80VnBkMDdMVDRiQ21qNmJ4cU1GMm81cnlR?oc=5",
+          "source": "Axios",
+          "published": "2026-12-22T19:08:51+00:00",
+          "topic": "security",
+          "coverage": 21,
+          "score": 24.6,
+          "related": [
+            {
+              "source": "The Topeka Capital-Journal",
+              "title": "Kansas unemployment cyberattack exposed 8 years of claimant data",
+              "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPcndaRThPekJYelAxY0t2OEw4UjVvc2wtdU1WaEMzRHA1cFZjc0pUMTYwaXFoU1NZaWJMeUhBTktRUFJJa2x1SEdoeWR2bVB3anZ3QWVHUkNkVldKMkFBTWh5R0xxVVFKaXJBOElxZ1B1VnJiT0pVdlFSTWs0U2daN3RPeWVLSmNYS3g0YkEzVi0xOXEwNHRYM2hRejNEZXNXZHh3QW1xcG9KbEJtNVhNc0o4LXZRU2hLN3A2T1BHMUdEUW1iZjFCT1h1VEJwdkFDNHZPUTBsT3lXVG8?oc=5"
+            },
+            {
+              "source": "FOX One",
+              "title": "Watch AI-driven cyberattack targets state unemployment systems - FNC",
+              "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOLWpxZmZBTy1OVjc4eC1CNVFKdXhLOGtDQkx3dE1sZ0lydVk0M29EY1hQMm1xSGM5OWFUY0J1VmstYno3WEg0dEJqUHEzQm5UblNJWHpNMkdEQ2V2MFU1RVFfcDZXMXVKbEZjazlCaFZkQW0wYlc4UGIwRm8zSzFDSVZUbU5INFNwMWxORlhpSmJrRUZ6bkgtTkUtanZEdS1pWGNB?oc=5"
+            },
+            {
+              "source": "CEO Economy",
+              "title": "Kansas declares emergency after AI-driven cyberattack breaches unemployment system",
+              "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNN1Zxa1dFSjJmcFMyQ0dWWDVQTzJfVEhfUDNNclhpRFZ4X2dfM2RKMDg3LTNnTnBGV3E5TjRINHg3RTlGbXNFdDNyenJqVTRQY1J1eWN2dFliVEl4b0czX2ZmanMwUHpocHZqZTVoaG5aTXltZWZKRVY1TUZMSlpDWWY2Q3FfTVRMWnRfakdxbllLaVRnaHM1dExiak1vNXNqQW5z?oc=5"
+            },
+            {
+              "source": "KSHB 41 Kansas City",
+              "title": "Kansas resumes unemployment benefit payments after AI-driven cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdldlSmljZ0VOWXF4eFNoWDI0T3U2X0ZJNzdzM0stbWRMMUdnUDNFS242NXVoenVSWkoxa1BwTzZMdFoxOUxBeUl3YXhvNG1PdXZRVFpxVy1sT3FVa0lWNGJQUFIwNG9DTU1IcnJHOEp0NXJnWTJPa2N5TW80OFVWSW9zOVhoMEpUY2FKN3pHR0I4aFpmcnFORkpCOTFzYmNXQWc5ckZOTFk4bXAyWlE?oc=5"
+            },
+            {
+              "source": "Yahoo",
+              "title": "Kansas Declares Emergency After AI Cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZS1ZYi1hbnRwN05PWjdPU01FUF92ZENhbzg2bTRIRDJtYndhd0ZVVndVMWZ1cXFZZzY3WmFhWEtxb2NsQVdfby01QktjajFQVWtZcHZvMkhBSU9nS3Nhb21vaFNjRF9GT0pKdkNralpta0h3RVdnczB2YkI1N1Q2NFJsVENzUlB4bzdNcW93b3paUXpzalJKODdn?oc=5"
+            },
+            {
+              "source": "KMBC",
+              "title": "KDOL resumes unemployment benefits in Kansas as thousands still wait for payments after cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaExOWERDaDdNWnBhVDFXTFVrSENPTExCWGROOS1GeTEwVFpWei1EbW56Q2RDUWF4V3VyNzhoYl9wMzJVdFdxdWRDenFRRWdVVG9WNTQzTUczTXk2SW0wbVNmTTRLZjJxYzBueW1WUl8tdm5FZ3ZaMUZZOUFLVkJldlM3ZTNPX0l2elBMUlZnZjNoOHY2alE?oc=5"
+            },
+            {
+              "source": "KSN",
+              "title": "Kansas resumes unemployment benefit payments after AI cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVmJHdzVlNFFoNUN5SVFEbXF2c3dpWWVLS1h6ZzFscGtoUU5FRmp4MlQzUTVsQWNqcWE5bXA5ekZ6UGwzRkNVbGVQV2VaWFU1VHg2MWRWWTNYcDNNNTNaV3V2OFBDUlh4NVpkQVVGRzc1S1ozYnhGM0JrODJqLTBPUjFGMGtaX3ZIQlJfZHFTSFRkdkhfTkJpOHJyaTBqNTNCR2RybGFiZmU1Z9IBrwFBVV95cUxPRU5RdTd1Qko1ai1OTDVYeU8xVjI3ZDdIeVdOWWlpWFdaTmdsc2dlR3ZoTGVtck5QSjMxdUxaNkRPcUpaVU55M3dtOGkzMjlpMWhiWlZTNnEzWmFScGRCQm1sTjlpT3BLODVhRmd6dlI2eTRJRDkyWkFRX2lMdG1Sbkp5RmtzT3FKZUFocExoSEdJUU85NnB1ZWJMRkZocDR2cWNGYlVUT2JDRlBhcncw?oc=5"
+            },
+            {
+              "source": "KCTV",
+              "title": "Kansas resumes unemployment payments after cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPN2Vha1Q5N3pqdXRXeEVBRWcxTGpqQmdqVFpMZUthV01UR0p4RUVCek5uRzVCZ2pkNEMzUy02YXo1NUtpOWpTNHNxVEVHeVFvb0NZZUJaMEVTQ3prNzRfektCLXVjT0xxd2FjVXdCVXdWNldnN1lyMFlKbEM2aU1qUjZxQmRhR0ptVHRoampuS0JOd9IBpgFBVV95cUxNVWo0YnJPZlRnSTFYVFluQWowOFN0WFRRZHNMY0NuVGJRUUJDcFNZUVJ6cWZjZ3RaYkh3NXF3Q1ZwNXNINFpoYkh2Y0dubWczZEFJREU5MUZ3RjZ0UXpXZnRPeVM2SHgtdDRERHZEaFFUUF9vLXNpcS1JckhkUFlOSWRhMmV3VHViaW1GR2VoQ2xtUVNjSGpmTlZlbHV1WnQwYnhkc0J3?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Data stolen in ransomware cyberattack on Omaha and Douglas County",
+          "tr": "Omaha ve Douglas İlçesine yönelik düzenlenen bir fidye yazılımı siber saldırısında hassas veriler çalındı. Yerel yönetim organları güvenlik krizini çözmeye çalışıyor.",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcTNvWGpNM0ZxYTNMMGp2TVAwV0I4Vk5VaTUwQnEzbFZTLVlNamdRV21qZmt2WWlGYTU2UFMzS1E2a0Q2V0JManZvY0F5Si10RTF6c21LMi1UOU5hZzMtdF9CYkxLdFF3MnF6NUxOaXYxTlVRLU1NV1FkZ213TVN4ZllPNlBaaXg1bFpvaXJHdVE1aUUzVXdhbjRwSFBrWnRnbW1pUU9JZw?oc=5",
+          "source": "KMTV 3 News Now",
+          "published": "2026-12-23T01:42:49+00:00",
+          "topic": "security",
+          "coverage": 8,
+          "score": 20,
+          "related": [
+            {
+              "source": "Omaha World-Herald",
+              "title": "Omaha, Douglas County say hackers stole data in ransomware attack",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPckZjYVVBMktrQkx2aXRYYmdEZEE3WmtwUWJmV2VCdWhxLUM2dTBmV1ZXcFIySWJ1RDVIZXoyZ3pDOEdDSGZmYWJpY3FRNDhVT3ZKTVlhLXhGekh2S0NSRG1tYklHTHhSOU4wZlh5NDdDbmw2RG9fby1EbFlldlBIR25hbmJzXzk1QVdsSDVBV2huUWllYjNLOHNvSkpTOUE?oc=5"
+            },
+            {
+              "source": "Nebraska Examiner",
+              "title": "Omaha and Douglas County confirm data stolen and ransom demanded in criminal cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQWxlelFveW42ZVZhM0toSk5DZUR1Z2h5YURucmlBbHN5SXNpNW5RRExrVUM0aE5GYUF4RmxrVDBKcDhpREZyT3J3WUxtNTNqVGdLREpwZzVMZFdkaWpKRnR1Sy1nUzhXa2tlbWdVeS0taUlEV2ZDXzFiM0xrNk9kNE9Jb2tfYWFmdkl0OTNZektZSWd3cW95OU5tOXNDcG9xTW9pQmdrX1k4QldhWU80WGJZYXN5VTc2Umoxdmp5LXNjNW5sVFNkUA?oc=5"
+            },
+            {
+              "source": "WOWT",
+              "title": "Cyberattack on Omaha, Douglas County was ransomware attack, officials say",
+              "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMlMtLUZCSEUtWEJLd2NQQl8zbTItcnh6RHF3ckNCZWsyQTRaSUZHV0RUTXZ1RUJuS0kwcFlPN213Qi02RENxYmp6VEpmS1hPa185ZkZnbmlrTWJMQ0QwbnUtX0pBQVRjYWY1T3RfWVF2UnNLVUMtcmU1OWk3Z1N2TG9SNTJMcC1iTUdfWW8zU1JfRkN5Ym1QYmhiMmtPM0xXZXZj?oc=5"
+            },
+            {
+              "source": "KSNB",
+              "title": "Cyberattack on Omaha, Douglas County was ransomware attack, officials say",
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWWh2WlNBNHl2UFVGUE5YaERHVnB1RXNwQjNOWld0c3p0eUhLMDVIU2Y5cy04Mk96YTcxeVhneU9ZMTZVX0E5TVRsT3lYTkxTWFVKQmY3UDJVc2tKSE94dFdDTVREWERwcGM3aVVTSmpmdDAzWWw1TTNuZEJ2aXFvTWhMcURMOFlUbUE2X3hCMnAzQ0duaXpFTmxVTVRia1NLVDZvaHM1bEdmdVE?oc=5"
+            },
+            {
+              "source": "newsradio 1040 who",
+              "title": "Omaha/Douglas Government Cyber Incident Is Ransomware Attack",
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOanJYUWJWNWM3eHRnblBWaUY4RnBUUlJMT2ZrZG8xbENMeEtZbFBXSmhZZFlhbU9hOU5rUWJRVlNtbE03OFRJWTJNYXdGSnRJM0R0dDZpTVlmMUxEeHgwREhIN1lYVzJ0c0xBUU1fcllvNkp4bFhWUlo4V0twaTlzdl9ZMUZ3R0M3dUw1RFBpY0cta3NhaG9mbTRpT1pHeDl0U2JxMUZLazl2WTTSAbMBQVVfeXFMT0FKcDEzdzZEcGdzT1BSS1FQM1NQZlhER0hxQ0xVSWtGNkY0U2l6THU2MWNwNFdwb1IwOEVhUFpwdlFyTENDYk9ZdE10Y2JXRHNNeVJ2VHMtV2M2dVFmcnJGQjJtcXlwNGtZREIwNEpnd0FnQ0x4Zlp3VFAybkNGMVN2Vl9tdHFRc21YSkVuanZobmMtaXotR3ZhZkRPZnFvNndldGVNMWotZENWRnNpRjJhcHM?oc=5"
+            },
+            {
+              "source": "KETV",
+              "title": "Omaha officials confirm data was stolen during December cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9fOHA1WHFjS0pKNS1uamxKWXlLMksyZlgwTU1CV3lZRzdVQlpKOXNJYjBkZnNSQWV4eVVWd09XelU3c1hYMWdrbE14OWRrUFpMNWN1ZmhIck5HOGNuR1VhVjdBZ1M3MU9TeUlBU3JDaUlEcTJGa2c?oc=5"
+            },
+            {
+              "source": "Digital Journal",
+              "title": "AI could transform ransomware in 2027 as cybercriminals exploit the value of stolen data",
+              "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWlQyeXlzVnFxbmFTYzN3RHVZa0xjNWdQQTFVTFB6TXFXTjdKZnlRUWZ3cWs4QkUxVGhNZ0F6S3plOGRYSE40YkQ0UkZuM0hZNmc4cldYeUstT0lWY0o3cktHTkNWa1FmWGZ2SUxDWjE5RUJUTDMxektyZDEwSWVfdUhUbkpHTmlUd0xsSkw1U3gzNmtFcngxaGxkZWgteHc3Ry1ybGZoMy1jNllLSzJLbDZsS1ozbFRiZzBGTjJBc2xwTTVFZTN3?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "USPS Confirms Cyberattack as Cabal Claims 5,700 Passwords",
+          "tr": "ABD Posta Servisi (USPS), Cabal grubunun 5.700 şifreyi ele geçirdiğini iddia etmesinin ardından siber saldırıya uğradığını doğruladı. Sistem güvenliği kriz altında.",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWmpJMTJyS0dtM0Rvb3ZCTG5mNGJuTVRTYVdyMWp0cXBURkpvYVBvX0s1Y1Y5SHpNdVZ1cHltemx5QU8wUlFjSWFKdHE4RHE0ZXEzQVdsbXJjWEpmNTdQUU1Hd0JHODNmV181ZEI0dFFCaHBYMEkwbXNuUUtYdnhZTW9Pa2V0cXpaRWx6VHI3aw?oc=5",
+          "source": "shattered.io",
+          "published": "2026-12-23T03:58:26+00:00",
+          "topic": "security",
+          "coverage": 5,
+          "score": 17.3,
+          "related": [
+            {
+              "source": "BleepingComputer",
+              "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZmdLNE5OZUhIWUFEaHY0cTFkNnNON1NXSzdNaXhDZzItNGNOQnNfUEZHa2xackhKaU45cFhIcEJ4TnVZeE1jSWE0MGVRaERsRGVidy1hakZZa1YzOVBYQVhMMlN6Q0g3SzFEVE1vdUc0Q0VUOTA5S05Tb1laN0d1clpoVkZ4NHlxMnZpbjVRQkRrRk13YzBQYUNwM2FCbnJ5cWRveXQyMFA3cms?oc=5"
+            },
+            {
+              "source": "Neowin",
+              "title": "USPS announces cyberattack after cybercrime group claims data breach",
+              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNT0ZtWV81bHNjbEdvZXNTaU9LTmxtUGlGN3gwcHRxRjd1SWhrSDJxLUU5eUgzLVNudUVFSW1nSHFrcVZiVE1SbWZ6V0JoNE5XTjdhSmFnRmhKc2hOa0ZEOXJCYl9GZkJkMEs3c2plbkRkWDJ0YTR0aWdDdWlzaXZwbGNnd0VyZzNtakhLSjdnQkk5d19nYjV6My1aYmppQQ?oc=5"
+            },
+            {
+              "source": "CEO Economy",
+              "title": "USPS confirms cyberattack as extortion group claims theft of customer, employee data",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcGwzcVJDWGFjNDI4M2h4TjI4V1ctN3RjWkJDQ3hBanMxU3hKTTBwNnA4cWlIc05uSkpZdm9QVnlBSDI0SzNxTFpGYkx5VU1ZTkE4RlFSdWpIWXpLbUVfYUNTSmI3TDY4eWtDZVhxdnRnZXFCcVVvMGNUTkdwLTBELVI5RjdkZncwalNzeW8zYm5sQ3BXTlA0RGNaTnlYRFNfZFE?oc=5"
+            },
+            {
+              "source": "CyberScoop",
+              "title": "USPS confirms cyberattack after extortion group claims theft of customer, employee data",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNUdSUEZvZUUzaDQ4LUtXTlNvRkM3Vll4NEJFRHJucHR6RkVJdU5lY2dHRkZBdUJsU0REbm9WbDFyTUtzX1M3MFlIbHVIZjBabFJsNDJMVVdnSzQxS19rM2dHRzBXRTk2R2RzSzl2OEt3QnhTcU9hLUh4a3lBS2E5YVZnVkhEeE1KZ2l3NksxZw?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Ivanti suspends cloud IT service management worldwide after cyberattack",
+          "tr": "Ivanti, uğradığı siber saldırının ardından dünya çapında bulut BT hizmet yönetimi sistemini askıya aldı. Sistem kesintisi küresel çapta etki yarattı.",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBoMjVlZ1VNZjhEa1lpa2VRRnpGQk5vd3NTTFJDdjJ0Tjc5UE5McndXM3dpLXFEUml3RldBNVM2UUNMNWVSNXZ2bGZuWkE0MUU0aUtxR3N0THBUQzJFWHhuRC1lcldvR1lQM3lUdjBQZU4?oc=5",
+          "source": "DysruptionHub",
+          "published": "2026-12-22T21:35:47+00:00",
+          "topic": "security",
+          "coverage": 4,
+          "score": 12,
+          "related": [
+            {
+              "source": "Cybersecurity Dive",
+              "title": "Ivanti suspends ITSM cloud services after AI-enabled attacker steals credentials",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWTFJSUNaWmJtcFF2UzlZbWVZT0UyZXZWQkNwR0ZRbmtXNUxLY2p5LW9oZ2duMTBaOW5SSFQxaUZSU0FUTWlFUjI3QW1idDB3dDBhRUt5dV8wTjlMT2UwX2dkdG05NlV5bWZ5YkZjaXhEN2t1SUtnaXVfWENXRWU3ZTI2eVBWaV9hQllnOWFXQ2h0UHFjeVRTLTJEc0s2MEZSY1k3X3JiVlV2NnQy?oc=5"
+            },
+            {
+              "source": "BleepingComputer",
+              "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZDRuaFMzdTFsZ1RXbzJoSXJTa3lsbVFMVTltenFvQzN0eVRfZU04T0k5dDNMMHZYbVJEcUJQWkJDUzJQb0wtbXg4UWxJZkFyV0hZa3NhUUQyeUtkckRWek1HWW9vNk9lbGNLLXhIYVpvQjVycEJVQ05feWF3Q0ZRdmtwR0hDb1VyZEtVWUxFamp4dHFtS09uS1pLeWJDbXBQV19NZ2gyb0hUcFpndHgyN2RfZVlHRjTSAbwBQVVfeXFMUGZWbDBteEFsX2p5TzBZMnBsV2lvNkVrdTRERllpV1hOMXR0RDhrVkVacE8zUWxzUW9HczFkQ1NkajRsMVdxaXVxaDgyNGUyWFRMb3V3SGdiTnF5VElMUzJuOWtxcTRndl8teU9QZWJ5ZVFab1VlNkRsZnpDQVZmQ0VYUE5kZ2tGQW5mUnJJN2E1R1E3ZEc0WWZXS3BMVXBMZVl5N0xIaXotUnBWaTRMQkdDbVVNZHlyejg3cTM?oc=5"
+            },
+            {
+              "source": "SecurityWeek",
+              "title": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRFg4bGhvclZFcmRUd0tQQWtsMUp0dXpkX2lINmNtc1E2WkdyS3VRMF9xMjJhYUZoX3Q4WWhlOWdhclVuZXJsUm9Fc2pXbVNUc3pCeUJ6dHl4NjRYQm8wR0MzMk9VZjY0MC1WOTZuVVBmVGl6WE5TYXowdnl5OS1lRG55SzYxc3pSOXlTa2t5cGY3TlZRU2sw0gGcAUFVX3lxTE1LdHBoMWhIeVY3SUZpNnR4V3liNVhtbHcwZEs2cGNfZXR0YmtEX1ZueEFNVk5udEtFa3Z6Mnh2cjdrYnNhbHNSelpBUmhBVkNyWjBpR0luTTNFbHIzTjctVDZ1YVhHQjRzaGZZWllrV1hkcFRhLXlXOXFjVlhnSHA3Y3IySU5iQXpFd3JvWXNCNUEtSWRhbjBzeUVJcw?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "policy",
+      "name": "Regulation & Policy",
+      "color": "#d97706",
+      "stories": [
+        {
+          "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
+          "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
+          "tr": "FTC, Roblox ve CEO'suna çocuk güvenliğini gelirin gerisine attığı gerekçesiyle dava açtı. Platformun çocuk güvenliği konusundaki vaatlerini tutmadığı belirtiliyor.",
+          "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-22T11:56:42+00:00",
+          "topic": "policy",
+          "coverage": 2,
+          "score": 15,
+          "related": [
+            {
+              "source": "The Verge",
+              "title": "FTC sues Roblox for allegedly misleading parents about child safety",
+              "url": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "vulnerable",
+      "partOfSpeech": "adjective",
+      "meaningEn": "Exposed to the possibility of being attacked or harmed.",
+      "meaningTr": "savunmasız, hassas",
+      "example": "leave the Bitcoin network vulnerable to hacking.",
+      "storyUrl": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html"
+    },
+    {
+      "word": "insufficient",
+      "partOfSpeech": "adjective",
+      "meaningEn": "Not enough; inadequate for a purpose.",
+      "meaningTr": "yetersiz",
+      "example": "Anthropic’s internal controls insufficient to detect ‘rogue’ AI agents, study finds",
+      "storyUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUXN3RnVwZ08tVC1nXzdFQ2phQ2IwYmloZlpiMkRWY0xkTk1PcHYxbWxoMnhrMHcwUEMtaVoyRzRVSnZkLW02OXdoMDB2bUVOTkR6YXI3aUJHWm5PakcxZmVHWjBNOXZSMW1la0xJbVZJRko2UkhGd0ZBQ1FjUWp0TWFXNC0?oc=5"
+    },
+    {
+      "word": "mandates",
+      "partOfSpeech": "verb",
+      "meaningEn": "Officially requires or gives authority to make something mandatory.",
+      "meaningTr": "zorunlu kılmak",
+      "example": "OpenAI mandates safety cases for inference research after Hugging Face incident",
+      "storyUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZHhHUUhIMExDN0dKOWFFZ0RmZ3dMMGVwbnhZT2k3VXVuczBCZ3BBRE1zUDA3b0sxR2pKVGVfbTRjZmhqZVhNZ2V3RmUtNUlOMktPN1BnbFZIaUtLVGt0MzZWUVl6eU0tQUsyQ3E2MnBhOVpoajJTa3FxalZNVjEyeDlpaFlYQW4zZmVZNEU3Qzk5MV91eWFQTnVRZkRiVXBnQ2w0dDk0MzFmU28zY25GTXp6UkNMRUV1ZzBqUg?oc=5"
+    },
+    {
+      "word": "prioritising",
+      "partOfSpeech": "verb",
+      "meaningEn": "Treating something as more important than other things.",
+      "meaningTr": "önceliklendirmek",
+      "example": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
+      "storyUrl": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "word": "fatigue",
+      "partOfSpeech": "noun",
+      "meaningEn": "Extreme tiredness resulting from mental or physical exertion.",
+      "meaningTr": "yorgunluk, bıkkınlık",
+      "example": "Coding agents increase workday density and decision fatigue for software engineers",
+      "storyUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQb19nRm8wYm9GaVJZdkhnZVVsQmM0RlhnaTEwWkFYelFoNDZxczlxbUdVOHFudFl6WkxWZ2lfb1lqQmViZVcyc2ZmaUIwMFBjbXE1aHVNczVBQmRiYUJ1WVBfcFF3ZEVNWWJqRnNsVnlzeWJXT242S0FjVmhySmdrdXBVbHFHcEFVUTRSWVJSblI3WGxhaHFIZUxIVzFWWERPV3NRVE9MbDdhVXItWVdUN0lfYTJZcWFtcnBRSdIBwgFBVV95cUxNcmQ4aUFwUGxrbEpqMmRYOFo5WFhld3ByUzJnbXpkYnV2a0ZQbE9zQUdiNDRTSkQwYzFYNDhTVXFHanZoUG9WY3FpQWNubW4ybjVGTGNBWUNYYTRoQU8xZnJjS1dCNDM2Y195cTRabkJSSngzQ0Roa3lkTWdNUmpRc1BhOURNYnBPMUZvSXNKLUo1NVRJcjdyTTRwdjdwcXJadU80eGtHbHJmbmlmeDVQT2ZQbnBNX05BOTVaeGhTYVJXQQ?oc=5"
+    }
+  ]
+}
