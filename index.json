@@ -1,7 +1,21 @@
 {
   "version": 1,
-  "updated": "2026-12-23T04:04:53.0441891+00:00",
+  "updated": "2026-12-24T04:02:52.5935335+00:00",
   "days": [
+    {
+      "date": "2026-12-24",
+      "stories": 20,
+      "headline": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "topic": "ai",
+      "topics": [
+        "ai",
+        "chips",
+        "markets",
+        "software",
+        "security",
+        "policy"
+      ]
+    },
     {
       "date": "2026-12-23",
       "stories": 20,
