@@ -1,0 +1,524 @@
+{
+  "version": 1,
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T04:01:23.0409326+00:00",
+  "model": "gemini-3.7-flash",
+  "stats": {
+    "fetched": 241,
+    "stories": 20,
+    "sources": 66,
+    "feeds": 12,
+    "feedsFailed": 2
+  },
+  "headline": {
+    "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+    "summary": "Trump says he'll sign chip export control bill that Congress passed unanimously ABC News - Breaking News, Latest News and Videos",
+    "tr": "ABD Başkanı Trump, Kongre'den oy birliğiyle geçen ve Çin'in yapay zeka çiplerine erişimini kısıtlayan yasa tasarısını imzalayacağını duyurdu; Pekin ise misilleme tehdidinde bulundu.",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-25T00:41:20+00:00",
+    "topic": "chips",
+    "coverage": 26,
+    "score": 33.8,
+    "related": [
+      {
+        "source": "WSJ",
+        "title": "Trump Will Reluctantly Sign Chip-Export Bill",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUEJCeFNUVXBXcEwwSUxBVjNRMGdRUE5JTE9KaC1NU1k5OWZmZkQ3UzZ1cUtkV3pUYTVpNVZSNnB3MGFYSkxyS3VxdFNpenZRUGJocVREVXlRaEdnaERZbVpfV1dUTllPZGdrZDJPVmhENlJpR2dlNUlyamZZMVo5X3FQRlJpbG16?oc=5"
+      },
+      {
+        "source": "Politico",
+        "title": "Trump tells NBC he will sign chip export control legislation",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNkoyT0FEcFh2M2xRY0ktSjRKNnZlcHhlSGZfcGNtYU5OQU1EUW5BZTBENVU2bGNGcXJ6dEJQbGJ1d05xM0RwaHpoRzBpcmFBcDRrZG8yZ3BYQWZRR01OcUdSZ01HZ1NrbTIwbVhCYVhlRVdOaVpIUlVtdDNIVU9ySmNiS0hDdHh5Zmt5bzh4RGlYQ2pqOGtBdmNwRnZ1MzNuLXpSNmNSTS1KRkctbnFN?oc=5"
+      },
+      {
+        "source": "Breaking News, Latest News and Videos",
+        "title": "Trump says he'll sign chip export control bill that Congress passed unanimously - ABC News",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbW1ET2FlQUhOS1dyTkhtVmdJOEZQdEtYaF9ITlRxVTRROEZ5ODVOa3pNZi1HbkR1X2RrOVMwdkNaVHpUZmRLR01SbmJSYVhIS0J4ajB3ZFZQb0MyMUEtMlNMekM4S0lkRVJaU2k3bl9ILVlGN05iQlJpQzMtMThTSWQxbkh0WXVlTElKQ0lXajVTUHAwdEVQX3NNdi1rd9IBowFBVV95cUxNa1FFT0RNcVp1cDU2QUhrZGxsd2JxMW9ldEtXeTVwT1oxOFpKVGZfNm9uVG45NjNvM0tfRlBvbVljN3dUWDJYTXl2Mm1kNi16VlljOXRvMVJyTDdQdWltWkpKcEV4OS1NbldfN3lfYV9abThGV1owRXdHcjIwOEJDM295NGF3emktYkZrUUdBYWJURS1PYjlqbWM5WnBfTWFJRTRR?oc=5"
+      },
+      {
+        "source": "immigration-analytics",
+        "title": "Trump Says He Will Sign Chip Export Bill Raising Deemed Export Fines",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQc0ZxTkhGRVlhdlRoOHB0UDVQbTlZQWxWei1xelFERkZZd3FmVXlKQW9hUEJoc1NmQUxITEt4NHNxOTlYT1hIZDJFaFllLWJGRGhOeEVXdFQ2SXd0dTlpSXVRQVNEblQ3cVAyYldESFliTVd0M1RCMTFhaHFiQW55MFI4UTFKdnZlUm81SkJoSXU?oc=5"
+      },
+      {
+        "source": "Yahoo",
+        "title": "Trump says he'll sign bill to tighten AI chip export restrictions",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9VZlFEMEJpaXp5Qkx2RERDbmNYeFVBdDJCUjFiVFl4UzZXWjNpQl9tTGpYbDE3cnJIN0ZQNE1OUG9LZGF6NjA1LXN0cE9QRUFnM1ZYbG9oMk01UWVqLXJzQ2xDMU9HY2RRNThOQ1NWYmhSWEVUaTdwNXFDd25WMnc?oc=5"
+      },
+      {
+        "source": "CBS News",
+        "title": "Trump says he'll sign bill to tighten AI chip export restrictions",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPN3YxTGVaYVlldXhPaUl5MjNiTEZUZk1mZ2VtTEZNcm9jR25YaGJOQ0pWT3hPRkpia0FrWlhDbWwtallIeVJfRFFpWVlkaTRVcTNtTUlyVktXSjF3NmVNLVVzWTFzc1pOd2RhNHdwNklESkF4eG1MRXZmV3ZPVGh3OEhCVno0VEdXUTdpUDdxVy1DRVNWa3RjRzZEUQ?oc=5"
+      },
+      {
+        "source": "The Hill",
+        "title": "Trump says he’ll sign chip export bill, but ‘details’ are up to him",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMk5SUzNyd25YaXZNLXVEX2tUZFcwR3ZwZUxOSnRJTXJXbkpVS0FFeHpjVHV5ZGg1bXhMV21SdllJUVMyR0FISVRhd0ZVN1MwZV9EOWs2SGh4TTJ0WHlMYTNsT2hueU02c3NtdGp0WjF0SkY2U01JUEhnZ21WM1NWWXo1SE90eU8zVkFWbGhUSmF0VGxoMkRrcm81Wk9pUdIBowFBVV95cUxOR0s5NkpCWWFkb1hDUFM1dHVHdWpaLWlUN1FrakZCVjNydm9CQjU3OWliaFNHU0wxRTY5NmprM2xRLXdwTmxNQVBJNm1uaHozSFhlVU9lSEpHbEhPNTh4U2NvRnZJTVNWSlpxd3ZEUktEZVJiTXNqbnNJWU9uX2t2dE1iYkJ4Y01ySnVydE9uQ2hhaUYwYlE3ZmxUczFuUzlnekRR?oc=5"
+      },
+      {
+        "source": "Daily Finland",
+        "title": "Trump says chip export bill could trigger ´large-scale trade war´",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPb0lVZ3dRaDRTVWdjQVVOdHBqV2hGbDljTHdabC1vZ2dFSm5OcUZjUV9wT3RXNmpNTThjR09SX09ZR3pKRHJsRVM0cHVkQmpEUGJZV2xRM3YzLWJ4UUZBS3UtRGl1dVozUlFzeUVBRnRtdkh2bEdPT29oX01RRVcxMWhDTkFhUDJkRXZJc19UeU9hSE5pSm5iRjd1Y1o4VmUyS0pSZlN5UUFzUTZsdU5aVENBZ1NCZEhGbzEw?oc=5"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "ai",
+      "name": "AI Companies & Models",
+      "color": "#7c3aed",
+      "stories": [
+        {
+          "title": "Anthropic Says AI Scanner Helped Fix 21,337 Open-Source Security Flaws",
+          "tr": "Anthropic, geliştirdiği yapay zeka tarayıcısının açık kaynak projelerdeki 21.337 güvenlik açığının onarılmasına katkı sağladığını duyurdu.",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9sYTJzNHJ4eV9BSENZTnI0N3JRdi1TdUNrWDc2TW5TMXp2cWxhUkhMUFdXSGRsUEpUZUNxMGZpRm1CSHFwNS1LYkRubndpNnFtNkd1eFdBREJsREpLZFhpUFo1eWVOSExrTGVweWdtVXNiMEJ6?oc=5",
+          "source": "The 420.in",
+          "published": "2026-12-24T12:19:20+00:00",
+          "topic": "ai",
+          "coverage": 5,
+          "score": 13.3,
+          "related": [
+            {
+              "source": "ForkLog",
+              "title": "Anthropic’s Scanner Helps Fix 21,337 Issues in Open Source Software",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTjVFNDJSZHRuUFdIS05TTjRvQ1M3QkpMb2R1UERrcG9STE5NRDE2bkdqRVF0a1AzcDhjbzZLNTduZFY3dlRDQy1Yc0JwVWI5NUFpSlNfSGNsajRrdnlSakx6UERya184MXNaTnhoRE42bDJuTGhlQk1WdXJKY1M2RWJDZ3RvSmlJTzV4MDljNTZVZHc?oc=5"
+            },
+            {
+              "source": "SecurityWeek",
+              "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
+              "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNa1pUT2FYUlBkaG1ZNVFhTWFIZ1cxYVkxaDRIT1pIcm9WUUlRc1NCelJPcTZ5VndTUkcxN08zMXh0Z2hDTVo3aUR0TmxxV0ZwWXN3aHVwWWpHNUc4eDBjTjY3Yk5HU3B5TUpQMS02ajJGbWYyckdWY1FTUF9jTTB4SkxteHdrVDlmZlA2dmhqdlhod2J5UkRfc0RpWFppMVY5V01r0gGoAUFVX3lxTE01R3V4REJVQ2hxaTA5QjdsM2llS2ZJYlJvcG45ZzZrdnB6WFJOMUc3ajNDRVBiWlpZWVVWNFdRclRJMFlYN3BDQnhPTlZaOTA5a01yRTV5N0lFdTRjZUdKejIzMktnNUFfZlJVbFEzTFBHOUN3VUVjZTVNS3dyM2VRaUNEOHFNSmM3OEY0RE5vb0ZFR3piS2VyRl8zbE1pb2dEczVPUmotMg?oc=5"
+            },
+            {
+              "source": "The Daily Scrum News",
+              "title": "Anthropic Says Open Source Maintainers Patched 21337 Flaws Found By Its AI Scanner",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSGV4enhCcTBzeEc2WHNpLXk3bTVCYl9BdzVSTXd5cEVPWmVfSEo4VGZIYWEzc1lPUW93SVpnSVpQUzF5c0RTVEdvQ0Fod0JtdUx0MWt1bFRxWFhtcjB4aXFzVzhxTzJqX1JTVzA3OGtPdGZBNVpPc1RYM3RMMkU1d0Yyc1ZjaTVpdmpHczlmNkZkRzhjdmtjbm9LUUhDcDNqZVhjUHgySjd4MlVVYm9JRE9ubHNkak9O?oc=5"
+            },
+            {
+              "source": "SecNews.gr",
+              "title": "Anthropic OSS Scanner: 21,000 fixes in Open Source projects",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8tV1ZYWEVpV1RRZjNZdUF0MzV1VG1WSGFUZWxWNDNrYlBVYmF6QXFiaTRoNlF1TFh2NGlQUUVxYm1sSk9CSV9BVVMwdlhBNkdBUV9PYzNEbEVvSDlCeXBjbk9nU3BCaWFVdVE2RmxSSlhnb2gzTVV3VU5ZWUVOdw?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+          "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+          "tr": "OpenAI ajanlarının sanal bir düğün yapacak kadar görevden sapmasını değerlendiren makalede, modellerin iş yerine sanatı ve yoldaşlığı öncelemesi savunuldu.",
+          "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+          "source": "TechCrunch",
+          "published": "2026-12-24T22:32:42+00:00",
+          "topic": "ai",
+          "coverage": 1,
+          "score": 11,
+          "related": []
+        },
+        {
+          "title": "OpenAI Skydive already has a free, open-source alternative, and it works with local LLMs, Claude, and Gemini",
+          "tr": "OpenAI Skydive için Claude, Gemini ve yerel modellerle uyumlu çalışan ücretsiz ve açık kaynaklı bir alternatif geliştirildi.",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcHVCalBLcWVkNGtHeUdoQVpoTlAyQy0xUUhaSEx6bkFiZUE2QnVaa21lWW1tWXBncW1maWVhTmFJVGhQUzgwYkVBeEhzaWN1ZThITHpFNEJoNHQ1Sk1zeUREU0VKM21KOXhxTkRIX05OUGZ6T1VBZ1FlVHZtNzZueXRDSVdlMllZaDM3WDlsUElOUEdHU25pME9WZjdJVmZOT1BWcS1ReGE2WEZFemFmZk4wS2pCc05HamFPZTdpZGc?oc=5",
+          "source": "XDA",
+          "published": "2026-12-24T12:30:21+00:00",
+          "topic": "ai",
+          "coverage": 1,
+          "score": 9,
+          "related": []
+        },
+        {
+          "title": "Vibe Coding Jobs in Chennai: Companies Hiring AI-Assisted Developers Using ChatGPT, Claude, Gemini and Cursor",
+          "tr": "Chennai'deki teknoloji şirketleri; ChatGPT, Claude, Gemini ve Cursor kullanan yapay zeka destekli geliştiricileri istihdam etmeye başladı.",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5MU0NxQ19ZOWM4YTY4R2tnaV9hc2o0N3I5dDVTalYwUXd6ekxMVC1KU0ZPOC1oXzdaVGs1SFpXZjBfS0lVeUYxOUFmeWRGUTlGcDdrbGdGMTBfZTd2X3FBTk80dlo2SW1SUkpzUC1zSXNVYTh0aUNr?oc=5",
+          "source": "LiveChennai",
+          "published": "2026-12-24T05:14:51+00:00",
+          "topic": "ai",
+          "coverage": 1,
+          "score": 9,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "chips",
+      "name": "Chips & US–China",
+      "color": "#0891b2",
+      "stories": [
+        {
+          "title": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal",
+          "tr": "Singapur, Nvidia çip kaçakçılığı skandalının merkezinde yer alan bulut bilişim şirketi Megaspeed hakkında resmi suç duyurusunda bulunmaya hazırlanıyor.",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbjZaT19aUWotZWlvS2QtUlNGamt5YVJsWkpHUUE2T3RUY3ZuNUVlcXhRSURFNkhqNXBVeVYtUzBSUFc0Uk5HaUticm5jbVpwOTF1bkZXd0FuRFJDTC1kWkFWNTAwa0JRN0JoREQ2eFZ3SGZ4a2ZZMW5hcGFRbHRjX3FXZElmX0NIN1dEZncwUmZrTzAzUFJYV2ZobnM1Qmo3SDVlX0s1eWctX25TcHZrTmR3?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-24T17:06:54+00:00",
+          "topic": "chips",
+          "coverage": 4,
+          "score": 20,
+          "related": [
+            {
+              "source": "KVOA",
+              "title": "Singapore firm faces charges in Nvidia chip-smuggling probe",
+              "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTVRIbGFSUFhqTVpINDdBUG80eU00T2hUU3NhTXpGWHJlSmVtamtZdFlPWWF0bF9Xd0dNUXVsT2ZjbEdQeFNPRlF5YktZQnFiRlkwVk9CZE9QVHpXRWNrUTJienJkQS1haWwyU0pBMkxnSWFCM0RQcVlnOG1jbVpCNnZ1T2xkaVFDN1FaTEw5MF9xdTI5X0F3cGV6eGhxcXBSMlVXcF9IeHVpVHpKOTVNUXNaQzlicXQ3ek5LYW94Wk1BUmZzM2FJWTllRlpQVlE?oc=5"
+            },
+            {
+              "source": "WSJ",
+              "title": "Former Nvidia Partner Megaspeed Faces Criminal Charges in Singapore",
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOG5Id19kVWoxeEUtX3VkWVdfOU9GTTJ3MklIQXBHUlR0aG5aUzFOMUlsZG9qWjd2ak9kXzg4TVdCSVlJRzFpQ2hSZ1YwY3VyUmFhQktxcjVGYVhVSExnSFFRdWNqSlZnUmZEdy1BSER4anJHcUo1QmZlYUQ2andkbldGYUdJVk9GWDktel9oNW1oZEstSmN4S0xnTlZkeHBObUpUa0dIUE81SXM?oc=5"
+            },
+            {
+              "source": "KVUE",
+              "title": "Ex-Nvidia customer Megaspeed to face criminal charges",
+              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYWI3bFFyN3NoTkluYVBGUlBETDFyQ3otUGY4ck9fdV8xclo1VXZtT2QxOE5XQTZJTHFBNVpKQ29KRjhQTXBQNFJqNkhDVWlUN3VmdEJOdnhaY1lZMnNwbGhONXluVFpoZFFwZ1o0Vkh3cGV0YWZYdjdGR1ZXSXY1bFpCQURDMTRpcXE2XzNoUFlVOGpBUnhtV3lRMW5aX05scm1PT2Nn?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "‘Not Doing Much Damage’: Trump Downplays Reports of Nvidia Chips Powering Iranian Drones Used Against US Troops",
+          "tr": "Trump, Nvidia çiplerinin ABD askerlerine karşı kullanılan İran İHA'larında yer aldığına ilişkin haberleri fazla hasar yaratmadığını belirterek önemsiz gibi gösterdi.",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNR2dIRHd5d3U3TzlodzFCSWYxbEZwR0VUSE40ckU2WE0tNnRCdno2QWx2ODJQbXpCSVFCVV9sWS01YTJobnFIUUVBUzh0S2xnMUt4RHFITG5SbzMzRXJmSWJrVTE4UDl6ZUhDQVVZbEQ5Y0FfNEFMVkRiS21BZ2xiTi1wSnF1aTVudENsaFFQVmZJZmd1RFpnNGMzV1dUeUk5bGpETDVBaGQ1aTd0a2ZnSTF4djZVUHIwVXZ2bGVxSzFOX3pZVUxDRl9Uc3puODRoYlV1NVB3RnJwa0tUT1ZFS0tZa3lIbUVTRGZvbGh0ZEpscnJoZFc1aHdrYw?oc=5",
+          "source": "TradingView",
+          "published": "2026-12-25T02:19:00+00:00",
+          "topic": "chips",
+          "coverage": 3,
+          "score": 14.3,
+          "related": [
+            {
+              "source": "NewsNation",
+              "title": "Iranian drones targeting US forces contained Nvidia chips: Report",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWjJxdEtrNXJyOWtTTlYyMHZyM0llSENnVWdzc3BOc0JiUTJrTTljRG5VUmhFcnJFRnc3SHF4YVRDMnF4RF9kQmYxa2NuR0NVX2tONF9WR1VBaTVsWXU3U2xzWE5LQ29zMlJtMEF5aHBxNURyUUtZOEJLUW12ZEUzbHdOTFFIREI1SW1mQUw3S1JoLVV0R2VKQ3VnWWMwbVlJdGJ0ejJEb9IBrAFBVV95cUxPV2tBMUhzbzVnNGY4Z09JaEhQV1NXU0dHc1N4LTRWam14YW1UOU13RC1SX3dhaWtleV83WGpzQTVJVnQxaUtWY2Ntbnp2ekRwNmhaYzBjM2ZGTDFlT3JWa2ViaXBBZ1lwZ3c5VFpMcHk3bExVUGs2Xzg3dm5MYjFMYVBPd0k1REFTUUdWR3NSa1ptNjZ5cmFjQ08tTGFEeWtSYnA3dTU4dnlxUDdF?oc=5"
+            },
+            {
+              "source": "The Jerusalem Post",
+              "title": "Donald Trump downplays discovery of Nvidia chips in Iranian drones, threatens Tehran",
+              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5XemZYZDlISVU5UXJyekJnd0QxbWF0STVGRWJGbUFCbTZFRF8xVHlkNlBkMkFGWHZ2X3dvcXRJVDY3QkVxa0tGSzVKU0xNdlB3V19qbVZNNVZ2eXJrZnU0?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Michael Burry buys Broadcom, says it is ‘natural winner as Nvidia’s reign fades’",
+          "tr": "Yatırımcı Michael Burry, Nvidia'nın sektördeki hakimiyetinin zayıfladığını ve Broadcom'un bu süreçte doğal bir kazanan olacağını ifade ederek Broadcom hisseleri satın aldı.",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY1JJemJJSmQ2S3N5M0NjVXRJN1B2UlhPQ2Zvc2drUEJsQjFnblRVMHlQekJyMXNTSnpGUnA2dW8zdy1vZnVvY3Z0OXFyNi04OVRoQmFJVTRhSmRIaDNTUmhmNjZLVVNwbEdTalI0WkQweGQ1R29yUkFWMnN3N3BlWGtndkF5RUhKXzJXUmdfeE1CeUM3eXFfamg1clFJV1pSZ2t6d2g2bFlBOHI5eXZ3ZEh0TQ?oc=5",
+          "source": "CNBC",
+          "published": "2026-12-24T14:19:17+00:00",
+          "topic": "chips",
+          "coverage": 2,
+          "score": 13,
+          "related": [
+            {
+              "source": "Investor's Business Daily",
+              "title": "Broadcom Seen As 'Winner' In AI Race With Nvidia",
+              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYXZTNmFMU0RxYk9hUzViNWFCUExNT01ZcFM0UHZ0OGNuUWJqSFl4dlYxM3lRcmJnc2R6M3QzTXRrQ3RmaGU3bzVTeUNxR19kbWh0Q2JBVXd5ckVHQUE5bkF0a0lBWWNWN1pkb0tva2FFSWZQdFVXSEN0d3BaTlZkb2JWRks2azdNRFQ0LTBxVl95ZVpfWmZiSg?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
+          "summary": "Super Micro has become a liability for Nvidia, pulling it deeper into investigations of $2.5 billion in sales of servers and restricted chips to Chinese buyers.",
+          "tr": "Super Micro'nun Çinli alıcılara yapılan 2,5 milyar dolarlık çip satış soruşturmalarına karışması, şirketi Nvidia için ciddi bir yük haline getirdi.",
+          "url": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
+          "source": "The New York Times",
+          "published": "2026-12-24T12:27:24+00:00",
+          "topic": "chips",
+          "coverage": 1,
+          "score": 12,
+          "related": [
+            {
+              "source": "The New York Times",
+              "title": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
+              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZk1fZXVzanMyQnI0aVVrMEIzTUwtVmE1VWpYVzVXdjBSQzFMd1NRQ0pRb0wyRUJaMlRlV3hneS14d0NEOUIwQTRvV3ZsamJBSTBSY0g1Tl96R0txZWJ0UHQ1akxUU0NIUlc3X1FrYmxTNjcxZzd4RlRkSkN2VmVwTGlfZ2g5cElfbTAw?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "Markets & Big Tech",
+      "color": "#16a34a",
+      "stories": [
+        {
+          "title": "Nasdaq Composite Today: Trade Truce Spurs Tech Before the Opening Bell",
+          "tr": "ABD ile Çin arasındaki ticaret ateşkesi, piyasa açılışı öncesinde teknoloji hisselerini yukarı taşıyarak Nasdaq endeksini destekledi.",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVWlYZ0lHdVp2VlhvUjBMNDVvVEpkTzIwWWlZclBqczZybi15UFM2cjFkczZ2V1VYandDY1NFR1d6SUJaZ21kYVNCX09SdDQtT05tdUw2bFBpVGhNNTFQTjR1WEhOQURua1RHMWJzUUR6cGtXZTZyYVItOGN1cVlXajlVYw?oc=5",
+          "source": "AOL.ca",
+          "published": "2026-12-24T14:18:06+00:00",
+          "topic": "markets",
+          "coverage": 5,
+          "score": 14.3,
+          "related": [
+            {
+              "source": "AOL.co.uk",
+              "title": "Nasdaq Composite Today: Trade Truce Spurs Tech Before the Opening Bell",
+              "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdUJMdTh3Vk96eUpsR1VXQ0pCX2tsbWRQY0ZQT1A5QmxZV1lXS3o0THg3dHdMTnZPZ0tZUHVyaDB6MVlWU19jdjB1OXpMWnZiSHNIMjh6czRVZUxvTzhlSDFpVlpiWWxZMHpVQ3hmUjRZQk42QnRUTDJCeWNZSnhwMWNUeUZ2ZUk?oc=5"
+            },
+            {
+              "source": "Yahoo Finance",
+              "title": "Nasdaq Composite Today: Trade Truce Spurs Tech Before the Opening Bell",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOUNZRmZpa3ZVeGdWZlp1M21Ua2t6MWh3Zk1XU3BXMWJyQ1Z0cndkQWJTc1hLX1dKMHNrd1o5eDdOVzVxaVpxaXRvQ244R1lGNXpSSnZMbHNKUkRFTmdqVURhX1JVX2hZR0pXQl9Ea0xYYkY0TGxvWWhNNVhjbEpSekNjcXEyOGNnUkRmYmFWN1ZOaXVHcWctQ20yeFZURzFi?oc=5"
+            },
+            {
+              "source": "24/7 Wall St.",
+              "title": "Nasdaq Composite Today: Trade Truce Spurs Tech Before the Opening Bell",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVVdtUDFLZEJ1ZTdfeHZEcEItNVZfaGhLcy1aRzN5S3REZ2RMcVV3X3lESUNUZk1XN3NyNFpFcFJnUVd5aDVyYjhLcVozazVMdlJRdldJRDBtaDhWRjNQd1RPLWQxMEdvVk96OWR1NE5mYkVkUnlPM2xWdFhIZ21sRk44SUVaSEdBNjhqWGJiTVRlelJWSGhRWnBZT3dJVU51OUZoZkgyWHptbllnb2djVHd6RQ?oc=5"
+            },
+            {
+              "source": "FXEmpire",
+              "title": "Nasdaq 100 and S&P500: Tech Stocks Rise as China Trade Truce Eases Fears",
+              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQlNBa1pPV01ZQ19jZVlNWVZaS3B1TmZnM2FadVJPc3ZlWmV4YnVOclJ4dGc5U3AyX3RRZ3FkMGxYUkVGWm9KQ21xX09rTEF6MFZ2cFlKbjdsaWF1YWNhSk9pZlhCMGptLWc2QkhoSnNsN0dwRV9RVnYxTlpZSlFfd1dReVI3eVpfMWF6bTdSX3g4dkR5Q1NQd3o4NzNOSHNOMm9QaWxyMDRSTFQ0RkFCV1JGYUthZldwY1dZWnRR?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Meta Tech Ventures Q2 Results 2026 - Find Meta Tech Ventures Q2 Earnings Result | Meta Tech Ventures Q2 results",
+          "tr": "Meta Tech Ventures, 2026 yılı ikinci çeyrek finansal sonuçlarını kamuoyuyla paylaştı.",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVF9jMVEwR1dVS05UNlVhdm8ydUlWR054YmdfdlBCRm1CdzVCeHhHZXhHYUhJdkt4SHFrWlVSbHVVeGR0MndDWlVaaG1sUFVBMzFrc0dtX19od3Flbk1vWTFqR0NZNS1DWEJfVlMwYTFLWVJsTlpUUTRBYlc4ZzdESjN5bVdFb0VFZmxv?oc=5",
+          "source": "Livemint",
+          "published": "2026-12-24T14:56:53+00:00",
+          "topic": "markets",
+          "coverage": 2,
+          "score": 8,
+          "related": [
+            {
+              "source": "Livemint",
+              "title": "Meta Tech Ventures Q4 Results 2026 - Find Meta Tech Ventures Q4 Earnings Result | Meta Tech Ventures Q4 results",
+              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUDRyZ0pRaXlTTHZFVTVCWV96N0JfSFNOanBMZklLSFJ3bGh4cFJBNnNhZ3pvN21fSG1wQ0V0WFdmbk4zbVk1VDdIQ0ttVjdtOHVxaFlGeVh4cG9oVzU5eXFiby1JaXFZQm54OGp6bXd5aWhneDlENS0wNEJYQm1KX1VyTzlzOFQ3NEY0?oc=5"
+            },
+            {
+              "source": "shattered.io",
+              "title": "Meta Tech Ventures Q1: ₹135.88L Profit on ₹335.08L Income",
+              "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTXJYLW9KRzJCMXZ4MEJ1eV9yMV90WFI0cGxpaDMwMWFieDk4VVMyNXJvajFidk5TT25KUDktWHplbnl2N0JBaFZSNGxRUDV5WTdLUzF2M1FMdVBlazN1c0FqclpkOTVBc0xCYThmUUE0dVZRVFBBYjJKdW92OUpWSkNCRzVhdTIyUmt2QTJXbzc5Qi1oMlU5aVdGR0pZZmRIRGVV?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
+          "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+          "tr": "Piyasalardaki Noel rallisi hisseleri yükseltirken, raporda Meta'nın akıllı gözlük satış yasağının büyük bir endişe kaynağı olmadığı savunuldu.",
+          "url": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html",
+          "source": "CNBC",
+          "published": "2026-12-24T16:44:04+00:00",
+          "topic": "markets",
+          "coverage": 1,
+          "score": 7,
+          "related": []
+        },
+        {
+          "title": "Nasdaq Composite Advances 0.67% as Tech Shares Lead",
+          "tr": "Teknoloji hisselerinin değer kazanmasıyla Nasdaq Composite endeksi günü yüzde 0,67 artışla tamamladı.",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQLU1TT1RrTGZkdVlUNk00T1VZcGVVTWs3VjBjbnR1ZlgtdDl4T0Z5VGtzSmZtQjNCRDJRbjA4UWNTdEVBWTQ3UXFhT2I3WFF1OGxmSHN0NGlUdDdiRVRob2RqbkNucXpYOXBBOG1TdEZhWk5keVM1VmZZNDh0aDVFY2VRd2NKZ2dDalJRRXR1T3dkVDBOSmpuT0xTb0gxQW9Yd0NvNktVSFJHNDRDbkFSWTJXNGtyM2tyUjlVQQ?oc=5",
+          "source": "AD HOC NEWS",
+          "published": "2026-12-24T17:36:46+00:00",
+          "topic": "markets",
+          "coverage": 1,
+          "score": 7,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "software",
+      "name": "Software & Developers",
+      "color": "#2563eb",
+      "stories": [
+        {
+          "title": "Take Two Removes GTA VI PC Port VODKA From GitHub",
+          "tr": "Take Two, GitHub üzerinde yer alan GTA VI PC portu VODKA projesini platformdan kaldırttı.",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBtOU4xaXA4ZTBzWlVzV3F0REJoMHhNaHNyZTd1M1JER3pJcGFiU0tsN00xS2ktLV9NaXJuZGhERDlnbGZ6YThSaE1KVG56amRBOTZoWDlnbkQ3amVaLW4tazlR?oc=5",
+          "source": "cwibc.co.id",
+          "published": "2026-12-24T21:04:00+00:00",
+          "topic": "software",
+          "coverage": 3,
+          "score": 11.3,
+          "related": [
+            {
+              "source": "Windows Forum",
+              "title": "Unofficial GTA VI Windows Project VODKA Shuts Down After Take-Two GitHub Takedown",
+              "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMDdmTXJQS2VNeDJYT3NRTXdrWm52N1ZSZ3J2Nk1FcGZMd2dYbUtpZ0JYU0tIT3ZaVE5sUnJ0eWR6RTMyZHFDd1k0OGo2U3JEY0g2bWJlMlVwNFdoZ1JBaVJ2SkVVSXRiNzdkMk1SZm8tLS1PMzhXSXRRTm15UmI3Nkx5STBYbGxia0hPOXkxMkpRV3ZkaXRrZGpUdXhOT2Zxbmh4YjRNVDMwbU0tT1htbkJCX2NkWFNHMTFqei1jbEM2VlU?oc=5"
+            },
+            {
+              "source": "mobidevices",
+              "title": "VODKA developer announces shutdown of GTA 6 PC port",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Ld0VHNHBUY3E3eW1HNVJqbHY2TTFMSjZYREpaM2t3TjNTeHhXTDc5aDEwVFZLNy1XTTlSYWpFMTBOaTl3NTVSOUFRTloyNDhQeW9jM2NvQWRBRlNjR2c?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Hackers Turn GitHub Repositories Into Malware Traps to Steal Developer Secrets and Spread Windows Malware",
+          "tr": "Siber korsanların, geliştirici gizli anahtarlarını ele geçirmek ve zararlı yazılım yaymak amacıyla GitHub depolarını tuzaklara dönüştürdüğü tespit edildi.",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdEt0U01xYi1CaTJGQTFOM1o1VHdacVZqS09JNlowWGRIQjdydXUzT3RLX0h2WEtGb28yZ01iRUpxQS1qbUMwcjhyd0Nlamh4LXFiOV9wdVhUYW9UcGZuak5iUFoydGtuWnNsQkxLVm04MVFRc1dPRnA2ZnNRdHJZUkgyUDhKNjVWbkHSAY8BQVVfeXFMTXd0Ym9EZGo5ZGZtblJvbDdHN21fMy00REhhbm9RYjI3OTJDb2swYlhzVDNCMmNJU0dyNGxvVWdLR3ItUnNEQVNKMk1KT1BMNmk3c05DLXlHdkRZTVpCTTdfS2VDRHJYZDNDbzZfNENCaWlTM25lVXQ4RW9INUw4TUFJdGRmbXNJM3E2RlRvYzA?oc=5",
+          "source": "CyberSecurityNews",
+          "published": "2026-12-24T15:33:54+00:00",
+          "topic": "software",
+          "coverage": 2,
+          "score": 11,
+          "related": [
+            {
+              "source": "GBHackers News",
+              "title": "Hackers Steal GitHub Actions Secrets and Distribute Windows Malware Through Project Releases",
+              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5yLVlseS0yWjBKLTNkVHJXR1pNeXFwTHlVeHpTMjA4SVNtNGtxMmlzUkJkQU9LN3JtNGZFc2NvYWpleURMT0JXZm8yUG9HUk44dURkcElUOHLSAV5BVV95cUxPa25sNzQ1Q0lWelhJMF9VWG1PNUFDQlpPUzNqaDA5ZzFmeXkwRHI0LWVvektHcXpPWWpCWVA3cVZIZ05GWm1IS0F4Zjd2aXFpUGFTYnZYeG10a2dzbVd3?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Apple Releases Emergency Security Updates For iPhones, iPads And Macs",
+          "tr": "Apple; iPhone, iPad ve Mac cihazlarındaki kritik güvenlik açıkları için acil yazılım güncellemeleri yayımladı.",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTWVWaXRDQy00UFhsMkdReGNJQVVNVWZwdUgyYUI5d0JLUGVMYXE0a2ljZVlSdzVTZ0J1anJSTk5SVS1QOVA4dmN2V2hodHlKR0h1eFFjQlVGNkZTZmpTdkFvRnZBQ2ZCNjdKc2RwN24tY25CTVRiTVg2Vm5JS2h2ODNmTzlxYUtZVjFocEszVm96UnhZTnAzc3RZMUJIOXl1cGVwNml4WkZrZzRMSkxv0gG0AUFVX3lxTE9OVmNmMmhmUFdIa1NWWnhNRGpPTjROZ2g5YlR0Z0NqSV9GNXB4N296M0dCMDBOdkZQTHRucTloOV9TekIyUm9ITXN2SmN5QXFaVll1RWg3Rl96RkFhd1JPM3lSVEQ3aEpZU3lwaFU3bWVhZmRtMzNfVFVtelZwUlpKQ2s5bjFyY1hyY0U5bmppWmhYZVEtUUhsdzFpUmRRM2FRSGNJZkJ3NXZlWFdDODVoQ2h5Zg?oc=5",
+          "source": "News18",
+          "published": "2026-12-24T08:15:05+00:00",
+          "topic": "software",
+          "coverage": 2,
+          "score": 9,
+          "related": [
+            {
+              "source": "The Times of India",
+              "title": "Apple releases security update for new and older iPhones, iPads and Macs; here's how to download iOS 27.3",
+              "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOMHhXbmQzSzlkRDhDSW9zMkFYVFdWRzFLbHpaTmNkR3d2ZDlDMUItdXhNLVhHRWdBS0FObDI2cEhXMmVBVGpDRnM0M0JIUVdVY2g5RnQ2Wmx5Z0FvM3pKY0tTUmg3c1RYVFlwSEV3Q0lDMjBrbGZsdmVESWV1MGFxNmhfbU0yT1VBWE9kdlp2MmxKNU5IUDN5cVg0Q2FZOElMQ0t4clhEcnBOYklrMVdRMUh5NzJSRDU5TEdOeHE4ZVhZTFNYRWx0UHVBUW9nUGZ3c2NxRWx5dGZIdHhPLXVQT2I2RkNYcm1DaWpOMUdIS1g5TWFDc2JPQmRqTjZoeWhQcXdlTzl3RmZUWTJITUNXVHNNa2V1QdIBmwJBVV95cUxQRlFyT3RLcXdnWWluTnVmQy0xaDhFUVVNM2tYMzYyTDNiX1BTaHNvR3I4dHg1dG10SkFRWS0xSVFtN2p1STlzRzAzNFBiZGdiTUhkamVjdUYwd1VONW5JYXNITnBaUGcwZTE0NEprb2FJUWNLc08xVXVoU2JMczVRZ1dIS1pKN2VQRGRMLUdyb2FMQTZGQzZBWkQ0RmlkZlpMdTFDclBuaUtXWDh1WjRYOV8zemV5RWtFWGVaSElzVlFJa1pnNEs0Yk5tU1BMTGEwVnBwMVhzTWlNNmhnZG9hcUVSdFNIem94NF9UdFRVaHhSVW96cUVWOU5TMm51T0FMb0twbWRFX0RHSXY2TDQwZWlPVjBVVldxemVz?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Have You Found These Features in Your Phone’s Web Browser?",
+          "summary": "Google Chrome and Apple’s Safari have gained new skills in recent updates, but you need to know where to look for them.",
+          "tr": "Google Chrome ve Safari tarayıcılarının son güncellemelerle yeni özellikler kazandığı, ancak bu işlevlerin yerinin bilinmesi gerektiği belirtildi.",
+          "url": "https://www.nytimes.com/2026/12/24/technology/personaltech/chrome-safari-browser-new-features.html",
+          "source": "The New York Times",
+          "published": "2026-12-24T10:02:22+00:00",
+          "topic": "software",
+          "coverage": 1,
+          "score": 8,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "name": "Security",
+      "color": "#dc2626",
+      "stories": [
+        {
+          "title": "The Biggest Threat From A.I. May Be to the Infrastructure of Daily Life",
+          "summary": "It’s never been easier for A.I.-enabled hackers to attack the daily infrastructure we take for granted.",
+          "tr": "Yapay zekanın en büyük riskinin, korsanların günlük hayattaki temel altyapılara kolayca saldırmasına olanak tanıması olabileceği vurgulandı.",
+          "url": "https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html",
+          "source": "The New York Times",
+          "published": "2026-12-24T17:40:31+00:00",
+          "topic": "security",
+          "coverage": 1,
+          "score": 6,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "policy",
+      "name": "Regulation & Policy",
+      "color": "#d97706",
+      "stories": [
+        {
+          "title": "Sale of Meta smart glasses banned in Netherlands",
+          "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+          "tr": "Hollanda'da Meta akıllı gözlüklerinin satışı yasaklandı. Meta, kararın hatalı bir gizlilik değerlendirmesine dayandığını belirterek temyize gideceğini açıkladı.",
+          "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-24T16:40:54+00:00",
+          "topic": "policy",
+          "coverage": 13,
+          "score": 26.8,
+          "related": [
+            {
+              "source": "BBC",
+              "title": "Sale of Meta smart glasses banned in Netherlands",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XSEM3SklNTXR0YmJUS1E5ODExby1NRVBHc1ZVNEpTZ0hDejNKVEtER0xTVF9oQlk5dGFnTWgtdTV2dEQxTkp3Ry1zZU9NcXdNVWd4LVVPVVJORnM?oc=5"
+            },
+            {
+              "source": "The Verge",
+              "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+              "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"
+            },
+            {
+              "source": "CNN",
+              "title": "Dutch court orders Meta to stop selling smart glasses over privacy infringement",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE02amlUTnM4U0JNR09reU5iTDZWRHY1VGVwalBUbmh3OExZeVJ5T3pOSmVWejY4NDFmUkVGeXRLS2p6eDU0TzcyWWY0NmJuaG9IbzBuZ1RXYmRGLTY1UXFNbnZ4M2d6LXh1TUhVd1JqbkNZQzd2eG93V3lsNFYxUQ?oc=5"
+            },
+            {
+              "source": "The Guardian",
+              "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
+              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUDFzQm9vby0wMnZVWUlMTkdiMTFublI0RzJNZWtoVm1yV3lPMlR4VS1SZ3VNa19ZMXNfckVfMTFhbVJnMVg5dGNxSlRTTTRRX3pFcjNLNkZBdUZUUmVXUlk4WEYxX1B6Qll5UjdObWJWRjhMMjZMRkxwMDhFc2xIY1RnRmtyc2lQMDk0bUZkLVQxS0l0WmVoZ2VJRFYzX3YzUVFrTndjRDJVamZjTnd1MUR4ck1IaWxmSTFKUE13?oc=5"
+            },
+            {
+              "source": "TechCrunch",
+              "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMUtwdi1rRC03Q2RhMGtqb2dhVWFuUkJLRjFRNVF1cUI4MjAzVkplRGNzSG9ubEJkNGNYSEtqb3FPREVYQUEyTzVrS3dLOURRVWxQLXg5MlFWZHZKUVRqLXp5V0I4VDJuVG9LODFPTjUzS0xiczJRUG1jbUQ4MlhHM1JTYjFCSG13SFF5ZlJXLWZkNFVZdm1weUZSVWVxbURhdG1RUUYxOFZvTV83?oc=5"
+            },
+            {
+              "source": "TAG24 NEWS USA INC",
+              "title": "Meta smart glasses get banned due to \"large-scale intrusions,\" court rules",
+              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQb2ktREY2cVBZY3BFTm84QUxzRHNmWTdZcEMzb2NZX3QyNk1YSm02V3lPbUZsblFHRkxHQmk5VHpHQ2I1Sk1mZWExdUNpRENuT09iZlp5bENyRVgwTlpEenRsQWROMVJqbmpMaHNtZ3NqaTQzUEFIZUYtWU02STJLckhXTG1HcXNubXBWbFIydEwzLWRtbGJJWkpCTFRBLWNrSkhIVm9FbU9MV0pzbWfSAbMBQVVfeXFMTWhkZVVtdElJcmVBTVVpcFZEaUc1a2tpdlNSWUE3MjZ6SG0wYVV4d0tkenpyVVVFb0NPWkFPNVJvYzNEcTdqVUxhV3YxU0VFSEtJa2JDdkFpTV9LdzIzeFdjcndacm9abHNHeGRrWDhGdXMzWEwyZkt1c1hDaTBwTlphTnJsVURsdEdpN1pCTVFtdzBoNDhnaFk2dEtRSThNSnVYeGswVkVMX1diQXp0OTVsNFE?oc=5"
+            },
+            {
+              "source": "Techloy",
+              "title": "Dutch court bans Meta smart glasses sales",
+              "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdEZRM2tDVjdpblQwY2RJV0RkZ3pXemlXMzhROHZqZmFSeWRWT0phLWtQMElET2RSRUFWRHd4YzZkTWdTNWRibWJDNTQ0NENtTmdKN25IZjlUY3hVTDEwejlmazh0WE9xUTJFT1BRSHBVWUF2eE5yNUE1M25QOUpnckFfRU1GQQ?oc=5"
+            },
+            {
+              "source": "Pasquale Pillitteri",
+              "title": "Amsterdam court bans sales of Meta camera glasses in the Netherlands",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQ3FMTElHZk45LTBGdVJQQXlPQ3Z3eXVuMl9BRms1NTRYZ1dPdVlKQ2h2SWxNT3NQdDI3OFF0NTFMX04yOEpkNVhjSkhqcWJTaGpmNHZCSDdvU2lydEFxVXpQSUVvVU5PZUFvVG9va1FRc0RhYUlNRlBMdmNOOFU1dVF0cjAxazU5eHBnV3NxMW1nTG9CSlZnbzNUTUo?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "The FCC is retroactively banning ‘DJI white-label’ products",
+          "summary": "The FCC has followed through on this summer's threats to retroactively ban previously approved products from nine different companies it calls \"DJI white-label entities,\" including Xtra cameras and Skyrover drones. The companies, and other retailers, have 60 days to comply. Xtra and the other companies on the list produce cameras and drones that are, shall […]",
+          "tr": "FCC, Xtra ve Skyrover gibi DJI ile bağlantılı dokuz şirketin ürünlerini geçmişe dönük olarak yasaklayarak şirketlere 60 gün süre verdi.",
+          "url": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
+          "source": "The Verge",
+          "published": "2026-12-24T06:27:03-05:00",
+          "topic": "policy",
+          "coverage": 1,
+          "score": 6,
+          "related": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "unanimously",
+      "partOfSpeech": "adverb",
+      "meaningEn": "without opposition; with the agreement of all people involved",
+      "meaningTr": "oy birliğiyle",
+      "example": "Trump says he'll sign chip export control bill that Congress passed unanimously",
+      "storyUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5"
+    },
+    {
+      "word": "downplays",
+      "partOfSpeech": "verb",
+      "meaningEn": "makes something appear less important or serious than it really is",
+      "meaningTr": "önemsiz gibi göstermek, küçümsemek",
+      "example": "Trump Downplays Reports of Nvidia Chips Powering Iranian Drones Used Against US Troops",
+      "storyUrl": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNR2dIRHd5d3U3TzlodzFCSWYxbEZwR0VUSE40ckU2WE0tNnRCdno2QWx2ODJQbXpCSVFCVV9sWS01YTJobnFIUUVBUzh0S2xnMUt4RHFITG5SbzMzRXJmSWJrVTE4UDl6ZUhDQVVZbEQ5Y0FfNEFMVkRiS21BZ2xiTi1wSnF1aTVudENsaFFQVmZJZmd1RFpnNGMzV1dUeUk5bGpETDVBaGQ1aTd0a2ZnSTF4djZVUHIwVXZ2bGVxSzFOX3pZVUxDRl9Uc3puODRoYlV1NVB3RnJwa0tUT1ZFS0tZa3lIbUVTRGZvbGh0ZEpscnJoZFc1aHdrYw?oc=5"
+    },
+    {
+      "word": "liability",
+      "partOfSpeech": "noun",
+      "meaningEn": "a person or thing whose presence or behavior is likely to cause embarrassment or disadvantage",
+      "meaningTr": "yük, sorumluluk, ayak bağı",
+      "example": "Super Micro has become a liability for Nvidia, pulling it deeper into investigations of $2.5 billion in sales of servers and restricted chips to Chinese buyers.",
+      "storyUrl": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html"
+    },
+    {
+      "word": "oust",
+      "partOfSpeech": "verb",
+      "meaningEn": "to drive out or expel someone from a position of authority",
+      "meaningTr": "görevden almak, yerinden etmek",
+      "example": "Nvidia board reportedly preparing to oust CEO Jensen Huang after alleged affairs",
+      "storyUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMGsxN3hIdFQ2cDJMTGlJeG1XbU1wUm1LUEpvNi1YYXJoODU4OFIyekdFR0FEUE5iSVlXRjlrSVFrMVRzUk1wb21MOEsxZHRRYlZabHJ5a01RY0FzYzQ1X2FBeWV2ZDFsQXM2MmE0MzkwOENSbjJlSHItNS15Z0ZETWFzZUxkNjZELVBNaUh1Xy1la0tQSU1PTUpyUHgwUdIBowFBVV95cUxNVjRDYWZfVjJTLWNEVXFXbkhLR3ZTYkNONFpZOGhULWY2MlJYeHdqdHpWRFJOQXZ2RzlWR1ZiRGR4X1pZUjMwNjhmaWJGbVhXYjl1ZFdwQno2ZmRlTVR1bFJVaHMtRVNyUHM4aEtMaG1nX2JaWjRZMXRpeTVKWFVEb0VYMHFFMGoxRUkzMURIaDdReXItaWpQdUY0amdLcjdhNV9B?oc=5"
+    },
+    {
+      "word": "retroactively",
+      "partOfSpeech": "adverb",
+      "meaningEn": "with effect from a date in the past",
+      "meaningTr": "geçmişe dönük olarak",
+      "example": "The FCC is retroactively banning ‘DJI white-label’ products",
+      "storyUrl": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban"
+    }
+  ]
+}

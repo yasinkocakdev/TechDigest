@@ -1,7 +1,21 @@
 {
   "version": 1,
-  "updated": "2026-12-24T04:02:52.5935335+00:00",
+  "updated": "2026-12-25T04:07:26.7807093+00:00",
   "days": [
+    {
+      "date": "2026-12-25",
+      "stories": 20,
+      "headline": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+      "topic": "chips",
+      "topics": [
+        "ai",
+        "chips",
+        "markets",
+        "software",
+        "security",
+        "policy"
+      ]
+    },
     {
       "date": "2026-12-24",
       "stories": 20,
