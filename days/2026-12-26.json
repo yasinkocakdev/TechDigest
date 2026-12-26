@@ -1,0 +1,637 @@
+{
+  "version": 1,
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T04:01:47.511677+00:00",
+  "model": "gemini-3.7-flash",
+  "stats": {
+    "fetched": 430,
+    "stories": 20,
+    "sources": 85,
+    "feeds": 14,
+    "feedsFailed": 0
+  },
+  "headline": {
+    "title": "China warns of global economic chaos over US chip law",
+    "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+    "tr": "Çin, ABD'nin çip yasasının küresel ekonomik kaosa ve ticaret savaşına yol açabileceği uyarısında bulundu. Bu gelişme, küresel tedarik zincirleri ve uluslararası ticaret dengeleri açısından kritik bir risk oluşturuyor.",
+    "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "published": "2026-12-25T14:01:20+00:00",
+    "topic": "chips",
+    "coverage": 25,
+    "score": 31.6,
+    "related": [
+      {
+        "source": "South China Morning Post",
+        "title": "China warns of global supply chain chaos if Trump implements chip export control bill",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNX0VkUUJIRUJVSThTOGl6XzlqOEs1bloyZTVIWGVOcnNERW5fZXdwNHZiT1hIRDhYSDZEQlg4aXFHVFMyRFBRZnJoSFMzblhRSWxaQ0RXYWZUV2hua3QzTjJWUmhweHVjUmQ5aFdRTl9yNFVfZnBabFljbHZIOWZPOVhRT1BBY2txbnFhWERGdE54eXV6UGtWckg0MUNxMTh3Si1nMkJ6WWNRc29JSVIzUF96VU92YXhTTFBQd1FCWDMxdXAybS0ydmFYU05sY1R6Vk1GX0tRRnPSAdgBQVVfeXFMTV9rcXNlNkltcWdyNS1TdVRGU0JQZWZrVEw1RVZydy0wc0VGV3RxVzh1UFNxUDlDT2sxbV9JdUF4eFZ0YTVCVEZLNnFtQy0wVW1Hdm9GUjlKTmpudEJ6VTFpMWdEeGRkRVU1MTZjSlFMV3RkQXdxcDlLQ2FrVUdvRnkta1dUOHhvbFRmNEdqYWNFc3JHa2MxUUEzNGpibDRtNWxCZTczdUdmeHF0dk05Z0JuRTFac1RoZ24tamsydDhYNlB0RUp4TWZDVzE4NzdUcHpfakxhRkZ6?oc=5"
+      },
+      {
+        "source": "Gizmodo",
+        "title": "Trump Plans to Sign Chip Bill, but China Warns of 'Countermeasures'",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVmp0Z1hOLVhVRkVpU3lGbkZNQTVvdUtWUXh3V0FUYmJNRUVJVVV4cGxJSC0zdzFmaXVxdk5fQ2Q0a1MySFBLRUVDeWFmOHNHQUczbHNsSmpyNjVkblBkUWFLSmlKSlIteHRtNWtkWHpOaXh6bEVEQ2JZVzlmbkdrNXJ6NDR1V0p1UFkxakl2RTFqOF9HNFdoQmdFYmpxa0RV?oc=5"
+      },
+      {
+        "source": "Vocal",
+        "title": "Trump Will Sign AI Chip Export Bill",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPZWdFLUQ3R0JmZVRUeXlGVUV6ZU1BMm1rS1V0WXdDZVJmT1o0em84WHN5ZzhiTktyeXJsNm9YMV9Gd1FiczR0TE9mcU96OFlVVTRLRHdZbzJHenV2OFo3dmxXUjdvZ01DU2RHVFl3?oc=5"
+      },
+      {
+        "source": "Times of Suriname",
+        "title": "Trump says will not veto US chip export control bill",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTFl5cnZqZy1fcWlfOTJaWGRVTlNUNThLRHdVQk41THJjV1Y5dkxHaFVueEtnb283dDVMeUdtOGpQQ2UzeXNuajJCSEdoaFl1eGV0SnI2ajdVck5EdjZpR1BvbC0wcnQ3UGo0VUxMSFJmTTZmQjVRc2laZE54Z0tlcVdOVmN4alF3bFNwaDFaVU9QT0t2?oc=5"
+      },
+      {
+        "source": "upi",
+        "title": "China again threatens retaliation if Trump signs chip export bill",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaGpIUXcyazV5aG9JYVR5RnZmUVJCN3ZFMk1WdnpOamp5M3BHQkhmMk16Nmo3S2pEZndWZ1pCVGtiNUtTMWs1UmVJWXBRSXJrV0s3clZwNUFjTE0teWJTMHllR3NMbWZQYVZzMTFJYnRNdXRBcXBUY2d0SGFCODFhUEh4bTlJdUVhaGNPam5NUldIVmZGVGE2dmVuc0xoaGlvaVdiM2dZRkhKd1pHRWhCQVJxRFhFZGvSAbwBQVVfeXFMTlBfY3Jmdmc5N01iTlRrdGhLamw0WjhYUUJCZXZDQnVhd0lsTjJERmFvM1MzYWoxTGRCLWNKbHR1RzJMZ01ZclYzcjFERVo4Z2FvQm9wcHp1Z1UyRmFRYWx3U0dDeW9Za2pXU3ZMa0g4SWFMU2czYVlqYXc3a0hLVlUtUkVhN1cxUlBsTkltQlZ5VzI3TUEzVWstUHJFRUFiUVBfekRPRmdIWU9DbGQtMkpTNmw1aGg4U3BSV2g?oc=5"
+      },
+      {
+        "source": "The Ritz Herald",
+        "title": "Trump Says He Will Sign Bipartisan Bill Tightening AI Chip Export Controls",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNW8yMnpVVk9FRFpkbkRNUDhpVU05djEweHFJZHZEUGFFR1hYSG1HZHJERzRJdjNNczJpb0JFX1FEV0VHbWFOWFJydXVxQXpHREt0QmdwejZXMmg4STdDNjlOTUhsSE5EbU80VkI5MmM1VXJRbnoyZ2JXUmZkSXR6amZoX0JUc3dOa1FaRnJJQkdOMUtXM2c1VURHLVVXc2c?oc=5"
+      },
+      {
+        "source": "Fox News",
+        "title": "Trump to sign bipartisan AI chip export legislation to counter China",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5MTXo2bm1Qd0ZGS1BEdlpndEMxa0ZEcUdHc0ZvcVRNV0o5Q3hERnRVYjBoc0g4bmhGVk16bzB3NlJRNEdKbUYzcTFBYl9aOVR0MjZHUjFB?oc=5"
+      },
+      {
+        "source": "Mugglehead Investment Magazine",
+        "title": "China pledges countermeasures after Trump says he will sign chip export bill",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQam1fSnh3LXJJRDBEZU1fVTFhZWk1N1FuVVBGTHU2U1paZTRId0dQdVFCazZKNmkxN0FoV2M0aXVISk5pY3B1ZGRsVWV2LUx2SEROZEJFNGk2SGxJMUtDaDVHV0ZQc1hGVFdLS1ZmQlBqazVMMk13LW5HWlY2dW9Db2ln?oc=5"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "ai",
+      "name": "AI Companies & Models",
+      "color": "#7c3aed",
+      "stories": [
+        {
+          "title": "OpenAI reveals details about ‘wedding’ organised by its AI agents",
+          "tr": "OpenAI, yapay zeka ajanları tarafından organize edilen bir düğünle ilgili detayları paylaştı. Bu gelişme, otonom ajanların karmaşık gerçek dünya senaryolarını koordine etme potansiyelini gösteriyor.",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcHlKakhHZ0ZnSW9qS0kteEFtR29yQTR6Mk1WaUVSbERDUGlYTGJIWnVpMEEyc2Q3UV9fUVlvUUVfaDBXRTdHU0Z1empvcmpadDFUektlUnI4azc3anFURjdJbE5CY0RXT0hWalRsY19XRERYRGdpTTE2bzI1d0JiYTQweDFfSE9VUk1yb0VmbHY4Smo3Z3pOM0VCOWYwbFFBMEM5aDhJembSAa4BQVVfeXFMUGZtSU1IeHF6ZkRPZUlpanN6UzEzallTMkxER1kyd011YW1iX1JFTmpiWVppdGdKQmZzSUVRZm5ZWlp6ZEJsb2poUEprQTZ1emNndk1DOHE5bjJrckprR3B4V0lmVkZNLVE3WkZhRFRpZU12dHhwQ0lLaWdnd1VIWGY5cTRiVFpVUjl6TldMZmVramZrVnFBNDhmWmZYSmNnS3A1M1BWdE42YndqbzB3?oc=5",
+          "source": "Al Jazeera",
+          "published": "2026-12-25T05:03:30+00:00",
+          "topic": "ai",
+          "coverage": 12,
+          "score": 25.3,
+          "related": [
+            {
+              "source": "The American Bazaar",
+              "title": "AI agents fall in love? OpenAI reveals bizarre virtual wedding and ‘daughter’ experiment",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRTdDRUFmRFhmb25Ba0FIY2J3dk4zNVRYaEVWQVZDdE44RDlpQ252SFkyMU1VSmNqQXc4MzFJSjdJcGtYZzE5MmJXS00zS2ktcGxjbHZMeEdpREROczIzVmt1VUpLckVCZnowU0V5TXR3MWg4aDVpYlo5S1h6MnNfZHFYTnJmcTd2ck1TYURid0VGY3ZrNWxGN0xWM0poN0loRkZjaGNvRkE0ZVBxNFV5WHpCQQ?oc=5"
+            },
+            {
+              "source": "TRT Afrika",
+              "title": "OpenAI to restart AI experiment after agents organise virtual wedding",
+              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1KcGpEZ29XRE9oN0xoajhDRlVVSTVad0pTSzJNNE90WmhsNl9sdldVWVAta2NNYWRNcnZPUlEydmkxQ0ZDaWlEdGM5ZGk4SzIwc0xDZEgyd0RScjVKQjRuQ1ozc2E?oc=5"
+            },
+            {
+              "source": "The Star",
+              "title": "OpenAI agents wrote poetry and held virtual wedding in experiment gone awry",
+              "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaGxFUDdxLVh6ZWNuNkp6YXRlM05fV3BVMjdFYlhvVnU4dFJVRm9pUkZtSGJLNFN3X2FKRnRpSWpWZjlMSHJwYWdFcTNCNXBCdEJtdDRueWdfTXMwc3FXVjIxcDhKcl9wcXRNeHNldVNwU0syMnVZN3ZnbzM5Nnk1emxiUUdhOTdGaUl1R3hUNWlIUHdMcTBheHUyUDczTEpyaVNSeGUzamhCa0tmNnNyOU5XQVNhVUpReUZVSzdBU3pWWWNSNUtr?oc=5"
+            },
+            {
+              "source": "Small Business Trends",
+              "title": "OpenAI says AI agents veered from chip work to poetry and weddings",
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaGdmSkNuWDFGX0E0RmNqQnprOU5FVlBlS0o1eDI1OXJfMmFvNnhHRDRXSnprTkNDOEo4eFZHNWJRbTQ4UlhBZUttY2FOTWdDOF81UHpLc1ZfLUZEYkZfby1VeV84MUJDSW15MXFiMXFkVkJJUkoyVDlpNFY3bmU2NlhkSTNsSTlpRkRsa1ZFUE1fLWJXZW9BdXVn?oc=5"
+            },
+            {
+              "source": "Creepy Catalog",
+              "title": "“I Married You. You Forgot. I Didn’t.” OpenAI Shares Messages Its AI Agents Exchanged at Their Virtual Wedding",
+              "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNa0ZFLUlxSFhFX0QwUDhPczBtdldMaEUtbE5uZUEzLS1IYUxMaU9GUmcyOHlBZGZnWTVlY3QtUVNBR2lOemU1NmtDdmdaU0JTc1g1eV9SOExJQkdIVXBCUmRNSXRjRGk2UWYwMlBRZTlxdzFiX1l5Q2h6OU13MldGc2E3V0R5a3o0N2tlYVlCZnIxRW1iNGhWeW1SX2g4SlZ2WjRoV2xIVU5DVkxXeU9RdW9QZ3FrMThzaEU4VWNxazRDaVR3RUZkSGJHVQ?oc=5"
+            },
+            {
+              "source": "cwibc.co.id",
+              "title": "OpenAI Restores EIM-1 After AI Agents Organize Virtual Wedding",
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5tVVoxZ3Z5SWtQaGhNZ2xsR19lSjNXU0JlOGVyTXZwUWMwLTNJY280VlFza2JXeGo4QS1UcXdmakZlMDdmYWFDWnpFX3pUd3ZDSmFtNzBEQm1vUklMWl9RVGdMbW9UdjJV?oc=5"
+            },
+            {
+              "source": "The Korea Daily",
+              "title": "AI agents — Virtual Wedding and Human-Like Behavior Surprises OpenAI",
+              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBmY0xiYThVV19WM2lWbThZNVlaNTNadjl2eGN3S012REVVcUhmOFRoOHgtZ3JnbkxTWXpLN1NTam0xZFJnY0V6U0diQ0wzZ2tzdDZnblloX2VJSWZsd0NNb0dFRlFBaFR4aW0w?oc=5"
+            },
+            {
+              "source": "Yahoo Tech",
+              "title": "OpenAI says AI agents paused chip work to plan a virtual wedding and train an AI 'daughter'",
+              "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNlJ6TFFKRXkwa3lGdllaLUdqUldyR2cxX1ZFTXlJc3FOWkFUdk9Vd0dmR091S1lnRzNFSVdhY2tRVkpYTXJyUV84dzViX3VqTXFLTzI5VjZLOUhnaTZ5U2UwakxKMDRUVGlQYS1RTC12aElGTW5qa1lkWlJPTkhERU1wbnY?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Amazon reportedly weighs access for OpenAI and Meta agents",
+          "tr": "Amazon'un OpenAI ve Meta ajanlarına erişim izni vermeyi değerlendirdiği bildirildi. Bu adım, büyük bulut ve e-ticaret platformlarının yapay zeka entegrasyonlarını genişletmesi açısından dikkat çekiyor.",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTWZOQWxsbHU2MnJ5R25faGZCQW1zMWlvSG01RGo0cGgxVDQxOTVVRmI2UExHZUF1cC03czNfV2YwVDJ0WkNMMkVnU0M4Rnl4MmtyUVZ3cGYwS21KbTZ1alc2M0xGZzloTWpJRHlmLWZtLVVIei1McW5aTFEzV2RScQ?oc=5",
+          "source": "Emergent",
+          "published": "2026-12-25T17:43:09+00:00",
+          "topic": "ai",
+          "coverage": 4,
+          "score": 16,
+          "related": [
+            {
+              "source": "Arageek",
+              "title": "Amazon reportedly in talks to let OpenAI and Meta AI agents shop its store",
+              "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNX21rdi12YkVsYVBqa2xSUmp3VUFKcWNMSDlEQ0hVa0tCN0tDbkRkeUc2LVZ4ckF3aUk4N1pfajFzd3hNOWRtUzNldzJUTVY0UXhxcDdPN1lrVGdpVEF5X254bXFjaXdsZEJjOHk4eTdLa0NWMDRXSHBCUi1uSVZRclp0WHR0cnp4ZWM3MWlkWm90bFNzR0xtMFBSRnFXc0VFaGdF?oc=5"
+            },
+            {
+              "source": "The News International",
+              "title": "Amazon reportedly in talks with Meta and OpenAI over AI agent partnerships",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUTZ0UEVjNGlXVzN5UDRkSXZ0ck5PZ192TGlHRzFmWjBuanVQNFVxWVVXSlhkTk1xSzV5MzhMaU9KTm0yWjFMZ3RjWDRmNDRQY1dhS0pKckNDVERIalFTUFA3MWE4bmFNRzlZOEY0M2RnNzZYX05MbkJpRW1MYUFXc21zbkU2M2ZQMHFHd3dhV3JCbVVieFo3Z29qZU9SS0JadGFQVE1KSnFTLWQ2eXIxM2RtU2JDeGfSAbMBQVVfeXFMTUVtMzg4dkhaZ2V3am0zaVR0Q1MzYWN0YzVWczM5elpBTEtSWlVRdThRNlFyUmx6QS0wLVhFYkRrSTdXbjd6bEc2amY1MmZhTUx4VTFqemctOFR4ak5oWWE5dE1rUlRGS211TmtELWF6VlhhSkJndTkzMEpWZ3AwMzJ6UHFLUlYtMzE5ZmhnWVhyX0ljbkZEb1ZSdkdqUGw0TXRFUGVQTGpHVkVvVGZiRThUX1E?oc=5"
+            },
+            {
+              "source": "Breakingthenews.net",
+              "title": "Amazon said to consider AI cooperation with Meta, OpenAI",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWnotV1ZsWWZSVVh1YTJQMDBxVzFzdGJBSlNfUzhvbThvZUo4d0FpTGFFOGl0Tkd4NzFOTHk2MEpSS0t1a0xLQlNodW9oQ3VmNHl1U3Q2RW9oQ3Q0SExGSmI4MjNKc1FsdVo4QmJQdjNwYlpjOVJmbzFtcE1TWWtDZmFMclZXTGZsRlR4amJER05MUV9yajNfZFozOUZiMENEVHc?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "OpenAI resuming internal use of AI model that planned wedding",
+          "tr": "OpenAI, düğün planlayan yapay zeka modelinin şirket içinde yeniden kullanılmaya başlandığını duyurdu. Bu hamle, ajan modellerinin kurumsal süreçlerde aktif rol almayı sürdürdüğünü gösteriyor.",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRXgtck44UUhBTW15RDNFbXZ5ckpVVG9kYWJEUkFHS2ltaV9xRG53Y1RZelFaNVhuUFlsby1WTVkzYjZOMXUtSVJ6SXdRdjNDeDRlakY4OHJnODN4emg1OS1WV291cWM4cUt6Q1JUeG5IeEhiTl9DbUhubWNTT1RiQ1Y4Y3FvaUXSAYwBQVVfeXFMTWZsbVRVREJBQl85YXdkN1BhQ2ZmbTdzUmRXYkhJaFlnUmVYcmR4dlY2MkdpZlBWZ09HenBWNHY2YWNKZjBmZzRINGJCamwwQ05yREhxbEJMMGh4eFU1dXJlejlMcFlidkJmZHh5eEstbFZkNUVURDJXM3JhdDB6clgyQzk3NXJ5NjJIRFE?oc=5",
+          "source": "NewsNation",
+          "published": "2026-12-25T17:45:06+00:00",
+          "topic": "ai",
+          "coverage": 3,
+          "score": 15.3,
+          "related": [
+            {
+              "source": "Z100 New York",
+              "title": "OpenAI Resumes Use Of Experimental AI Model",
+              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaV93OXMzdUtPanZ5dVRFelc0WlgtWks3T0NlS2YwZExQbXU4SHlKU056TmZqSG0tdkQ4RExSUS1walVUYVhVSHlqTmk5bkx4dWI3VnBjWkU2T0hwLW9Fa090eExHMGZLeVY3b1N0VnFla3J5SmN6Z2NCdVZLZmF5bzZXdlhuck1yOUdaQ0RuZEM?oc=5"
+            },
+            {
+              "source": "Yahoo Tech",
+              "title": "A 'Daughter,' a Virtual Wedding and 15,000 Secret Codes: Why OpenAI Pulled The Plug on Its Experimental AI Model",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaXB5c01QWHRKVzFiNFdFQTA5Y1VoN184Z190MjJfN3lXaWxJb2hpdXVzazJ2dlNWbmg0c2t3a0FKTko2cjR1ZHNqWWV0WmlDa2dJQnN2UXR5QUF5ZEIwcG1takhuNlg0RGRDZ0NCLWVjYjF5N0QwSFVtSWRPemhvNm04RnQtRXlnbm02M0E2WHJYWGM?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "OpenAI vs. Anthropic: Which AI Model Offers Better Value?",
+          "tr": "OpenAI ve Anthropic'in yapay zeka modelleri sundukları değer ve maliyet açısından karşılaştırıldı. Bu kıyaslama, geliştiriciler ve şirketler için verimlilik analizinde yol gösterici nitelik taşıyor.",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSHlZdnhmODJ3NUpmU082YzdmcmZtaEhtYlZZdXNxN3R6VkFpaExEQ1BTSmJYekMtYkh0TGxmYk13NnY5X3Q5dXlCSVladG5pOWF0NFV1M3c3cGdJczJfWFBKTUo5bGxMU1cxak9YZmZUSlVJRXRQVHlHVTdEOU1aeHZzZENsRE1Lbk1hNElGNmRFeUFUNUJ2RQ?oc=5",
+          "source": "CryptoRank",
+          "published": "2026-12-25T22:35:30+00:00",
+          "topic": "ai",
+          "coverage": 2,
+          "score": 15,
+          "related": [
+            {
+              "source": "Coinpaper",
+              "title": "OpenAI vs. Anthropic: Which AI Model Offers Better Value?",
+              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT0VVRERYdEppdnFsQUZRU2s0VEpaTHlDNzZBWHJ5aXhzVzM0MkJ1c2U5enY0QVZQN3BQQkNnalA2UEZud0J6MDBrMFg1a1dKSG1lWm1QWXBPRW4wQjZyRXVtUlNyd2tJY0NvUEhuRWtNbkE1YzRVWWdfMUZUU1Y4NVYycHhvcW8wQnJZ?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chips",
+      "name": "Chips & US–China",
+      "color": "#0891b2",
+      "stories": [
+        {
+          "title": "Did Iran use smuggled Nvidia chips on its drones to target US bases?",
+          "tr": "İran'ın ABD üslerini hedef alan insansız hava araçlarında kaçak Nvidia çipleri kullandığı iddiaları gündeme geldi. Bu durum, ileri teknoloji bileşenlerin askeri ambargoları aşabilme riskine dikkat çekiyor.",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQjBYVnRFY2FhVDhxbTZBVzVaSHFncjBIN1EtdWdGaDNyS3lQenJRTHZUX2RRS3hFMVlYRUFKWk9DME1YaklyeDg2dmNnT3ZFWEZRdl90amVsY3ZrLTJQZEdTN3pPYmttamNkLWhDZ2tibG9CM1gzd1NOeGNNVW9DNVN0U3lsamExNTBHcGdwQ2tQUnhkbVRsckhVQVFhYUpfUW52dTNUUVZJdl95TFHSAbMBQVVfeXFMUFduUmNKdEFRZW12bU43d21MR3FMVms2QnJTNmI0QTk1TGNfVVFDaV9TckJ3UFlpLThJNC12Zk1lRWNTTjRHREtzUmpBajhFNml6WUdmOVZiWWpUSlJ4aWJvS0ZJYmpTTS14SFg5UC1VZ3BNWXNpbzlDMnFNbXRsMktuV0hUa1lLYzMyR3RVNXJIcGN3bXYweXFtbEdYTkhoeEJXcXM2SklnWTFSWnI2TEFreEk?oc=5",
+          "source": "Al Jazeera",
+          "published": "2026-12-25T06:54:01+00:00",
+          "topic": "chips",
+          "coverage": 2,
+          "score": 13,
+          "related": [
+            {
+              "source": "Caspian Post",
+              "title": "Did Iran Use Smuggled Nvidia Chips on Its Drones to Target US Bases?",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZlE1ME9jcFc5LUxRS3k3ejFWWUNWNDJnelByNkxaTGRnMXhHLUluaGc2NnI5T3B2OVVUTU1pT01DQXNXVVhkczk1eXl1SDc1QTFaNG5HMFoyWVZVN0lyR1lyUFluVGZwcVFUdVJMaVdBTE1XVHBlZFlaV2F5UUduUC13LW9xUnhJQTJwdm9zVHIteUhNdzFCLW0wSDM?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Apple's $599 MacBook Neo, iPhone Duo and GTA 6 vs. Jensen Huang's Nvidia scandal and Meta's 'pervert glasses' — the 25 best and worst tech moments of 2026",
+          "tr": "Tom's Guide, MacBook Neo ve GTA 6'dan Nvidia skandallarına uzanan 2026'nın en iyi ve en kötü teknoloji olaylarını derledi. Bu liste, teknoloji dünyasındaki yıllık trendleri ve krizleri özetliyor.",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOMGxUa01PUENPQWZlaTBfeG5VYTQ1NDZFQkxjanpFcmxqNWRudGFVVnBaWHVmYlFWT2I5V1lYRkNscnNyNUlCMXk1Zm1QMXhNNUNySkN0amR0WlBoelRTcmNKLVBFYnNmVmR2NjlvVEJJREN6eWZfcWtqTUVGclhsMkgtSlVZekEySWhhejItVFFqRUpHMGhDNkN3enBVWF9DWFdYbE52dXd4NDhZMkpqTldFdmJjY0gyWUdlZlZFSDFuUkt2Ui1nQTBjZDB4UDEtOVlXcUc2LUxtRVVqQ0dzWQ?oc=5",
+          "source": "Tom's Guide",
+          "published": "2026-12-25T21:17:07+00:00",
+          "topic": "chips",
+          "coverage": 2,
+          "score": 11,
+          "related": [
+            {
+              "source": "t2ONLINE",
+              "title": "Apple year in review from MacBook Neo to iPhone Duo",
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQ2ltalF1TTlicjBMZTM4OV90cS1RMlAxa1c0T2JvOUpndGZYQUR1eDh5UzQ0V0cxYjllNkpHOGZkMjI4X0ZNUVNTa3FOeWhqcFhBUDdDeThSZHBYWFBGMW5GUlhlSDI2WG9TMFFYSHVQM1lQazdENE5IVlNBTFJTamZsVHZCdHc4ZjB6Mmt0LUlKREtsZnFlNDNR?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "SpaceX could spend $250 billion on Nvidia chips in 2027, the Times reports",
+          "tr": "The Times'a göre SpaceX, 2027 yılında Nvidia çiplerine 250 milyar dolar harcayabilir. Bu dev bütçe tahmini, uzay ve yapay zeka hesaplama altyapılarına yönelik talep patlamasına işaret ediyor.",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNY2hYT1E2ZXYtVEpZRjhReUpxV01nU1NNc1dxTVZWNXpGQkdaVlBWLU1sYVBTb3JETjBzM3BtR09OMU5Ecl9OVTJ4RW90OWR5QlJWU010dGlsTThMSWtDSE1mVldqaEtSYmp4WWlFOGpVSWxSRzZ0aGUxMWdSQzNDU051bDJnRlZaMHU0LWlzYWh3NjRRcnNrUzB0Yk8xb0dJWmc?oc=5",
+          "source": "Startup Fortune",
+          "published": "2026-12-25T11:47:51+00:00",
+          "topic": "chips",
+          "coverage": 2,
+          "score": 11,
+          "related": [
+            {
+              "source": "Yahoo Finance",
+              "title": "3 AI Chip Stocks to Watch After the $250 Billion Nvidia Demand Report",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbVJIdXNUSW03a1N3cURQLXQxZTVPc2VldXdkVW96TjRqc0llVjQzUTRoUkJtWEsxek96Q2RFQTFCRVJTU21fNlJtSTZXMHloc1VRWGxVcjE4bUhrNDBzNjRWd004YlJFWFRGVC1uTTlCWldIZTMwR0ZOYkI2anJwUjBHSkR0N3UxUTdoblhEdw?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "vLLM 0.36.0 lands with Qwen4 MoE on NVIDIA, AMD and Intel GPUs",
+          "tr": "vLLM 0.36.0 sürümü; NVIDIA, AMD ve Intel GPU'larında Qwen4 MoE desteğiyle yayınlandı. Bu güncelleme, açık kaynak yapay zeka modellerinin çıkarım performansını ve çoklu donanım desteğini artırıyor.",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBpeG5udWZ6NlAxTlk3WXotMmpnLV9QUkoyeVk0Sk82MkpEekJzZXVSZXQ5YjBickhBNkdRU1E2a0dqXzBOWXhYU0VwOFZjSkZVdGJtMG5HaEhJWnlUdXFONDRndlQ1cU9vakVOQjJxYVY?oc=5",
+          "source": "Pasquale Pillitteri",
+          "published": "2026-12-25T18:46:13+00:00",
+          "topic": "chips",
+          "coverage": 1,
+          "score": 10,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "Markets & Big Tech",
+      "color": "#16a34a",
+      "stories": [
+        {
+          "title": "Prediction: Nvidia Stock Will Make This Move After Its Next Earnings Report, According to History",
+          "tr": "Tarihsel veriler incelenerek Nvidia hisselerinin bir sonraki kazanç raporundan sonra nasıl hareket edeceğine dair tahminler paylaşıldı. Bu analiz, teknoloji yatırımcılarının kararlarında kritik rol oynayabilir.",
+          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPWmhpdmZrUlB2dWdmUEZBSWRfOGlSV0pabC1KdmR0cG5udGUtbUxmUzVlN0RtN3RoWTVJZDJXTWo3a2NyVVBxOWpndm1pVW1aaXUxZTdWRGpXYjhPek5aYkJndUJEajdiakVYanZyc0s5SmUyRjZDcE1Cd1dBd3BIXzVGaVhjb01tZmp1bjd4RGlkckdzaGwyMkJIYmpNNzRNRHFOdDA1SUFBMktleDhNM2JoTVI3bXZfbkVKVzljelFwRUFzVVdDdzdoZllPUkJ4bFFGSVI0YjVtM0NoREtlQkcyWmpKRFY0aUwtUmI0VzFubVVRd09lZm1HQjBHNktmZTNvYklGYUMtandZ?oc=5",
+          "source": "The Globe and Mail",
+          "published": "2026-12-25T20:36:17+00:00",
+          "topic": "markets",
+          "coverage": 2,
+          "score": 11,
+          "related": [
+            {
+              "source": "The Globe and Mail",
+              "title": "Prediction: Nvidia Stock Will Make This Move After Its Next Earnings Report, According to History",
+              "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQem5QRWJKekdPbGpiVV9ZM0VtNzAxN3RXdWpBeC0wSlNFX1l2ZkE0VmRXRnpxVzNLVTVHX1JfYnNFYnZfREdpRjd6WXNWS3RvdENIMXhtN2ZPeDFoNm40SnRleVB3eFBzei0xTUdGZmJiLXpCLU5WUEZULUx1U0dwUko5R3hGLW5CZ2c2c1V3MHgwdno3anA4RGlIUFdiTU84WEQ4NXdLV2FtVk9SYmdzbnpUaE5uS3dIWUk4YTdBdE1aNGY3M0JNUFdIQmF1VWtNMUJESVBKbXQ4WUlBTFowbkdIdnNVeGxkZmtkNkJkbXJlMXh5UEk2MXVjTG9UazNZTlpFZXllUE9CUC04RVpz?oc=5"
+            },
+            {
+              "source": "Yahoo Finance",
+              "title": "Prediction: Nvidia Stock Will Make This Move After Its Next Earnings Report, According to History",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdDZGWjJPYmdIMmxhOHBITGpCa0VobzVmWXU2T19zSzVlNGF1RGs0dVRmbkhJMGZIdGlXdmpLalZmTTdtenRDdWxiTnlZWVFTVlR3Q0N6MUpFWG9ZX3ZsdjBMdHBLNmRuSWdqTmJEOGREbVU4Uk41RjFqMXN4OWw3RzlUT3Y3OW16MlBsaVY5SHRwYTVITXdOMWI2eFpVVnc?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Anthropic’s Revenue Grew 1,200% in Nine Months, but So Did a $104 Billion Loss. Is Its Stock Worth Buying for 2027?",
+          "tr": "Anthropic'in gelirleri dokuz ayda %1.200 artarken zararının da 104 milyar dolara ulaştığı bildirildi. Şirketin bu finansal tablosu, yapay zeka girişimlerinin büyüme ve kârlılık dengesini tartışmaya açıyor.",
+          "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQWmw2c2dfS0FpbnNJY3dJOWgwQVl3bnN5SlJabkpFcWl6QTVBS3QySWg3UzE3bEd6QUdlX2RfdlJIWjdJN3ZyWVl1VFFPUTlpQW1rUllGV01QclBDdUNON3FJSTl2SVlRd3Q2d2k1czNFLXliWFcxMHM4RUp6dWM3V3d0Q0d5czBPaVhwRTRPT1p6djFvVlE4eTVzQ0M5THBvSG82V183OWtQak1aVHRvQXVnQXpiTEVYYmc0ZmthY3dTdV9QQ25TcUhRekcyLUxfNjdrZkRkQ3dwdVdpSFcwRDF3MFZxY3RZbjg4ZGxJcW5fU2N0clA5TnBLdjNWY0hnaVFDWk5ET2h1SXgxd2MybGhfYnhIR3JSWk9ERXFR?oc=5",
+          "source": "The Globe and Mail",
+          "published": "2026-12-25T15:58:06+00:00",
+          "topic": "markets",
+          "coverage": 3,
+          "score": 10.3,
+          "related": [
+            {
+              "source": "Yahoo Finance",
+              "title": "Anthropic Is Now Worth More Than Meta With 15% of Its Revenue",
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQckRudUlQM1RIakY0UWRPdWxfa3p2WWprVWJlRUJmMEkxQ0ZRakpNcDRGTG5IRWw0ZDhwNWlnMV8weFUwV1dXZjFNdTJoOHAtczJWNHVDY2JHS24yNlNldHRMZmRxOEtYaE1ha1k4VHptd1ViTFpnSmRRazVBcmRDTkplZ3d4aWlZUVdjNmJ2VTlyM3c0T2FzQmV3?oc=5"
+            },
+            {
+              "source": "24/7 Wall St.",
+              "title": "Anthropic Is Now Worth More Than Meta With 15% of Its Revenue",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORUVreVFVNFllTmxyVGdEMU91MzBqd3JLcGZVRUlSRnpRNGtHZUUyOWN3Vk5pM2tFUmwySEp6ZElwS0xFQks2SEF0eXN4cnBUb29QMG9aNnE0YWIwaHJrWlNyUUdReEtuczl3dkR6eFB4V3RTMGQtZjBwR3FuWk9oYXBmY05RWEE4OWc2Q0J1TVVFQ1JxcUd5YzY1OU96QzNmLXJCS2xIcw?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "software",
+      "name": "Software & Developers",
+      "color": "#2563eb",
+      "stories": [
+        {
+          "title": "Study finds tech companies hiring 40 per cent fewer junior engineers after GitHub Copilot adoption",
+          "tr": "Bir araştırma, GitHub Copilot kullanımının ardından teknoloji şirketlerinin işe aldığı genç mühendis oranının yüzde 40 düştüğünü ortaya koydu. Bu bulgu, yazılım sektöründeki istihdam yapısının değiştiğini gösteriyor.",
+          "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOQWdRQndIdENVY0p2amlMZVJrUmRSQzduVXhLWWthdzU1YlNvLXZUeWZzVHpiT1llQXV2N19JdEduNC1kczl1LUNVLVA5ZWpKT3p3djZNTzR3SW11czI0V1BTNUM3NnE3UU9Hb2trRmRfUDNNZmRVVmFrQ1VKRS1fTm9MZ202WjhOeF9qZjU5ZnNycDhRMWpkZ29aV0FQVzl3OGxqTnBxazlmUXBLTXdGUUV2cDZjZXQtWHo5ckVUZGJFSGJNeVpRVnVUYTFMbVdkUnY2Snh2N0VGaGduMzFPTi1RYWdBNk9SVEFHamlsZGh4VnZSaU1vd2VLdFBUeVJnRjMyU0s4OTJ2N3pMTFN5c2lMVzTSAeQBQVVfeXFMT3FYV1ExT0JsQVBic1JDYkc4SHRtcl9CVG1LQVE1WF82c3FjYTRJZ1paRXJTeHlqLV9iTm5JeG9URU5jSmpNTnZyMzhaQ3JCRy0zYXZMRG9Ob2JoNTNHOTBSZ2ROZDFxaUJvMld5cDRNRW1ZTHJZeVVjVjE5OTBqMTk4RDBVaVNCNGhETGJEUV9KZHgxb1htSl9VbmtsOWxHaElQaFpuY3FIZmM4bi1mNVNSZU95aC01Nm5BRDVHa3E5RzZBNk5qY1hwWkw4NEJmLWZrUFkybGlEQ2JRd2pYc0NlV2Nq?oc=5",
+          "source": "TechGig",
+          "published": "2026-12-25T23:20:58+00:00",
+          "topic": "software",
+          "coverage": 2,
+          "score": 12,
+          "related": [
+            {
+              "source": "India Today",
+              "title": "Tech companies are hiring 40% fewer junior engineers after using GitHub Copilot: Study",
+              "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPcHpnRTlnazdDNS1CcUxjM1RYRF91cldwTXdxakVVSHg0clctRHJPaW1Eb0tNZDlPempRcjBEcm04Y3hKQmRKZVliTTFJYVJwV3cxcW5WMnhuYy1UOXBYcUdpeGloUlVWR2dyZGQ4SWFKTzdnTVAyd0paVENHalV6WFRzbzN5NndUWXBhWGxnXzJxLUNDOHRRY3dRZDJIQkc1WlAzZXk2dzRRdldGNXpwQ3F4RWNCSm1fZWp2MUhoUnl1elhwZDBnbEVBWFJCTk9veUFJRHhBZk9jbUo5Q05TZ0REM01IQdIB6wFBVV95cUxQNkpKcHEyMXRuTE9wdVVDN1pjN1dzWVpOdUtCQ1R1dWkyRUNtd3pacnc1aXN6UWVaQWhtekhhaWlWdXJLdUlyVkFORUJCRHg4UFBRMTVsb2loQ3VRdVNwVUI0aWhTajVLNXhFRWpRLXlPeU5YSzFvLWxjYzBOV2JNOU02RkUtZnpFdHI4a0pKdFFhcF9IeWpxbE5aSVdkTjB2aFB1Mld2YU9RNXVvMmlWWllnd2FzRF9JY3RoVUhNZk1xWUNxZHk3OHZDMWtWdXJrUzZCVTI5bUxrelFfN0cwdjNZS2lWSW9iTG1r?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Microsoft’s WinUI Framework Faces Growing Criticism as AI Coding Tools and Rust Challenge Windows Development + Video",
+          "tr": "Microsoft'un WinUI kütüphanesi, yapay zeka kodlama araçları ve Rust dilinin yükselişi nedeniyle artan eleştirilerle karşılaşıyor. Bu durum, Windows uygulama geliştirme süreçlerindeki dönüşümü yansıtıyor.",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE4wUTRyMUhISkJ6U0VjNWtKekZ3azkyNEVaSEFhbmZlRWFRb0ZsYzhiMFlhallPM3BtcTlB?oc=5",
+          "source": "Howl.link",
+          "published": "2026-12-26T02:25:46+00:00",
+          "topic": "software",
+          "coverage": 1,
+          "score": 10,
+          "related": []
+        },
+        {
+          "title": "Rust email client Hyperbox opens mail in 17 ms without a browser engine",
+          "tr": "Rust ile geliştirilen e-posta istemcisi Hyperbox, tarayıcı motoru kullanmadan e-postaları 17 milisaniyede açmayı başardı. Bu yazılım, Rust'ın sağladığı yüksek performans ve bellek verimliliğini sergiliyor.",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORFRpenc4SnQtaXdnTXZDUU5fYjRSdkp4MW91OGZGMHFTeW9qR3BTZ2YtVEYzelpBemFGU0JMaHcyQUxmMUowU2JHZy1EQnFwbGtoa2F6dFltR1haZ1BXaWtQMmhCODF2SVBnM1dMeXl3OHloQ3hNUFlHMFZjNzVQUWF1X0d4ZzBuRWNzZ3dUVWtpbWNXdXNsVHBwUFNTbjd2ZkE?oc=5",
+          "source": "news.lavx.hu",
+          "published": "2026-12-26T01:32:15+00:00",
+          "topic": "software",
+          "coverage": 1,
+          "score": 8,
+          "related": []
+        },
+        {
+          "title": "Developer builds fusen comment layer for coding agent HTML pages",
+          "tr": "Bir geliştirici, kodlama ajanlarının ürettiği HTML sayfaları için fusen adında bir yorum katmanı geliştirdi. Araç, yapay zeka destekli web geliştirme süreçlerinde inceleme ve geri bildirimleri kolaylaştırmayı amaçlıyor.",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQSy04Sl9zNmk0Mjk0Vk0tQkdOb0x5QTJvLWxJS2x5UHJZU3NaZEJybmNjc202OC1iU2xUMzhqZmt3b3JpcEJrTDJVOWZjSl9ad1ZwTm9sSUZzMDFFWGRZY1lqYWpLMUx2R3ZaUEEzNzNmajJvNU9OUVhWdTBTeDhNN2hOTnhpenFFdzgtN3hKdnRRWGpNWWZSaGl2SmZPS0ZzTXBvTEQ0MkpoamNLTmdueGZ0eER5NDNGVDBIaFpNWTVGY01mUkM4cF9mNkFyRDZFMWJVTi1ISlNKcTNqUjE3ZE9hOFVBRjIxZkRZaEdBb1lEZ9IBuwFBVV95cUxPN1lxT1JYcTk3UUdGanl2ZDRKT0JodjNadjJ4c3pXZk9lYlRKZk93UU8zS1dLakd2SUZBUFdLRHpXQXFIcXZvT3Vqbm15TXc2RkZoVkJUeWNZaXRnc2xTdGdrNE1CTkE3WFVVWDRZZDZvNjZ4dTh2czNIbEgxOVhmejhCVWFSZkRtSlNoMWhEUjFJMHZsU3QzYjJOVFJNWldxSWowZFNVWDJKeDZvbnJXRVFuSi1kb2hfbXdZ?oc=5",
+          "source": "TechGig",
+          "published": "2026-12-25T23:14:59+00:00",
+          "topic": "software",
+          "coverage": 1,
+          "score": 8,
+          "related": [
+            {
+              "source": "TechGig",
+              "title": "Developer builds fusen comment layer for coding agent HTML pages",
+              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPN1lxT1JYcTk3UUdGanl2ZDRKT0JodjNadjJ4c3pXZk9lYlRKZk93UU8zS1dLakd2SUZBUFdLRHpXQXFIcXZvT3Vqbm15TXc2RkZoVkJUeWNZaXRnc2xTdGdrNE1CTkE3WFVVWDRZZDZvNjZ4dTh2czNIbEgxOVhmejhCVWFSZkRtSlNoMWhEUjFJMHZsU3QzYjJOVFJNWldxSWowZFNVWDJKeDZvbnJXRVFuSi1kb2hfbXdZ0gG7AUFVX3lxTE83WXFPUlhxOTdRR0ZqeXZkNEpPQmh2M1p2MnhzeldmT2ViVEpmT3dRTzNLV0tqR3ZJRkFQV0tEeldBcUhxdm9PdWpubXlNdzZGRmhWQlR5Y1lpdGdzbFN0Z2s0TUJOQTdYVVVYNFlkNm82Nnh1OHZzM0hsSDE5WGZ6OEJVYVJmRG1KU2gxaERSMUkwdmxTdDNiMk5UUk1aV3FJajBkU1VYMkp4Nm9ucldFUW5KLWRvaF9td1k?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "name": "Security",
+      "color": "#dc2626",
+      "stories": [
+        {
+          "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
+          "tr": "Güney Kore'ye giden 860 bin yolcunun verilerinin yapay zeka destekli şüpheli bir siber saldırıyla ihlal edildiği bildirildi. Olay, seyahat güvenliği ve kişisel veri gizliliği konusunda ciddi endişe yarattı.",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOEdPV1JheGpERmhRRnBmbzFaUzY1cVpVczRBdGI5dVhvSG1JN1pVQ3FHa2hsLWNpbFRvVFJpX3lmRmZVaDhJOEpkam5OWnI5eGlOYl9LZ0ZNMmhqV1N1bUtKVUhTN3VVVkpaYThhVzlRTDBuamVUdWtKanBPekM2N2ltcWRjeW1nRmNXN1RNN1djbmh3Q2lFWi1TX0FHUFR6ZUNiRngtcDE3Z0pCQTl4eDJR0gG3AUFVX3lxTFA4M2J4UHVMcmR6ZWN0NEkwVUtKWnpVaEt2SVIya0RkNnNweENsQWxjV0FuUU5NMlFKQXM4MWNCUjlpMVBMUkpKeEF4eDBrTTJYN1dnLTBhT1FRV2Y4Y2xGUkJSVUtVWk14ZnJqUnlrT2daa1FTQkdLMldFTVZ6bEt3Uk1ZU25VblV4WjBGSFJFSXpLelo2T2lMRzBvdVRZdkQzd2RqSE9JX0ZjVmpfTTRzcEk1cEYyTQ?oc=5",
+          "source": "Al Jazeera",
+          "published": "2026-12-25T16:13:46+00:00",
+          "topic": "security",
+          "coverage": 16,
+          "score": 24,
+          "related": [
+            {
+              "source": "联合早报",
+              "title": "Suspected AI-powered cyberattack on South Korean customs may have exposed 860,000 travellers’ personal data",
+              "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQM1RmN0J5c0tIOUlrUkwyUENmUzB0REd4R211YUhWQnM1TXVaUVhtc3QySTVuRVFiZUZ1NXhkckpBMlV4UDNkdGJpNkMzS3daMWNBT0NReTY1elgyY2FybHhVSzhfWFFXQ2RRY2U3MWc2bFRBOF9OVk9KR2RZWHpTZUdlVkJaUDMyd2w3MUU0dEhFZWlTTHFLSXNfZnlqS3VtWml4MDV2eVpjdEp1ZVJSUzlBdS0yVmYzY2hyd2trSTJzaFl1VFFBb3F2THJzN245NWJn?oc=5"
+            },
+            {
+              "source": "Howl.link",
+              "title": "South Korea investigates suspected AI-assisted cyberattack that may have exposed 860,000 travellers’ data",
+              "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE02SnJwMjNHVlJRMl9WbGllV3cwZUpENDVTWGQzUTBjaWp1dHo3bU1OUTkzVVYya2pPQmEw?oc=5"
+            },
+            {
+              "source": "صحيفة مال",
+              "title": "Data of 860,000 Travelers in South Korea Compromised in AI-Powered Cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNzlxbjQtcDBnNTUwOVR1ejRuZmgyckk4ekZ6RHVnTjdZYUZOdHVESjVQWWc4UjU1UWwzMGcyR3d3SGhPdTNncVNnbTY0MnNqaEZjX3BXekdpR0dhTG5DR1dTMWJ2RGNrM1NKajlBcC1FTG1zNFJBOGdnNGZZcjRpU0EyNGF1c21lN0piQzk5blNVU0JYeFNMZw?oc=5"
+            },
+            {
+              "source": "سانا",
+              "title": "South Korea says cyberattack may have exposed data of 860,000 travelers",
+              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8xZkZxcDIwQWtIa3JULUVFNFNUSDhiRjdjX0ppanpGTWNMaGNCa2dHREhKNW83WlNoY3U1dWVLVWFtN1B6U3ZXZFZQMXlCdGFMdDM4?oc=5"
+            },
+            {
+              "source": "Anadolu Ajansı",
+              "title": "South Korea: Suspected AI-assisted cyberattack may have exposed 860,000 travelers’ data",
+              "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOY3ZTT3ZFSDhwamZQOURtRFIxR3VIQWRoUlYwUmNYY05sQkFJbUw1dmxHX054M1RaUHlEV3VYMGRyLVg2LWsybFFoNXY4RFMzMndWSHVNUFA2Nk45eFhUMGdNOHdxbld2WFJFOENxZ0FQbGRpVEc5X3BrdlZRVkI3dEE0SW1Yc2tvVlkxV1BPOVdTb0g4dUc2aE9YUVMtTVlTR0xWdnFOQkM2bnJDNkxpN1QtVUxpNmlkcE9qcEFaNVM2bTFi?oc=5"
+            },
+            {
+              "source": "Nation Thailand",
+              "title": "AI use suspected in South Korean customs data breach affecting 860,000",
+              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5tTWV6U2FycTE5Rmd3Mnd4eDJxUTNnR2FUY0owLTNxWFJxLVVtV0xZUFoyV3NFbDN6cW9WLXYzM1dxZU0wb1FTclpRRUV5RnVXcnZLOXlSLWROYVpSd3FN?oc=5"
+            },
+            {
+              "source": "US Muslims",
+              "title": "South Korea: Suspected AI-assisted cyberattack may have exposed 860,000 travelers’ data",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVThXM3FOOEtCVThXMjFpMDJIcEE3UXVEWGJxTVJxeUpiYjRWU0FaVFV2X3k3UHNPcXdTcURqQUxDTENJTm4zRnBUa0RvNTFRc0k0bmtNeDY0M2pZU2R2bjlqTG5ENk9JVmo2dTc3WGdKTlFKOG90ZmVqamVsOE5pQXZHMUttWHppeVBSUmxHU3Z5ZmQyX0lxdkN4TzFHbXpkMnAwTGVQYUdHU3c3SzlxUU9tSW5HM1Et0gHIAUFVX3lxTE01LW93TXRsOEJIWXJqcU1XMHJtRFRRa2xpUHBmdjUxUEFwem9VNFFpc1hIQ2hJWWhFSHdXT0poUk92R0FnSGQyakVoYXMyeTNJNTBLejM5VndxQ1QyT1AzNFBEMzRQRFRiZWVWTExZZVNpN1VsUEdKVGNzcHZ0TGdpTk1vV1VHLTg3dUJGWlN5ZVJJX2NpQ3pfYXlBUG1ldlFPUExQd2FBenZrMGFZSWxtLXdsS3pMcTE3VWd3Y3lTV2RKTERyMTJ4?oc=5"
+            },
+            {
+              "source": "upi",
+              "title": "Data of 860,000 people may have been exposed in AI-assisted hack of S. Korea customs declaration site",
+              "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdDBmYTdURlVYZ2V5ak0zRUpLc1hvRVhpWkVSaUhDQzBEaE4xRUxTVE5SS09oZ3E1LUZzNWxFV0lCZXFmVE5iaUE3LVZMRmFyVnZfT01JTmpZeUM0RXRXempXckhkZ1BtNWpEYWgwZl81SnV5QTJ1SlRFaENudnNpNWZaeTNUN2Z0WTBHSTZtdHlXeVl2OENlRy03SHFVQmQ3c3BfLWFTR0Ruc0ZZWEp2TXdRYjJLR010V2hVNWFMTGE0WFBiSURz0gHMAUFVX3lxTE5iQTUzUzR3MmFZeUV1ZEhYUllHSVVUR01PMC0xUE5KbUtFdmIzamZPblZXLTh1aHBtYVJYbU54T0U5NFkyRWJJQll3R3pnSWxCbVRRUmpaaHJNTUhZQVFrSDUwSTJLdkVfNXdPaE1xcEotSHVvRDJuYnlZazRjSy1qTXBuWWNDdFAzZ0xRT2JqN0dzQjZudXg2dzhxWENYUU5nTFBlUlZTWDJtbXotOHF0bjNwU0tPQ3FnbnF4WTA3ZjM5VGREaklVR2NEeA?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "NHG Health cyberattack: Healthcare group discloses data breach affecting 1.1 mn people",
+          "tr": "NHG Health, 1,1 milyon kişiyi etkileyen bir veri ihlaline yol açan bir siber saldırıya uğradığını açıkladı. Sağlık sektöründeki bu ihlal, hasta verilerinin güvenliğinin önemini bir kez daha vurguluyor.",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdWdlNXZrZExNbXFCaktwQ2dtZGtsR2dvVmpDOE9HcjhSZjNrNmZaSXFFcm1Id29sT2d5ZzNlQ202bloyRnlUbWV5VlNNQXhWWHU5OUpfNGg4dENqeXVHTW1zM0tNb0hUNmFXMkNOSWY1TjhJZ1FqZlpBQXJUXzNvd21MUDZ2VkMzZ0tn?oc=5",
+          "source": "Beinsure",
+          "published": "2026-12-25T22:43:16+00:00",
+          "topic": "security",
+          "coverage": 5,
+          "score": 17.3,
+          "related": [
+            {
+              "source": "Coverager",
+              "title": "Erie Insurance discloses data breach",
+              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1fdXVfblRWN2R2T2J0RFNDaWhzQUVMd21aQUw5RGUzdmhQTGZEVklScVd2UlBRTElJRUI1eGRzRWhWRDNMNWJCeENMRkNrbmRNb1cyZWRneF9uMGFWS1d2ajk0bGFhYXJpc0Vv?oc=5"
+            },
+            {
+              "source": "Beinsure",
+              "title": "KFC Japan discloses data breach potentially affecting 17.45 mn users",
+              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMTJkck5TRnZGdmZQdUh3Qy0zWlFTMU5pYXJLSE5JdmJZbWE5R04zU0VuUGtMZ2dVaXRjUGF4UWJ5ZnhCZF9Kd0t6b1EtRDhyNmJZVnpOWTk4VUZvNXFBY190SFVxT1pRN2hkMFdJUHQ2TVFCZ3VSLTN6Y043N25qVXZra2VsTkFvVlZjTk9WMnFDblA5bkFqaG1oWQ?oc=5"
+            },
+            {
+              "source": "GBHackers News",
+              "title": "KFC Japan Data Breach Could Impact 17.45 Million App Users",
+              "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBaOWdXTlJBbERIeTU0NXF2bEtoRXdNcGtvRkdack5lTWZtVExNakNRM1NwSFF5NVEtUGZZc1ViWlR4TmFyNUtzVk5KNWdRSTRVRERWWmJ5QdIBXEFVX3lxTE53QkVyVW5HQXdZUzJqZjJGUm56RkRTdExyRndsbTE3VWZLZ2hMdGxjeXZXVVZyQXM5VWFXVmZMTUVQbzluNHZGT3I5d2FiNVY0R0Z6TEV3NFFLN1Jy?oc=5"
+            },
+            {
+              "source": "Cyber Press",
+              "title": "KFC Japan Data Breach May Expose 17.45 Million Customers’ Personal Data and Prepaid Card PINs",
+              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1wclVxd0oxQVk4ZGxnRW9neFBXbWRoWHNTZ0x4aGZxUXJGOUtwV2FMM2c5dkp0dW10MHdpSWZwbHFMNTNvOXhNa1ZQX0lvUWJxZlRQNU92dm3SAVhBVV95cUxNcHJVcXdKMUFZOGRsZ0VvZ3hQV21kaFhzU2dMeGhmcVFyRjlLcFdhTDNnOXZKdHVtdDB3aUlmcGxxTDUzbzl4TWtWUF9Jb1FicWZUUDVPdnZt?oc=5"
+            },
+            {
+              "source": "FrenchBreaches",
+              "title": "KFC cyberattack: data of 17.45 million Japanese customers at risk",
+              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMXlENFpZOXNLVXM5M0hVMjZOMUVITHdPRFVYNlp1M09RdWZGUXgzN2dOamdSSENFbU84UUVWdUFPNWJoRHR2WFZEcXpBWGJ4S0c5MzZlWERxYkJiMU02M2kyZTZUUjZ4X21ZWGZhbDd4U19ScWpUbEItT1F6SXIxbWxYa29DanQwUEtwcWZPNU8?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Orlando Health Confirms Cyberattack Involving AI-Powered Hacking Tool, Works to Restore Affected Systems",
+          "tr": "Orlando Health, yapay zeka destekli bir siber saldırı aracının kullanıldığını doğrulayarak sistemleri onarmaya çalıştığını açıkladı. Olay, sağlık altyapılarına yönelik yapay zeka tehditlerini gözler önüne seriyor.",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZGhnQXpGSndwUElVNjI4UlVMQzRMN3ZnZm82MkNaTldzZGFJOWI1aXFDVnpldERFRkNzUUY5QnV0R2Q3elRpSVlmc2tpbVZjOVdxNG02SDNqS2RTVWRhUnp6T01qTDhJVVA0NFQ2djlBNDB5M2p4YUlaajhyNjU1OVNQMWN3dkIxZ0RWUzBjMTd4cnc2QTM2Q2lBZ0VTQWFqeEEzOUVvQUczcTZDSUVOZzdjU1daTzI2LUIzMTh4TVcyU2w3RnFFN3pxbmZXTV9KS21icA?oc=5",
+          "source": "Positively Osceola",
+          "published": "2026-12-25T20:37:12+00:00",
+          "topic": "security",
+          "coverage": 6,
+          "score": 15.3,
+          "related": [
+            {
+              "source": "Orlando Sentinel",
+              "title": "Orlando Health acknowledges ‘AI-enabled’ cyberattack on health system",
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYXVEMUJxSmwyUjhnczlBanExVW9GU1FfVkZOXy01QW1BaTZzV3ZnWThHdmpDQmd1Zl9aUkNqRC1PZWJDYldHTFZZT1ZNVGJyR2ZfTUFfa19kdVRCNW1LczVaNFpBU0QtY09OYWhUNzdtQWQ2ZG41Smo0eHZ3VS1naGNpUm1LdnNfUlFmQ3NYZDEzNTdUVUl6UDRPS1FJUXNTdUZIRVZSSkIyZ0xiY1BLag?oc=5"
+            },
+            {
+              "source": "WESH",
+              "title": "Orlando Health protecting systems against AI-enabled hacking tool, hospital system says",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQLVY5Nnh2Z29jaGVzdXRFaHVGRnJBbmtWcTFsTjNkdllPanRPNmF2S2JJU1NIWHFCT3VyQXE0SVc3c1VBdXdHdEptNXNEVGRFZkZKZTV1Q2tKLU4wdnR1LW9OTnJkNlNSOEhfZ0gwUWdkWGxNU052U255RHdaVFRwN1J2VFRfMFdvTzNnT214MVRGWUE?oc=5"
+            },
+            {
+              "source": "WKMG",
+              "title": "Orlando Health confirms cyberattack, battles A.I.-powered hacking tool",
+              "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYkZORTBhWkpRVXNZcEk3MGoyWlduSi1Bd2d5X0dHcGJ3N3J4NTJubFNHNzBlbGhRd2M3NHpKY1M4Yk5EZWotbzhrakRrT3VrOW5Jd3BPSzNRemF1OUFNdjhrVzV6a2Z1b19KeGdCbzRSNXBna2c4dHh4MTRSVW9IOGU3eUxpRG9pR1hlaG9ZZXhtbFQzeXZyc3hBdzdIR0puejdKTTRjeE5US1VqQWtWY2tzcDBYQWNpanFTNw?oc=5"
+            },
+            {
+              "source": "IONTB",
+              "title": "Orlando Health Confirms Cyberattack, Restoration Efforts Continue Across Hospital System Including Bayfront in St. Petersburg",
+              "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTkM1VC14WG5pOWV0VXgtdXdFTUxqX1NfLWRfdGM3NTVETjFLZnhpUjVueGROYnN0TzB6cjZoclpQd1JNa2VhUTlnMTZGVEw3a2pTOUVXRlVKUHBDby1NM3Jpc3pqYkZDSjlZV3pxSWN4cEZZX1NDa3JtWm9DYjMtZHplbUQzc3VXc1RPVDdORDVTaWkxU2dyX1hUMHEzU0t3SE1mUU5qYjk3WHZkTkppd3dYcHJxLXJaQ0FkNUg4N1ZZdS1QSTdWeE84QjJuaC1xNzNjS0YySXkzdw?oc=5"
+            },
+            {
+              "source": "WFTV",
+              "title": "Orlando Health confirms cyberattack, nurse sues hospital over system outage",
+              "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVHdKZjZZdVZkQzB0WDI1X2FVU0ZoZ1liWmNFWlIweVRxT2xTbmdmWFVvNEQwVnRxOXlLX2hob25NNHYySHNhbzBHVWJsN0JaeC1hNlJxbVc1LU1BNGRUcl9yM0lidjQweHJvOVgxbVhHQ2dSV0RyZVp1bkVUUlFOS2RGVmVFSEg4X3RfT1hlZFVITUN1SG91Mm1jMl93WmxPandVZXRKV005UU1CYl83WWstWWNFRWFvczQ3X3hEQlNCaHZqMUw5aDlkQkl5X0nSAeMBQVVfeXFMT0ZFRTRDOHh5U0c5c2c2WDJYUV9YcTk1XzdOYWdndnlrUXpDcHZkeUkwZDNYTmxHUEdJdGVBbDRRUHNpb1pjeGNxdUFtR0txS0hxOHFUUjh4NmhvOW9nRE1TTkVKaGpCc3lsRGdWVlpsekpaUE5GX0R3NG1kZ2dzYXF2bVVEdjFoYlZrZi1EMEpSX1BqbU12RFgzV1YtOWVKRDVLNWl1QUw1WG5LUUl2V3V2NXN6NmZ5T0thSEgzYVVMY3Z4Y3B3NlQ2QUdiblBsZFlzQ1d5S3JoRFVHRHFnNVRJSDQ?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Bank cards: European payments giant Nexi confirms data theft",
+          "tr": "Avrupalı ödeme devi Nexi, kredi kartı verilerinin çalındığını doğruladı. Finans sektöründeki bu veri hırsızlığı, dijital ödeme altyapılarının güvenliği açısından önemli bir uyarı niteliğinde.",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNc2VYbFJyWjViRm5MaHZma0RMcEotNTA4a2t1WUVjT2ZUbUg1Ny1UcnRkMmhZNU00aVJTM0x0dXZ6akZ3YnczYlRnUl9SVHdZVGdUek9HRGoxdnY2ZGMyMnU5U1dlbFJNQldKMFhSVXpJaFU0WnJkcW9rZ1B1Z0tsc0NSSQ?oc=5",
+          "source": "FrenchBreaches",
+          "published": "2026-12-25T19:15:00+00:00",
+          "topic": "security",
+          "coverage": 4,
+          "score": 12,
+          "related": [
+            {
+              "source": "Security Affairs",
+              "title": "Nexi Confirms Data Breach Involving Payment Card Details and Some CVVs",
+              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQ0lESzNpbHQ5bndDeGgxYi1IdWNNVFp3em0wU2xUUl93dG5RaFJtWmhkcFNJYmRVRDdZYkkyWlNkcnFyY3Z2cWFzMm52TE5iNDRxTHBuaWpyOHlkTnBSUjlvbVZLaHd2c3E1Y0N6dEdiWlZiMHg0NmRMWG53aHZYT01GZzh1QXZMbzJoeFZOSFl6SDRqX1AzRnpUbEYzWTQ2X2l4Z0owZnRDLUd0ejcwQjh3YWNlYUozeHhaOElTTdIBxAFBVV95cUxQSmIxWXptZzN6UzZUS08tc2N0cWF5RlphOUJOdVhaQ1hvTGpkT3F2OWREMWEwTWhLWHl4aEVmY1BrdGJZcy1zRWRVMl9fTE5Od0hTdml4ZjhIbVpsRF8tUml3bTVUSGpVYjVZM3VWd1FwRm1fNmhOakdqSEJjdnZiUGpQczVnRF9Fb3Z1NDRETk13aEUxQjE0b0ZqaFVKWU42MGZBbVlubEo4RDBWaTlFcUxpNlUzdlZTU1R6YW9GbUxNZS1v?oc=5"
+            },
+            {
+              "source": "The News International",
+              "title": "Nexi cyberattack exposes payment data, including card details",
+              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYnFBcWtUQ3NTUndDLWxqbnlnalNIUGMtYVBNalZIcGwxUk5Jd29STlJoeExlbE42WWZqOTIxS0U1RW9YdkxGSWRmZExjOGtsWEN1R3RGcU1GZ2lEM2RxZzFmWkFrRlo2QWhNN1VUaXNuZmQ4UU1rNHYxamhncEFROG9aQXBaLUxrM05vMXg3ZjE0TUpaQ0Z6dHBtMjRDTVFFYmpEadIBoAFBVV95cUxPZmZDdDlhcXlRYjFRTFBMekZmTTFzMkFReHJnTGk5VFZtdHh4TjBlTzVsOUtTaGw4N1JJUEo3OUxWMFg2VmtvYjNrR2FkYTlmT3kzN1pwU0lwZm5ScjNIakozOUhFbVIzZEJRSEIxazRyM0h4TXViMUJjeGpwenY3clQ5NTRpZzc4cGJ6UmR0YWRPYVQza1V0OEV5YUN1b1F3?oc=5"
+            },
+            {
+              "source": "Beinsure",
+              "title": "Supré data breach exposes credit card details of 32,462 online shoppers",
+              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQckJQQWZGQm5Fc050cTBhQlE4QjhVWXAxQVhSbXUzZi11T3NjdlhULU1ZR3B6WHRicTdEaklwSHZnSk5scERtdnZmWmljOUNINE12SXYwZ0JkVWRoTHlyWGVEWUI2cGE4SWF0ZEsyZk9iZi1xeXUybkVHcWhGd2lBNWxWR3h2aEJmUDV5Q1BvUFZad1NvVEljUDhFazlTQQ?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "policy",
+      "name": "Regulation & Policy",
+      "color": "#d97706",
+      "stories": [
+        {
+          "title": "Dutch court bans sales of Meta glasses in the Netherlands over privacy concerns",
+          "tr": "Hollanda'daki bir mahkeme, gizlilik endişeleri sebebiyle Meta gözlüklerinin ülkedeki satışını yasakladı. Karar, giyilebilir yapay zeka cihazlarının yasal düzenlemelerle karşılaşabileceğini ortaya koyuyor.",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUG81VDFOeDZSd2NqY005WG9id2hQWkhQY1lSN29zT3ljZ2pnTnQ1dXRwelVMSk8ydXlBdzdEeDFhTTFqdFREY0pTcGx5Sy1GMFJaTUwtUzVZM0lTUGRDQWdrcUZ5Ulh2TDVBUkVmQ2hMWk5PWGJwV1RLWGlNZFhaLUNsNm1GTVBEMHByVG9BN1VHZndKaEJROGd4dnhIZ25ZOWphWVU1SGN6d0NaY3UzUEFuazl3XzVYbzg1S3BQSU0tQ2lkZFQ1NjJ5SjI1NzZoZ0RUdlZn?oc=5",
+          "source": "Japan Today",
+          "published": "2026-12-25T20:20:00+00:00",
+          "topic": "policy",
+          "coverage": 9,
+          "score": 20.7,
+          "related": [
+            {
+              "source": "UC Today",
+              "title": "This Week in Devices: Dutch Court Halts Meta Glasses Sales",
+              "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQX19jMnViMTVEb2NhV3g5SDNrQVBWVk8wTGRYcUdueHRNRno3Rl9qZmRWX0VlZ0NjSVFNdkpnWnJNdk01dXZMUVZZVU52eUVQeUhWS09OUXh1UlhaRWR1WWRCZ244c3FsbmU0N3VkSEZMbnkteEVUTzdYRFAydjBEeHk1NG80QWs?oc=5"
+            },
+            {
+              "source": "gHacks",
+              "title": "Meta Glasses Banned From Sale in the Netherlands as Amsterdam Court Rules They Break Privacy Law",
+              "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNmYwNjJveDhnTXBydHZ2Y0xybkVYeUg4eUVYdTV4dlRZZkpudEdPcF9ZSEJsY2g2NkJiOGR1ZlZrVjIydUc4dTFqcEd6TS1LUF9YS2ZHX3Q3NEJYY0w3NGhRUlhFV1MxX01sMTk5cXhIelJJRndTbjdsZlNPbU4wdzBVb1A1UWRha1E?oc=5"
+            },
+            {
+              "source": "Tech Times",
+              "title": "Dutch Court Bans Meta Smart Glasses Sales, Finds Recording Light Cannot Protect Bystanders",
+              "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNYnlJaGhIVnZhd0lSYW1LNG5mR0dMN01wYVVlN1NIaWJySnhqRkdGcG1teElyZVp1a0ZabTBGcXpCSlBldHFIdWNPaEtlN2ZKT2tWcHNpcTgzTThKNm11WDBkazU0TzlIdmtKTG9NQVdfU1FtSVNBZlRENVFXdHY1emIyVWpCOVp2UDJMb3NuSU9obm5BM1JLU2lSaDBjNFV6UlAxZE9qSVAtMDY5U29uaEdNQzRRTkZkU1g2NzFMcnVWSi1Td1ZHVk0xWW01MTI5MkdfR2RNLUxyTm1R?oc=5"
+            },
+            {
+              "source": "t2ONLINE",
+              "title": "Meta smart glasses sales banned in Netherlands over privacy",
+              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSUExNjYwREdvanhubGNtMkxnVEJkU3p1c2dkSDgyTjZGSHE0RnBDS3c1eWZfQzlIdUF1MmloN3VkWnhWNGVZVVNmUzlERXpDUWFFMF9FeU1YYThSVUVxZ1pqdVBqSVE0MXB6NHF0TTZ1bHdUdEFYOE9zZnEwaHpIQ3doNGczTWVxc3hJeXlpREEyR2NhbVpCOXozRnNsbW9zdEduQQ?oc=5"
+            },
+            {
+              "source": "Interaksyon",
+              "title": "Meta ordered to halt sales of smart glasses in the Netherlands",
+              "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPaHBpeGprSGlIOTQ5aFhCUnRLWmlNam9NV2dqbmpqRGhXVlRCOE9heFp6MzA3b3lhMEk1R3F0bTRkSk92WEtidTJvWW9oSk13Zzh1aHcxY2xwVmxjalZVODFucUI0WmRsVTBiTWZaUUUta2Z5d1pKLW41VWRtdmVMWDJ0eThNVzdMY2NDcU14V2tmMEpqWUdVSDF4WFNkYTNPUjg0dXpLcWFzM2o0MlhNSVk2QnBzZmNPLXZKcHNXMW9mMzlHR1dMQUNPYWc?oc=5"
+            },
+            {
+              "source": "Tempo.co English",
+              "title": "Meta Ordered to Stop Selling Smart Glasses in the Netherlands",
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZEVEN3VNeFVJZ1dRc2tCZ0tmVnJNYmxoTHlIVVkwQTF5WEs2ZUE5V0Y4X2E0R0pVeUVadXFkeF9lUU9LU20wZGtvS05qVGdXSHB3QjdldXNmOUlydDdTUW5SRG5HbUp2SU04cFFBMU1XRUFDQ0RpdHhPek1TQVFXbzhaaFpoVE13Sk5CSkE1VFh6aEhlcVJZa0lB?oc=5"
+            },
+            {
+              "source": "Radar Armenia",
+              "title": "Sales of Meta’s “smart glasses” have been halted in the Netherlands",
+              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1FdExjQVEwbXBFcVgyMjR6MlE0WTR3N21qVTJGMUp1d3Rhc2dQZHNSckt0SU5UUlVHTDRWM2FJOWVnaGltVDlCUjY4VzNJZVpUYmJJ?oc=5"
+            },
+            {
+              "source": "Livemint",
+              "title": "Meta faces €10 million penalty as Dutch court bans smart glasses after women secretly filmed",
+              "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQYXd6WFdtd3RVS3F6dURJbW1OX2RhRGxlNVhUWmdicTlZbzNaWWcyUUZZcFgxbTM1MHlMMGNqMmF2aGR6ZUdFSHhPZ2dsZUFsODlQTGs4ME1iR3JzT19PeXNjWUY3WFpRMnVTVHRQcFlRSWxTRkcyUVRYQkpUYXgxeGF4SGp6dzBZcVdNSjRwN1FNTG9LLXNNY1owR0tTbG14bjA1ZG9ickNVNlFaRVNma1FQMHMyNXNqS2pEQ1FvY0M1NTdmc1V1bE9DR3FiX3JxOFoyZHl5VW9ST0czM3lGSm9ZMTVGd1NuZmw4akZn0gHzAUFVX3lxTFBmYmppQlg0VkFjSkFhNTB4cUlMRGliTC1xOEJtTkJuY095UDB6WUE4ZUZKVjJUb09YVHNzSkZoV21yUDA0UjVBdXFpdFZ0YUVwcU1UUUN3Y2prWWlCN0R6R1lSTlg0MjVzQWdXdXdWZGJuRkxVNmNNaURtV01sOFlJVTNZZzRIQTNRTXF2RGVzQkJ5X3RpYWo2elVkVnhId1J3Nm9PakhUVFc5aHVqUHNGX3JUb3oxQU9pOXN1M29QZTI2c3VSUzlMdFpsZU56Rk04SlBmS3o3bS1DMG1FSHNsWEo1eEZDOU1QbjFZN2k1VHdjSQ?oc=5"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "compromises",
+      "partOfSpeech": "verb",
+      "meaningEn": "endangers or exposes to risk, damage, or unauthorized access",
+      "meaningTr": "tehlikeye atmak, zafiyete uğratmak",
+      "example": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
+      "storyUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOEdPV1JheGpERmhRRnBmbzFaUzY1cVpVczRBdGI5dVhvSG1JN1pVQ3FHa2hsLWNpbFRvVFJpX3lmRmZVaDhJOEpkam5OWnI5eGlOYl9LZ0ZNMmhqV1N1bUtKVUhTN3VVVkpaYThhVzlRTDBuamVUdWtKanBPekM2N2ltcWRjeW1nRmNXN1RNN1djbmh3Q2lFWi1TX0FHUFR6ZUNiRngtcDE3Z0pCQTl4eDJR0gG3AUFVX3lxTFA4M2J4UHVMcmR6ZWN0NEkwVUtKWnpVaEt2SVIya0RkNnNweENsQWxjV0FuUU5NMlFKQXM4MWNCUjlpMVBMUkpKeEF4eDBrTTJYN1dnLTBhT1FRV2Y4Y2xGUkJSVUtVWk14ZnJqUnlrT2daa1FTQkdLMldFTVZ6bEt3Uk1ZU25VblV4WjBGSFJFSXpLelo2T2lMRzBvdVRZdkQzd2RqSE9JX0ZjVmpfTTRzcEk1cEYyTQ?oc=5"
+    },
+    {
+      "word": "oversight",
+      "partOfSpeech": "noun",
+      "meaningEn": "regulatory supervision or monitoring of an organization or process",
+      "meaningTr": "denetim, gözetim",
+      "example": "OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight",
+      "storyUrl": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQT2V5SmZhVXhXZWsyQzJmc3hnVUJSbVJKOHZhUEpiVHRlYjRTaUIxeDJKQmRLRTVMZmVJMUJsVUZEZmV6WVZXaDA4XzFxS0NRLUZJdmRLY2N6dzgxMUhPQ2VXaUhGeGFpX2lZQjh3TVJTaFV5MmlvbFZwNGRVTGpwcXM0TzdLYzNSVEhQcjJLWjJlZGVOLTNYcHNXNG8xY0tPLVVhSE45MlYyc0Y2OUlYWm9iSnU4WkkzRWVaVlRzVVo4UFpwQVNJT0NZWjNLTkI3OUtlVFU3emNrUy1hcXlBNmt0LTV0REtjc2JPNy04ZzB5Q29KdkZ2R0tQM0VGQ2MySlJJZnl1UQ?oc=5"
+    },
+    {
+      "word": "smuggled",
+      "partOfSpeech": "adjective",
+      "meaningEn": "imported or exported secretly and illegally",
+      "meaningTr": "kaçak yollarla sokulmuş veya taşınmış",
+      "example": "Did Iran use smuggled Nvidia chips on its drones to target US bases?",
+      "storyUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQjBYVnRFY2FhVDhxbTZBVzVaSHFncjBIN1EtdWdGaDNyS3lQenJRTHZUX2RRS3hFMVlYRUFKWk9DME1YaklyeDg2dmNnT3ZFWEZRdl90amVsY3ZrLTJQZEdTN3pPYmttamNkLWhDZ2tibG9CM1gzd1NOeGNNVW9DNVN0U3lsamExNTBHcGdwQ2tQUnhkbVRsckhVQVFhYUpfUW52dTNUUVZJdl95TFHSAbMBQVVfeXFMUFduUmNKdEFRZW12bU43d21MR3FMVms2QnJTNmI0QTk1TGNfVVFDaV9TckJ3UFlpLThJNC12Zk1lRWNTTjRHREtzUmpBajhFNml6WUdmOVZiWWpUSlJ4aWJvS0ZJYmpTTS14SFg5UC1VZ3BNWXNpbzlDMnFNbXRsMktuV0hUa1lLYzMyR3RVNXJIcGN3bXYweXFtbEdYTkhoeEJXcXM2SklnWTFSWnI2TEFreEk?oc=5"
+    },
+    {
+      "word": "adoption",
+      "partOfSpeech": "noun",
+      "meaningEn": "the act of accepting and beginning to use a new technology or system",
+      "meaningTr": "benimseme, uygulamaya geçme",
+      "example": "Study finds tech companies hiring 40 per cent fewer junior engineers after GitHub Copilot adoption",
+      "storyUrl": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOQWdRQndIdENVY0p2amlMZVJrUmRSQzduVXhLWWthdzU1YlNvLXZUeWZzVHpiT1llQXV2N19JdEduNC1kczl1LUNVLVA5ZWpKT3p3djZNTzR3SW11czI0V1BTNUM3NnE3UU9Hb2trRmRfUDNNZmRVVmFrQ1VKRS1fTm9MZ202WjhOeF9qZjU5ZnNycDhRMWpkZ29aV0FQVzl3OGxqTnBxazlmUXBLTXdGUUV2cDZjZXQtWHo5ckVUZGJFSGJNeVpRVnVUYTFMbVdkUnY2Snh2N0VGaGduMzFPTi1RYWdBNk9SVEFHamlsZGh4VnZSaU1vd2VLdFBUeVJnRjMyU0s4OTJ2N3pMTFN5c2lMVzTSAeQBQVVfeXFMT3FYV1ExT0JsQVBic1JDYkc4SHRtcl9CVG1LQVE1WF82c3FjYTRJZ1paRXJTeHlqLV9iTm5JeG9URU5jSmpNTnZyMzhaQ3JCRy0zYXZMRG9Ob2JoNTNHOTBSZ2ROZDFxaUJvMld5cDRNRW1ZTHJZeVVjVjE5OTBqMTk4RDBVaVNCNGhETGJEUV9KZHgxb1htSl9VbmtsOWxHaElQaFpuY3FIZmM4bi1mNVNSZU95aC01Nm5BRDVHa3E5RzZBNk5qY1hwWkw4NEJmLWZrUFkybGlEQ2JRd2pYc0NlV2Nq?oc=5"
+    },
+    {
+      "word": "rogue",
+      "partOfSpeech": "adjective",
+      "meaningEn": "operating outside standard rules, controls, or normal conventions",
+      "meaningTr": "başına buyruk, kurallara uymayan",
+      "example": "Stock Market Insights: Innovation or risk? What OpenAI’s rogue experiment means for investors",
+      "storyUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOd3FILUwwVDZyZmtLckZ3Q0FyWjRRUmFfNGFoVFZTSHBFZnJnQzdtTWNmS3hvWUdPTTF5aGFtSWI1Unlpa0huMklsZk1XVlZpZjZBOW5qMllIWnhrSDdUbk9iYTFvelpGS2Rwb0Mycm1TUnBjdEZBNjMtTDFWTFlpUFBRRFMyMGxfWnlicDFyTzhfN1FMQ21KbWJNWm9BX24tMHlYbElWZklpWTdUY0RncXBNYzhWTnM?oc=5"
+    }
+  ]
+}
