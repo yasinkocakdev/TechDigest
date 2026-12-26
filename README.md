@@ -1,6 +1,8 @@
+<img src="docs/images/cover.png" alt="TechDigest: 430 dots for the 430 articles of 26 December 2026, 20 of them coloured and sized by how many outlets ran the story" width="100%">
+
 <div align="center">
 
-# 🗞 TechDigest
+# TechDigest
 
 **A daily tech briefing that reads 400+ articles so you don't have to.**
 
