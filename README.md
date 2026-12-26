@@ -86,9 +86,17 @@ dotnet test
 dotnet run --project src/TechDigest -- --dry-run --verbose   # writes out/email.html, out/digest.json; sends nothing
 ```
 
-Set `GEMINI_API_KEY` to include Turkish summaries and vocabulary. To preview the website, put an archive in
-`site/data/` (`index.json` + `days/*.json`, e.g. with `ARCHIVE_DIR=site/data` and a real run) and serve the folder:
-`python3 -m http.server -d site`.
+Set `GEMINI_API_KEY` to include Turkish summaries and vocabulary.
+
+To preview the website, put it together with the published archive in `_site/` (ignored by git). This sends nothing:
+
+```bash
+git fetch origin archive
+mkdir -p _site/data
+cp -r site/. _site/
+git archive FETCH_HEAD | tar -x -C _site/data
+python3 -m http.server -d _site
+```
 
 ## Setup
 
