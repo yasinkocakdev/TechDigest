@@ -1,7 +1,21 @@
 {
   "version": 1,
-  "updated": "2026-12-26T04:07:43.5902539+00:00",
+  "updated": "2026-12-27T04:09:21.7643106+00:00",
   "days": [
+    {
+      "date": "2026-12-27",
+      "stories": 20,
+      "headline": "Chip Export Bill: Can the US Stop Other Countries from Selling to China?",
+      "topic": "chips",
+      "topics": [
+        "ai",
+        "chips",
+        "markets",
+        "software",
+        "security",
+        "policy"
+      ]
+    },
     {
       "date": "2026-12-26",
       "stories": 20,

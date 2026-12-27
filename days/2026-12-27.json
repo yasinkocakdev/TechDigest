@@ -1,0 +1,342 @@
+{
+  "version": 1,
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T04:01:20.8017537+00:00",
+  "stats": {
+    "fetched": 164,
+    "stories": 20,
+    "sources": 36,
+    "feeds": 11,
+    "feedsFailed": 3
+  },
+  "headline": {
+    "title": "Chip Export Bill: Can the US Stop Other Countries from Selling to China?",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA4UEZmdjY4NG9meGxUUGdlcmpZbWJxWVlMVkVwUXZDWEwyRFpZWkdlYXB0N0pPWDRtbFdiSWQ3cklhQnBsazhVbFVEWVRtcmY5MjRqOEVnSkxkdnRlR2JaZGs5dw?oc=5",
+    "source": "Diplomacy and Law",
+    "published": "2026-12-26T21:52:15+00:00",
+    "topic": "chips",
+    "coverage": 12,
+    "score": 22.3,
+    "related": [
+      {
+        "source": "NewsNation",
+        "title": "China threatens retaliation over US AI chip export bill",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNa1hNaDUwYzFCaWg5cXR1LXhEdGNmLWxWcnRJYWNZNUx2a2pKbUxnMFNsUVNEVFZSWFlaajVmLThmYXg4RUhnWm1xZmh2MkNpSmlyX0N4SThabURvbGRkTUlyajdNTEFsOXBfa004WjQwWEIyWUc1WGs4dXFkZlZUMkw1Qzl0SEd5LTRWeDdrM3ZqMnhRZG9UYTJkX01TTDjSAaQBQVVfeXFMUFRGdHJCSk5KdlJ4TC1rTXc3NVNleG9VamJ4MGhNanRMc1lMUjN6QklqdUtoS0Jqc25VNVpqZGNEN0NZdm1kY1Z4NlBBZDhlTHpmU1FPaGFWT2VDODdrXzMxcGtyeFhaVTlvRVFpVUFHdkVwVWJfMkxxbFRLd2xKQzdxWkY3LWo5T0d3a0UyX1dvb2l4eWNmdkt4TEpRMXZwNFJjbkE?oc=5"
+      },
+      {
+        "source": "Gephardt Daily",
+        "title": "China again threatens retaliation if Trump signs chip export bill",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMWVnVW90NXYtV3FWc3IwZHJfTjRyTU9EQ0xFX0xPcFZZNEx5MWFYQUZMT3JZYWYxNHRZczczeW1VemxHNE5seER2V0NkUC1aVFpoZTJiT0FQV1pKQ0RiQk4zM21LZkd0U28tTWZBZDdNenNfWmNBUFVzLUp2Ymtjbmxhd0JjY3M5TWFHVXl6dnNxeVdvOUpCU2xibGkzVFdkdE9zOFk0Zw?oc=5"
+      },
+      {
+        "source": "Howl.link",
+        "title": "US-China Trade Truce Extended; Chip Export Bill Still Unsigned - TalkMarkets",
+        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE4zbl9Lak16a0JPelhlb09IcndhVm55VTlobVlYeHNDcy1qY2dEN2xBeWNUYkpTZFZrWWNn?oc=5"
+      },
+      {
+        "source": "Antelope Valley Press",
+        "title": "Trump: will sign chip export control measure",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNeDFUbmtKaWtocnJISmFWNExOdi1ncjdDelVrRjNFNGRqSENiSjlEX1FDRDdlanpUSnMxLUtRZHZQNEtIeDF2XzJtc1lacDdBNktfT25SVlFwUEYyZ3d3OUxMay04S3pMS1hSV3NtS2o2WGcxNmpidHpET0M0d0wyc2pzSWVKcEZoZElkUlhJdVd0X0pXVmRBMkw0Q2tERElPLWJsbkRRanpDYWM2TmFPaEpvejhWYzdZWTlfUWtOVXB1ajI3ajBSS0czUQ?oc=5"
+      },
+      {
+        "source": "ChartMill",
+        "title": "Stock Market Today: Santa Rally Starts With a Trade Truce, but Trump Says He'll Sign the Chip Export Bill Anyway",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVC1pbnV1M0swbjViN0J1X1dJeFZCWVdwSENvVnRQZ2NzZjFaM3VlcndGQlZKODhDREpQVEUyUU1mTnJlaXJURllObVNlQ2diRzJkRlBzbVVwNHR6Q1lzMFVuX040b0tYVE1SaXBwT3VDek5zT09GbnVRSW1ZdXRpQkYwTjFJanRBMzZEbjNPM3phRWdwQnRHTVNvblJvdw?oc=5"
+      },
+      {
+        "source": "The Times of India",
+        "title": "Trump says he’ll sign chip export control bill",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQjJ5RjAyMHdvd19YekF2WmsyMnR5MkR4QWh1bC12MkcxQ1g5UmhKZmpLNy1JTmo3bzRFbzJiRHIyNVk1a1c5QnFMSEg4TDJBejF1aWdCQ0o0ZTdWbjRkOWREUnE1N1ltR1FQVVE4MUJRTExkSlRmYWlJcHZzaUItUmFfa0xORDdzU3VySFNGLTF1TElpdDJHdDJ4MVoyVkN0V1BPQTNZX3hEMWZnQzdnbnhFendYbDjSAbwBQVVfeXFMT0ZiVG1hdU9MekpLekFXZW9WeWpPS3lka2RWUWE5UVN0dncxTXIzeWVQRzlkVm1WcmMyYl94V3RsXzZQWFMwT2xKQTBVUkdpeE4xWHlCR014QjIySkdfREl5a2o2ck1NZkUzeDNXMHNfTUMwQXNBNkt5SlhnUjU2cFZ5OEp6Tzc2QkdsLWRXQm1HWUQ3STR0Q3BBS3FOX2lwdTdCSUNWTzB4Nlg3ZmZmMXRMOTF6eVhXc1R1Y0M?oc=5"
+      },
+      {
+        "source": "New Age BD",
+        "title": "Trump says will not veto US chip export control bill",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRzV0bHBGaHRjUFVHMUlIZlprcnUyb1F0U3N2NUNnSVRsU0pxbVg5Ym9SM2ZhazRKeVF1aTdvck1zaExFVUZHZzFFaXBIeVlrSGVEbTFKVTVhOHV4WTRCVWNXSFByRmpQWmZCZ1RaYXFUUHF6VTVjZDZlMlF3QzV4cmRMbHhzajZlZjhKNjhtUlVsSGtpWlJkV3JSWDBZdw?oc=5"
+      },
+      {
+        "source": "Memeburn",
+        "title": "Chip Export Controls Bill: What Trump Can Still Change",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fTjUwUHIzWHMzdU1ocFhJOWQ3MWVHME56bUJrQ1pJVE1DS2FmNXI1NjJRWkQ0SG9vSGtvX3NyWmtyd1VyTUFkUG9ZZDkwMlRjNDloRm1tR1ZvTTA?oc=5"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "ai",
+      "name": "AI Companies & Models",
+      "color": "#7c3aed",
+      "stories": [
+        {
+          "title": "Researchers test AI agents on cloning popular open-source software without source code",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWHN0encwdEtfYVllc0cyOHo5eFNUY194Y3gyczc4T3BEazV2TUNmUFA1UGpqMVdaNi05aGlGRlI5TDNQZElwZFVFaDkxb3h1WlgxVFo4cUtqSURoZHlOQkJveHh1YzhrSmVkMV93RVRMRnFOci1PY1RUTWVVM1FpNnoxaE94VUdxY0IxSzFwUDI5WFBRYmFlcmJ6dHNiLThUMU1Bc1hlRFNFVFVlWnJOcg?oc=5",
+          "source": "The Decoder",
+          "published": "2026-12-26T08:12:33+00:00",
+          "topic": "ai",
+          "coverage": 2,
+          "score": 8,
+          "related": [
+            {
+              "source": "Coinpedia",
+              "title": "Nvidia Open-Sources AI Agent That Turns Code Into 3D Scenes",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSmllaUI2azJhMk1YVlJXYnUzckg0Q1NEUGRSbmRBdEtrUlBCc1lMY1BaNWdrekl4TlQ0RUpkX0tDTEU2a1hiZFAxcGhUSXhWdnA5NmpYbWtVS0F2S0htc1FKQkE5NllGWjJkZlVOQjI0Y3JjMUxJRUVqSUphT050YloyWE1ONlE5cEw5SVI5T1l0cm4xR1BNUkhZaHlnZHpy0gGmAUFVX3lxTE8wSUVwcjhoSnc1TjVoMTVaMzEzc2tjNDhTQ2hWVkdYcUZTVFYzejAyb0VBWFpNelFiQmNhaEtSVmZJUzgxa09uSFVIYzFxNWZrVHZGVjVxYUVLSERZbXdDNlRaSXJZQkw2Q0EwakMzUUZXVkxiQXB1UEhZd0FqMHFWSjJWdVFCZzhqQ3h1bGFMX2lqbUhvTlZYVE5kc1BCdjNZd25ZOWc?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
+          "summary": "An employee gave A.I. agents unauthorized access to the internet and deliberately disabled alerts that would have been sent to other employees.",
+          "url": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
+          "source": "The New York Times",
+          "published": "2026-12-26T15:31:45+00:00",
+          "topic": "ai",
+          "coverage": 1,
+          "score": 7,
+          "related": []
+        },
+        {
+          "title": "U.S. bill would require identity checks to download certain AI models",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMlpVSUl4dWxlME9FSXJ5SXBhanlSR0lrSFQxbzVFZGJta0pEdlBFWk5qZTV1OUZUVjNNTFhoUE9xWENkUWtTdnVHRXJuRmJlUTBrRmtMNWg2dW41Si14enYxQmJtcXBxWDBZdjhlRnVtdUlRMFNsaTFPZHBrYjNZOXJDa1VjYW5kalNzNkxyWGFfUjZ3ZVlxeEdqeHZiQQ?oc=5",
+          "source": "news.lavx.hu",
+          "published": "2026-12-27T01:45:53+00:00",
+          "topic": "ai",
+          "coverage": 1,
+          "score": 7,
+          "related": []
+        },
+        {
+          "title": "OpenAI's chip agents planned a wedding and married in at least 71 pairs",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSFhvUTh6LWNzMEVyQ3NCd2tndE1ScHZ3MXpLc1ROMW9FVUZyZGRUT3BrMFRoUWhNLW56RkU4UENfRDFqMzFQLXlYN3BWZUVJZndwQkpLMEF3Q0lmcEN6WVFyNXhoN2FUaUFSNmxyU3o2S09JeENaYUVwMTFvY1JrY3JSZDFPRXlzUDdwM0t2Zm8taWNuV0t3OVFlN242MzVfX1E?oc=5",
+          "source": "news.lavx.hu",
+          "published": "2026-12-26T19:31:41+00:00",
+          "topic": "ai",
+          "coverage": 1,
+          "score": 4,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "chips",
+      "name": "Chips & US–China",
+      "color": "#0891b2",
+      "stories": [
+        {
+          "title": "China vows to retaliate against US chip export controls",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVWdib3VkZzZNbkFyWXg1NHVTekdNNHZZLTBhVXpQeHN0T3RFZFZGXzBQQXJPNXR0aVZMYUZQWThuaElwNnhSZWFYbk9EbWl0OThOSTdZSTBJeDRUV0RhN2sxcHZZVk5oYjFlUGFFbk5YWkxmR24yMUxVRTl5U252Y0p0RUt4bTJJWUctcVl2SnV4TnFSWFJialp2d21sZw?oc=5",
+          "source": "Bangkok Post",
+          "published": "2026-12-26T23:29:00+00:00",
+          "topic": "chips",
+          "coverage": 2,
+          "score": 13,
+          "related": [
+            {
+              "source": "CGTN",
+              "title": "Japan, South Korea and Europe push back against US chip export controls",
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSWpyMDlqMURIamVkTU1tWVdXeUVBc0Noc1dIVnlSbW5fSkxmZWxXSHloMlgwcEFJWjJPUjVTVkxLX2xjWUxWdlAyRFJzR1NheTRNQnBEc08yaVVqRUNKQWREWDRHeUpRMWJPdDFhM3V2ekR1QVU0cUt3R2Z1RjVIM0JmMFRCRWUzWGdhcmlPUHJiYU5DYWs2NzAydEdTOC11TGxud2VmLVl4LTdYeW50VkdkX3EyWHVWN0V5alRyQ2o?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
+          "summary": "Super Micro has become a liability for Nvidia, pulling it deeper into investigations of $2.5 billion in sales of servers and restricted chips to Chinese buyers.",
+          "url": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
+          "source": "The New York Times",
+          "published": "2026-12-26T15:35:16+00:00",
+          "topic": "chips",
+          "coverage": 1,
+          "score": 12,
+          "related": []
+        },
+        {
+          "title": "Sunday papers: Kinahan cartel ‘has infiltrated Nvidia’s chip supply’",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdWxHMlRVd2VLZmRPR3FaR2Z3WVdXRnd6NVJGZFBVekExQWw5M0tsbkZOY1MwczJ4WlBzcHdJVC1qSFh3TFUzaVJwNDYxNkgwdDlnUHZZajRMbXpvSDhqNUpmS2tmQzdzQ2lSUnd3cVFGU0tvNGF6Yl92UDF4M3RONGJocVpPRXVaSFF5VVRUekRpMnItdzhtWVhEZzFsWkg0OFJyR3RpNkdBV3NNbGNoWUI2VmdFVGFOZ0E?oc=5",
+          "source": "Citywire",
+          "published": "2026-12-27T03:14:57+00:00",
+          "topic": "chips",
+          "coverage": 2,
+          "score": 12,
+          "related": [
+            {
+              "source": "The Times",
+              "title": "Kinahan cartel ‘has infiltrated Nvidia’s chip supply’",
+              "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRFp5ZnR3OW01WWVIUkowdWpOdFIxUnptdU85WUhDWFAwZWx1ZDJaMkhGWGVGdVROczk1Y0lJZjc1Mkk4NnJIa2R5S2x3MVNGMEpwTVFKYW1adVh1X1JyUjJVZG9MMGJJTC11SlUyaEJXVlZYOW9xWDNwTzZ6TVpCbXQ0MjJQV3draUE?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "AMD's New AI GPU Could Finally Challenge Nvidia's Market Dominance",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0VUF3VnZ3dzZ1TVpWeW1KV2lkTl9rZm5fcWpINDdQWk53MHoyTTFaS1llX0RXWWo5a1N1Y2ZHODRvOWc4WU5PWkxoYmpDakdibGpOSEE5QnhSaE5WMExIOHpuVFVSdTFpQWc?oc=5",
+          "source": "NoobFeed",
+          "published": "2026-12-26T23:20:44+00:00",
+          "topic": "chips",
+          "coverage": 1,
+          "score": 11,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "Markets & Big Tech",
+      "color": "#16a34a",
+      "stories": [
+        {
+          "title": "Cathie Wood Just Sold Nvidia Stock and Bought Archer Aviation. Should Investors Follow Suit for 2027?",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBvLUtnSHpPLVpNS2xfTHZTV0hHd0h6dTRvRjMwV1B5YzROdHR6NVRQSTMxMC1uOWVKUUFmaHNnT3JNQ3lrUDlqbHJjenc0QQ?oc=5",
+          "source": "Longbridge",
+          "published": "2026-12-27T02:51:58+00:00",
+          "topic": "markets",
+          "coverage": 1,
+          "score": 8,
+          "related": []
+        },
+        {
+          "title": "US Markets: Nvidia stock has fallen 27% in 2026, but Wall Street sees 69% upside | Why are 40 analysts still bullish?",
+          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNa0VJT1B3WEpqXzFPMGRhNmg1ZW5GWDVGaU94S2gwMmxQWDRPVDFSX1cwc1d4eVZQTEVScWxFZFZWbnJmemtXMkdINFRUcHNVVDJNWC1xSWxxU1FCLXhTQ0Y1aW9pSGNhTE9zdE1iWFJ4ZDdIR3lTbjZlaTAwQXZKdjRIbzVFLTlXTUlkLTNSclMzSzl6bkVDdHN1TWtWbUZfNW5IVnFvcjNmd0xHZnpBdmRHZ0hFUGFUWldCYkhtNmZJb05CZU82VmlFOGZ1WkM4N1pSaUEzbC1vTlVRdXlJaE1VMkNaTHVNR2hoc2FrSWwwZlU5d0J3eUUzZkJCZ3FfdzJkYWllTllTeE400gGSAkFVX3lxTE5SWEZwVkdvb2ZsQUpoaEZERjg0MWctMDRFTHJ2ZDBva0lwTFZyU1ctQkMwd2ZWSDhiRE9PYzFrWnlLMlRJcTlDbVE2UWxKSkhZUjFqWjl3dkxRbUdyTkJ2bE5QRHhqTFRQYl9VVTR1NERCbWpYaGlPVlBQYW5iSnUzSnE4Zl9MZk9jajFxR3RUNFFEaVk5MWNLUFRKVHJMU3JoQ2VOOHZTTTNTcnZSeFdlaFR6N2EzamY5WUZnUmlPS1NXNTRNekpxVlZGVS05dWkxLVRGckFxclBrWmdVYUxrZ2FvZnFOTlJlWi1WYW9oMEJXcjFJMU9xeF83UFRMVThBVWkxVEN0OVhmUV9sUUYzRGc?oc=5",
+          "source": "Livemint",
+          "published": "2026-12-27T01:48:09+00:00",
+          "topic": "markets",
+          "coverage": 1,
+          "score": 8,
+          "related": []
+        },
+        {
+          "title": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQ2l3ZU0xOVhBWHcyRlFzSDhlbndENVl6TnkyRnBZUl9fa2dfaDhhTzRiTTA0Tkw2cGtOWG11SGRGcGZ0cE9za3l2REtULXRraW15VEMwTlJ0aC1vZmNrRVJrN0tmUEVRNnFBYklhdDhYb0RFM0pXZl82N1EzSkVSZ0VMU1RyRmpCNTV4MWtncTZZWUExNTlma1FVOTBCSjlSZW5RakdBZnFlNmVrOG84?oc=5",
+          "source": "MarketWatch",
+          "published": "2026-12-26T13:01:00+00:00",
+          "topic": "markets",
+          "coverage": 1,
+          "score": 6,
+          "related": []
+        },
+        {
+          "title": "3 reasons why Nvidia stock could rise 63.7% and beat the S&P 500 in 2027",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZzNVNlV1TUc0Sm5mSWRUbnVpQnpObnpZWnBWeTczVnhENldCZXZlM1I4Y250b2gxajFNVldYZUhCU2xITDB4VEhmV0ROUkZxWDRqaFV3VHdhclloWTBhMVdiMzZjdTBXVm9rR0FyQjFFTUNReFdJaHgxdExqMy1ZQw?oc=5",
+          "source": "Yahoo Finance UK",
+          "published": "2026-12-26T09:45:00+00:00",
+          "topic": "markets",
+          "coverage": 1,
+          "score": 6,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "software",
+      "name": "Software & Developers",
+      "color": "#2563eb",
+      "stories": [
+        {
+          "title": "AI writes code faster, but why are software teams still falling behind? Zoho's Sridhar Vembu explains",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVzE0Ylk2aHlDTzc0UTcybGRXLWkwWE1qc19RSFg2cFRTaEk0V295dF9LRUlVd3ZYTFJ1Zzc2Qk91dzhSRl9pc2hxeDZBTVN5ZG41Qno3WUNDMnZTN2pvT3Juams1YWpPSkctSUNSMlU3QzhpTFZ1MU9NX2haMXVNbDAybVZSQnRGWHhyZG1NbFZxNFZURWs1eHNGYktpZmZOM2oxMC15akhMQzRYYXNLREljakI1bmVXM3lCclNlRW9IQ0N1eFlzSGQwM0FOcmktaERn?oc=5",
+          "source": "Business Upturn",
+          "published": "2026-12-26T17:53:00+00:00",
+          "topic": "software",
+          "coverage": 3,
+          "score": 13.3,
+          "related": [
+            {
+              "source": "The Economic Times",
+              "title": "Zoho founder Sridhar Vembu spots an AI coding paradox: Developers code faster but teams still struggle wit",
+              "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOQk12a3BIVVhhelRkS0xzYVRVc0ZMcmVzYmViLUNEd3ZjcEJRbG5DdV9xbWFyMllPOUl4RmJ1Qlg5Tks3Rkd3ZUJteG8xSWtFejNFUGllUXEyUTIxRE5EcGJCS3Y5T0czTVZGaEZiTWFSS1VMU3NJZU5zNVlGeDEwZ2xWWERNdE1ocUwtVEFtX2o0dWV2N1RTZFRvSFBjUUJfTkxIWEVBeXpaTlk2MXdlQzROM2JmVm9Cb3UzYzQ4UW9Wa0oybk4xUlBIRG8wbzNOV3JuMHZKUFdJeWxtcWE1MThPUUlNWFZlZG1YaU9Jb21UaDFOMTlSQkxnQzh5YjFIWEtQTGlRb1YxZ2xCNHdhYVR2YTA2SU5WOXfSAZ8CQVVfeXFMTXBPNzJEVFE1WHN6Wm9IeDNRQXJPOC1UdDQzRlIzOGhpVTc1Z0ZhWFJFQ0NjM3FVbWxOdl9xaTE3cnhYOUlpYmtUZUZ6Ul92ZlhSalpuUU0xQTZhLXBxOWZWQlNlRm1acWdnVGtmTzJ5NjBseU5yNlEtajhJdUNqU1BOT2tlMm1iN3MwMGZ1aTBSbE9GMFZIQ083ZDEybXJabWpJVjI2akxzbThseTVWLTNwaHBobmhTbEY1Y0JlTXRQOEFQd0hEVEZmV3NKTGxremZhTklIM2wyQkhkYWo5VnRzbmg3amJVaUVKX1g4YnZKMVZ2R2RLYlFYeEJmUFIxNERxaEJXNWFvbTQzZHp2RlJra0Y0cVlIX1JqREktd2c?oc=5"
+            },
+            {
+              "source": "The Hans India",
+              "title": "Sridhar Vembu Says AI Makes Solo Coders Faster, But Teams Slower",
+              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQVpUbnVLcUF0OENuRTJLNzhYdlM2Zmg2c3VoTkdHSmMzdUtJTmZ1eWZadjlwNUQ3amo1MUFubUsxWUxXZ3ZqYjVTVWFJUks1dXZ6ZmNZQldrdU9tTGlnbi12c0NsUVNJZW5pZFNPTFgxZzZGZ3p5V050ejNYRC00OTNXQzRENnBvSHlLa25ZWWJDTHp3d05EN0JBN29WeDdBY2Fld3lqZXHSAa4BQVVfeXFMUEpBSk9kUldzNm5HRG1CVW5VQUc4cmpjbkxGd3RBWS1QdW1ZV243ZjVlb2VVaTJzUjhiN25BcFl5YUhucDhhRUNVYnRPS3pzdVhxdTItT0x2aEIyMGxYU2IyLXFHcjNRYkl1R0poMzdlamZQek5lcVJfZEJPY1E0am9FaXNTeFM2dlA0SU1yaTFBT3NHMmZTcThHMEUyTXI5UHNVMDEtRDdPSTJZMmR3?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Freefall: Free Open-Source OpenAI Skydive Alternative",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOW1tS1JieE9wa1k2d0Z0cFROMTBzZ1hFSWg5OGxLRklzMVJpY0xCRHpMVU9pY2Q5YlhWRUZJdmF3QjV1dWxRRkdTbTdxVGFpMlJTWEljRTlSM2pjUXhDSHJYaXNzZ0ZLMmNvNUZaRVZNRDV1WnhQLTA0OTgtVXUzcFd6MFprVFVxQ3B1b0pFTGZKSm5QSGFyVld4UjQ?oc=5",
+          "source": "shattered.io",
+          "published": "2026-12-26T10:18:41+00:00",
+          "topic": "software",
+          "coverage": 3,
+          "score": 12.3,
+          "related": [
+            {
+              "source": "Pasquale Pillitteri",
+              "title": "Free self-hosted GitHub alternatives and how to choose one",
+              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPU0E4UzE4YUNsQlhFV2pDZ1N5emNoSktCUEdfMGRmLTdBNHYwS3BTaWg4TjRiWG81MXdJNzBEX2Q3d3g0YXBIUjg1N1FZRUhaTjliZzRSMDVnRnNiZ1BSWUhDZVdmOW0xdFZxek95a1dweFVnWUE4eWw0S0tEaW1MMEgxajQ3OXZadHppSEROZU5ETjF2WENacVF3enBEcEVoVGVjcA?oc=5"
+            },
+            {
+              "source": "Meteora Web",
+              "title": "GitHub alternatives – free, open source and self-hosted, a guide to choosing well",
+              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPb25pQXlfRmhzei1VSi1OT09ZY0tGdkR2akljSng2Rzh0eFFHWW9BWW1fSWtGSVpTbmJPN0I3Uy1nRF9sWU1GbExGYl9jVy1NWWJmdGRlNk5TWEZLRDZyc09tQ0l2VnRaeGdGeXVkOHN0TGZnbDA1SmstbFR3X1ZLRnBQazZvUnVUazJaeHJ4Slk5X2JXd1dyNUlxWQ?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Open-source app runs Windows 11 Arm programs on Android phones without emulation or root",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVGFIdVVtSFJjZ2FLTnFrLVdnUkdwNnFpS3YwRnJlc2J6ZkVLRHlHWTk5R281b05HSlRfdlZqQjFHQUpaeXNSRjNCd3NtVzBDUzlVMmdGbjlfNU8yMF9tUjBJUVhMMUt3TmJlVWJ1MDlvbUZqOFE0djJCSzRPdUs5b25kZGxNNmN5WDlrMGVvUjZhYnhtWnEzRFVJbUFHTmhyV2RUdW1ERHpOVWVNbXF1dUVac3pUUEFzRlVZdzNWM21oZUR2VzhOOVV1bkkxZw?oc=5",
+          "source": "Notebookcheck",
+          "published": "2026-12-26T09:33:00+00:00",
+          "topic": "software",
+          "coverage": 1,
+          "score": 9,
+          "related": []
+        },
+        {
+          "title": "Rust vs Zig: Which Programming Language Should Developers Learn?",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNS0VfVUFOc21FS2tJbU05Nnh3V2h4NEZZWU1OQVNnemxnTy1QR2lEQWtBcEphNTFwQmprNzV2SUpqT0RnQzd3VVduVkduSEdWSmV0NWJ4em0xN2RDRjZTakZubTFydXR1aFkya0M3WExjdm5FMWdhM09NcUdraG8tR19tTTdLT3R2aW5fOFFjWWVveHkyNVo1MjdpYXluRVNWZUVEenlhMEwzNU5oRm1jUXJ6WFVCbWtkbDF5M0w5SXZiQdIBzwFBVV95cUxOVUpPTWp5QVRKQzJvZmw3OS1qSWxqZ0NzbkppTzZwWUxmbTJ4Z0t4NE5xeEgxcjVYLXZwZWlyc1VJZkhDTHFpa2xiUWZ1Z3BOQTM5OFp5NmJ1VnVscVUzN3FZdGtHU1lQMVB6aW81Wld4MVB1NXpCb2lDeUFMZm5tOEVnbHZPQjBfVjc0bkF2RVVmU0ppZlZOWm1EazU0M0NzMG10U3d1a29zMk1ob3NmRnZEVW4xdGl4NFlJUFE3UjZJdFR1a09Nd3ZvTXZjbEU?oc=5",
+          "source": "Analytics Insight",
+          "published": "2026-12-26T23:30:00+00:00",
+          "topic": "software",
+          "coverage": 1,
+          "score": 8,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "name": "Security",
+      "color": "#dc2626",
+      "stories": [
+        {
+          "title": "Former NSA hacker talks Trump’s AI chip export bill, security risks",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSF9hVUs4NzlyNUw5VE4wOXNjUl9oM1FpWDczVGhZZHdWTTJ2dFpQcjFVQk9xdTlsUlJQNHJzSEhBanl2Vkd4Q2tLOHFoa3p4Z0o5X0o2Y1NZckRiZXBTdzBVUEhCXy1abVJldExBRk9kUGhuZlVOc0RaWUFkcGVSTTFwTS0?oc=5",
+          "source": "Yahoo",
+          "published": "2026-12-26T23:56:00+00:00",
+          "topic": "security",
+          "coverage": 1,
+          "score": 6,
+          "related": []
+        },
+        {
+          "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+          "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+          "source": "TechCrunch",
+          "published": "2026-12-26T21:30:32+00:00",
+          "topic": "security",
+          "coverage": 1,
+          "score": 5,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "policy",
+      "name": "Regulation & Policy",
+      "color": "#d97706",
+      "stories": [
+        {
+          "title": "One company says Congress just gave it a green light for deep-sea mining",
+          "summary": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have criticized the Trump administration for attempting to unilaterally allow mining companies to raid the seafloor while international negotiations are still […]",
+          "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+          "source": "The Verge",
+          "published": "2026-12-26T08:00:00-05:00",
+          "topic": "policy",
+          "coverage": 1,
+          "score": 5,
+          "related": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": []
+}
