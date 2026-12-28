@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T04:01:16.0436515+00:00",
+  "model": "gemini-3.6-flash",
+  "stats": {
+    "fetched": 238,
+    "stories": 20,
+    "sources": 74,
+    "feeds": 12,
+    "feedsFailed": 2
+  },
+  "headline": {
+    "title": "Trump says he won’t sign chips export control bill but it will become law without him",
+    "summary": "If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.",
+    "tr": "Trump, çip ihracatı kısıtlama yasasını imzalamayacağını açıkladı; ancak veto etmezse yasa 10 gün içinde otomatik yürürlüğe girecek. Bu durum ABD'nin teknoloji politikalarındaki belirsizliği artırıyor.",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPa3RMaS1tNHR6NmJWeVp1WGo2SXlDZ2hLcGZCalhITFhoWDNKdlBRVjhkUzBxOGppLVEyQnJNc3VQYU4tM3FHZUdFc2ZEc3FzTUxzeGF2aWxzN2pMTzR0ZjhNWTJFVFpZQmtMTG5ZZXBqR1RGU0JXLVlBRHlRWnZyaG15QVJwaXZXazhYS0dNZzJaQWFSMUh3QQ?oc=5",
+    "source": "AP News",
+    "published": "2026-12-27T23:19:00+00:00",
+    "topic": "chips",
+    "coverage": 53,
+    "score": 35.9,
+    "related": [
+      {
+        "source": "BBC",
+        "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWUzdCd2ZGSlhhOUhpOFB2ZGNTWnlEWmwtalZUcEdVU0xlb0xoT2NFcVR1Uy1wUEZuUHBVX1lldDFvdUFtbl9LX01SRUtHWnItVXhmNEV3Qnhjd2s?oc=5"
+      },
+      {
+        "source": "The Washington Post",
+        "title": "Trump to let chip export restrictions become law without his signature",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNS0t3RmZ3V1poNTE4Wk9SU3c4eFV2LW1EeTlVMmpxczBwSng5YzVJNzNpVTQzckJxYU81WC1QX0ljYjF1N1JCVmFOWjJjSTh1b2pldGxRakZQT2FTZExEUVlKUmdUVG9xaWJscDFpTUVEZENJR3VucDJwbzREOVFQWjBTS3F4TVV3bHY1LW1jQlJjT2gtVzMwSlYzSmxzR3RFNC02TGZLckNlbHFseG1Qa3Jhejl4QW9jeXVr?oc=5"
+      },
+      {
+        "source": "CNBC",
+        "title": "Trump says he will let export-control bill become law without his signature",
+        "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+      },
+      {
+        "source": "Axios",
+        "title": "Trump says he'll let chip export bill \"move forward\" but won't sign it",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wY1JEb09JaEJUZEVFeUFPOW9UVEN5RVM2V2cwb05uV2Y1eFBYWDNycXdkdzRIQU1pMENIR2h4d1VydFBDTXVBNnhwSGF4V2NHNkVjRDEydmxKbzJFaVdrenZiMmFqTjdYeHRmUC1QZw?oc=5"
+      },
+      {
+        "source": "CNN",
+        "title": "Trump says he won’t sign chip export bill, but will allow it to take effect",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DR3czR25odHhxcWpNRXZqVktHZ25kWmZtaWlQZzRsc3JOVGl1aDlXSGZPLXVoN2ZuX2JJRTNfR1Rjek9CemhqS3pyS1VCT0s2LVhDalNNRmh3cS13elgxTDRLdnhyRHlEZ1E?oc=5"
+      },
+      {
+        "source": "Breaking News, Latest News and Videos",
+        "title": "Trump says he won't sign chip export control bill but will let it become law - ABC News",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNenVKZTVvSTBwOXZOUURVeGstVnhRM3E2ODVJUm9ST1pyRHg0dlF5eDMxMXBQLWYyTDA2czF0QV9HRUNHVkRvLTRKTm45Zk1aa0FXUEloY1F3YkNPbmNmRFZyRE1hVnpEX1VkU1E2NDNqZElfMWU1QTlqLUJoZ3BiNWhnZEtBaVFGUU5SR0N2QmJDOUttUWFsaE1n0gGfAUFVX3lxTE53S1pXSUJZYnctc0ZLM1JseHpMMjM2UUE0TFQ4dkI1SlRmOUlPTkIzLUdPOUd0VXNGYURxZEQwbDVVWTJMUklpR1dFS193VU0wcEVXS2dDOFJpYUdvWm1kWjlHVHExZU5JbHdDVFRvNExnZXRsMTNpdUJQaTNUOXR1dUlxY1VLUGdobVlMLUN0czVSTm9yWWd5QkFrb3MwNA?oc=5"
+      },
+      {
+        "source": "Briefs Finance",
+        "title": "Trump Will Let Chip-Export Bill Become Law Without Signing It",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMzI1WTB6a1lsVzd0YlpHRExYYndoRlUxSlBVdUxCV2E3UWxLWFN4MWF2a0YwOFI2RmlURmNKUzR4MlRyd0F4TmZsSEExdXZ1UlVmZDRpY1kwYkhxeUxxaGlDaEZ4Ym5VQ2cyX1NHd1JmMUJOdkw3TkJBUURiS2V1NGhIZXVHa2xNa3F0MEZ6Q0Zudw?oc=5"
+      },
+      {
+        "source": "Gizmodo",
+        "title": "In U-Turn, Trump Says He Will Not Sign Chip Export Control Bill",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVktGUUFDdHVaQVZ5OXMtTkMzMVhETDVrZVFWVzhFUTZ0SGZqamx1dWo1cVowWDlWTDViaEVFTWF2V2pvaTNfSlNNUkhvbEdoQ2ZoMEh2emZ4VEU3Yy1pMU82SGxWUDdpb05zNlRBWS12MmNNR3dMczZPaWpWT1YzaXhkbS1IQjV0MGFKVWdZOThWRkhOakNLTQ?oc=5"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "ai",
+      "name": "AI Companies & Models",
+      "color": "#7c3aed",
+      "stories": [
+        {
+          "title": "Google Gemini Encryption Safeguards: What Changes for Developers",
+          "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+          "tr": "Google, Gemini için kriptografi koruma hatları ekleyerek şifreleme güvenliğini artırıyor. Bu adım geliştiricilerin güvenlik standartlarını etkiliyor.",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16d1c5WC1XYjVyUGFSMHVxcUNjNzhvR01fcFRjUUNQX0RDbGRvU2dGRm5ZS1pZdkNZdFpiUkZETGlfWmpyVl9QZF9XN1pFR2hKOXFNWC0zcE55SW1MX1BMcEVCQ1lMeHJD?oc=5",
+          "source": "Tbreak UAE",
+          "published": "2026-12-27T17:23:00+00:00",
+          "topic": "ai",
+          "coverage": 5,
+          "score": 16.3,
+          "related": [
+            {
+              "source": "Arageek",
+              "title": "Google Adds Gemini Safeguards to Stop AI Being Used to Break Encryption",
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNLWNlTTJZSEVTQVlaR1BEeWRFOG9IVG1EWkxLeUNPNzQxSTFnbFpGNGNiU0gwcWY3VkY3RFZLRXhXd2RoTkFodUxSQklaSlBBVG9kVnlQUDltdzJ3Z2lmVHRBcnVVcy1reFFkemc0T1JsY3B5RF90dTE1bVd4b0k0dVlMbXlWUGVGbWFPUFVJUTl1OW9zaVNtOFdWRzJFVEZyRTBKZFZLOHBlRzQ?oc=5"
+            },
+            {
+              "source": "news.lavx.hu",
+              "title": "Google DeepMind adds cryptanalysis safeguards to Gemini Carbon and Neon",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVTRvTHdBWmYxZk1RTTJ4ODJRVG8xUHlHWmFxaWNrZEk5UzNBcmhNUnNna0xfV1NGR1B6a09wQjlBdlVlV3d4NUVSeFZydjk5dGNnMkZ2cVNoU0xkQVNaOWdrS1NFVWhuT1FVWEtwLTdDaXk2QWVKaHFaMTFrQzRYWXhISDBGUWtJc1RXTTNheG5mazVkVTBmZG45ZVRPVDJ5MFE?oc=5"
+            },
+            {
+              "source": "Business Insider",
+              "title": "Google restricts cryptography research on Gemini, joining Anthropic and OpenAI",
+              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN05mUFdPSlM5ME1CNG1aLVAwdjhnWDNPY2l2RUFmTi1QQmp5ekRaeFJ3NkhOYzdrX2R3YXlpaFh3ZWVVWFlpNVNMWFZJUS1xQ1gzakJoU2lOWlpaOS1wSWRSVXN6a3hOeWtxMWRycHlYV2tBeER2bXNnTEJzT2FmaU9IS1FQQzlqQzlINTVsdVdiaEVOMDNtSHQ0QmJIbmwySFd0SXpPemxXeFBSZGJV?oc=5"
+            },
+            {
+              "source": "TechCrunch",
+              "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+              "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+            }
+          ]
+        },
+        {
+          "title": "Some Chinese developers adopt ‘No Claude’ licence to lock Anthropic out of AI models",
+          "summary": "Some Chinese technology developers, including an artificial intelligence research team at Ant Group, have moved to restrict Anthropic’s access to and use of their software, AI models and online content, amid a global backlash against the US company’s decision to restrict AI research using Claude. On Tuesday, Ant Group’s AI research team, InclusionAI, applied a new software license to its RefineICL-2 foundation model for tabular data, excluding Anthropic and its affiliates from using the...",
+          "tr": "Bazı Çinli geliştiriciler, Anthropic'in modellerine erişimini engellemek için 'No Claude' lisansı uygulamaya başladı. Bu hamle veri erişimi konusundaki gerilimi yansıtıyor.",
+          "url": "https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models",
+          "source": "South China Morning Post",
+          "published": "2026-12-27T08:59:17+00:00",
+          "topic": "ai",
+          "coverage": 1,
+          "score": 11,
+          "related": [
+            {
+              "source": "South China Morning Post",
+              "title": "Ant Group AI team joins global backlash to block Anthropic from using its models",
+              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONDgxQW9XbUk4ZUNuR1BQY1NuRzR2cDl3b1lGMmdVUFR3RFNqOXdGdjFrcEJZSFBHdU5HQU04Zm5IS1c0RjNNOEdpVFY2S2FNVHp5RFlLLUc4OU8zY1NRM0VDVHlSOTVha2dRYW9VQUN1VlZfTHRqaWM3QjRweVFsazVRNXM5d2FHRjhjMW9BNmlZQ0hDNkhSNUFzQk1nZ2tNdjMtVFBJRTFLbWNWWDZJdUp1T0ZfUUQ3emRoaWhBS1NkQ2lpNVHSAcYBQVVfeXFMTTVCYXJBV3loTWpRQmY0VXhHMmVmUXhMVGNkVGdQMElNZU15Z3JEcURWRHZCTVhRdTQwajRDR2Q5WS1qVXVaUHk2ZjZqTjRhTUk5TkpQaUFGTUVmUDlBaEx3UFZPejUtOUtURVlaVm92MzJxeGtmRElQR0NVc3g3ZTlrUmFRNWx2cld5RE92M244akdtckxNYzNXMnd2a19uMWpqZkRvaHNJc3dtTlFMaWNOQ1I3akYxMjVkMmNWSTRwVnZ1aFFR?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chips",
+      "name": "Chips & US–China",
+      "color": "#0891b2",
+      "stories": [
+        {
+          "title": "Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades — Jensen Huang eyes massive recurring revenue while rivaling top customers",
+          "tr": "Nvidia, kendi yapay zeka modellerini geliştirmeyi ve donanım kiralamayı planlıyor. Şirketin kendi müşterilerine rakip olması sektördeki dengeleri değiştirebilir.",
+          "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNUGp2R0tST1BlOXg3YWQzVkc2b3JSY2JKQ3ZPaXY5ZEhXMDFEZjIyRllDWWVmVGtFTWtuVUpuQzB0c3l2cGJ6bHZBQkRoUnRRS29XT3lDLTJ5enc1MnJ1LUl4YlZMNVczbjI5Y0dRUml2MnBSNHZNalN3cEN6SGtBUmpydk1lWWR3N18tWHlYZmxlbEp6TkpCRHA1Nm83OVVsbklieHo5cm1GTDdEaF9fZG91eXVMdlNlcWdvTlVndGk5QVhESXdLeURaY3R2NFU3MUR4akMzazc0ak5LSUJYV0tPTEFfeHhaREdadTZaV04tUmlweDFsaWpDUHNfMEZ3N0F3U0xxenJsZDRsU1piSHh5RXR3MXRnRWtoR1lSMkpKUzZqYjdraG9mbXEwSTNqOU9MNmM5UElseTBTVHN1X2NnX2V4dE9idElpSktfU2xuRXFQdURpbjh0VTQ4T3g5?oc=5",
+          "source": "Tom's Hardware",
+          "published": "2026-12-27T14:00:00+00:00",
+          "topic": "chips",
+          "coverage": 4,
+          "score": 21,
+          "related": [
+            {
+              "source": "semivision",
+              "title": "Why Jensen Huang Wants NVIDIA to Build Frontier AI Models ?!",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBJQVp5VUd0dzZfY1lQR0dUdnNORU9SMndMMmxTeldjNElzblBIejhURGtMTjVySEZ5eG5hV25CaklRMGhZNmJoS2JJcmZjaGZGSXQzS0p2MzB4TnhyQ0RGSFJodWM5azY2b2ttakpZcWRmX3FYQ1pjUjZqV0ZGZw?oc=5"
+            },
+            {
+              "source": "BigGo Finance",
+              "title": "Jensen Huang Announces Nvidia's Transformation Into a Frontier AI Model Company, Competing Head-to-Head With Its Largest Customer SpaceX",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90NnVTY3l5NEp5N3A3ZlkyV2RJbUhKemFIc29ZbjhqTkVib19aZnpEOUgzWUhrRVN1Nm1EbWcwTWlEUy1yenpXSENqVGxxVUVZS2tTbGVNNUxGOUQxNnN1SnVYa0dLcGd3R3Z0N29jOWdCLUtNcFE?oc=5"
+            },
+            {
+              "source": "Moomoo",
+              "title": "NVIDIA Enters the Arena of Cutting-Edge AI Models! Competing “Side-by-Side” with Its Largest Customer May Create New Opportunities for ASIC Manufacturers",
+              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQjZtUU1OTHFRV3FmdWxhUVRXd092V3VYYk8tMFc4azBSOFI5VjFLOUdHQ0FpZWdoZnBlUUJha0gyRl9obW1sNTRkdVR6OVZEdFVPSTlLcmxaTGpGdWUxVUFTN0thT0h2SGh0VDR0SWxEZnk5S2ZtaldxMUJJakowdElHYlFqeVpNWnh3QXREYmVuMjJVdVpnYUZGRDQ2NTVQcUlHaFR3?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+          "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+          "tr": "Singapur, Nvidia çip skandalında Megaspeed firmasına suçlama yönelten ilk ülke oldu. Şirket, çip kaçakçılığı iddiaları nedeniyle sıkı inceleme altında bulunuyor.",
+          "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-28T03:37:58+00:00",
+          "topic": "chips",
+          "coverage": 3,
+          "score": 19.3,
+          "related": [
+            {
+              "source": "Al Jazeera",
+              "title": "Singapore charges Megaspeed with illegally transferring Nvidia chips",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYkVPdEdoQzhHOW1BaFFSNXZvMnh0UFNZcVZ4SGF4cXJQNWFCN0ZwazVVX05ra3ozSGcweWJCS0YxSnoycjI5NEVPcDFSMVNjWGJSQ1FuT1FDSDNSNHJJam1CSnJkeElTRFctdVdleW5jTG91US1tdGJiNjEyZUVPS0d6eC1JMk4tRXh4WmZwZVFHUlUxejFyX3A1UHpabmtSUU90TGhaekRLMnVUWk4yX1FHZ9IBuAFBVV95cUxNa2RDOUFBVWRfVllpMi1ITXBFeVFOQkVBeHdIcUJrSjNsYXVLS0hBUVAyLTVsaHZESUlpS1hJNDhXU0h2ZVhPNkk1ZmNVN2hsbURFZlZITVhab1YycXdvWk9ja3J1VVpWWU9NR3JwSVdUVmFWMnVGRkRwdnNncFhJMzZSMW5YQVAyYlc4QklSZWtKN0RFeHc1bHVqRkk1LU4tS0FJcHExSlNkQTMxRlNvZ3p4SWRyWUtG?oc=5"
+            },
+            {
+              "source": "Yahoo",
+              "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMEZqaTZvUUZEZFJNWE5xcG5tcVg0NFNISVhtV0c0a3MyUF9Bd2xzNmVBMzNTMk1fcUNlZy1wY1BfaGpZRVdqckR0bEY5QmxXZ08xU1Y1d3ByWWZfRVd0bHNFLU5qVWRKbTFjMWR4bkF2TlNHWEdLX2VOaHlhd2JZQlZBdE16YlhOQTI2QkF5MHZ2MzZIQjNuYzdsaw?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Trump warns new chip export restrictions could spur China to invade Taiwan, trigger World War III — says Taiwan 'is China,' demands emergency meeting with Congress",
+          "tr": "Trump, yeni çip kısıtlamalarının Çin'i Tayvan'ı işgale teşvik edebileceği uyarısında bulundu. Bu açıklama küresel tedarik zinciri ve jeopolitik riskleri öne çıkarıyor.",
+          "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNZHVTODI2Z3VTVFJzV3ZMSmJ3UHpDUy1NeUZNRW5HYmZIcW15eTRZWnBMYnFzbHhhVmljVXdjZjN2aEtLZ1lWbGNyOGRRS1EyQm5HaFAySWUyZ3J3US15UElsa2NSVHR6SnhGbXNYb3Y3Z3ZWUEtKWDBtM29fc3Ixb0U5SXUtUWNQM1c1Rm9pQ0Zva1gySjFZRWgwOTV6bDJDM1AyU0IzTlgzNXVJdHBFUlVFYU81Y0Jidnh5MlIxb0FEcUExeHUzZWFYWHk1UWhZXzFUVlZ3RjhibDNoeFhsRDFyNUxvYl9jUlhIcHBvcWZBY0JMS08xV0JnbXMzTjVyaHlrTVNyUXlQQjBNNks5eHFkRnVGaklLeC1aeFY3RWhxYXNsOEx4bGVnZHNucGdjN0JNUW1lOERpejQ?oc=5",
+          "source": "Tom's Hardware",
+          "published": "2026-12-27T23:20:28+00:00",
+          "topic": "chips",
+          "coverage": 2,
+          "score": 13,
+          "related": [
+            {
+              "source": "Firstpost",
+              "title": "Donald Trump warns chip export bill could trigger World War 3",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX19PTVVGaHFrcmxhWHB5UFA1bFp1U25kR2EtLUdKaU1jMmsyeVQ4WDQtOS1kb2s2NjVIUU9yQUxNTGw4aWM4a1dIZ1JQbHpvSDFXelVoMDRsa3YxQ04tcUwwV1Fja1FBQWJfWXBjVEZzQlJNVEtab0gwOWdFMXRzSGtOSEtacWtlS0RfV2hvM0Y3QUdTX3kxS1VJS2pXcURtc1lOcWJWbUhxUdIBrwFBVV95cUxOZXBnVTROeHNJdkRuMmk1c25ZN2lBOTZWQy1Ba1NJTHBjR3owWGhGSHJMVUdRT0hTbXNiWXRzLVVTU1ZLUUVUTlk3YnlvTnJtaVR2Z2lkT1BXdHUteVM2LUJ3V05jcnVyQ0tIb0ZBWDFQOFMzZElpM1dqSEtobWxmTXBNLWRfU3JhQnAxRnZvVlk1ekRlcnVpOENVTHppWHVTWHlNdW9YcldnbkM4cGk0?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "US markets today: Why Nvidia, AMD, Intel and other AI chip stocks will remain in focus amid AI-related cyberattacks buzz",
+          "tr": "Borsa piyasalarında Nvidia, AMD ve Intel gibi AI çip hisseleri siber saldırı haberlerine rağmen ilgi odağı olmayı sürdürüyor. Teknoloji hisselerinin seyri yatırımcılar için önem taşıyor.",
+          "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQUHlWODBWeUdVXzZFSms2Q0RTQkNWeV9pZUs0Z0NyX3l1ZFlUVUJ1VWl5X3QtREQ1cHNPdUZtYmdjd1kxNWhIQ1loU0lmVWJDajJScGdoa1VsTC0ydmZESHcwa3lqdy1WQkFnRXlKZFJfZzljMXhyRTZoMmI2c0FHOTQtNEpfLUNRWnFPVHBweTRQRGJXZ0ZjbWpuVDFsUldac05VNWNsb3BWOHpqMnZHVFJmeTZrbEEtNVRPYWotOGdRbVV6cWdKamxzNVVpVVd3Qi1SUUlhVUFKT1o1MUtYOGI5VVMyekVieVVtZHJWT3FKcTZuTlNEN1Z6alFUNnhCSDI5VDhJZzRBWVZoS0laMXlEZWRBZ9IBmwJBVV95cUxNSWRMb2FUazZINWRFSFN1aWF5cEFiQUQ1RUJLQlFfRTViYUFBS1BQUU5uaG40TWlEeTdtTXpaRHltX0RET1FyeDAtS0VWSkRrclZtMFNBaWNpeFJjNDVhdzkyemVuS2FxSTBVQ0ZBZkhpV2NleE1JNERqUnU1TDYyeUlfRGlQZnNTdmxGemZsVmI1OE4xWUJPc0t5WVYtYkswQ242a3J1TEZvaU92LXBNd3FIXzhSbDFfUGdwSWFnT2E0YVJacHNvelY1NzQ1Q202UHNxZmpvc2xnanc5dWRBeTJVTnhON1M4VDRVSk5xTlJHS2FpWWxtZWpxVWxCSXR3cHc5a3NPWUd1dWI5azF3empqajdCZjdTQmlJ?oc=5",
+          "source": "Livemint",
+          "published": "2026-12-28T03:12:38+00:00",
+          "topic": "chips",
+          "coverage": 1,
+          "score": 11,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "Markets & Big Tech",
+      "color": "#16a34a",
+      "stories": [
+        {
+          "title": "META TECH VENTURES LTD. Stock/Share price , NSE/BSE Forecast News and Live Quotes",
+          "tr": "Meta Tech Ventures hisse fiyatı ve borsa tahminleri canlı verilerle takip ediliyor. Finansal piyasalardaki teknoloji yatırımları yatırımcılar tarafından izleniyor.",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNTZVU3VLQ09QekpVV0dERHdNNUlBaW5keHEyZk9xVGRTREhneWthYVEtdXBEbXNsQTZ5dF8wMnd3YlJaRFVnYVdKbTdrak84RFpnaTM2Wl9LNm9NcnRqSi01YVJvd0UxbHRULXdrZ0N6MTlmaW9GYVp0ZTFGTF82b256QWFVRDB6Nk81MGhIMGJZdw?oc=5",
+          "source": "Equitymaster",
+          "published": "2026-12-27T17:21:07+00:00",
+          "topic": "markets",
+          "coverage": 1,
+          "score": 5,
+          "related": []
+        },
+        {
+          "title": "Nasdaq 100 Forecast: Can the Rally Continue?",
+          "tr": "Nasdaq 100 endeksindeki yükselişin devam edip etmeyeceğine dair analizler sunuluyor. Piyasaların seyri teknoloji yatırımlarını etkiliyor.",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWkNrakluOWg2UnhweHljSlN0ZTFTcnh2b2hrVkE1OF9maUo1elNuRlFKdWxVTnlaZ3RCTzd4d19kU0FEWVE4WEQxb2Z1NHFaX05KaUppRGJXYzRYM0kyVndvbDN2YlB5UGFKdkg0WVZndGN3VHdrTmRkNkFtT1VsME13VDBjb01Zc1JLTUVSMFd0Uksz?oc=5",
+          "source": "www.stonex",
+          "published": "2026-12-27T17:16:03+00:00",
+          "topic": "markets",
+          "coverage": 1,
+          "score": 4,
+          "related": []
+        },
+        {
+          "title": "Apple leads big tech stocks as NVIDIA falls 23.6%",
+          "tr": "Nvidia hisseleri %23,6 düşerken Apple büyük teknoloji hisselerine liderlik ediyor. Şirketlerin borsa performanslarındaki ayrışma dikkat çekiyor.",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX1VnaDNmNG1MNzdMNy1WMGpIRWF6VDNYckZmbXVOQUtxdnlQRmtvWWJXTEF2NE9DNmtfdDUybnFfbndyU05oQkc4VTlPenNnbkluYlI5blFOYXBaZERFaVN5VFRVQmZtVXRMc2ZzYXk4YmlrWjM0eGY4OVZxaVRTaHZkTC1rc3F5OS1id0NPVU5vLVlGZTVUZ2lTdw?oc=5",
+          "source": "NewsBytes",
+          "published": "2026-12-27T05:00:32+00:00",
+          "topic": "markets",
+          "coverage": 1,
+          "score": 4,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "software",
+      "name": "Software & Developers",
+      "color": "#2563eb",
+      "stories": [
+        {
+          "title": "PocketNT brings Windows 11 apps to Android phones, including x64 software for Intel and AMD processors",
+          "tr": "PocketNT, x64 mimarili Intel ve AMD yazılımları dahil Windows 11 uygulamalarını Android telefonlarda çalıştırabiliyor. Bu yenilik mobil cihazların kullanım alanını genişletiyor.",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWDBWb2RYMHhXNG90WDdYWEVHbmI3SWZNZU1qUnhSeUt2cjBqRDhhd0JnRVVlNktuVG9oVFZUb0tCWDhOTDRiVmpZR0Q5WXhRVl9xS1VrTF8xUndzN0FjQU01NU1oa0U1NE8wQXhTS29FZXpPdXVJYzh2U3NSOWN6YUphRFFkUFIzVlJhRVltMWpZQmpPcHdnUU5mcTgwc0plU21JeVktMUlDcTlEV3hjUUIxZm84T0xMaGpDbmxB?oc=5",
+          "source": "KarloBag.eu",
+          "published": "2026-12-27T14:29:53+00:00",
+          "topic": "software",
+          "coverage": 1,
+          "score": 9,
+          "related": []
+        },
+        {
+          "title": "Rust vs Zig: Which Programming Language Should Developers Learn?",
+          "tr": "Yazılım dünyasında Rust ve Zig programlama dillerinin karşılaştırması öne çıkıyor. Geliştiricilerin hangi dili öğrenmesi gerektiği sistem programlama açısından önem taşıyor.",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQWVlCT3RTb0cwV2JjcU1Kd0Fqd0FGZjVYRkJ1bkR4SThPMmZ2VXRzemxFVDYzS3NVVzFISzZuN2ViVS1FTDY3N2V1bGxuQmR2SS1ZVTg3UjlfNGhwRkNsN3VJS3RRMVd2c3p0ZklWb3dIZ0FjaE53MlpNcWVKYTdJa3MycWJQNnp4ZmdHMnktbi1pb2s1WV9mRWVHMXFKNG9SeDR5M2FTMUJPQnhiN3pzRVRTUWhGajJ0d3NwUTE0RXYxcXZpRzJscXhLVTd2R3hNSGdBNUxnZzhpYkEwSVhiTW56RFdPQzhueU5uMw?oc=5",
+          "source": "Dailyhunt",
+          "published": "2026-12-27T11:12:40+00:00",
+          "topic": "software",
+          "coverage": 1,
+          "score": 9,
+          "related": []
+        },
+        {
+          "title": "Terence Eden attends Thames funeral for coding and lost developer futures",
+          "tr": "Terence Eden, Thames Nehri'nde kaybolan geliştirici geleceği ve kodlama için sembolik bir cenaze törenine katıldı. Yazılım sektöründeki değişimler ve kaygılar vurgulanıyor.",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTFdHUTkwTnBIblkwUkFqRF9nSkN4TUx5Sm9TYjRZSXA1eENYRGtFRTVGY280WjhNVVc0cDMwQUJubFdVbFZrVWVsWTdROEdMVzJVRTc5SGRqSGFLcmhaa01HVzBPd2h4MzM1UGl0Q1ZqMXB5dFJ0U0lXZlZFMHlSNUF6Zmd6Xy1ubW5vYk5SRnN5SmppVFE1d2VhbDdrMzBvblRVVA?oc=5",
+          "source": "news.lavx.hu",
+          "published": "2026-12-28T00:31:20+00:00",
+          "topic": "software",
+          "coverage": 1,
+          "score": 8,
+          "related": []
+        },
+        {
+          "title": "Microsoft rebuilt the Windows 11 Photos Gallery largely with AI coding agents",
+          "tr": "Microsoft, Windows 11 Fotoğraflar uygulamasını büyük oranda AI kodlama ajanları kullanarak yeniden geliştirdi. Bu durum yazılım üretim süreçlerindeki dönüşümü gösteriyor.",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOWl5dTJiZEVOY0pWand4RkxHSXlOa0Z4di1oc0V3Mk1oSE42eFdBSU41NXJBTUFNbmoxaEthc1A0aGM2Y0ItcGVIaEVuM0JXX3RJN3lBdm95X2xkdlJYd1Jsb1VrTnVmc0hsMzJpLW15ODdsTmtQSU1ma3NYYlpOLUJ4WFlMbS02T2pGemhsNmoweGFUakFwdlVRZnBGeWN4NjJpb1BTTQ?oc=5",
+          "source": "Arageek",
+          "published": "2026-12-27T14:24:53+00:00",
+          "topic": "software",
+          "coverage": 1,
+          "score": 8,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "name": "Security",
+      "color": "#dc2626",
+      "stories": [
+        {
+          "title": "The Biggest Threat From A.I. May Be to the Infrastructure of Daily Life",
+          "summary": "It’s never been easier for A.I.-enabled hackers to attack the daily infrastructure we take for granted.",
+          "tr": "Yapay zeka destekli korsanların günlük altyapılara saldırma riski giderek büyüyor. Yapay zekanın en büyük tehdidinin kritik altyapılara olabileceği belirtiliyor.",
+          "url": "https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html",
+          "source": "The New York Times",
+          "published": "2026-12-27T16:40:22+00:00",
+          "topic": "security",
+          "coverage": 1,
+          "score": 6,
+          "related": []
+        },
+        {
+          "title": "AI Finds 80,000 Security Vulnerabilities in Two Months, Only 25% Patched",
+          "tr": "Yapay zeka iki ayda 80.000 güvenlik açığı tespit etti ancak bunların sadece %25'i kapatıldı. Yazılım güvenliğinde yamalama hızının yetersiz kaldığı görülüyor.",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAweWx6U3o2bnY2YVZoMFJNaDM1V2JZc2o1YVdBY1dNOUtaTDIwRlBvUGJPX0dNeklfRWRsQlc2M3JUaC1acEFKZDNvUlJSYktLUXpkNFJ3?oc=5",
+          "source": "뉴스1",
+          "published": "2026-12-27T21:16:50+00:00",
+          "topic": "security",
+          "coverage": 1,
+          "score": 5,
+          "related": []
+        },
+        {
+          "title": "Vodafone cyber attack: Thousands of UK customers affected, here’s what you need to know",
+          "tr": "Vodafone'a düzenlenen siber saldırı İngiltere'deki binlerce müşteriyi etkiledi. Kurumsal siber güvenlik ihlalleri veri gizliliği açısından risk oluşturuyor.",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZVE1RTJIbDRaZ1N5MTBsT2pPZTNoV09ySWVEU1JyRkpBNEs0V21TTWF4TDdCaWNMQWk2OUEwTTJWMEJ2QkVFbXQwTnc2c3N5VTRzaUNpSk9xM1hhV1pscm45OGNqem9aVWItMWxMd2hCMmYxOXVDeUd2U1hiN0x1X1JiUVlyMl8tMzl4N2JXbDF4cmJCNnpScXY5QzAyUXdhRE9LSnRkbVFhTTRKRmttVDZJd1dBeHlGdFRTeFl1Nl8wbGJJRzdkV2pCQdIB0AFBVV95cUxQRHFZSVBfZEZWZmdja3ExSFV3cXdaZGUtYy1naUVhWTZLeEhPVE9mQVpmZlktcVh4TmdOcWpXMXNmZmhvaS15TDlfNWhOekdSeUtvTGduYmYxbHNHRHVGdE9RcVI2U21EVE1oajBwcWZveWtlZENicUU0OW9aYUZPa1gtQVEtUTNndTdEUWZNSGF2MVVDQjgwREljMTUtRUpJZHBDRzNFekFKa1pXNDgxbEx0a2h2U0hHWmU2bzNFaTRDalptdHFqMzVmRnY2UDlM?oc=5",
+          "source": "The Apple Post",
+          "published": "2026-12-27T18:08:17+00:00",
+          "topic": "security",
+          "coverage": 1,
+          "score": 4,
+          "related": []
+        },
+        {
+          "title": "Apple warns iPhone users of security flaw exploited in ‘sophisticated attack’: What to know",
+          "tr": "Apple, iPhone kullanıcılarını aktif olarak kullanılan gelişmiş bir güvenlik açığına karşı uyardı. Kullanıcıların cihazlarını güncellemeleri kritik önem taşıyor.",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYnVuQ1ZRTm13dVd2akJkVFh6alRyUmhtY2cxMFRWdkl4WlV3dmpzc280dC1RQ0VfNXVXMTNDaGRxMWZlUHJIZkxWQTNNSnItWTMzZU83cjZYd3JvcXFJM3liYmpQNmc4NzViU3ljZmRNVFRKZFJoalIyVkxrMWQtUkNudWJtemxQQzZwZzRNVExUNnVYZk5zaWxneng0UVVtNXBrc3V2WUo1T083ZWlpLTFJYkdaU3U4cTBvVXBSYTVudktCSTRBSkRJcmVZdHFoUWdOT0M5NHhodC0y0gHjAUFVX3lxTE1nV1dTOTUwZm83MXd2YmhPdERaWmhVeDNQSmRQWngwdS1VWUlCUlVLS21HNzg2Wm04S0E1R2cyZDlCYVhkZURuS0JSUUlYSVV2TVpxczJ1QVpCeHk0SXJPa2FmRjNDS1Q3WXhUSjd0WjVaUzZBb21oZVRJay1OeVpGbGxfSEhxNmZPbzhYZ3R3X2ZXV3NaQU5wN3VGYW1JS2hjcDR1QUxGN1Q2WHcwY2tzZlp6YXgzQS0tclNmM0gxd3pOZUhFT0N0emdlSE1oOUtwWmNuTVNJUWQ5SldLV0xvdzlR?oc=5",
+          "source": "The Indian Express",
+          "published": "2026-12-27T04:28:00+00:00",
+          "topic": "security",
+          "coverage": 1,
+          "score": 4,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "policy",
+      "name": "Regulation & Policy",
+      "color": "#d97706",
+      "stories": [
+        {
+          "title": "Cerebras Lawsuit Highlights a $36 Billion AI Accounting Risk for Big Tech",
+          "tr": "Cerebras davası, büyük teknoloji şirketleri için 36 milyar dolarlık yapay zeka muhasebe riskine dikkat çekiyor. Şirketlerin AI harcamalarındaki finansal şeffaflığı sorgulanıyor.",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBGUDJNNmxYa0NIR1h3WFVNRVAxV0VRVXB6cWltaUZwRUg0dVEtb3dQQzQzN1AwSjIwM3hQU25TN3JfU3Z0b21YX0FhRl9CMzJaRlo1eHZTZ2FvWm5sRUxrOEloTVlxZWFyd1c0?oc=5",
+          "source": "BeInCrypto",
+          "published": "2026-12-27T21:53:18+00:00",
+          "topic": "policy",
+          "coverage": 1,
+          "score": 4,
+          "related": []
+        },
+        {
+          "title": "Meta Spends Over $100 Million a Year on News Licensing, Court Filing Reveals $15.59 Million Deal",
+          "tr": "Meta'nın haber lisanslaması için yılda 100 milyon dolardan fazla harcadığı ortaya çıktı. Medya ve teknoloji devleri arasındaki içerik anlaşmaları önemini koruyor.",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE90QWdqMUgxemtEdGxzTlo1YWZ6S1JPUUVjUExNN3MzSHp5S05BdHVoNlFpa0ptYlZkVktsMFdBSTRmZXdxUE1kcm5zNG9XSGFzMnVDenBVQlFFbnJFMWhXVkpTMlo5aWpqeDZoY0hoNGRFWmItYnhLUHVBWQ?oc=5",
+          "source": "VOCO News",
+          "published": "2026-12-27T06:43:56+00:00",
+          "topic": "policy",
+          "coverage": 1,
+          "score": 3,
+          "related": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "scrutiny",
+      "partOfSpeech": "noun",
+      "meaningEn": "critical observation or examination",
+      "meaningTr": "inceleme, denetim",
+      "example": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+      "storyUrl": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "word": "recurring",
+      "partOfSpeech": "adjective",
+      "meaningEn": "occurring repeatedly or periodically",
+      "meaningTr": "tekrarlayan, düzenli",
+      "example": "Jensen Huang eyes massive recurring revenue while rivaling top customers",
+      "storyUrl": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNUGp2R0tST1BlOXg3YWQzVkc2b3JSY2JKQ3ZPaXY5ZEhXMDFEZjIyRllDWWVmVGtFTWtuVUpuQzB0c3l2cGJ6bHZBQkRoUnRRS29XT3lDLTJ5enc1MnJ1LUl4YlZMNVczbjI5Y0dRUml2MnBSNHZNalN3cEN6SGtBUmpydk1lWWR3N18tWHlYZmxlbEp6TkpCRHA1Nm83OVVsbklieHo5cm1GTDdEaF9fZG91eXVMdlNlcWdvTlVndGk5QVhESXdLeURaY3R2NFU3MUR4akMzazc0ak5LSUJYV0tPTEFfeHhaREdadTZaV04tUmlweDFsaWpDUHNfMEZ3N0F3U0xxenJsZDRsU1piSHh5RXR3MXRnRWtoR1lSMkpKUzZqYjdraG9mbXEwSTNqOU9MNmM5UElseTBTVHN1X2NnX2V4dE9idElpSktfU2xuRXFQdURpbjh0VTQ4T3g5?oc=5"
+    },
+    {
+      "word": "backlash",
+      "partOfSpeech": "noun",
+      "meaningEn": "a strong negative reaction by a large number of people",
+      "meaningTr": "tepki, misilleme",
+      "example": "amid a global backlash against the US company’s decision to restrict AI research using Claude.",
+      "storyUrl": "https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models"
+    },
+    {
+      "word": "fraught",
+      "partOfSpeech": "adjective",
+      "meaningEn": "causing anxiety or stress; full of difficulties",
+      "meaningTr": "stresli, sıkıntılı, riskli",
+      "example": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "storyUrl": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+    },
+    {
+      "word": "vulnerabilities",
+      "partOfSpeech": "noun",
+      "meaningEn": "weaknesses in a system that can be exploited",
+      "meaningTr": "güvenlik açıkları, zafiyetler",
+      "example": "AI Finds 80,000 Security Vulnerabilities in Two Months, Only 25% Patched",
+      "storyUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAweWx6U3o2bnY2YVZoMFJNaDM1V2JZc2o1YVdBY1dNOUtaTDIwRlBvUGJPX0dNeklfRWRsQlc2M3JUaC1acEFKZDNvUlJSYktLUXpkNFJ3?oc=5"
+    }
+  ]
+}
