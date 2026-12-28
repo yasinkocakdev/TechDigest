@@ -187,13 +187,13 @@
       },
       "System.Security.Cryptography.Pkcs": {
         "type": "Transitive",
-        "resolved": "10.0.15",
-        "contentHash": "4jEv/lXDuQkh60lPU3hlwASErXdv1ZMKmsxVuBfZWiVKT5Q2QGo58kTa6rN519+PU+m4Hsj1m3yT8fN+Xw0XZw=="
+        "resolved": "10.0.16",
+        "contentHash": "gRnExUQuTqqhqKjmluyrH+oALicoAA+2wXWgT4zEIwOdLkNdcZwnUh4nEjyNh1HjhFEQLDwA2fCibQaNbMPKag=="
       },
       "System.ServiceModel.Syndication": {
         "type": "Transitive",
-        "resolved": "10.0.15",
-        "contentHash": "c/oWeAKTzetzeckEvakpkfwj7IRx7LAK4/TwldczjP9iEJUafLYpkdc+0nlMKS9lFSkOn9ZV+MFXrvdvLwxWyA=="
+        "resolved": "10.0.16",
+        "contentHash": "9P0QnqPinnXy9tFToBvntYQhQhq2k/xUVw97kfo1uBrHqsVckGX9Z+3x6YG1tTx02uciT6o1QYA3aosMM3p3cg=="
       },
       "xunit.abstractions": {
         "type": "Transitive",
@@ -240,8 +240,8 @@
         "dependencies": {
           "MailKit": "[4.18.2, )",
           "Microsoft.Extensions.Logging.Console": "[10.0.16, )",
-          "System.Security.Cryptography.Pkcs": "[10.0.15, )",
-          "System.ServiceModel.Syndication": "[10.0.15, )"
+          "System.Security.Cryptography.Pkcs": "[10.0.16, )",
+          "System.ServiceModel.Syndication": "[10.0.16, )"
         }
       }
     }
