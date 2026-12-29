@@ -1,0 +1,492 @@
+{
+  "version": 1,
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T04:01:19.2396007+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "stats": {
+    "fetched": 194,
+    "stories": 19,
+    "sources": 45,
+    "feeds": 11,
+    "feedsFailed": 3
+  },
+  "headline": {
+    "title": "Anthropic broke down how much device data it collected in its controversial test",
+    "tr": "Anthropic, tartışmalı bir test sırasında ne kadar cihaz verisi topladığını açıkladı. Bu durum, veri gizliliği konusundaki endişeler açısından önem taşımaktadır.",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTENIOVVCTWc0Qmg5ZUV1eURFMGhJc09MX0o5aW95bU1NdVJmZ3FYbFhpaGlpSWFVR0VVNVF5OWFiLUhWcHhVVkNheTlILW9saGY2YnRzV3JTeDJkX3RNRkx1amlBWk5TbW8wTlg4dE9ETW5FNlhfdFI4S1lKVEV2MTN1Y3BiRDRZRnBhNlBkbFg1UmhQZmQ2cnUyMVdlWXY3Y3piS1dOdlNpb2JH?oc=5",
+    "source": "Business Insider",
+    "published": "2026-12-29T02:47:00+00:00",
+    "topic": "ai",
+    "coverage": 18,
+    "score": 27.7,
+    "related": [
+      {
+        "source": "The Information",
+        "title": "Anthropic Desktop App Collected User Data In Test To Prevent Claude Reselling",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSzhxdUN0TlRndDlvemtES2RYYlZ3MjVhbF9HLTBDVXpuZEpvV0VONjRiajFub0YwdVlfNlQyWEhDc1RPV0NLeWhtdm5DbDhzcE1tcUJVUThJeGxRYXNpLXJETU5fdDRuY2RmTUNOUTdzRUdVSXIwRDB0RGxmRV9oSV9hVnhvQVBrOVFoTkphX2RPdW9iRGtwQng0V29pR19YZEQ0RUViWFJJMnN4N0FqZWp3?oc=5"
+      },
+      {
+        "source": "SiliconANGLE",
+        "title": "Anthropic removes Claude Desktop module that collected user device data",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTlpHWlQxVEpKNnpkRWpjT3Rod3Vsd0pwZ3JaSE9kQk9TNEdjT3pxZHdMLWMyVVRoUGNZNFpJUzF4dG1tQnBEWHR0bDVKeFZkaU1EeS1oa1BIY1RrTFVWNGZXcHg2N0ptRmZiYi12SVY1WjRVVDU1SjR0bm1CV0NxdDRBMXp6TzVRRDZpZVRlNlNJQ1Jfa3k3WlNWOUp3UHhfeGs2WTQwbkF0Nmx6?oc=5"
+      },
+      {
+        "source": "Decrypt",
+        "title": "Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcmJSR2pab0tiNm5hNUU2ZUNCRTRhRHJNc1dOdXFNVU11TVJFU0NGNFZ1WGJOQlZmb1ljWXdkNk1qTHg5cjRkZkU2QXRTS1Q3M0NOUVVMMEt1bWZBSXRHYTNsTUhqeDQ2Y0N4NWl5eloyTkNZaWR0Z2N0bjNEYXdYZWhRVQ?oc=5"
+      },
+      {
+        "source": "Gizmodo",
+        "title": "Anthropic Removes a Module Accused of Being 'Spyware' From Claude Desktop",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNU2M5RE5ZblhrS0FHekRLYjhvUEo5TlV1WUpsamMwT01OU21GaDFjd21PeHVvYkJsd1hGdkpTSWgycnJzLW1oSGd3aUludEtJLWxxWm5KbFU0VlI0WUdVN1A4WmN4VXItTzBOWG9HUHk1OW5ZWmxhSERMTExNdWw0TmJJM3V6cTREckZ5enotRzVnc2JWckpzLVlsMkNtR0pRUmR1d1hB?oc=5"
+      },
+      {
+        "source": "Anadolu Ajansı",
+        "title": "Anthropic admits to collecting extensive user data through Claude desktop app",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRmxIb0VoOUt3aHIxOXNjVHhDQ3FRbDVJMDFlYTlWRU05NVdsYWlCdGJMWHZOQzRQaTNPR1ZoSUMwR2ZzMklVSDFfQnlGRUh5WEQxSV9XQm5sUDhkc3prYTMxM1lKQXNsNWdlMU10c0hZZ3RiZDhQTmlwbEo3TmluSHNFdTU2RzY4UFlKWTZxVXdPYVdrNFl1eWJwMENBU214QTJmS0hTdHQzUnZCR3NLTEpR?oc=5"
+      },
+      {
+        "source": "Investing",
+        "title": "Anthropic pulls hidden scanner from Claude Desktop after critics call it ’spyware’",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQb01NdDZubVZBcF9fSS1PV3M1ODVwbFp3LW05MHlHSmQ0ZkRuWW80TVl3UTd2czlBejhPVEJ1NGNmdC04WjVaY0hJa19ud3Y3ejVucUFuWjhFeF9GMDRhcmU2WEZYeWZ3OVB0S1pocVg3Qk5ORU14dkdGblhjelZPYjBaUURHS3hFYTJxSXBSOWs4RmVOZ3FYR3dtSEpONU9LTUp5bVhITGJkaHVrb2FZRVJ1ZmhHMnBTQ2tmLW1DQ1lTTWlMVEtDVVgtX09lZzFCVnhj?oc=5"
+      },
+      {
+        "source": "Tom's Hardware",
+        "title": "Anthropic disables hidden Claude Desktop device-inspection test following 'spyware' accusations — 'Umber Finch' component could tally keypresses, check open ports, and scan hardware to detect misuse",
+        "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxQQkF0V1ZxTFJFZjVTVUx4LTJhRmItWVdrZ3BmRERvajViV1JCeHBRR1hNZGhlQjQ5VUpheE8zZjVlNVh0VW82OGh4aXBaQmRZT2tDaFJRRTVoVUYxb0w0TjVZVExBaUItUUEwbXVGdFYzc2tRWm9hMkI2eW9PZVQ2cGhldU5JMlM1VWxJWUUwdDN4SE1OOFN3T3JCZEJ0ZzhDemx0YkVraWZkSzdwcjlOR1FVNjJxeS1ndVhYS2RtVUVxRlpWejZZSElUVXh6anpvV1lpU0c3QW5IN212OS1ZNzNOU3VxMnZtRXRnMmtBWDRDMl9meFNuZE0xeDJMQ0dyMzkzSnZ3N0xlb1F2WEcxekwyTXBEOVc5cWxneWRxYnJJUGFRZk95dDYyUGdyenVSSGN1RVB3T0MteDNlVDBNYUxrYUN6MlRLN1FPZ3I3SjdBRXY0amZ4dUpObC1WZl9PZWdjREhTNV9IalUzS1BCYXZPdw?oc=5"
+      },
+      {
+        "source": "Interesting Engineering",
+        "title": "Anthropic removes hidden Claude Desktop module after privacy backlash over device checks",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPM2EyQ0x4WVotZ1dNWWgzOVo2Nm9JMnZwWXppZU83emw3T01RYjJUTlJVSXFtMlFfT0paalhTb0hSbllaX2FvUXFpS01MT0dRS3pjVzdGU1JhUVVxcE1hTElsd1ozZUZhZVlnRE9kMWFJUnd2TDhXN2t3QlRFXzRPYXR6S1psMUJQMUR0UURWcXVOTVp2S2MxMXRPMzI4WXlldDk5RjhydXdILWxWTFdZ?oc=5"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "ai",
+      "name": "AI Companies & Models",
+      "color": "#7c3aed",
+      "stories": [
+        {
+          "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
+          "tr": "Mahkeme belgelerine göre, eski OpenAI ve Anthropic araştırmacıları güvenlik standartlarının düşürüldüğünü detaylandırdı. Bu gelişme, yapay zeka güvenliği tartışmalarını alevlendiriyor.",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdGEtejJNeHlDd2I2clJMakdCaHlLWFFtdW95UnNzR1pEelU0cUYwbWZqUHJLZ3pGWUpnNWRBTTlIS1ZRZ1UzVVlZeENWWFhzM1E1TVU3dlE3Y05mdUN6ZHgzeXRSXzVaOVdHc2tUNEw0bW9sXzJXYkppOHU1TjF5R0UyVWZ2RkQ1OWtwQno0dDd4ZXRiVmE5Rjk0NlB0UnNJRTU5VlI3a1JOMEpCdUw4OTE4bzJyR09YbWpLd0VDT01jLXYwM1E1UjBkaw?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-28T20:49:47+00:00",
+          "topic": "ai",
+          "coverage": 6,
+          "score": 22.3,
+          "related": [
+            {
+              "source": "Michigan Lawyers Weekly",
+              "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
+              "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQLUdsdGJVWlZzejBwbFBwOG1WTy1tYjdyaTg3TmpFZjhuQVBTSU1mUTE0aVMyT05YaXl0cHdrRlBkQm9EVzM2NzhKbmpaMDJvczhPZUNTNEZ4eTdyVV9Fb2wwUUpqUmFEdDJCN0hWWW5IVjc2X1hWc0FNbkZPRW1sajJ6TkI2bUhzOWtDbTBFMDh2RHZQVW5wZGhYSUpVSGF6aEM0elF5VEZ2dFh2dW5JU1RZeHIwZU5mdnBBVGtCQm5qV1FmX2FiMkVWbG15X1FfS2ZCSWRFZHo?oc=5"
+            },
+            {
+              "source": "Charlotte Observer",
+              "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
+              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE14RDFzVmx6Y1hJc1NidDk1bnFfVnJXRXQxdm1YRGJTVmx5ekJmVm52S0o5RDQxeE9GVjhnLTRDWjRvTWxJMTVXVW1ncDJKV1ZIbjFaMTFMT29TNkFkYzRJY3FPQWlUbmcxZ1RyU2pRemhfMWtDSUJzMQ?oc=5"
+            },
+            {
+              "source": "Investing",
+              "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show By Reuters",
+              "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPLVFwbDdkUy0wSkdXOGNFQk1DQjM1S0ZnQUtiNXpGVnFtdkd5cHM0Q2FPRTNyR28ydDM2c0NrYUZPV3ZaU3E1R2g4d0xCZ2hucm9EdzJreWFudk03eXZXTXVZczNrelJqbHluSjBHUkptNEFGNDlJTURFSGZyTTVTdXk1U1c3R01XNF85cDVXTzZvM2tDckNibktuOTNEZWMwTUZqU0tiWWRFQnVtZGhVcmdTSnFfY0p5c2lOc1pZeHJaMUtHeFh2OTJyc2NGYS00VDZzelJkeVJYM2JEdTJCR01VcHZVblE?oc=5"
+            },
+            {
+              "source": "Law Commentary",
+              "title": "Former OpenAI and Anthropic Researchers Say Companies Weakened Safety Reviews Before Launches",
+              "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOM2Rhei1WQnlwdzRLbXV5c1dfVUlJUENhczJJNGoyZHNEYV91OXp1b3RrcS1wYXFpS0FkTDhVQndBcTR3dExDSjFtNXlfZGZkeFlITVlZTTFUWlVsdnk0TnpoeDF4RWhwcTgtaUpfN3YtTjZ1Z1lCZ0J6U3dWNTZGeWx4RGl3WVdwX05NOXpB?oc=5"
+            },
+            {
+              "source": "shattered.io",
+              "title": "7 Researchers Say OpenAI, Anthropic Lowered Safety Bar",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS2diR1hzRVVmaWtQanJHWWFjVWwzcmJuVHhTSE81YkVhOExkV2c2QXVjQlIyYUF2TDR1LTl6R1R3RVlFclB0TERMeU9BX3FLV3Y5cGhPV0RueDN0aTNXRHdzeDVtVXBUVldMMDJMbDhTVlJoaXY0bXl2Mnl2ZU44THJCV0pLWGt1aUNETWp1SzJfcW0tNU1WekxnWmluX2hVUnpINFoyVQ?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Stalled growth and soaring costs reportedly threaten OpenAI’s $1T IPO plan",
+          "tr": "Büyümenin durması ve artan maliyetler, OpenAI'nin 1 trilyon dolarlık halka arz planını tehdit ediyor. Bu durum şirketin finansal geleceği hakkında soru işaretleri yaratıyor.",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQk9CTmdtOUlvUjBuRXJlMm5rZGtIeEFjTTdjNGMwa1dUNERCSTJaVE9rcmNYUzhweXdIaklCbHY4S2ptMTlqNjRsUE1WMnBtT3ZaNHo0YWE4OWNUOWFGSGFGenNrVzV1cHRmTDItNGVWWW1jc1c3dnN4Nnk1a3FidklQUjYxWlpGT053ei1VTW5XbTZDYzg1dS1FanlNeGV0dXlqd1VfVmZQRkQ0Vnc?oc=5",
+          "source": "SiliconANGLE",
+          "published": "2026-12-29T03:32:00+00:00",
+          "topic": "ai",
+          "coverage": 7,
+          "score": 17.2,
+          "related": [
+            {
+              "source": "Coinpaper",
+              "title": "OpenAI Reportedly Targets 2027 IPO After Missing Internal Growth Targets",
+              "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSF94RUJDZXJtU19hTU9xVVVzRlNNX0Rvck9QM3dmTUhycWRHZnJhQ3JmRElvN2ludkY4X0RfWWdLZS1Ib2VaTFM5b2pxR3Y2bnRCT2c0bVAyYlh2OWZ5d3o3UmhORUw3TF9pamJ6TEIxdVJDbDNsY3VfeGlJY19td2EyeFljYUlZSG16dk9WOUlKcDFIcWdtaWNpX1NJQmZvcDhv?oc=5"
+            },
+            {
+              "source": "PYMNTS",
+              "title": "OpenAI Focuses on Revenue After Missing Internal Targets",
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbThWVGd3YnJTWlZkM3l6NjVPcjRmak9ZY1V6Qld2cXZwOUg4cE9yZ0RRaHBHZTJJTEMxeENEZW9Bci1iQ0wyZ2RWMTN5VjlaTHlUN2FyNWR6eTJyNmw5b0ZnSkxFU2pCNEFKZEdjaXItWVM2NHRYUDNyYWIwUFpEekFOeFA5Q0ZZcGlOdGdnSWFjUmxNNGhsX1VjMFp2YmRYaERwQWY3VDJ4cUcweVM3dA?oc=5"
+            },
+            {
+              "source": "Yahoo Finance",
+              "title": "CRWV, NBIS, ORCL: OpenAI Suppliers Plunge Premarket As AI Lab Reportedly Misses Internal Q4 Target",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMVlGQkVSTlF6b2RJNU9jdm5ESm5wdm4yN2pBMTc1aTFvSU03T25QeHlocVlkcFMtOFp1R0Z3Tkx4bTV4dFlVSlNvQUJwYy14ZmkzbHdyOWRZaTF6MERKWmNWcDBmNDV2S3FpbmxVV3gzQm5OSUtsT3pHbmh0ZE12ZDRkU0d1U19HeUxXVFZuNjBaZ0pnNUlpTEpLbEM?oc=5"
+            },
+            {
+              "source": "Gizmodo",
+              "title": "Investors Finally Start to Question if OpenAI Is Worth Its Trillion Dollar Valuation",
+              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSlFXeHR0SU1xdzZoaGk5MHJDbTBmMnNaSjZqRmZqd3NRR01kM1JMTTV1M2diZFpWRFRiNFpNeWR6Y0dKckFlVW8xVDBnR2xMZ201ajJwNVV4djRua0ljOTJYNERLNVdVY2Vfbml4TFBlMlBwVUFKOVZ6RTdrMEJqUnpxMEVfdkhzNUk5aDV6NmRHYzZpenJ5Ni1GcWwtYTlBUURZekYxLVRmWVpTYS03X05VSEdNUQ?oc=5"
+            },
+            {
+              "source": "Investor's Business Daily",
+              "title": "OpenAI Investors See 'Crunch Period' Ahead For Trillion-Dollar IPO Target: Report",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1wQ0MwQTI4U1RGNkZZWDNlRHFuY1NqWGk2UmMzeV9kbFZuZVRJRnFqYlBHMXFHUS1rVzZ6MWtZTTV0eEVrYUZqSThxNHNRWkdjc2FUaHNMTTR4SEF0ZS1UUHIxenFneTJscDR2M1ZvNk1wVlc0eDBMOEhMcXJmNU0?oc=5"
+            },
+            {
+              "source": "Dealroom",
+              "title": "OpenAI must prove revenue case to justify $1T+ IPO, investors say",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPanZoRGRBQjk5ODJYU183ZzR0bU5EYmw2MmgtQlNQTDJFdmM5NThuanVKWHUtSDFhWjJUdTk3RXpoQTJ1YWZwaU9CN2xRdlJjdGxzd0NULUN4Mm1yU2ZKWGtZdEVNZWpRX095UzdFZnp0d3ZSMVpnRGxQaVdvVUZyMFR6b2pjNDJyOEl3ZGZTMFRTaGxUYnpSZER5Q2w?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+          "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+          "tr": "Yatırımcılar ve yöneticiler, 2027 yılında rekabetçi kalmak isteyen yapay zeka girişimcileri için beş ders paylaştı. Bu rehber, gelecekteki stratejileri belirlemek adına kritik önemde.",
+          "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+          "source": "TechCrunch",
+          "published": "2026-12-28T20:33:01+00:00",
+          "topic": "ai",
+          "coverage": 2,
+          "score": 15,
+          "related": [
+            {
+              "source": "TechCrunch",
+              "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOE9SdlU0amFSNnA3ZDhRLV9vb2R0cFFBeTh3TWpsbUd2S2lYVktYQWZZQmN6Q3lSZEx6ZkJTYkZnVHJZVXhVMWZGZjJkVktpem5WNVlrdFE0MzdYVFBqSVpQakVlc1ZGaWwwMjBLQ18tNDFmQjJGUzlQLXFmUHdVSkRIQUdTck5vMWNjejRRSl9DZDRCVnF3bW1KWmpwaE5B?oc=5"
+            },
+            {
+              "source": "Emergent",
+              "title": "AI founders: 5 lessons on competing with OpenAI and Anthropic",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0wMm5CM0t3LUVMejZSd3FBRFVsRF91VGdhTW9KcGNmNjM4aUMtLWt1aUplYWhoeTVMQWVvc3VMS3drVTV0aFNMeEFZSGlaQjVzV0lJbjluZ1lFaDhtaHYzN192X2FwaUREdXU3OHlKQmhLNmd1LUJHRjVFU2FQUQ?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Anthropic under fire for hoovering up metadata on Claude users",
+          "tr": "Anthropic, Claude kullanıcılarının meta verilerini topladığı için eleştiri oylarının hedefi oldu. Bu durum kullanıcı gizliliği ihlali iddialarını gündeme getirdi.",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOR2w5ZFcxZENpekJYOTJtaC1NQkg1NG5MYzYtM3Zpb2NVVkJTaEZoMW9HcUFwdVhHdkVuNnJOblM2dWhmMmNXcjhxYk5WeEk3RnlTMTFsVnFxZ1ZKM01wenA0Vlk5TWpiSUE2NGk3Y2h5YWNvWWJkQ3h0UThZWjIweHlzZVE4SHZJa1B4bTRwc1NUc3FUZkNHLUE5WnVVWFN5QWJJcHQ2TTlvZTJDQmZjNzh1NjVQaHNPN1E?oc=5",
+          "source": "The Register",
+          "published": "2026-12-28T22:03:09+00:00",
+          "topic": "ai",
+          "coverage": 1,
+          "score": 10,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "chips",
+      "name": "Chips & US–China",
+      "color": "#0891b2",
+      "stories": [
+        {
+          "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+          "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" […]",
+          "tr": "Başkan Donald Trump, yapay zeka ihracat kontrolü yasa tasarısını imzalamayı reddetti ancak yasalaşmasına izin verecek. Bu karar, çip sevkiyatlarını doğrudan etkileyecek.",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+          "source": "The Verge",
+          "published": "2026-12-28T10:13:10-05:00",
+          "topic": "chips",
+          "coverage": 3,
+          "score": 12.3,
+          "related": [
+            {
+              "source": "CNBC",
+              "title": "Trump says he will let export control bill become law without his signature",
+              "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+            },
+            {
+              "source": "South China Morning Post",
+              "title": "Inside the new US chip bill: what it targets, how China might retaliate, and what’s next",
+              "url": "https://www.scmp.com/tech/tech-war/article/3379576/inside-new-us-chip-bill-what-it-targets-how-china-might-retaliate-and-whats-next"
+            }
+          ]
+        },
+        {
+          "title": "Year-in-review: milestones that defined China’s chip self-sufficiency drive in 2026",
+          "summary": "As 2026 nears its end, China’s semiconductor industry can look back on a year spent pivoting from survival to aggressive scaling, and from home-grown artificial intelligence accelerators to breakthroughs in memory and foundational manufacturing tools. Despite tightened Washington export controls, the country’s chipmakers leaned on state capital, mounted blockbuster stock listings and took advantage of surging domestic AI demand to localise critical links in the supply chain. Here’s a look at...",
+          "tr": "Çin'in yarı iletken endüstrisi 2026'da hayatta kalmadan ölçeklenmeye ve yerli çip üretim araçlarına odaklandı. Bu dönüşüm, ülkenin teknolojik bağımsızlığı için kritik bir kilometre taşıdır.",
+          "url": "https://www.scmp.com/tech/tech-war/article/3379553/year-review-milestones-defined-chinas-chip-self-sufficiency-drive-2026",
+          "source": "South China Morning Post",
+          "published": "2026-12-29T02:00:08+00:00",
+          "topic": "chips",
+          "coverage": 1,
+          "score": 11,
+          "related": []
+        },
+        {
+          "title": "Chip designer Alkaidsemi doubles on Hong Kong debut as Kunlun New Energy reverses gains",
+          "summary": "Hong Kong investors showed a strong appetite for semiconductor-related stocks on Tuesday as two mainland Chinese companies made their trading debuts, with shares of chip designer Alkaidsemi doubling from their offering price. Alkaidsemi, a fabless semiconductor designer, opened at HK$52.80, up 100 per cent from its offering price of HK$26.40. Meanwhile, lithium-ion battery electrolyte supplier Kunlun New Energy opened 1.8 per cent higher and briefly climbed to HK$9.50 before reversing course and...",
+          "tr": "Çinli çip tasarımcısı Alkaidsemi'nin Hong Kong borsasındaki ilk gününde hisseleri iki katına çıktı. Bu gelişme yarı iletken hisselerine olan güçlü talebi gösteriyor.",
+          "url": "https://www.scmp.com/business/markets/article/3379611/chip-designer-alkaidsemi-doubles-hong-kong-debut-kunlun-new-energy-reverses-gains",
+          "source": "South China Morning Post",
+          "published": "2026-12-29T02:29:20+00:00",
+          "topic": "chips",
+          "coverage": 1,
+          "score": 8,
+          "related": []
+        },
+        {
+          "title": "The US chip bill’s real danger for China? A little-known maintenance ban",
+          "summary": "While Washington’s latest chip legislation has drawn widespread attention for barring China from buying new lithography machines, a less-noticed provision targeting the maintenance of existing tools could pose a more immediate threat to Chinese foundries and global equipment makers. The servicing rules sit at the heart of the Match Act, a key pillar of the Export Controls Modernisation Act of 2026. The bill is set to take effect on January 2, with US President Donald Trump saying he would allow...",
+          "tr": "ABD'nin yeni çip tasarısındaki bakım yasağı, Çinli dökümhaneler için büyük bir tehdit oluşturuyor. Bu kısıtlama mevcut donanımların servis edilmesini engelliyor.",
+          "url": "https://www.scmp.com/tech/policy/article/3379577/us-chip-bills-real-danger-china-little-known-maintenance-ban",
+          "source": "South China Morning Post",
+          "published": "2026-12-28T13:30:06+00:00",
+          "topic": "chips",
+          "coverage": 1,
+          "score": 7,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "Markets & Big Tech",
+      "color": "#16a34a",
+      "stories": [
+        {
+          "title": "Wu Qing’s 2027 challenge: keeping China stocks afloat after state rescue",
+          "summary": "China’s stock market chief confronts a tough year in 2027 as sustaining equities and restoring investor confidence emerge as key challenges against a backdrop of state-backed support and uneven economic growth. All eyes will be on Wu Qing, who took over as chairman of the China Securities Regulatory Commission (CSRC) nearly three years ago, as the world’s second-largest stock market reaches a critical juncture after unprecedented support from China’s top leadership helped stem turbulent...",
+          "tr": "Wu Qing, 2027 yılında devlet destekli piyasada Çin hisselerini ayakta tutmakla görevli. Bu durum ekonomik istikrarın sürdürülmesi açısından büyük önem taşıyor.",
+          "url": "https://www.scmp.com/business/china-business/article/3378319/wu-qings-2027-challenge-keeping-china-stocks-afloat-after-state-rescue",
+          "source": "South China Morning Post",
+          "published": "2026-12-28T23:00:10+00:00",
+          "topic": "markets",
+          "coverage": 1,
+          "score": 8,
+          "related": []
+        },
+        {
+          "title": "Nasdaq Composite Falls 0.38% to 25,090.63 as Tesla, Meta and Alphabet Drop While ASML and Lam Research Rebound",
+          "tr": "Nasdaq bileşik endeksi, büyük teknoloji hisselerinin düşüşü ve bazı çip şirketlerinin yükselişiyle geriledi. Bu piyasa hareketi yatırımcı eğilimlerini gösteriyor.",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZkVzaEdBUTRWZ0ZjSDA2N25WTHZkMmhnS1BGSV9kdlZ6Zm1LNmVhVFMybDMwc3pLdHJQaGxHWWJBek9BbG1tVWs3MkpOblRvSnZTUnRMdVZMMXNlYzhObjd6dEZleUhZMTFXUlRzTTZTMkxBcnNSa0o0dldtSGFBbmtmY1BLaUMwTlo2ODRGaTB3UmljeHk0cWNZR1ljRDBNNEg5ZDJ1MTZucmpvRVlaMmdKTzQ0dHdYOEYtbmdObWxaTVhZZ3N3ZWlQbG1EaWpSalNvN0NZenl3WW5X?oc=5",
+          "source": "BBN Times",
+          "published": "2026-12-28T23:06:33+00:00",
+          "topic": "markets",
+          "coverage": 1,
+          "score": 8,
+          "related": []
+        },
+        {
+          "title": "We’re starting positions in what Jim Cramer calls two generational stocks",
+          "summary": "Here's why Jim wanted to pull the trigger on this year's two largest IPOs on Monday morning.",
+          "tr": "Jim Cramer, bu yılın en büyük iki halka arzı için pozisyon açmaya başladıklarını duyurdu. Bu yatırım hamlesi piyasada ilgiyle takip ediliyor.",
+          "url": "https://www.cnbc.com/investingclub/2026/12/28/were-starting-positions-in-what-jim-cramer-calls-two-generational-stocks.html",
+          "source": "CNBC",
+          "published": "2026-12-28T20:06:10+00:00",
+          "topic": "markets",
+          "coverage": 1,
+          "score": 6,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "software",
+      "name": "Software & Developers",
+      "color": "#2563eb",
+      "stories": [
+        {
+          "title": "OpenAI brings iPhone app previews to the browser, but native installs still need a Mac",
+          "tr": "OpenAI, iPhone uygulama önizlemelerini tarayıcıya getirdi ancak yerel yüklemeler hâlâ Mac gerektiriyor. Bu yenilik, geliştiricilerin iş akışını kolaylaştırmayı amaçlıyor.",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaG16a0FHbzR0Qm1rLVpRdHVDa0NvdlktcmRUWnp0c0stbDVIQ203RGtWNllMNjZQOTVMMTk5a3Z0TkMyVkV1YnRBdHBjcmJ5ck9DeTltYW5mM3Q1cTBtQks2RWd5eUlBVUR6OWh1djU2YUJENXZrRnQ1X3hvZ2dkTnZscXY5NHJtSTd0WmdLOHZJVDRSSkQwVEdjUWU3ZTY4MEQ2RGJLaVA2dmR0cWRaM3RfaWgtMjc5UnFJ?oc=5",
+          "source": "Superpower Daily",
+          "published": "2026-12-29T00:14:00+00:00",
+          "topic": "software",
+          "coverage": 7,
+          "score": 17.2,
+          "related": [
+            {
+              "source": "WeRSM",
+              "title": "OpenAI Brings Codex Cloud iPhone App Previews to Mobile",
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1fN0U1SWJJbi1OOHUzRFFuSGFDZGlCWnFjdzNUZU9UTmszdHNDYUFTN1p1ZG1lTTZXeGs1aVVLWnJGTW1XTEloS1FYb3ktcDBacDNvRTJpMndrS0dkRVZ3UHVDUVN6bF9v?oc=5"
+            },
+            {
+              "source": "Emergent",
+              "title": "OpenAI Codex Cloud adds live iPhone app previews",
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBWUjJ0YkZObnlOSUFfekU4SnQxcThGMWN1bHFIM1BuWW1waUd4RkNONG41VllFUk55akNPcHlQcGdhUkdWelpIRVpmRHVMMk1fWVd6cW9tb041cm1pcTV2Uk4xdmsydG5uZWtiWm14UU9tYTI4bHAw?oc=5"
+            },
+            {
+              "source": "TestingCatalog AI News",
+              "title": "OpenAI adds iPhone and iPad app previews to Codex Cloud",
+              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdEdFenpHc0N5Y3BCTHh6Q1RjU3JsWkpXQXByZXk3WWtoQ3doY2hqMzhka21zeUJJeDU5NkFVSERfVGk4LTdlS2J4XzRZd1VrcHUyVzFTSHRBd2huMmxHcTVUdjNaYXZtdEVjMVdQZ1ZiVjFYNGgxYXNBVnhDcmpqdm5TanN3N0FsY0M4QXgtNzc?oc=5"
+            },
+            {
+              "source": "The Defiant",
+              "title": "OpenAI’s Codex Cloud Adds iPhone and iPad App Previews",
+              "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYmpuRzdjbUhYMlZ1aU1UR0U0c0sxaU9SWlZXTEJ4SjlWVTV0UlZBV2QtT2pwNk85NDRiNEdOZE1mUkFCQi04MFZYU0YtbnNUWFpIZTM2bE5fUmUtaVR5ZDBhazZuSVd1RmZMb1N1aFBpU1NmRGE3RkNkWVM1MURfeG9qY1B3emVMLVpQMS1CMGpOZw?oc=5"
+            },
+            {
+              "source": "TradingView",
+              "title": "OpenAI Adds Live iPhone and iPad App Previews to Codex Cloud",
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOGUyLUZhTGRjWkR4bDBvQUZFYlA3VFY5UjlFX20tOVp6eU9zWXVGLVR5NGNLMkpoTE1tdThaZGRoMkc5QUJzeHo0ckFmRUJjYnRUWGh1dFV6UDVuVWVPSmI5NDJTXzgzUUVuLTNIdmd5M2E1bl9XWGxQVXdfekI1ZDZXbmhNa0FiaC1Gal9vS1ZIUE55aGpIUU1aNUYtOVhTaTJ5VDVhaHhBZ2FaVDhqZEtkUlR0OTBKVEU3bV92aEM?oc=5"
+            },
+            {
+              "source": "The Next Web",
+              "title": "OpenAI’s Codex can now preview iPhone apps in a browser, no Xcode needed",
+              "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9UUjF2T3NYd0RtRVRFSWlZbDJqUUFseVlUclhfUklDNXN0LXBKRHJiX2x2T2hDWnp4c0xkTkpDU2dndTBaMUdnZEw1NTRBYloycDZzOS1RaTN2ei1CVUVxOHoxbk05b1JXVDlvWm1uVHZ1OWJZbDA0UEtXajI?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+          "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+          "tr": "2027'de yapay zeka, programcıları sıkıştırırken siber güvenlik açıklarını kapatma talebini artırabilir. Bu durum teknoloji sektöründe yeni iş alanları yaratıyor.",
+          "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+          "source": "TechCrunch",
+          "published": "2026-12-28T22:30:28+00:00",
+          "topic": "software",
+          "coverage": 1,
+          "score": 5,
+          "related": []
+        },
+        {
+          "title": "The Pixel Tag is almost the best Android tracker around",
+          "summary": "Google has always been late to smart trackers. It didn't launch its tracking network, now called Find Hub, until April 2024 - three years after Apple released the AirTag, and over a decade after the first Tile. It took it another two and a half years to release its own hardware: the Pixel Tag. Was […]",
+          "tr": "Google, rakiplerinden yıllar sonra kendi akıllı takip cihazı Pixel Tag'i piyasaya sürdü. Bu donanım Android ekosistemindeki takip ağını genişletiyor.",
+          "url": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
+          "source": "The Verge",
+          "published": "2026-12-28T07:00:00-05:00",
+          "topic": "software",
+          "coverage": 1,
+          "score": 5,
+          "related": []
+        },
+        {
+          "title": "You're Missing Out on Helpful Windows 11 Features. 40 Tricks You Have to Try",
+          "tr": "Windows 11'in kullanıcıların kaçırdığı faydalı özellikleri ve denenmesi gereken ipuçları paylaşıldı. Bu rehber kullanıcı deneyimini artırmayı hedefliyor.",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdHM4NVZKMnJfdnVER3dmcVBUWkNBOHJvc09WZDc2bmNpOVBxbndkVVRsTmk4VGN3WXd1M0tTT3RpNm45SlNIYjVHN3lEdGRDUy05Y0R3dDNzNDE5d3lmYUNHZG5MVTJudUJEVWVhWDhWNU5zMDBMM21oekJicVZRNHcwTXZoUmc0OEdGazRwaTdELVl2TENNUDl4SC04WHM?oc=5",
+          "source": "PCMag",
+          "published": "2026-12-28T04:52:03+00:00",
+          "topic": "software",
+          "coverage": 1,
+          "score": 4,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "name": "Security",
+      "color": "#dc2626",
+      "stories": [
+        {
+          "title": "Springer Nature’s websites have been offline for days after a cyberattack",
+          "summary": "Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports. Springer Nature said in a LinkedIn post on Friday that it had \"proactively suspended some systems\" while it investigated the cybersecurity incident, noting that \"there is currently no […]",
+          "tr": "Springer Nature web siteleri bir siber saldırının ardından günlerdir çevrimdışı kaldı. Bu durum yayıncının sistemlerini önlem amaçlı askıya almasına neden oldu.",
+          "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+          "source": "The Verge",
+          "published": "2026-12-28T10:46:39-05:00",
+          "topic": "security",
+          "coverage": 2,
+          "score": 10,
+          "related": [
+            {
+              "source": "Ars Technica",
+              "title": "Big scientific publisher down for five days due to cybersecurity incident",
+              "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/"
+            }
+          ]
+        },
+        {
+          "title": "‘Unplug the internet’: Chinese firms scramble to halt cyberattacks on bank payment links",
+          "summary": "Across mainland China over the weekend, numerous corporate accountants were called back to their offices for an unusual task: disconnecting their computers from the internet. The precaution came amid a fresh wave of artificial intelligence-enabled cyberattacks targeting mainland China’s financial systems, with hackers exploiting direct payment links between banks and companies to compromise corporate accounts and steal funds. The attacks, which followed similar incidents in Hong Kong, have...",
+          "tr": "Çinli şirketler, yapay zeka destekli siber saldırılara karşı internet bağlantılarını kesmek zorunda kaldı. Bu acil önlem finansal ödeme bağlantılarını korumayı amaçlıyor.",
+          "url": "https://www.scmp.com/economy/policy/article/3379536/unplug-internet-chinese-firms-scramble-halt-cyberattacks-bank-payment-links",
+          "source": "South China Morning Post",
+          "published": "2026-12-28T09:01:07+00:00",
+          "topic": "security",
+          "coverage": 1,
+          "score": 6,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "policy",
+      "name": "Regulation & Policy",
+      "color": "#d97706",
+      "stories": [
+        {
+          "title": "Pearle and GrandOptical remove Meta glasses after Dutch court ban",
+          "tr": "Hollanda mahkemesinin kararının ardından Pearle ve GrandOptical, Meta gözlüklerini satıştan kaldırdı. Bu adım, yasal düzenlemelerin teknoloji ürünlerini nasıl etkilediğini gösteriyor.",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeEJLamIwOGR6QXg2cll0XzFDZDlKS01qdWRoVTZOaFhQQzV2MDJ5NkxNQko4N3RWel95RVphUlcyTEdNelZ5UHp0cWNBSnZoeXRwbjdHT1VnRHY5REN1cHhHVkIyUElFcDltUVdaTzFBRWdZTnZTNU8zMG5XT01HYTlLY0tIa0Y0d0EyV2Vn?oc=5",
+          "source": "NL Times",
+          "published": "2026-12-28T17:40:00+00:00",
+          "topic": "policy",
+          "coverage": 4,
+          "score": 15,
+          "related": [
+            {
+              "source": "Barrie 360",
+              "title": "Dutch court bans sales of Meta glasses",
+              "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1VOVAxZGx6MHh0T2wwdGMxUXZSTmRfLWQ4TnJadVZ2bXVTaTE3eDIxQTROY2RUZk91aTZUV0JQWTlrRnpmVld3Skk3WXBacmFDZmlEQWprYlhRQXpHSnlWaUdn?oc=5"
+            },
+            {
+              "source": "Cybernews",
+              "title": "“Pervert glasses” backlash grows as European court stops Meta sales",
+              "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOGFDWHJXeno2WG50bVRFOG93dmVOanZ6N19kb1VUcUJ4QllIZ2JwN3ZqOU1HTnV6T0pEZEM2WUR6X1lXdlFmOWFNQ1YycW0ySG1nLXVoVTI0NTVaREhyRndjU3RGOW1yUlIzSTdEV0plbjRzSngzTGlGdWZ0OG1ZUEl1eWJiUQ?oc=5"
+            },
+            {
+              "source": "LBC",
+              "title": "Netherlands bans the sale of Meta glasses",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcEh1LTVMUXdzNWd3aHpzdjNBNWNod0FMVHJMdUZ1RnZoRzE4WVludXByMWxfakJHcmwxU2JaUkNXUVU2MUlndHBnTFRFNk5xOFNXQ3dGYmVwRGZ4dmpQRFhhejZkc1lQVjZGdzhobHdDVkE5WUFPYjhxSGJqQ0xDYQ?oc=5"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "accelerators",
+      "partOfSpeech": "noun",
+      "meaningEn": "hardware devices designed to speed up specific tasks like AI processing",
+      "meaningTr": "hızlandırıcılar",
+      "example": "As 2026 nears its end, China’s semiconductor industry can look back on a year spent pivoting from survival to aggressive scaling, and from home-grown artificial intelligence accelerators to breakthroughs in memory and foundational…",
+      "storyUrl": "https://www.scmp.com/tech/tech-war/article/3379553/year-review-milestones-defined-chinas-chip-self-sufficiency-drive-2026"
+    },
+    {
+      "word": "retaliate",
+      "partOfSpeech": "verb",
+      "meaningEn": "to do something harmful to someone because they have harmed you first",
+      "meaningTr": "misilleme yapmak",
+      "example": "Inside the new US chip bill: what it targets, how China might retaliate, and what’s next",
+      "storyUrl": "https://www.scmp.com/tech/tech-war/article/3379576/inside-new-us-chip-bill-what-it-targets-how-china-might-retaliate-and-whats-next"
+    },
+    {
+      "word": "foundries",
+      "partOfSpeech": "noun",
+      "meaningEn": "factories where metal or semiconductor wafers are cast",
+      "meaningTr": "dökümhaneler",
+      "example": "While Washington’s latest chip legislation has drawn widespread attention for barring China from buying new lithography machines, a less-noticed provision targeting the maintenance of existing tools could pose a more immediate threat to…",
+      "storyUrl": "https://www.scmp.com/tech/policy/article/3379577/us-chip-bills-real-danger-china-little-known-maintenance-ban"
+    },
+    {
+      "word": "conspiring",
+      "partOfSpeech": "verb",
+      "meaningEn": "making secret plans jointly to commit an unlawful or harmful act",
+      "meaningTr": "komplo kurmak, anlaşmak",
+      "example": "Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime.",
+      "storyUrl": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html"
+    },
+    {
+      "word": "cybersecurity",
+      "partOfSpeech": "noun",
+      "meaningEn": "the state of being protected against the criminal or unauthorized use of electronic data",
+      "meaningTr": "siber güvenlik",
+      "example": "Big scientific publisher down for five days due to cybersecurity incident",
+      "storyUrl": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/"
+    }
+  ]
+}
