@@ -1,0 +1,581 @@
+{
+  "version": 1,
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T04:01:31.0799205+00:00",
+  "stats": {
+    "fetched": 471,
+    "stories": 20,
+    "sources": 80,
+    "feeds": 14,
+    "feedsFailed": 0
+  },
+  "headline": {
+    "title": "Google says cutting-edge AI code stolen in Christmas hack",
+    "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+    "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "published": "2026-12-30T03:43:45+00:00",
+    "topic": "ai",
+    "coverage": 28,
+    "score": 33.2,
+    "related": [
+      {
+        "source": "Business Insider",
+        "title": "Google says code from two of its AI models was stolen in Christmas hack",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYTlxUDlIMDBTR2tkdUhDbVZXTmdVU2xCWTdTNDdkbFI0X1BGbkR5OGQ5NzNDamthMmx4NW5NN1Utak9FQVVJdS1qWmxBaVZsVVJkWFNpd2lib0hDbE9NaXhXWWsyLTc4STdKVzF6NV9GNHhzREpfNGJPVTc5ZFItcVdJek52SFQzblZlVHJhQTdPLV92VkJJ?oc=5"
+      },
+      {
+        "source": "NBC Palm Springs",
+        "title": "Google Reports Christmas Eve Hack Involving Copies of Gemini AI Model Code",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQellhNGVIVmVNRWRmOUQ1d0FnODNQYWNfMDBwdFo1UDVmRXNKVWNRLU5QeEJNdnNoZmdfZDdYUFVBeGJ5ZGZlTGttT29kNHN4cXBscEZHU0NCc0NUbFFWSlNkLXd1a1d2UDhhdWpnOTl4VTJSc2NVSHRhR1lKODBOcFk2Z2NrR0FCVkdKQUZNTXVWYUpQQWZXWWN3SnVVb01XZExHRWNYMks4M1RvNDdrbVlhS3NCZFhaOW1mOXQ0ekpIcTNta1JPUkh4U2hSeVQ2SHdITDhlalAwZw?oc=5"
+      },
+      {
+        "source": "The Federal",
+        "title": "Google reports cyberattack, says attacker stole code copies of two Gemini models",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNME42aDhSTy1feUduQ1lVcnJDclZ0UWNKakhYbkFMSGpoQmdZODBoQjYxLTB0d2FEM19JTTJmXzlEcGgwNklKV0RsYzUyNXh2d01TQXFWM19McnA1aG80bmZJNFkwaHFNMGRFTjNpemxXRVpibW5LbkRuTGk0THh1SWZFSUFPOHRvTkhzS3ZsNHlNMGNydjVEZTQ2Nm8xMWxCRC1hN3FiRTVXTXpheFFOalp3S3R5M3JEXzlOSDcyblQ0RUc3U0E?oc=5"
+      },
+      {
+        "source": "The Japan Times",
+        "title": "Google says hacker stole code of two Gemini AI models in data breach",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdFlUYjRWWDhZTUFQQVlFT2JHUTRDQ3Q5NnJMUE9qYTN3aGJIcUVBd3p6WkR6MDVsQTBQTUd1UkN3R1dnb2diYlc1MVRkVGlnSmtjN1dWZWtXR3h1ZVd6RjBDODdaYzB5ejI4dExwbGZjZ0dhZENSeV9JZE1KcWJxU1VZVWl5TXItMHA2aFNaaWFmcy1D?oc=5"
+      },
+      {
+        "source": "SC Media UK",
+        "title": "Google reports theft of Gemini AI model code following cloud breach",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNa2NNTWtTWVpxYkhQa1c0c0RaYWczeGdUekRicDA5b2dYWWlBQ2h0ak1VQTJMalJZTnJrLWY0QW5YcUFEZUMyekFHQ0cyWEE3WUg0ZnBFVkdwTjVhZEtCcDZHYzNuTlhfNDM1LUpPdjI2Wk9EY2NhOWwyb25rTEM5aHBxLVduUmZtTXlRdnN4a1J1X2tfMHVtdVZMLW9VSVQ0Q0E?oc=5"
+      },
+      {
+        "source": "BankInfoSecurity",
+        "title": "Google Blocks Attempt to Steal Gemini AI Model Code",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSFcybzh2bEJXcTlEaHhjRzdvUkdhb1FvWFNrQXRTQjdKbWNGUXp6WnRTcWFJc18tdTVYclNNM3lTdU9FbUxSVHZ0bFc1TEVLUUZScXpHUThQeUVhRGxudnNwUEFnNnJxbVJpenpGN1MwNmpYTUNuN0VfbGFGd01ZRFpqdFgtX0liSF9hYTNHbVFYZE1PM2NR?oc=5"
+      },
+      {
+        "source": "New York Post",
+        "title": "Google says hacker stole code of two widely available Gemini AI models in data breach",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZ0p4T2hDekUzOG1mTXNQUVhDMkpKVWtrY2hZM3U5bUdnRl9PSG9GTHpaQmlTY1FhY0lxRHpILVdENGhISTZlay10WVRXS2hmWEZmc0dvQUZ5bmNSREE5LWl1SjJpWDdnd1BfQTlhRl9CRm50TFY5VndhUng0TE0zcWphc2JWNzNLb2h2a1V3enFoWHpxM2lhRzQ0b0VzVUVzNW5rWS1QdXRSZHh4?oc=5"
+      },
+      {
+        "source": "The Jerusalem Post",
+        "title": "Hacker steals Google Gemini code in first disclosed AI tech theft",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mTUlIcF81ZTUzMU1HUnF2cEdwbVVpWGN3RE5XdkN0SXFYSFlfSjFCWWZjWTJRUXl2eGJ2akpYM2J5R2dIMVp2Umx3V21QdkZGdnpaV1dQQ0R1ZVRfcTRv?oc=5"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "ai",
+      "name": "AI Companies & Models",
+      "color": "#7c3aed",
+      "stories": [
+        {
+          "title": "Anthropic disables hidden Claude fraud test after spyware accusations",
+          "summary": "Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access.",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWDB1bVRLQ0cwRnF4dENnZWlPVFZ3UGFHVmtscWlNSUFhVEwwcFVSWFNMQmNlN1dFcVVyai1qM1FubmJDVUhhUlMwbW82dFZVaExhWFJCR1NLeEZKWlIxU2VPemVDeVdaTTZ5RUl5d0NXZWViY0FMak9MN05peS1WVnJRRG0?oc=5",
+          "source": "Financial Times",
+          "published": "2026-12-29T17:50:04+00:00",
+          "topic": "ai",
+          "coverage": 8,
+          "score": 24,
+          "related": [
+            {
+              "source": "Ynetnews",
+              "title": "Claude's hidden data collection tool draws 'spyware' accusations as Anthropic faces backlash",
+              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5FcmJDSVFVSkN3cnR2NFo0QkVSOGNudGxtQUk5RnNkaHUzZ05LdVE4MVZlbUxvbjYtM0xfcHVScmFTR1J2MDFqVm9vdVp2U216YnMxNXJObTZtVl8yQWZaN0pyNDZISVhRRjFObQ?oc=5"
+            },
+            {
+              "source": "CNBC",
+              "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
+              "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html"
+            },
+            {
+              "source": "upi",
+              "title": "Anthropic ends Claude data collection test amid privacy concerns",
+              "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZDJRSm16RThpNE1XWmVlOUpnU2M5ZnlaUzRCZTRONTJEclFXcXZXTFA3dWhob3c4WXVabFVjMVM3eHZPWWVIUHk1RDNQaWlhODVtZGNDR2FuekZkMjdfZ0Q2VnZuRGZHTmpwclZoejlNczQwazRCdElzNFdUaF9veG85U2dEMXdkVUHSAY8BQVVfeXFMUG91blNqNjFialdPNXhaRGt4WTFkdTRBX20xR21waURzaUlGMXg1bUVmNjJzRUhqVmkwNTdLVG92SFZNSjZETGR6YnJNbkFKVTY2Tk9DLUQtMFhKNG9neWdTaUNhWUlVb0lxcmVpZGRSd05HTzYwYUxGWFN0QTk3cHh4ZGVZazV3Z1hvZEhRWjA?oc=5"
+            },
+            {
+              "source": "Digital Journal",
+              "title": "Anthropic ends undisclosed Claude test after privacy backlash",
+              "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdFZYeXhmOFloUFNTT2xxN0xSZ3RFYVF2cUJmRzZ2XzFraE8xUm1fbjRFcUNIMFVRS0VkQTBWZkQ2OHplN1RaT25uREZESWRndW90NXY4enlPcGZWclBmVnBpelB2VW9yZHBUWTJZZmstV2NpZURncm9pbEhSbmZXeDBCQjRPbzZ2OTRYM0x4VUpiY0RlX3R2WFRuc0ZRRDRpbHpv?oc=5"
+            },
+            {
+              "source": "Yahoo Finance",
+              "title": "Anthropic axes Claude desktop 'fraud prevention test' amid privacy criticism",
+              "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOalVwYUtCeEJ3d0ltWDJDeWlldjdUVzRKaWl5STU3b2JKMi04bl96bDVNQ1R4dC1xZ193RThtdGhvbXBZVmFaZGUtQlZzanMxWEdJLUhISjg5TW1PcGhiamU5WXdKOVZOZXM2SVV5aVRTdUhNN1JkZnFJd0JkbHNXTllRQ3Z3ejZ4bzNyYlRpOHpmZzd0OXFUa29PSUhsMlp6cmtJUlBERVU2STJHSUdORzVvcWptUkNPdWU3VmpDbnV6emh5UVVMdzlKdVc1WVU?oc=5"
+            },
+            {
+              "source": "Buttondown",
+              "title": "Anthropic removes Claude app system scanner after privacy backlash",
+              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYjkxTTg3Y1dSZEk2YjVBWjNoeGpRWHhWNEQ0UVh2eHB3SDB4VXBWS2hRN0Znd0daMEZRWWc3VmRlVF9GcVRtbEQ5MEZid1NZT1FEZlNvanJJYVJ5SXpGenI1V3lTZ1R6RExYbUZaT0oxWkFkSEd1Mkp5MzUxcTZ1UGI3a2lhWjJqRGJpd2ZmOURuR2Q2Tmc?oc=5"
+            },
+            {
+              "source": "PYMNTS",
+              "title": "Anthropic Pulls Anti-Fraud Test Over Privacy Worries",
+              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYnQ1Smw2alFuU0t3VFJjVTZWYkM5bXR1UWpZcm4wdmlxMGd1a285b2ZSbDZmT2t0MUxlM0pnOHV2MmhBUHBKaVhtX3RsdjRRV1JnWU1XbGE2SGdRUjYzX2t3M2luM0I4b21PcHhFaW5WcHZDM0J3MXd2WWxyel9uaG90Mk4wamRwb0VkRk9HdUZER3d0OUI4OGxqMnkwSVhqeU1QbGwzeEJ2dHRtempR?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Oracle borrowing up to $16 billion to buy OpenAI's jalapeño chips, the Information reports",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYWE4UTVHdE9tWDYyRm8xOG5QTk9oOXFIYnZzXzY0a3VEbVRZUkZqWFFENmthTzRuWVdEUUQ0cEgzcTVaSzgtTVZnQmZjUmstd2JUajNoaHgweFhoNzZ3RWlLc2FCQXBINzhVV3I2d3lDdHlCRWxCampvNElTWi03dG05OUJ6ZVo4aHVPS1IxQlVZcmR1aldmZHVqaFpfcGRpakVnN2tVSjRzeGIxdjJGYXNrczhKWGZXN3RmUXFEM2o?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-30T02:53:04+00:00",
+          "topic": "ai",
+          "coverage": 9,
+          "score": 22.7,
+          "related": [
+            {
+              "source": "The Information",
+              "title": "Oracle Borrowing Up To $16 Billion to Buy OpenAI’s Jalapeño Chips",
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeUdsWUdFS294cnRnYno1UkFrc0xqQTJpbzhNWlRWaUs2bmdiSjhEVDc4QVVNcXFwMGtRVFRPOGEyVFZIRW5mTUVqR0FMWHM0T0c1MFJVcVVzWS1RM1lHaUZpRDRkRzJRa1VfNVBVX2tHMG8yT0lNbmdMeVJPbHJISnFfdmFNVlZoeWQ2WDV6M013b3BhV28wZmVR?oc=5"
+            },
+            {
+              "source": "shattered.io",
+              "title": "Oracle to Borrow Up to $16B for OpenAI Jalapeño Chips",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRjB4X1lEM3dQMzFzalo0a01nVkJJOVhJZkJqLUkyWUdoaEFvNVlXNjFRY09PRXFrV0FPNGI5bnBZUENDSDd6NEtDNjgxLUZEYlcwMlhzd1VWTURJbER3UU9WSWpvSmNsaU52ekFLZ3dLTWtkaHZlWGw5NGhwUDk4UQ?oc=5"
+            },
+            {
+              "source": "BigGo Finance",
+              "title": "Oracle Lines Up $16 Billion Loan to Buy OpenAI's Jalapeño AI Chips",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9iOEdtTzVQQ2o0UkVrb09xRXF2Ri1MSlZjRFZEQjdSOVEyYmFVY0VCSGp2VDY5bU5zQjFOOTZFN2dQbHBMbW1nc2tvM2pjbFE5b1p2cnRZMGt4aHR3Q25aZkg2VjlOZGt6VDU1OG5ScHd6eTlkZmc?oc=5"
+            },
+            {
+              "source": "SRN News",
+              "title": "Oracle borrowing up to $16 billion to buy OpenAI’s jalapeño chips, the Information reports",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVUx6d21EbEFpLTl3dDQtUHNGOVJ6ZlVJcEZtNEsxb1JGY1E2RTlVODI2eU5OMFBvVjNTWHk0VTQzX2ZfSmMyOG5GamdCenVGSzc1ZjVvOHVodXl0QVg2T2xNT3dWZHpPSnEtejNoLW8tRmRGaktmS2VGNktmN28zbWg2UWNMMmM2MHBXaTJiMFBzT1k0M09YY21PeUE5aGVVcERlc1U1Rl9wU2tS?oc=5"
+            },
+            {
+              "source": "Kansas City Star",
+              "title": "Oracle borrowing up to $16 billion to buy OpenAI's jalapeño chips, the Information reports",
+              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9CWTc5ZkIxaDFNNGVEREJib3BxUmdsS3k5TUY3LVNCUndjOU1ITzBxbi1nNW5lbDQtejFFSkdRaWJEZHRna21ROHkyaVRsTFFGbFNkdkdQWUt4d2llNGtVQ2VoMVlUZE9pbzBScndPUQ?oc=5"
+            },
+            {
+              "source": "Global Banking & Finance Review",
+              "title": "Oracle to Borrow Nearly $16 Billion for OpenAI Chip Purchase",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOLURBMXF3ckY0SjJ0ZExBU0JEeWFBenM3NFk4amF4YU80LXBZeVZwYjNiV3BLNzU5am43VTltclk1TzF6WjlQUERuSkZicHJFcXFoS2hyQWdWWFRLdy1BVnRDdFBEMVJqNUg2NlB6UElmSTlTYlZkMVpZeU1VSWRsRldEMDEzYmFnNjhRV2dhVXVmdXBmME02RTF0bkhvbDA?oc=5"
+            },
+            {
+              "source": "The Economic Times",
+              "title": "Oracle borrowing up to $16 billion to buy OpenAI's jalapeno chips: Report",
+              "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPd2JfZ3p6T3hIaG1JWTZBa3dLdnRyRTZpNDMtd1ZjY3F6dDlaUFBVQzd2TzRNaTRoZFZLdmN6ZTY1bXRQVE9jWHBqTjNiSjFHMTJCejBCVTlfbWZGMXZNMndTUVM1ZUNiSERRRTdYWnlJeGl0ai1QUFZUOGg1TWxOWUZUWVlmVkh3YThROEpfcTcybTltV3QzX3hCbzRJSGxBdDVoVXUxYWltNnJPNUxkYUM2YWFHUmRSVWdiaWM0WXhlZEtQSk1yOE5ENGRJRUFmTWdhcVBMZmFybVVsZERPNWhTWGVnMHlV0gHuAUFVX3lxTFA0bHlpUk10ajJ3dmVQUXh2S3VnOExoMmFoOUtEbHlRLVlLNGUwU1c5OHM0WUtxb3d1MjBfaDFpNVRRZ0g1a2FwZjNaOXR6S2NfVHo5VjZDekdwNnBPZWV1endNODcwYXdZMUY1VFQzYzY5NEFNSURCaFhoYjh4cERTM0g2empxMlk1YzVveTNiUWRrbFhCZEVNQlk0R1lZWTZwY1ZmaEp5enFXRVRnS3hnOUg4WEhlVkF6OWlac3YzNWNnYzF5aEFQbmloQTJNc3VYVTZwRDVvMFhqUk9jWFJtelRHME9JdUUxZXUtNGc?oc=5"
+            },
+            {
+              "source": "Investing",
+              "title": "Oracle seeks to borrow up to $16 bln to buy OpenAI’s chips - The Information",
+              "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdzd6VDN0YVFHRlc4M2tYdzBHNXBPd09aVEdpTW0xTmZ0eW5rREFpSVlKQi1WQklIQlRnTEdDUElJcXRnMzFmZDRrYzJBdktaZ3k1dzhKYUZLNmFzUFFWOEJkcjJVMmFtRTlZdE5LOFVUc1c3bVBtQkJZaE0yTUI3ZkdhbU5IVTZKOXI1OERFZmtzeFBpempPWEtuR00wN0dFLTI4UzhidlkyeEZKcnBMNE9UOVo2bzhfQWV5SkdmcVZtOGp6N1ZGRlh3?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Meta AI chief Wang apologises for language after ‘humans are so stupid’ leak",
+          "summary": "Meta’s chief of artificial intelligence Alexandr Wang apologised on Tuesday for using an ableist slur and other “provocative” language after The New York Times published excerpts from a private meeting he attended last summer. “We’re such retards. Humans are so stupid. A.I. is definitely going to be better at building businesses than humans,” Wang said, using a derogatory word that demeans people with brain development disabilities. He made the comments to a room full of start-up founders,...",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3379757/meta-ai-chief-wang-apologises-language-after-humans-are-so-stupid-leak",
+          "source": "South China Morning Post",
+          "published": "2026-12-30T03:36:22+00:00",
+          "topic": "ai",
+          "coverage": 11,
+          "score": 19.8,
+          "related": [
+            {
+              "source": "Mashable",
+              "title": "Meta AI chief Alexandr Wang reportedly calls humans 'stupid' and a slur, predicts AI will replace workers",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNEJjU0k5TWN0S3NpY3dqa28wcllHdHF0NVRqbHBHaXhnWm02Ynd5a00wSTcwa3hacDhsWEZuQWhCSzVkU0hTRTVZVG9ReklKeFU4RjZrdU9nRk5KSHkyZ2ZILTBaUnM5UzRUNE9oQkNfcjB4WWdISW9IQ3AtTm1mREZYSXhJbWo0MFRnWW9UZw?oc=5"
+            },
+            {
+              "source": "Gizmodo",
+              "title": "Meta AI Chief Told Tech Moguls That AI Will Out-Compete Human 'R*tards', Maybe Hollow Out 'the Entirety of Human Society'",
+              "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPcFhkMFIzQjRzeVRCdGhqZ1d3T2toeFg3eEtLVlZQV0FkV2ZYWnpkbTVDTVV0TDlrcFd1WGp4ZENiVlZOTUs2MmNEc3R5cjZwSGxhTGwwZHhYR0FxTVZXVVdKUmNZdjBUaWJJNHRoSVNCVl9YN2pkZEJIMXpqRFFtVUFkTEphY1I1cUpheEp1bEdXUkhHUWZJdlNaZEdDTF90cnR4LVd4SEpaQ1Mzc05ZbzdEbmVhdGZUSVdMTU9jOGpaOTlGYVNxOGl1eVk1OUYzZURYVDFncXpnZk1QWGpZ?oc=5"
+            },
+            {
+              "source": "The Telegraph",
+              "title": "Meta AI chief said humans are ‘r----ds’ who will be replaced by tech",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUjJPSWxTWG1lRDJOLXpEdWtqLXNjOVd0dkNoU2FGQ1NfQXBBQTF6bkhsY0JzeVJVVTdOTTZYLW1leFlkc19kc3U1V1M0b25ENzZZRmtOTkRnelYyU3hPZTBfY3g2RjRBOHJLZGxzUXlzbGtFUkkwNExsekpzejg4eVczRm1sMmZweE84RnVTRQ?oc=5"
+            },
+            {
+              "source": "news.sbs.co.kr",
+              "title": "Meta AI Chief Says Humans Are \"Retards\" and Big Tech Sucks Humanity's Bone Marrow",
+              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5IcUY3WVlDdUlUMmRqTVYzSTB1YXl6c0xQUlZycGVJbVd5dlJhc013RnQ4OXpZQTZDb0dWalRLeXhUNS0xWnJwSGhkeDJVNFV1SVNiSHlucTRzdkJ0VWNTczloM090cTdXVE1rMEtn?oc=5"
+            },
+            {
+              "source": "The Hill",
+              "title": "Meta exec said AI tech will slowly hollow out ‘the entirety of human society’: Report",
+              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNTgyX3BrcmdfaEFVXzZrd0NDRTl6d0EyOWJmMlRhZ1BtNzR4d2ppUVZzMFVZbVUzd3RybDUyVEoxVFB4bWlwTXpTb0l1TU03cl91TDk4blNTN2lDdlBGVlBDZ2FmR21TVDNNUnpTUmx0RVhyS19SR1ROM1JlVjZnZXQ1WDZNcUtMX0xtM2RBMlbSAZYBQVVfeXFMT0tzd0Q1Vk9jdVhsZV9mS1VhTXU2amJfWEJ5eGQzdk9jZEZFQzM2VnJxYlhIQjNxM0hsbE9qZVU2N1VndXNPOC1LbS1ieVBsdk1oRlZEQV84c2dWSUIwbk1yMXcybkx5aFpOelhMV0lhRXRYMnB3NGg0dURKU0MzOXpLX3FsZ2V5NlFCUWxJd0Ftc0ZVd1ZR?oc=5"
+            },
+            {
+              "source": "TheWrap",
+              "title": "Meta AI Chief Apologizes for Calling Humans Offensive Slur and ‘Stupid’ at Tech Retreat",
+              "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeTlicTZDenAxMVFzd3luMW83ekZQNTN1Mk9fUHdDalgtTGJYd1pGMFV4TmUwdEFsMXZDREMyMXIxb1hLWE8yMldyVEpfeTN6aUxwWUtLb0EyRXY4TWVKcHhBVkNLQ0ZrRlJrWnhWcFFpMXp6ejlJcWNCR0w5cDh5dUZuMVpNbndhbUtYeFFOb0I4VnFaaG5XclY5WTFoQi1BVTZYZ0hDb0Yza0h5ZmV2c2t1QUZOVldJSl9xeXgxcG9YUmE0Wms4dQ?oc=5"
+            },
+            {
+              "source": "Mediaite",
+              "title": "Meta AI Chief Proclaims Rapidly-Growing Tech Going to Easily Replace ‘Stupid’ Humans: ‘We Are Such R*tards’",
+              "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNk5sb05GT1VjejhFS0dzRkNsS0JOWGw3RlFERDdscWQwNWRBTjJYZkF6X1VMNW0xeDd0MG5ubFhBcjV3aTI0ZkE1RkphaWJ6OHBYNDBIVU1uNWZsLXQzSkh4dWx1VG85UWM3S09FNkt2dDJ0WWplYVR2MmtPUlhRanUyaEdvcm9nNzcyOXQ3cW5MYUxsVU1YWlpwSHlSOXdfd0FRbnpoeXdXbk1TV2RmQ2lNc0RDbkRNX0d0enZfaHMyMFNKUGxyQktRcUU4STV3ZVlVYw?oc=5"
+            },
+            {
+              "source": "Kotaku",
+              "title": "Meta AI Boss Says People Are 'Retards,' Worries Tech Giants Will Hollow Out Entirety Of Human Society 'Like Slurping A Bone Marrow'",
+              "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNWm9FUFpSdTBtaDhLMzBHdFFVUDlFUVFDYUZwWDRxWnNZeGVBejNXWVliZGFaUjV3Z2VucXJZV3piT0JscHdWaVQ0aG5GMUR3eFVKTUF4LVJRZTdxWjN4dXVablpNOUdvX0FESS1WUGlPMHBPWWtZSmVtYmxlOG1ZbUJheVJsOW95YklTaEM3ZEdnbjBtR2JkU3dYeGNxaWV2eFFpaGRFT05PaEtocTdfaTJlMW5aeHhTSHQ5WV8xcVR0cklGZ3huU05hSC1uNWFNcXhNZEgzdnVoUEhYMG9uRkpjc283b19MSEdXWg?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Anthropic Removes Device Fingerprinting Code From Claude Apps Following Public Backlash",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWGVQbVY4dnJ3STRFNlgxSVVrN1JKV3U4VXJmV29kenN3Q1h2THNyUkYtNHZPRUlwckRrZXMxQ2ZUN0VycG52NzJnOVE5NzJJYTZuajRZRTNqdl9MbTdpREhUMVBIcHR4QTd1SnotOXd4Y3ZIdW1kOFpsb2FQTnhWZkFEeU1VdVRLeDZHSGhRNUluUzNXVnQ2SHFMYw?oc=5",
+          "source": "Engadget",
+          "published": "2026-12-29T16:40:41+00:00",
+          "topic": "ai",
+          "coverage": 5,
+          "score": 19.3,
+          "related": [
+            {
+              "source": "CyberScoop",
+              "title": "Following outcry, Anthropic removes encrypted ‘fingerprinting’ feature for user devices",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVXdPTUxFdG5sRHNnX0czNm9xRjBXendYWlJrc0YySjJNNkstMnRoWWRCZ0ZnUkdMWFZiWTJ3eDYxOS1jWUVQWW43YzJRaVNuODBfM3R6MWp1NktzVkVQVW1NS0g4bE80MDFKODc4bHM3V0tscVk5ZXAtS1NobnMtdDJEVlR1MkVOWkFrV05ob2ZPRWc?oc=5"
+            },
+            {
+              "source": "The Verge",
+              "title": "Anthropic removes Claude feature that silently scanned your devices",
+              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaVNjNzZWT3dKLVVwdlZ0dzUwTmYwNVBQSV8td2lNOUFqeDRjN3dXelV1RVMtRFljSFFnSVp3VFB2cmp3S0FoYkdkYXhRc1I5RE43dWo2NGVmeU1MNTNFcGdtQkx1OE9VQmpsNmMwUU1remdTaXl1cV81cFF2dlhhMXZwbGh3T2N1QXNVQWxqZlFuYXhQRjFEV2Z2QnhFdVJpVEFOOHdLbjQtem02eFBz?oc=5"
+            },
+            {
+              "source": "MacRumors",
+              "title": "Anthropic Pulls Claude 'Spyware' That Scanned User Devices",
+              "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9wd1hySVFkNTN3dGRHX0NFOG5uX1RCSWlsWEJjU0dtRDV6M1BPNnh2LWt0RWJzdEZCRVprRVBxVlZHNXh5aDlnd1BJLThQV0tLODdHMHI3WVp4cjBKSnRheXRVU2NURHVZNDdtNi1wZ1A1TnNWc0dGYWt3?oc=5"
+            },
+            {
+              "source": "CyberSecurityNews",
+              "title": "Anthropic's Claude Desktop Quietly Scanned Users' PCs for Hardware and Security Details",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5yMWhoX2Ryd0EtMDBSWXRfTzZIZHJKWUUxazBTTXJKS0RuaUlfRW95WEdjUThnc0J6N1NYeWMzUDd1VVR4c3ZPd1pfSHlKeEdjODhvbS1EUWROc2lCZ014NVI5M1F6QnNrZ0HSAW9BVV95cUxNdm8wc3R2cEctMGVVX25yMXJmU0FuU1kySWNqZnItOUtkZkV1UVU1bzNqbDJZZE5adTU0aFE5MlFldkJudFl1VXhOV0tBcnJJc2N5LUFpYUI3TGU3bExqVVRDZVZtR2Eyd2hGdW1wY3c?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chips",
+      "name": "Chips & US–China",
+      "color": "#0891b2",
+      "stories": [
+        {
+          "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
+          "summary": "Internal documents show how the Megaspeed executive Alice Huang, with help from Mr. Huang and others, turned her obscure Singaporean company into a conduit for American A.I. chips to China.",
+          "url": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
+          "source": "The New York Times",
+          "published": "2026-12-29T21:30:47+00:00",
+          "topic": "chips",
+          "coverage": 2,
+          "score": 18,
+          "related": [
+            {
+              "source": "The New York Times",
+              "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
+              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM3RvREZWSWxUa3czTG81X2N6SVFQQ2VjZ0FveFJxSXVsVjUwWmhhR2lJbFpLSGdoaUw4aHBmZUlTaE5iMkp4ZkV1NjlYQWhuQk13NVZJVk1rN0IxWHp2RnNVMDNWUkNtekJKYjZWdXBDSXkxLTQ2TVNvbEt3X1V3NVZCcXNQYnQ0QXRIaUVvMnJOd05COHJwQ0stbw?oc=5"
+            },
+            {
+              "source": "AI Weekly",
+              "title": "NYT: Megaspeed's Alice Huang Became Nvidia's China Chip Conduit With Jensen Huang's Personal Backing",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOWhGb2tRbUNlWmc3SUFHTkpkOUlhTEFvYUEzTFJDSVpjMXJsaUlCTFNNWGh0S3RyUVpfNF91MGpqUHhoNWl5cDRYdmNGVWhLOHRvWm5SdkRDSUdrWlBlaUI2QUQyTThkdElYbHVYMWVnc0xFbmxZazhrbDhFdHNXVndGTWtyWnhWc0huNUN1c3pYZFlIWnFTRWFqUHpLZmpSUWlfa04tWmxWQQ?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Elon Musk denies that SpaceXSI gets discounts from Nvidia on AI hardware — ‘We’re paying the same price as everyone else’, says CEO, but doesn't address other possible perks",
+          "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPUElmWUEzNVVLcWl6bWJoQmRvR3dPR19yNThZLTZTcEtITzlqOG85ZXlIRDRvcEJNUV9iSGVEc005QUNabWZIM3ZHWnZjUHFRRjF5ZnVPdFJnMm82VGFOWkJQV2xEUFpwSTVESkxuMHQxbncwb25CQnhzQjNzWjZZbUhPOHU5empCQktjRWMtVHFjdElxRzRaRWdxS2lka2d0dUZZdWZqRTJHZlh5ZkRLNXFySmFSTGdia3R1UWU3blhNTHpQWG1ZZk1vaEZIQmRFNjlVWWdvRzROTHlySUktSmpadVZxdE8tTWpNVUE1aGxkV3pVUWpUWGFyYXFlT01GYVZtSU54Z0xXVFp2YUdxbXBXbmJZMW9IVzE5UmE1ckpIOUxGMEljNWYwTVFwcWVJVzFaQWdDRkItYXZsS18wM0tLdw?oc=5",
+          "source": "Tom's Hardware",
+          "published": "2026-12-29T20:49:42+00:00",
+          "topic": "chips",
+          "coverage": 3,
+          "score": 16.3,
+          "related": [
+            {
+              "source": "Yahoo Finance",
+              "title": "Elon Musk says SpaceX pays 'same price as everyone else' for Nvidia chips",
+              "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPR3hkNG1kZHdIZHlrd3NXZEpnNm5HWVlSQXZzMjhDUHRXcThDZldDdXZYZUsxc0lHaTlYcUl3cTlBczJQZHlsN3RWUTRtVW5mdEpseGxMZEFZdjJOemszbmhhVExIOS1RZFNMQmdMU1JRSGhIb2ltWTIxVnFrczlLNEtJbXhEeDZIcXkwR3R1NHNRbFZMa2VlSVFleE9VZWhqeGdqSjIzOVVac0tlMXFTOTFaWjI0TXBrTGNoSHhWMWg4X3RlU09RUm9teGxoQXhq?oc=5"
+            },
+            {
+              "source": "Nacionale",
+              "title": "Does SpaceX get a discount on Nvidia chips? Musk says it pays the same price as everyone else",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOREdwRG1xbGtOLVZjc0JVWmRXYnV4SzBMSHVoZTlmbWwwN1dKN3VRNGJDWjZSaEg4dkprMGNIdkRhUTEzaEZiMFRVZ3FUZnJDOVI5T1VINEQwMDNYWHczaDNVNjFzSTktYXFJYTZzNFlLRWpqRzMtU0M5OTVKODdxQnpBbEpaLXpxS2Nhdm9VTjJoY1prUVlSanhaT0I4a0o2Wm1QbkhYSDlSWVpyR0VLaXBB?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Nvidia's grip on AI market loosens as Huang's troubles persist",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUxBTk42UXJ6aEpXQVY2VEZwU1JreHNsaGZRUkt3MG8tSUNBTEZVOGZJOGFWSnllZTItYkhyLXdKZXpjSHVTdHUzQ2RNUVNOaGFKVUJKMHhna21WUU9QM0k3TVhCbDV1UU14SHR6RHZ6RVdJakpWSFBEZUxCMVg5X3dFU2syajRSZlE3QVFtZ2UyQm1fa3VzUFkwTXM?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-30T01:41:15+00:00",
+          "topic": "chips",
+          "coverage": 3,
+          "score": 15.3,
+          "related": [
+            {
+              "source": "The Lufkin Daily News",
+              "title": "Nvidia's grip on AI market loosens as Huang's troubles persist",
+              "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOajlhdC1XZjNSZ29GY0FLbzNUVV9oMlN0bEx6aTFURTR6R3VZWXBSeGZtbHVwem55WWdyUnVUTzhyYmlmQXVuMUZ4MDJ2Mi16ZnZRaGpfSGcwOVdIQ2Fab0RoOXI2dHZLb0FkaVU0UGJocVA4SURNVktoSzFNcS1mcFU5cmp3blVxSlNtQ1JqZFZiVUFPWFJnaFNWWmd3MTNQTUt4cmtOYkktWGNUUE1ISG5yX2xnd1NNcFJobHgxbkZQTjBXcXpZejNic2RGSWRjNlNzUm5PMEY0YlI2aDRJMVM4UnozbjY3czRTVElBNkNQQQ?oc=5"
+            },
+            {
+              "source": "Fort Worth Star-Telegram",
+              "title": "Nvidia's grip on AI market loosens as Huang's troubles persist",
+              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9oekM4cDFjemw3ZnZuUnA4SHBNZjN5cDI2WEVIS3h5Nm10RWNjNWEtbUxlYXZXcXZXcV96dDhQSVlvWGsxRWRCd0hQM3dXTkItbzQ2Vl9nX3lCUmRzckZQd1pFeEd2Z19VSm5YbmtBLVZHbGc?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "US markets today: Why Nvidia, AMD, Broadcom and other AI-chip stocks fell amid broader tech pullback? Explained",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNV1BFV0h2azNxNWhfTVlqaEtja3p3V3NVT0hBTzdkMUprQlM5ZDkycXM3NDVrOWliZ3h1WDB6TDU0MWpZTlNNY0Q3X1FfVi1aNnRuZGJHZEk5YWd3WS0xdG1JNnBpeHJPZTlSclFVeDlVZ3NnR3phMXVoQ0Q4UnhjdVRiS3plSjl6V2ptWTU1UEh1NVk1UVZiMXQwTENhX0oxWENDNVlOSW5GYkRVMERYUkFqYk1EZ0JWd2FUOFVQRHNBR2FybkI5amNpd3BaUk01Q0V4Nk5QY01aOWFzcUYzMi1Xa2R3M1RGWlNwZ0Z1d1J5XzlXRGNVRU0zdzJka01BMXBiak8xbkXSAY4CQVVfeXFMUEU0U0x6di1ScXRKeHRSTVhuQmtWbi1Mbkd5aWV4akl1V1FYWXNxZ25aYTVuTTQ0ajg5R2czdHpDVWwzU2oySjZXWk1yNjFDeHA1bG5ObWZ6OG9GTGRReldUd2xObWtlSDZPbi1RanZYV2F2Z01PT2hBOEFpTXVBd2huOURHTlNNWWRpbGtXbzNoVERTQlVmOThXM2VjTHhfZlAtTVhFSjh4ellTT3ZkbGR3Z1IzdlNjc0I1TVlENVpFdzNGOTBPeWFPUVU0dFl0U19JakdSUEZXYnRWZzV0TGZEVDNtMGhOaVRldVpTbll1VDc1Y2NDSFphX2E0YUJmRl9HTUFrS2RxTU8tNmVR?oc=5",
+          "source": "Livemint",
+          "published": "2026-12-30T03:13:02+00:00",
+          "topic": "chips",
+          "coverage": 2,
+          "score": 15,
+          "related": [
+            {
+              "source": "Yahoo Finance",
+              "title": "Here's Why TSMC (TSM) Fell More Than Broader Market",
+              "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWTJBb2hMdmJkbHVNUlFIbDJERVo5UkZfTW8tZkZMM2pua0ZGNm9JYWptTUJ5dnJ0bkpPbFNOTVVRSmpfQVdPcDROVW4yb1dzLXQ2NHdkRmo5bXNueTJyNF9hWk8wUHRKSGcwTGlNN0I2LTJHUEM1UlFqbDkxa2JvVHVJMkI4SVB5TkZQWnV3US0wdw?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "Markets & Big Tech",
+      "color": "#16a34a",
+      "stories": [
+        {
+          "title": "Wall Street Highlights: S&P 500 Forms Death Cross As Nasdaq Slips Amid Cuba Tensions, Tech Selloff",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMGYtM2VBUXk2UnZhNVAxaFNFSG85RWlxcEJCc0NmbTRVVFBvOXQyZlloaVkwM3laNURlZVZaWlJ6LTljcERMd3BocHBGNDhuazBJZm96YXN5Z3lqaGEwN2NqLXpIOUptYllKYnQyeXUzVi1QX1FDMnh5eDJpRTFkOHdoZ0dqcWlUeWh3U0tKek9CaVFrYjNxOWF5ZHJkNzlHQVNCdy1EM2JYczVyQW00eUM0dXZBczBNS2RDb3pXZC1SeTgwWTA1LTk5czg1ZFIyZG5yeEZRY9IB3wFBVV95cUxOQmhZTlJBc2s5d2p3RWJzMTg2RzFiWWFSSTNSNHlqdkZZdnYxMndNMmdLbjBUMHZaWVdQblB6eVdGUW94X0t6TFRqUHFFM19SMjFGSFR6WFdHdGd6MnJQVUtOSXRCOXE5SFBSajVGNHdHaXJsUF81b3NTc3NncVNMb08tMFBhTmFNa1l6VUV0WU1jb29GWkJia3dIRWFvM2dYcEloWDlHWTlROHpwbWFST2FWV08taWxIVVJySUFNZ21jTUtPWmIzbkh3ZFB5bzEwajBvM2hKSm56dVBSUlRr?oc=5",
+          "source": "NDTV Profit",
+          "published": "2026-12-30T01:10:02+00:00",
+          "topic": "markets",
+          "coverage": 2,
+          "score": 15,
+          "related": [
+            {
+              "source": "NewsBytes",
+              "title": "S&P 500 death cross weighs on tech stocks and Nasdaq",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQazJLSVZwemhLaVNzVlFfTThIbjlRbVY0TzlwOUVkMFhfc0dLZGdDZ2pFT3VRWXlXR1lsbkMtNkNHeDdnUDJyYkRoc3psTlpYR21Ma0J1cnMyV3ZSbUptR19kd21CMnFtZjUtSnA3eGIwVWtvMS1Fdk1xY1NCUVpLcVVYaGZyZWxSSzFWdXZHYVItWUx2R2FkeldtVGd1YnBn?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Trading Nvidia with options",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1oWk1pcjBZMXJpdWNBS2wzU0pCVExDZ3Z1TnVfbXhxWFVvRUZjLTNsUzVnMTZ3UUpLazlpU01PUEhBMjdXQzBCal9oY1c3bnZEQWZUR3NjdWVoN3g3NGF6RmFNdzA0QWhVelo1V0xPbV9lOW0xX1o0VlJB?oc=5",
+          "source": "CNBC",
+          "published": "2026-12-29T23:01:50+00:00",
+          "topic": "markets",
+          "coverage": 2,
+          "score": 14,
+          "related": [
+            {
+              "source": "TradingView",
+              "title": "Nvidia Stock Is Trading at Just 15 Times Earnings. Why $5,000 Could Double by 2027",
+              "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRDhYbWhsUXNWd3lXVW9jd0FMclkzSTFFMGxqZGk2QjVVMHNDQi1xdUJVZ1BBYUZycnN1cHBzLVV2V2JDYUxnNjA4VkxZLU05LU9KbTFFY0g1bDRMVFFEUmdxVXFlZk5NU2pJTmtwZWVURXJTVGdpT2tHNlZ6MWJiVGQ5RmFhT3hhZXAzMnRGTW9ocnFUckxfRUpCMk1Kb2dLTFBndDFRSmI4QldMeUNlX2NCN2RlcWw1ajVhRFQ2bUpZLXlGcFBJUHhsX05aU3c1WDFleWs0UQ?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Stock Market Today: Dow Edges Up 34 Points as S&P 500 and Nasdaq Slip, Tech Stays Under Pressure",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPV2Y5LVBhSU5FeXNYMG5EZ3pFeHJOMUsxUXJCUDJSdTR0RUtnenVLZEQyY3d5XzZGNE9MUFZOZkc3WFBYRE1RZkMzOFljNjE4M1VDWGQwMk5IellWanJBOWZxMFZ4SU5Pbl9FRUtQSDIxZGQ3QUZWeGlxRnh1SWxMQXRXN2NIR1lpTVRQNVVsdllhaXdHajdCa0sybV9wN04yVVQzVDd4dHJHR3FXOUJMRk1pbG0?oc=5",
+          "source": "Around Prague",
+          "published": "2026-12-29T18:15:21+00:00",
+          "topic": "markets",
+          "coverage": 2,
+          "score": 14,
+          "related": [
+            {
+              "source": "FXEmpire",
+              "title": "S&P 500 and Nasdaq-100: Tech Weakness Tests Stock Market Buyers",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeDNlYXFIZDBXMEtSak1vNVkyV0dzbnF1Q3pMM0JpcjRsMGR4cFJDaE0welk1OFA4eUhuUGhOcWVzbHlBNmFjcDcwbi11VUgtbmFNcVlBamZ1elUyVHY5RVlpY25lckY1WEtVbkMyb3FkUURuLXJMYU1JbE5Oa1VTdkg1SWtjdTVWb0tWbjREYkJDOV9hVjRCd3B0XzRxekd4dlVVQ3Q4LVpGcDdKQmRnR0x3?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "software",
+      "name": "Software & Developers",
+      "color": "#2563eb",
+      "stories": [
+        {
+          "title": "Open-source Linux project nearly triples battery life on M4 Max MacBook Pro — Aurora Silicon hits 32.7 hours of desktop use and doubles macOS screen-idle time",
+          "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNbnVjTGppTzJIZnNkazIwXzB3Q3F2YTBGT2hiVy1JLWJBdjNIWlE3LWF6dkZ1bVdTZmZEaEkteGhqeG9vN2tIR0RrbHFUVXNsWTFkN0RueDVLc3l0a3diclRGdF9lalRLOGhRZFFaVTZTSUFsZTRpVnRyei1MMl80TXRSWjdpWXlYTFRiZG93OGlzYkt2ZnJCWm9fWG1FUUswbk9LS3Z5QThDREdBMDAxNGJFRnE0akp5MlpKNTBMLVdQTXFPQ0xxdlUxMGRPSnFXLXNSc0tsVmU3eDdMMmdsY0FycTZuSVhVbnp0ajB3cXN6akNybmZZRGVzNGw4eE8xdTM3QnJGYS0wcDBhWWRMRG5VT1pCMGpuZ1l4R3U3eDYzcU16ZDNMWFJhdXJPTHRObnNhS2tYWnFiQzB1MXc?oc=5",
+          "source": "Tom's Hardware",
+          "published": "2026-12-29T11:30:00+00:00",
+          "topic": "software",
+          "coverage": 3,
+          "score": 18.3,
+          "related": [
+            {
+              "source": "Gadget Review",
+              "title": "Linux Developers Just Unlocked 32.7 Hours of Battery Life on Apple’s M4 Max MacBook Pro",
+              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLUV6M2ptMVJLSng4OWhleGVYaWQ3VEZ5dkxsWlc0TW5mYV8zNUFzcUJMQ0pqYlI4TG5jQnVjSDkwSzdTa2ZlOUdUNUI3TzZ2OHJ6MGlzcERpTVdFZ0lsT1lSdHg4Tm1hYmtEdWMtbnRnRHdDS0JuMHViN0U4YmhQay1JbkpTbFpOVHBwSjAzT3VZUlNvMlI1TVZac1VZdU1BRWYtZU5HY3ZIT2ZHTm00RnZ3QlByQQ?oc=5"
+            },
+            {
+              "source": "news.lavx.hu",
+              "title": "Aurora Silicon nearly triples battery life on M4 Max MacBook Pro",
+              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSm5CME16Ni1fMnUzckZRS0phbzkzX0s4emE5aEdRaUZvcWxlcVRqaG9DMHpVc3l0bWhnWjJrNnJ2VV8zZk5zT3dfQURiaDE4ZFY0eXZEOWhJLXhPYXBnTmFEamRIdmwyT0NfSG9famFEVHZoYzNZRk9KYUlvbDc1NnF5dmo3LUxneTVaWHl1Qm02MFU3ZktqbA?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Ansible Galaxy Breach Exposes Tokens Used by Software Developers",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUT1VmcWN2NGNMMmJmNGFlRnlzaUdOUnVSeXMxYlVzai1adE9NSEdGbEE3UGlieWVKMzcyQTkyZkJqYTRTanpvS1hOaEZCVUNaNHhOSmg2alRtdVk?oc=5",
+          "source": "TOKENPOST",
+          "published": "2026-12-29T23:05:41+00:00",
+          "topic": "software",
+          "coverage": 4,
+          "score": 14,
+          "related": [
+            {
+              "source": "The 420.in",
+              "title": "Red Hat Takes Ansible Galaxy Offline After Major Security Breach",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOT3JMVVBKZGJaRmlnX0NDWWJ6UnhKdTBJVXZQanU1c09pdkpvQy05UU1TZ3pxWC10aXZlMWZCTmR3VTZmVGdHMUU0WXRJS0dDWjluVkpXa0NEOUlwNnQyQXM1aExNMUdiam5zenRyWnV6WmE0Zk1uZEdSa09uQ2xUd2Nzcw?oc=5"
+            },
+            {
+              "source": "KarloBag.eu",
+              "title": "Ansible Galaxy offline after major security breach",
+              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPLTJmUGhad3FTa1Nqd0ZHZU9NVTgyNG1xWVhyaU5MSk01YjlpbjRzRGhUcVNzbFlSQ3RQTjRtazVnYWNjVldGUHFuV1dEdVNrUFc0OEdyaV9lWnBZdEY5YUJjY0oxcjFUdkJ3WDNXZW41UFR6UkxNSHVEdjJGYndvLXg5TDE4bDBlZElsQ1BET0NzSUIyQU9EdkhaQXZoSU5oSVhfczZUZDc5NmFhTlRCeXc1MUx4aXdpd3ZjcWZB?oc=5"
+            },
+            {
+              "source": "SSBCrack",
+              "title": "Ansible Galaxy Security Breach Leaves Registry Offline",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBuR3ozVmVvdktRaGpGellBSFl0b2NXQlZoX2dNeGRKc1ZlTU5ra1M2Y09hcUpWSlhtNF9uS2d4cWVJX0FsSkZuT3FlQXIxNFZZUHowTk5ta3FFUDlweS1xTTd5SUhyOFBQOUp0OUI1cnlDWUVrZ3Y4ZkpNWVZuZkk?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "PocketNT Windows Apps Android",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxQjQwTEhlaTl2RThRVUNwSmQ2MUU3MVhwOU9pOXZObU1sUHpTTUtQUHJYZmVmMUx6NGdCeUZFRGJaVVdmMDA0UWZQRHhaT0s3aGlETzJBOWZwRFlFczZ5dkU1TUx1VzJEX3ZrWGtzRWw?oc=5",
+          "source": "App Developer Magazine",
+          "published": "2026-12-29T18:30:57+00:00",
+          "topic": "software",
+          "coverage": 3,
+          "score": 12.3,
+          "related": [
+            {
+              "source": "Windows Forum",
+              "title": "WinDroid Brings Windows 10 Mobile to Android Without Root, but Key Services Are Missing",
+              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVTZEUFlyWTdQajVlRWtFQi1wMk4yY2lsUFVCVGlEdEhsZnE0ZzBEU3pjcDZFcmo2T2FiSGFhOTdBNlZYaU9kTm9SYWlPNEczeGFJUFhmN1VKb3gteVVkOU10VnkyYkFDTTRLT0w4NVQ4d0ZDYlhueVgxb2FPblVIYndlZGxRNnNkdm5ZM2hZZDlHYmc3cm91eVN1VVZGLUJfT1VpTE9NMkw4LVZ1RUg5UmdNTVAtUDFIcHJ6N1R0YWJrQQ?oc=5"
+            },
+            {
+              "source": "news.lavx.hu",
+              "title": "everettjf/PocketNT: lets Windows programs run on Android phones without a virtual machine",
+              "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbUdoSEk0cURpVlZzNVJ3WFNoS0kxZUVWYUVNUWZWb2pMWUJSR2NCX0ZsQ1AtXzc0Q2VFZzNnM3JTbm1wRXFPM3lzcng1alRkYUhVdU1nMTM5NWxfRUEzaHJVYWV1N0hyeVAtWE5UR0ZXdzZaeGhGdjdUN1dTV2E0bDFGZmZjekx0ZXJRblcyUU02cDh5ZW15RnhmRU9ucnl5c25RaUdhV05lQU5YVkRGR0Z5dHVpQjlxSmJYR2FDMEcyd3BtOTZv?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "name": "Security",
+      "color": "#dc2626",
+      "stories": [
+        {
+          "title": "Connecticut's online unemployment system is still down 2 weeks after cyberattack; what to know",
+          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOWFBPRzFkRlYySzd3eDlWbFVwQ3VNZ2dNNFZMMGJtZFRKQjJKcXVOWDFja1VuOEdsWUx4Slp1V1hqR1ZyZ0NocTBSQ0tQSGR4VmxwckNlR0N0RzZjeFVwa01ueXk4NWJKdUxtdWd5R2NkeTItRFo2T3ZON0ZOQjBvYlRQT2dvOTJrS1RmMko0My1helViMEg0cEhFUlRkWm5qZnhwUFdZTDR1QUFtQU1aRWItbmlXc1B6WmFoemNxSjVjaGp3Qm4xV21Ua2ZOR0FNODE0VUpZVWdhRVhfRU53QzNONlM3Z0EzSHJoUHFnVzZfdjA0cXhraWFESTNIbXIzbW9TMGNVYw?oc=5",
+          "source": "fox61",
+          "published": "2026-12-29T22:43:00+00:00",
+          "topic": "security",
+          "coverage": 4,
+          "score": 14,
+          "related": [
+            {
+              "source": "News12 | Long Island",
+              "title": "Connecticuts Unemployment System Remains Down After Cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWm9yRnFia1U3X3ZtMFhBMEhqQ0o2NUNvTFd1MENQazRFN0dOOG9fWGxKVWZucG5pS2haWVEydlRkeEt0MGR6dXVNSTJXc3RkZlR6b3R5aEQ2cFRKb3BJc0t2UE9HS1g0RFl2QmpscVNBb2xrS3RmbEt2TERHaGhlaXVrUGh1dkR4SUpONW9mT1lBRjFlWFJVSFhrMHhHaVplXzlGTjV5dXFueFphdkUzVXZJWnFtVWhpR2JOQm9iX2xNN0xH?oc=5"
+            },
+            {
+              "source": "News12 | Connecticut",
+              "title": "Connecticuts Unemployment System Remains Down After Cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUklFRE83eGZMMXFZc0lDa3BTalRiZU01VldHZGN6YUZlOG5BQUp6RVJaSnVPLTBWeUJUbVc1eThqRTB2VGRlRnRXMVJndk5MX3Z5RVl3V2Fsd1czVFJTMWJNazBid0wxRHZFZXhnSGl6c245UHVyRDFOZnNfdHRPT2Nrc0RVaTlFejJmelpsM1JCYm9qaUJZbjE0TFQxeGRPNVYyUndSdWNOR1A5U2hUQ3hHMTNXVTRSYVQ4YzRGMXJNQzg2b2c?oc=5"
+            },
+            {
+              "source": "fox61",
+              "title": "Connecticut unemployment cyberattack raises concerns about data security as system remains offline",
+              "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPMEdqWktFa2dOdU9WS2YzdmNpaERNVkNQZ1V6RXVHSFN1TGh3ZWNrTGI0cWRpcTZfbXNpNGFoV0hzZzY2MzB1cVY1NEpBdndMa3lPVVBKNUNGSzFIMU9ReEowTy15N25FR3VKcDFtamY0NjBXU2E0S29ZRk83QWphSGtJcFpsM0RfaUppdngtNjNPUkJoMjY4ekx1My1hMnJqTnJtX1g1eDFJSF9NMVlfczFlMVB0ckJNNmF5ell2WkFuYzRia3RuUmRuV1dMSnlqd05aMzg4WUxFNlVFNU5vOW1uYm9lWEMxbGkxNnN1ZWh4TEdHQ0lBUlVYU3hNb2R4blVFV0h3dnE0bDJUdVZRd1pMNkZkNW5zLXZ4VEp6NUVsekNh?oc=5"
+            },
+            {
+              "source": "WFSB",
+              "title": "Thousands in Connecticut still waiting on unemployment checks after cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWjBqQ2hLMklCem5ZczlucWpGYVhzR1kxOUNrNUVJZ3dLN21OeENqQnB3eERWYW9paGc4aUhtWnZpbWVVZE5xRFpWMEN0LXJfZ2c0bXdVV2xxZURQMS1LYWM0OVlZaGpJUjIxRFpFUUZ3MEdfNU1VWFh4bGdXbXRqeUZjekhYWFJ4SzZRM0ZYWnRaVVVrRzRIYk1fUVhCR3kxdTM1LTdpeDlaT0E5RHpMbTl3?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Google is the latest victim of a cyberattack",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONm1IOVV4WnRNcS1obVJqdWpxcGphVEFKR3ZDRDBCbTBtMDNlejNQRUpDcFVUcV80Z0Y4MWQwdkVTRGtDR1J1RDg4aUFGbTJ2SjdNUmh0T1JZUGdJbndIRmR5VDNxNF9vVDB3akw2ZDZfVUI2N3RFblAxUEpTb2ZfUVNjakJ1N1B1VnA5NnB1MXU0NzQ?oc=5",
+          "source": "The Washington Post",
+          "published": "2026-12-29T23:26:02+00:00",
+          "topic": "security",
+          "coverage": 2,
+          "score": 13,
+          "related": [
+            {
+              "source": "NJ",
+              "title": "Small Bergen County town says it was victim of cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUkZ3NGczZWtKWGdlbVV4aGR3enJRTDJHaWNFcGpGTjlYZlpKY0E4TkpHeHFWMkdRT211b1dxelFqUUgzeFdBVFFJVk1QbXduQlJwNURUcFlGdVc4dUdqdkg0djZkam5QcWFiYVVMT2dTOHpaTlU2RHFXNkZjTHJ5bXhZMkhIWk5KdjJRQjJTWQ?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Cyberattack on Publisher of the Journal Nature Stymies Scientific Research",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZmhPclNBT0dNOU0wdktYTEhZVFhSZGZwdVV3YlNQVFJtU1FGUmlJbUEtMEZKRTl2Mmh1aXAwRm1yaHQ1RHVzY0VQVjV5TmFVVFlsWEthMF9nZEJPWnZ0QUp6bFl4NGowOFNldEVDM0ZOSEtDWlM2V0pEa3JNSU1nUFV5T0toTFhfWXow?oc=5",
+          "source": "The New York Times",
+          "published": "2026-12-29T16:04:05+00:00",
+          "topic": "security",
+          "coverage": 2,
+          "score": 12,
+          "related": [
+            {
+              "source": "Escudo Digital",
+              "title": "Cyberattack disrupts Springer Nature, cutting off access to thousands of scientific journals",
+              "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPb1N4ZW5DSmVmLXV4aTJraFA3YWZJNi1sbDVFVWdCUWIwTEpZRXFSU2hKRDUtMERMT0ZZa25wa3A4Tl9JRlpqQTh3bmh5X3dGbHZvUHMxUWVqVENwRWw3ZVVldW5lS2cxWTVqdjRKTmZhcFc3NnZRd1B4ZUtFaVU1ZlczTkl0bGpGQjcxOGVjd2NBWGVXZ0c0eG9kdDdYX3lPem1SU0h3d1luVk5tbHh5bGN3R2U0cFFkQ184MVVxWm1jZ3k2RnpOMEZmWFV3ekFWNmZuaHM1bTc2aUk?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "policy",
+      "name": "Regulation & Policy",
+      "color": "#d97706",
+      "stories": [
+        {
+          "title": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
+          "summary": "In the first major hearing before the new Democratic-led House, lawmakers are set to grill tech executives in February as anxiety mounts over their technology.",
+          "url": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html",
+          "source": "The New York Times",
+          "published": "2026-12-29T21:31:26+00:00",
+          "topic": "policy",
+          "coverage": 2,
+          "score": 12,
+          "related": [
+            {
+              "source": "The New York Times",
+              "title": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
+              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRF9JZHV3Y3lSTk00dlU0ZllXUDRYT2czSnRjaVhKeHJacHFMVFlpLU4tUVdxVUxJV1dQdmIyTFBaYWVYM1RNMmlQOGtUcHlJOTNGZ01TMWZXdEJxYzZwMUdha0VRUEZDZkVYX204endNZHBzRnJ6YVoydnVYLW1wbVF0UkJaVVlLSXpPaGFVV3lFeFUtR3Nj?oc=5"
+            },
+            {
+              "source": "CNBC",
+              "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+              "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html"
+            }
+          ]
+        },
+        {
+          "title": "Musk, Altman among AI bosses to face US Congress as Democrats seek regulation",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTEd1ZGJyaTBFdUxJMlFyZVBPWE9SNDAxWTAtbHlmdXF0X1FXVE5ZT0VDRllQS2FzXzRGMnFzYmpIdENnazlUSzFJdTg4NW1PQW0wRmNxWm5BaDZNa0tlYTNLQ3dUVVpWZ1JPbmpOMFpGQ0laNkVsc3RLbTRmN0FIbjhzY1lUZlZrOW9Dd3BKRWk0a3RUYnVTaDRjYjdNUDMtUzZYVXBkR3Y?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-30T02:47:24+00:00",
+          "topic": "policy",
+          "coverage": 1,
+          "score": 12,
+          "related": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": []
+}
