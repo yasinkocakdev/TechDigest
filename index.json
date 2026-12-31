@@ -1,7 +1,21 @@
 {
   "version": 1,
-  "updated": "2026-12-30T04:09:32.3247407+00:00",
+  "updated": "2026-12-31T04:09:21.9454226+00:00",
   "days": [
+    {
+      "date": "2026-12-31",
+      "stories": 20,
+      "headline": "Google says cutting-edge AI code stolen in Christmas hack",
+      "topic": "ai",
+      "topics": [
+        "ai",
+        "chips",
+        "markets",
+        "software",
+        "security",
+        "policy"
+      ]
+    },
     {
       "date": "2026-12-30",
       "stories": 20,

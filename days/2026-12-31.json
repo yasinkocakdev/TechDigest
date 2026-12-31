@@ -1,0 +1,509 @@
+{
+  "version": 1,
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T04:01:20.763388+00:00",
+  "stats": {
+    "fetched": 360,
+    "stories": 20,
+    "sources": 68,
+    "feeds": 13,
+    "feedsFailed": 1
+  },
+  "headline": {
+    "title": "Google says cutting-edge AI code stolen in Christmas hack",
+    "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+    "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "published": "2026-12-30T10:47:35+00:00",
+    "topic": "ai",
+    "coverage": 12,
+    "score": 28.3,
+    "related": [
+      {
+        "source": "Fortune",
+        "title": "‘Code’ for powerful Google Gemini AI models stolen in Christmas cyberattack",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQb1A5dG05bzVCRDZ5VFdwT0IwRnQxX0w4MFRBWUxmLW1JZk5Tb19Jbm80R183UWRjQW1VTFEwbE54UEZlMnNJYzRFSzdqTXc4Yi0yVXd6T0d5OE1qN2dsZDNQT3ZaajhFN0VOSXpldlpxTFJvQTRBZUllM2pIZTREbEhrWWJWc0EyWk1WLXI1c2x1QzJzenF3SE01TnllOW9KRDc4TDdyZ2s?oc=5"
+      },
+      {
+        "source": "Al Jazeera",
+        "title": "Google says hackers stole code from Gemini AI models",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPV1kxbGtxWVZDTm1mMUJGb2lOTmkxTjBHODRRYUlnN0VnUVJZZWMzUUNnQ0MybGZrVXcwWXZHN3NMOXctVE85dmIwNjJCREwyLXNFNkR6bWNBazQzNy1hcXhkSWRFN3VMbUZ1c3pmNjFwbU9DZDVHLWxHU2tZVFNkTG53VjMzdVhlUEdrekxKYmdiZ0tONEN6a2RCaW5EZ9IBowFBVV95cUxNZ1VUSWhoSmdzRkVKLWVVb3QtcjZ4bXdBSnVUNENKdExqZTAyTnA4ai0wM0lYNXVtYmlfUXQxR25LUHIzSERqSURaNnpNdC0yVGlSamJKenNMOE1LSFJwT1g5LXlJX3hONVIwaHFjeUQ2MjF0Y19oM1RoeS13SDA0aXhCTFV4X0VOREp6dTIxU0ZlTXpzejFVanN5WTZibkFjVUZ3?oc=5"
+      },
+      {
+        "source": "Tech Edition",
+        "title": "Google confirms hacker stole code from two Gemini AI models",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQXlzM2l1bGdxQ0M4V292VS1CV2Q3QzRGTzE3MGI4azhXVkItazQwQ1phYmc2NGM1RVFiQ0RoOENHTTh1TXFVZ054bjF4Qm9hNHFjMTJOUUVRSW1pWFp4azlIMG9nUVpVTWU5eTduTGE3OFhIRXZRNUE1ZGNkZmo1eE9SOHVGNHVfbjlB?oc=5"
+      },
+      {
+        "source": "Gulf Daily News (Bahrain)",
+        "title": "Tech Talk: Google says cutting-edge AI code stolen",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPY21aS0QyVFVwMXFFQVNBT0M3VVJXSUJsN2pWdHFsU1dqS0VwQkdVTFNSSDYydUZVV2J0bTVNWFBaZUxMWmRSeFhMTWhuSTV5c1psb2JvTEJoRjZlT3ZqRXkzMDVqNlpXQWFGY3ZMbENLWThCMnlVdjBfVkdtOHdHaFBjMFZZTERHVUE?oc=5"
+      },
+      {
+        "source": "NEWS.am TECH",
+        "title": "Hacker steals code for two Google Gemini models. Google doesn’t know whether the AI weights were stolen",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1CblB1WUFrSnB4YzBOdkxIVXc1b3plR1RjZTJZRzZncG9LREVQcGZpS2Y5bElfQWNtZWpFbVcxSkp4V1RHX09pNA?oc=5"
+      },
+      {
+        "source": "Business Insurance",
+        "title": "Google confirms cyberattack targeting Gemini AI models",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeWRTbVNiQjdhUFhzN19FTzd2LWZkLWx4SEkxTUFWaUkzUEcxRm5kcEZ0cTU3SFZRdkVMeHphM3pVSzdhSWtmQkFJWHY1WW1NUDVjSDNOcmtKS0VDbS1XWkR0STEyZk1adFB2SWk5Zzg0WFIxS0lVc0lMNkM4WGFab3ViRTNETDF5dnVpcWlvNk5tb2M?oc=5"
+      },
+      {
+        "source": "Kiripost",
+        "title": "Hacker Stole Gemini 4 AI Code in Christmas Intrusion, Google Says",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNXRCT0hGem5DWHNSSEwzTmhiOElsc1J0MDBuakxjbUlhVlFtSi1xaGJFdHE1WF9NUktWT2tTWUx3Smk3VnVINW03eGh5N0tBcVkxUjhMVjJMUmpZRHVVQklDVVB1Q1BoQ0dCSHFnU3Z2ZjBkeHltcjFQY1NLZTNwREY4ZmpJSjhaTFRNU1pQa1BZdmkxSzdpNg?oc=5"
+      },
+      {
+        "source": "Bitdefender",
+        "title": "Google confirms hackers stole Gemini 4 AI model code in Christmas cyberattack",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTGIxOHR0WjNxS1ZDUHMzbjM2ZXBqVllBakt5NHJZRy1OS0ZST2Y0U2dSVFRtcXowWk1WVXJ6cnJTaWFndlh0ZjdBSHZHTzBiUlR0djY3RllfbjFtYzRaMXJjaFA4cnlZVzdhS2pRa3RCSFRfRHlxT2RwNEVEVTFreUx3SDhBdWlSc2pSWEpwSkRMaG1wVlY0NHFhYk1RSUxhaWhBZzB3?oc=5"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "ai",
+      "name": "AI Companies & Models",
+      "color": "#7c3aed",
+      "stories": [
+        {
+          "title": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
+          "summary": "Engineers at Mr. Musk’s SpaceX covertly used Anthropic’s artificial intelligence models to train its Grok chatbot. Anthropic caught on, and access was cut off.",
+          "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+          "source": "The New York Times",
+          "published": "2026-12-30T18:35:09+00:00",
+          "topic": "ai",
+          "coverage": 1,
+          "score": 10,
+          "related": []
+        },
+        {
+          "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
+          "summary": "Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access.",
+          "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+          "source": "CNBC",
+          "published": "2026-12-30T10:31:09+00:00",
+          "topic": "ai",
+          "coverage": 1,
+          "score": 8,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "chips",
+      "name": "Chips & US–China",
+      "color": "#0891b2",
+      "stories": [
+        {
+          "title": "A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang",
+          "summary": "Investigators closed in on the Megaspeed executive Alice Huang, with whom Nvidia’s chief was having an affair, setting a spectacular fallout into motion.",
+          "url": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
+          "source": "The New York Times",
+          "published": "2026-12-31T02:43:03+00:00",
+          "topic": "chips",
+          "coverage": 3,
+          "score": 19.3,
+          "related": [
+            {
+              "source": "The New York Times",
+              "title": "A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ1JFbTVZb3JoRnpLWmltam1hQmpkUHV3QV9fb3dOVkhSM2RLWnRxUklZLTJQd1dNVU1rMjZCWlJUR21lNmhRWXlZRFNjaG1vVmVYY1VKa3l6dS1rc1FRX3E0S1QySFJ2aEI1UE5QTmY5aTVVWi1kSk5rVlhPMU9IaVFRU2xwVEExQWNER2lyZWtZRFBU?oc=5"
+            },
+            {
+              "source": "Yahoo",
+              "title": "Nvidia boss Jensen Huang flew to China with Trump, then met suspected spy lover at luxury hotel: ‘We had a short celebration’",
+              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYjJFVlN3VVloOWhDT3hQajN6QjFIMjQ3Nk5scWdraUsxRVBrUkxodnU4dnFtcV81d0JDc1Rvckw1ME4wTUJsQktNXzU3TTRNYkF0OUtJY1lnRmNSQm00V05KZXIwdmVYaFl5LUozVDlkeXowYmJyWU45VEdmQmZQTmdpSVRCcF9Pck40?oc=5"
+            },
+            {
+              "source": "New York Post",
+              "title": "Nvidia boss Jensen Huang flew to China with Trump, then met suspected spy lover at luxury hotel: 'We had a short celebration'",
+              "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNbnZ4UmRpaEgwSmpGYzBZcUhPQ29QTzlXNkdmdmItbVpxRWdtOHgwbG9ZYzZwN2VPSXI2Z1hNQzRFcnctbGg3VlBmQ2ZqOVZDS2RMclJUWkNlWUlkTTA1S2NrOWFCenNhOFNzTE1zeHZYZm5ndE9IbmZMdGtCaW1Xd0E2ZXVSdFJEZ0pWb0MzSzAtSEtCSzhMQVktNE5yeHRmSXZEeDI2eHlaeHUzYWNIQ1B3UzhpRW56RmxYeUJqVzB1NFA3Q0JzQnh1emFFelNrQ1NiU19hb0ducTNWTFVVYTBES0hqcUhRc0lDektZdUJGNnM?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Google expects to roughly match Nvidia's AI-chip production in 2027, Reuters reports",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNHl5SUZoMFZNWFhtQVZ5T2FVbkRUTnV3SFNvRXQ1UzVhZkN4dUFkTWdxamtvTXpkSUtRbEFsU2tibi04WlVtV256dGw2cU1VaEZTOWJjRmhiSDI4QktBUGExYVZiYTJNYXVvc19JVkJtb2h5U2t4WkRrU3AxeUdpUnd2Q1JybkdJYUR2SGIzU0FYQmtfRjcyS2h2TXRVYWtoSTV4aWtvY3pINnNvYnVyb1NuNEJ4MVBi?oc=5",
+          "source": "Superpower Daily",
+          "published": "2026-12-31T00:47:00+00:00",
+          "topic": "chips",
+          "coverage": 5,
+          "score": 17.3,
+          "related": [
+            {
+              "source": "The Next Web",
+              "title": "Google expects to match Nvidia on AI chip volume in 2027, Reuters reports",
+              "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBNc1ZBTm14WkFFdVUyMm95N2NRWXM2dzVBQkR2NXc4VXNaeVl2aFhJcnhnQ3B3X1FsZUVaUHYyTUNpYUJLdTNkbWdGZTh4Y2o2d3FEWFVyRWtIRUFLbjFrQlNNS193UnpYclgwNDJjbDloOHJiamxiWHl1ekU?oc=5"
+            },
+            {
+              "source": "Yahoo Finance",
+              "title": "Google Could Match Nvidia's AI Chip Production in 2027",
+              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbUV5aGJ4aGJaZXZxcFZ4VmR5eTE1U1BCaTV6Mm10VUlUZ1dQSzVmSjQ4ZUNvZnZXd1U1WUZLTDNBUGI0SmU4RzNCMkdLUmJuLTlBRlZFOGItd0NQWEd0T2g1N2o5dHNvWEw4YVgxclZLeGU4OVliR2xLcWJYeWpwV3BGMG5QM19sLVBBd0hQT0ZRRWRmUjlyVw?oc=5"
+            },
+            {
+              "source": "24/7 Wall St.",
+              "title": "Google Now Expects to Build as Many AI Chips as Nvidia in 2027",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRjN6eDczZ3BUaWMyNnI4dURsWnhtelhCYjh6bDN0NzBfNmE2Q1oycXp5WFRabTQ5ZndET0t6VmNTVHlpUmxCbmFYU0FQR09ULTg3VFU1UTQtS2o4a252ekFkM2JiWjI2ekpObzVYZlRQRU9MZ2EwSGx5RTJwSXA2cndsN1JOMmhrVGlIblJwdEczU3ItazMtYWgxU2tUTGFPaC1wSTN1dTY5UQ?oc=5"
+            },
+            {
+              "source": "The Times of India",
+              "title": "As Google closes in on Nvidia in chip production, Microsoft top exec says that the company does not want",
+              "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxNck80N1ktVlN1SWFDenlITnpsMFBIUVpXTHZqRWZBR3NmV2I4SXIwcXpKS3N2V21MbEJGcHBvdG1ObXBCbmRqRVY2MEtKWlZSWFZ1QmsxVnhtaXUtT2l6eTFvcy1DYzdESGFhSE5LcldYR3ZSUE1PbzdoRS1XdjZDNmJqaktUX3hFTnhreTZOcUgtQUNVMGhFd1pXX1V2SUg3d09FdW5RQUpCZS1YeXV1b3hRZFhYRlhEWUdiZDBPYm5aelVKRm8xek9yWE5FZTk2cHNZZHNZNXRpUU81UzZBemRFVS1CZERRRnlKVDBvN3VIMTVqNk55VmExUHA5bXN3QUlWb0xuMm1jWldOd043YTZDXzhqM1BSWGxtcTNxR2tlLWtkd2V6RFY4c0dWTXhqYmJvTHhPSVMyZlh6VnJQdGFQQXdPSFRiTXJwYXVGdEtsRG12NEJZa3IwUWhwQ29STnV4NmZqM2t3Z1c5amh1dTI4T0JqaDdwZXdqTGxNOEtpUdIBhwNBVV95cUxQNnBMM284di0xMEtqVVVZa0tkdnVySDZjdkFLa0xwc2hhZEhyMS0xTm9qbUt1d2xONGJEYnNJWnQzNFZQTVhVcGF3N3pCdjh6X0JmdGFRLU8wVEdBZ3JUZWlyT1pERFNDRkdvUWV0eVd6RjNydTdQLU5lVVZScm1QSDZMa1hFc3pvUWdBRVF0LW5ENVBDRW10RHlGaUwtOHJrRnBOcFhwV3dTLVdjT3M1dEpQWlhYbkZMYnFhejAwMmlhaWpIUV83MzhCMV9yRm80aVozeEJGdlUtMGFMUktqS1FaRWdQTXk2WHVWU1U1SXVqMkNwZ01sWE52WVZtSUFIMzZZNERVOG13ZmxRNEl3SElsMUJsV0hib1lVZU5wUm1fdlFCTVdjZEJZSlBFUEpJYUQ1MGwwamo1cXNpcUVpM254ZnQ1T3R5ajRCUWNfMko2UklYYlhRcUFuYWlvQW9OdmQwRE1ZYXdzVVJwZTkzLU05em9lRGU5aWJiVnFWTW80ejlZQk00?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "The year AI hacked it all",
+          "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure every month, if not every week […]",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+          "source": "The Verge",
+          "published": "2026-12-30T07:00:00-05:00",
+          "topic": "chips",
+          "coverage": 2,
+          "score": 16,
+          "related": [
+            {
+              "source": "24/7 Wall St.",
+              "title": "'Almost All Chips Are Made in China (Taiwan!),' Says Donald Trump. TSMC Is Up 14% This Year as He Lets a China Chip Bill Move Forward",
+              "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQdmRrZ0lDRkNST3hzOVhja0tDV0U2TlYyc0tERXowd0UwclV4RGV6aWh1N0FEVDI5cW1qT3Q4VzJ2Q29wQnJBdjQzS0htOXdWUngybFp2cnNUU0pFOUJqRjQweGlXOE5fQUloTm9VTGQwNlpZalBtd0xCVXRYOVNLMGVrVDRJRU5JaFJEeDZBMkZGU0pqUmw0aHRHMjFDUjlodVBPM1c0NmluTk9GWklxS3VPV0wya3ZJUXhNblJZcGloSl81cUltcnVuYXhlYjktd0hBU2hIekJ1dG55Q1VneVhqcm55NGJ3UDRFMWJoVHpvNXVIWFVTNjc0d2xJQQ?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Nvidia Employee Allegedly Paid to Overlook Chip Smuggling to China: Report",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNS1hPZlBQQ2xQV1NXR0pEMHJucFZSNEc5ek5Xay1LZWVWc0Q0eDVhTFc3Y0dDVXJBdzFuMldWU0ZnWUVtZzJYOGU2Sm96WnlnTHRUTUwzejR4YVYtYlh2UXdoc3JOa2tZUGdYdEhEazRHWVhZSmN5V21VMU5ZZjFzLTY2cEpEQ2VsaHNNMmF1cHNxTGs4QUJWbm1OUHJUdlZsaDhUNzNQZzBFMVk?oc=5",
+          "source": "Open Magazine",
+          "published": "2026-12-31T03:46:51+00:00",
+          "topic": "chips",
+          "coverage": 3,
+          "score": 15.3,
+          "related": [
+            {
+              "source": "The Economic Times",
+              "title": "Nvidia employee 'paid off' to ignore evidence of Chip smuggling to China: Report",
+              "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQNDJQb3pCamh3cGVlc2gtX3E2X1RSRGRRajVydEdwTzU3MUhUNGZacHhLclJSazV5eFQwdVN3bTZoOHBDd1dmZUgwVlVGaG4wTVlmM2hVTEx2MWVwUi1KRF9rMldqdWpXT05TYzhKd3ROYWtvYjN3UmdiVFVialdfNFlNY0ZVMFJ2QVV1SW9ZVlhDZnVmNWxaQzFfeXlYOUNPVnI0OHRRZDUzbzdrZllmNFlLNEZKZG5BUmZwUW5rR1RLbGhmTldJOEI1SURWTkg3TllhQzBHRzB5OU1hcXN2VVNyR2JBX3RUMjByZE9lWVPSAfYBQVVfeXFMTUk0VWFWdFdlZi01b2tpYzZ1ZmdpRkNYclBRMEpMbEZOYk1RN3R4NHNCOWVTc0hMUlNRTl9Wd2szY1ItV2kzbUJYOVVwaUY5MXpuejRJdmtsTDA2SVhoUGpjS0gxeVlUNFlMdUhVS0dDTW8xYmZvV0pzNHVrM2hPU0xCbEFnYmt5TloxckdtbDU3MUdyUFphSWFPVDgxZnV6N0xlY0ZHd1kzbVJOdlY3SlBHaTVYTUNzVmVLNFNHaVBVOXl4NllJSlRldWFKV2R6T1FVQVVoWmFObFdLQXo3eFlxUW1RU2IyR09zTElqTWs3UFZrX0JR?oc=5"
+            },
+            {
+              "source": "Deccan Chronicle",
+              "title": "Nvidia Staff Bribed to Ignore Chip Smuggling to China: Report",
+              "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUjB4QUJ6am5vUVJvT0xGSXVPN2JnYldHWnppTC1za1lET1ZZR0ZKYS1BRTBHano1Q0VaT19JVmcyOGItWndDaVZLUmw4VHZfbnhsSmEtRmc4TUtJMzJIcFdRS3pFa1diZUVXRjNjWW1KZXZHeWt5S2Y4aFVsci0zZkV2Q1lNakpvcXJBVE14RzVTN2tJcDFKOWRDdVZ0VHUxRXJRUEFfcXZ3dmh2cGh0LVgwcGpTdGgyeURYZjAzMWFRUzDSAcgBQVVfeXFMTk5fa2thODZEUXNuWEZnd2xlYTR5dlBvX1FMME9pSWMyVk1UbHZfbGhwNjZ4LUhvM25Vcm5PRDEtS1BsQXRIYjdaRnkxMENOMnJlcnJldUlzYy1VV1lYQzZTQmR6blFvaFRBUGNSSlpXSTZqQkxUUlRrdndwS3luQklqUDg0bDBxOEdrT1VyYlh6Tkd2TGZ1X1BiTlp4YktKZFFPQjdIblk5dGFoNi1yYnNmRUZIQnVSSU1jQW5qdU5kS2VIUFhKRDY?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "Markets & Big Tech",
+      "color": "#16a34a",
+      "stories": [
+        {
+          "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+          "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+          "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-30T15:32:19+00:00",
+          "topic": "markets",
+          "coverage": 19,
+          "score": 27,
+          "related": [
+            {
+              "source": "BBC",
+              "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zYUxrRDdOeEdSTWFyVWNNVk9YQzFLY3VtaVNlRlphNFNQVjhSRFZONWJSQ0NjWWRxV2JYR2V6eEdSdmlvYVFpaHFMSm5tRGdwYmIyQnhZbTI4c28?oc=5"
+            },
+            {
+              "source": "The Tech Buzz",
+              "title": "Alexandr Wang of Meta apologizes for slur, calling humans stupid",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVmQtaFhpYjlKYUtTQWpIRlNHTEJNcmtjS1BWMjZ6MWdTbXlkbGMxdVBkaGZsV0Z5SXYwVmFCVlo4cGYySE8ySURIMDc0aGRVLXd3RXFCTlFacTFpRnZ5eEs5XzB6NU1MZEMwcktBQTVHbGQ1M3RBTjhtY2I1VVl2QmlHalVqTms2SDJvakZtUFMxYTU5S2NRVHU2VTM?oc=5"
+            },
+            {
+              "source": "NBC News",
+              "title": "Meta’s AI chief apologizes for using a slur and calling humans ‘stupid’",
+              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOU2xsTldNQWhkakdCV0RSM0JVN3JtNlBzSmgzb1pvS3I0QW9PcUJDQWF3bWtLUlRNY2s0NlNlc0wtcHVOR0R3ZV9PbUNWWm1hcGVsN2NNMVFmM1ByQWVOOGhQdzlCMjNCblREeWlpbHNsYmlMRVVSRUtaOHJHZHpyTzB2N2s2WlZFZnBYaFdyTUZkeHZycUVMRHB2MXBxcEtHMVB4cG80LWk2X3o5bUE?oc=5"
+            },
+            {
+              "source": "PBS",
+              "title": "Meta AI chief apologizes for using a slur at private event",
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbWtBakJ5ODlienIyQlY1VWJ3aE1IRVQ5ODV1b3RpeFZ4QlFRNXhrbmlVR2NSeWZzcGJrcF9RcXYxMGhQM0VMSUpFdzRZcVJhcDBYdFRWM0FKU3lfY3B3R2h5a0xjV0RoZ0Q1eW9XZEkwMXVSZzVLcGZweDE4U24wSFFEWmN1YkRycHRzTERjLXA3Q1NMYmxxZXl3?oc=5"
+            },
+            {
+              "source": "Gizmodo",
+              "title": "Meta AI Chief Says AI Will Supplant Human ‘Retards’",
+              "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPcFhkMFIzQjRzeVRCdGhqZ1d3T2toeFg3eEtLVlZQV0FkV2ZYWnpkbTVDTVV0TDlrcFd1WGp4ZENiVlZOTUs2MmNEc3R5cjZwSGxhTGwwZHhYR0FxTVZXVVdKUmNZdjBUaWJJNHRoSVNCVl9YN2pkZEJIMXpqRFFtVUFkTEphY1I1cUpheEp1bEdXUkhHUWZJdlNaZEdDTF90cnR4LVd4SEpaQ1Mzc05ZbzdEbmVhdGZUSVdMTU9jOGpaOTlGYVNxOGl1eVk1OUYzZURYVDFncXpnZk1QWGpZ?oc=5"
+            },
+            {
+              "source": "Novara Media",
+              "title": "Meta’s AI Chief Said Humans Are ‘R***rds’ and Tech Will Replace Us",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTFNiTjYtcU9SWHV3NWVJaFB4MzJaYU52Z2ZmSEthczZCdTBEU1FPUkkyT29KUHFSdjBRaVJBS0hWN3F6eVZ5Wkp5VG1sdDE0aWJHNEczcGFOWnlXOFRkclVqNTJ0d041OS1Icjh5ck5YZ1FGOFJldGVLS3ZmWktVcVZJZzRmNVVXWEtfbC1TQk53amwtV0REaDFWZS0?oc=5"
+            },
+            {
+              "source": "The Times",
+              "title": "Meta AI chief: Humans are ‘retards’ and tech will replace them",
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPY1JwZWU5T3I1eWNYLUhhNG1zZF9abnU4YTdlREswakRObHFNZld2alVUZGdEMVhqSHl0YlQwTHFWdzRaZWdRTzBXS1pIUXBqejlMXzRSdTZYS3hMRkNleWhKNjRuYlFJTWJxd2pPOHlLUG9kUFg2VWwzWW5WNlhGSU14eHJ5dHRlQzBnS1pHdE9rUW9kUVd1aTZn?oc=5"
+            },
+            {
+              "source": "The Hollywood Reporter",
+              "title": "Meta Chief AI Officer Apologizes for Using Slur at Private Tech Retreat: “Totally Dumb and Wrong”",
+              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdlVMUTBvU1REUW94MDhsUFN6dXJGVjh6TkxtbURDWUdHR1FjUU5XX0duSWtZdnp2S1R1U0JXb2pYVmJDVVVUQjJLc09hMk85emZpelFkV3N2bFF0emZnZ2RQbDR1TE50N1VRMWRNaEh2WXVtZnZDT2pHSFZHWGpjSUZZWHhpbDdwV3VSVkZlN2hydVI5LTRUNy1RV2tEcFNmenh5LXlqMl9LZEtYQkIxeFFxLVk4akRSMzZvNVJR?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Stocks fall for a third day as Nasdaq, S&P 500 and Dow slide",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFNlRucDFncWNMSXZIS2lQMjJSNlNZWnZKVkdxUVFqak9FbUEtUUR3Vzd5UklQbDllNS1CUGFGYlo1R0JVdmxjbkZRc1RlU3Vfb0hTSXBGQzJWdWlqcDNBSFN2cllFbXpYSXpEZg?oc=5",
+          "source": "Quartz",
+          "published": "2026-12-30T19:24:58+00:00",
+          "topic": "markets",
+          "coverage": 2,
+          "score": 14,
+          "related": [
+            {
+              "source": "FXEmpire",
+              "title": "Dow Jones, S&P 500 and Nasdaq 100: Fed Minutes in Focus After Tech Slide",
+              "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWWFSTHVuZV85S0J3N1Q3N2Ntb2hpT3ZwVGZMNDNUWHItYXFEQl9oVW96Tnc2cmFuaHJ2VkFqb1AtM0ttUFNmYkduaU90MzVvTTdYY3k4WlJ4N0NuZzZpVHNzYmpiWGV3VERTMlhwMXhUd1JvNjJfUlh5dHBuTzl5d1RSdHdUMHVkYXF1UTJfWDlKQnZwRWN2V3ZHMkJWTWhJSU4yZzlUdkwwSEtQMnZsYUtFZ2h1azIyQnd4Qg?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Rapid7 NVIDIA garak integration: RPD hits 52-week high",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNR2tLaUx6TGI2TUg5akJqNUpBV0N1cTVwZlBnb1o2SldiUV9kV2d4TTNsbXowek1PMld0Q1JUVFFYNTlJdm9fZ05XMG15dlVFS3pnU3ZjX3RPYTNpZjRpT3o4RWJJTEVOTFJvX3V4WWFuSUoyTHdFY0lJUllQSXE2Y3BuNTU5cVZ0Zmk1N0RaQU5xM2FucVdTOTRTZXgtV0JrTVZV?oc=5",
+          "source": "OrcaRouter",
+          "published": "2026-12-31T01:19:27+00:00",
+          "topic": "markets",
+          "coverage": 3,
+          "score": 12.3,
+          "related": [
+            {
+              "source": "TheStreet",
+              "title": "Nvidia-linked stock hits 52-week high despite declining revenue",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbU5iNkZtempmMGVKZlVEMTFTdk1hQnVnSXQwUDV2eGFpZzdzcllxb2pSZmo2dDRaM0J5bmZmNGNIUXVwUUdaRFg1Q0daM2ZJUDdydjU0bHZMMk94UDhyMnVaTTVjcW90OGZvQXFWcTRQZ0FnbUpWTUo4T1JwSF9XWFZQcXl1MHJZbXA4Rmo0UzJhUFdyNHlKalZ2Tjdqa1ZlNUNkZk1USy1TMUh2SVpjeC03Yw?oc=5"
+            },
+            {
+              "source": "Yahoo Finance",
+              "title": "Nvidia-linked stock hits 52-week high despite declining revenue",
+              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ2RNVlhQYTVQUnVDZ2hwRHgteWR5cENaLVZRYUMzc0RxNmlSTG1YQzN0d09CZ09TTFZoamxiV0F5c0p0bnBFNklEN01KYjVGeDdLUl9ndkFFZDZDUHVucUtGNy1hZmItU3hkMDhMMGFRX1FHSTFvRVZfOEhnSW1GaDFxSmpHMDBmLUhwQjJIS0FraWhfeF9R?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "US markets today: Nvidia, Apple to Meta - How Magnificent Seven stocks reacted to Wall Street's latest sell-off?",
+          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQZ2s0Qkc1WUd3M3ZJTEhmTlh4YkhXZnJaSDJhdldURVAyNE5hUjZsRTMyRkFBRVcyZVdxMDVBaXNsVjBoSWJOVnRRZkNuSGljLVJaNGRjSTkzUHVtV0d1RVM4b2xSeWpscGYxOWdPMll2TjE4a0pqdEdZYUllMmJyS1dnZWc4aDVyRFllVGhXMGRJRmZaZGpDa3FPLVFmUzBsWURQUE16aW83a0dlV2JrdGt2TENfd283endBVG1GS1Fnb290b05UamUxS3VTbkJFZlVEQnNac3FmWTduLWsyU0dPb3hLcFpfQ2o0TC1Sa1NzWDB3TERKZnR0M0RZb1I2NGtWcW1B0gGLAkFVX3lxTE9qeUNEVGtPcGNoUFNPU2tkalJSTnZ1WEF5LVk4WG5oVHpZem5uUlZZaFZkNzhNNVI1M0ZtT0Y0QlhMSEN2NFdkNTFfVkN0UjdCZzVaM0ZwbG4yckVTZGk0bmlUWTM3NXQ1eXp1Y2RSTDBWM185SmJGQ3lqRWxGcDFrM0lJSXdsRFlpNkpXVHhzNE9ib2lScnc1N1BxbTBRcDgwR1Z4ZFpibWRuRjRaUmxnNkdTVWJQazRBaHZlMV9ldjZxclM5Yi0wQk1vRlRBc0d2bkZOX2FKcEJGMTYxdVdrRzc4UE1BMzUzWnY0bDJSMkstc0ZYMHBnMHFrckpxTC1jX0pqbDVpd2xPWQ?oc=5",
+          "source": "Livemint",
+          "published": "2026-12-31T02:46:19+00:00",
+          "topic": "markets",
+          "coverage": 1,
+          "score": 11,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "software",
+      "name": "Software & Developers",
+      "color": "#2563eb",
+      "stories": [
+        {
+          "title": "Rosetta Open Source Brings Linux to Android",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5rbG5qY1lNejdSb3FIRnNTNzR6NkhZRzJCbmhFajIwX2thNHNmQkJXbHBndFlzaUhsLVVfbUFWdUlWS1F0TktBbGd6Qm5mZzQ1WTZneU9xaERGbHVJQUhNXzc4RFF2TklwRjJfbnVkejNId014YXR2NGNTTDZHUQ?oc=5",
+          "source": "remio",
+          "published": "2026-12-30T18:13:52+00:00",
+          "topic": "software",
+          "coverage": 2,
+          "score": 14,
+          "related": [
+            {
+              "source": "TechNode",
+              "title": "Open-source project brings Huawei’s HarmonyOS 7 to Android phones without rooting",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRVEtNHp1dnU5VzVwR0dhS1J3ckI2Zm96a0RKMDVnYk5VVFpGNHNZSTk4ZjRpSXBEYlhWclRtX3U1YVQ5cjE1Smx2REVScGoxRERYc1pWd3hTZmZZcUg2WV9rcjVreUhoN3k3R1c5clBDVi1wV2NMVi1aYjRmS1ZBem5hdEdRcUJqemtfUzRMV1dzY1JzTC1yOERUZjZhUktKbUhac3N3VG94ZlRsLUR0LW03NA?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Average Daily Wage for Software Engineers Reaches 435,000 Won This Year, Up 4.96% From a Year Earlier",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1fS24zOEdrRS02LWFqODF0d0VQOGdDMW0wY0tHSFRsb2RtMUR6OE9Dc192TFRxVm1mcUE4THdBaVU0aG94d01WZ3BXVUxpSkVCVGtfcWZHeGc4RDMxbjRZbGhvc3c3X0UtV1lfT01n?oc=5",
+          "source": "news.sbs.co.kr",
+          "published": "2026-12-31T02:49:19+00:00",
+          "topic": "software",
+          "coverage": 2,
+          "score": 10,
+          "related": [
+            {
+              "source": "Chosunbiz",
+              "title": "Korean software workers' average daily wage rises 5%",
+              "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9USXdLbHdKZWg2ZDBoUnRTUFY5V0RrMTBsYnJFRzZWeVdxZXVMS0JFTEdYY0wwbnl6eGlkS1lPYnQ4X2lLWVltUndOeFJERURtWjRCYUVUa1RJZkhvYUFFWUJzRU5aMWpmQll0MmNEdGRsZHF4bkJrWlRR0gGOAUFVX3lxTFA0WmlpNEUyLXJNNjM0WVB3ODhrQjhfZWdkWHZqTHZUcU9HRU84RE8tRmptYlJadlFJeVVNSVdvXzNqUktLV0dDbHh4Y3N2Tl9obHVXTmMtTk5vaFFodmVvSWZ3NWFZSVBNNEVIUU1fRXNRblRfRlY3cUZIbVlXcVN4YkNvWVRGb0lJQ0JLbUE?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "LastApp’s App Simulator Enables Browser-Based iOS Testing for Windows Developers",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWjBsbVZHWHNQdlFuNmdjR3hYc003bkU0aFhfeUZfcEwyQ3p0WjJrUm1DUG9PVWdWeW81YmJ6T2t2NVlTM0x3Q0QwUGc2dDRYM1p4UkU0d05lNHFnZDlUWm80ZHpfUUQ1U0R5Z08xSXdNS2pvbDZSSkJ2ZVpHSFh0bE03YUF1bVl5eWlGWkNVbUtlQUMxNFNUX1JpR3lrYUV6SVFOYUNzV3dkeFJJUXgwcUJLeW5Xd3JDOWc?oc=5",
+          "source": "BNO News",
+          "published": "2026-12-30T04:42:07+00:00",
+          "topic": "software",
+          "coverage": 1,
+          "score": 9,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "name": "Security",
+      "color": "#dc2626",
+      "stories": [
+        {
+          "title": "'This is a big concern': How the Omaha-Douglas County cyberattack is impacting courts",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbkVuZktwMWw3UGFiTE9Oc1NaclIxVG5kRHVRX2hVTTVBRFFPRFJtRUUxMDVQNi1RUE5EczdNMnhCZjN1MnNCcVJJTm1CRGFXUDkxM0tScDZDY2xpeXplT2RFRkRZOEFPbi1xX25lMl94enpxT0k5OW5GN2JpeElqZkNpQ2VSR2lzbkpael94OEk?oc=5",
+          "source": "KETV",
+          "published": "2026-12-31T01:26:00+00:00",
+          "topic": "security",
+          "coverage": 7,
+          "score": 16.2,
+          "related": [
+            {
+              "source": "MLive",
+              "title": "Cyberattack takes down Wayne County court’s phones, email, website",
+              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTFpKbENZcDBXSzY3UXNWRUR5X2dCaTA0RDZsX2c3Vi00cmFLUWsza1JxWUpnYnBGWVJLeXc0X2dVVlg3RlFCVGxtLWR4NFVxNHJQOG1OckZ6WVplZEpBMHRCSDdnbkhDRFVkejU1c3BPVTVnWUFac2NpNDhFRTU4WFhGZWN1U3JTX054WGg0bTgyb1V3TEUyVW5TWDJwU3hXV05xdUZB?oc=5"
+            },
+            {
+              "source": "The Detroit News",
+              "title": "Cyberattack disrupts website, phones and email at Wayne County court",
+              "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbUp4aDhxbjdHcmJ1dG85VE1IU3M0d3lkNFlwaGxyT3lseXJRQ3NxZEVTbENOQVhNV1MyRUlVajJiWTk2ZTE1S1QzQWdhblZMTHhEREhBVGdNdkV1ZTRXUEl4VjIyMW5vTU1NUTBobVJ2ZFFGZnhKS0JJLTFRaW5uLTkxRThnbVJaclBsZ2pNWTZDSV80Z2E3OWJIWXl3ejNLYXcxQWJVa2gwMjBMdlBqVDRmNnRsOHE3RUJpUzJkd3h6R1RPTnFTYlpyLTBCUzA5X2JPaTh3?oc=5"
+            },
+            {
+              "source": "Detroit Free Press",
+              "title": "Wayne County courts targeted in cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSjF2SUR2dWpwenhGeXJkOVY5UVhlOV96ZHVGNmpxdGRFYk9WMkd3M1MtTEV6cmVOcmVHYXZib3JXWm52Z05EM2xMblB2NlF4V082WkF3MTgxWWFHc2JMVXUwQlBQMHViTmU4cUl2YktOX0Z4Z3pjSzR3SmhhdnNrQkk1UWktNUh4TkFOMWpla2dHczZ0ZkRCc3FqLW1zWEpQd0tIWktOVnFyUE5OOHc?oc=5"
+            },
+            {
+              "source": "CBS News",
+              "title": "Wayne County's Third Circuit Court targeted in cyberattack, officials say",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYy1Ddzg4UzV0VUZRdE5GUUs4QTFraG1BdXNRUDQ5Sy1LTVUybHlzRlZHTzZPcC1ab2NUUHBVaWQza0x1NmQ4eUNkQlR1Z3lPX2tWckZCMUJDM0oyZVRXZkcwV2xpUmh3WkZoYmM3Z1N4ZVN1RW44bmRoZ2dDSW01b2RueDNucXhBTlpRd1hKcnk2SkU?oc=5"
+            },
+            {
+              "source": "FOX 2 Detroit",
+              "title": "Third Judicial Circuit Court of Michigan targeted in cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRGZxaDVUbld6TFBvMjFiODdIT1VSTl83YThwNFRKaVN2aUZNRnJ6VXByak9yYXllN3E0MlpYZmFJQ2ROSHZOZHZRZkpNU2V3QkZ5Tk9YTHgtZDBjd2RWNDc0LWo3RkJ1NnluQmwwcG1JZVJ4Ymd1UXFyWWxEYkVfYVZFcXpkSGN0SGdVN2o4NjRoNXJ1UHfSAZsBQVVfeXFMUDRnWE45RDd3SFA0blh5QU5KcU5MOEdrVlEtS2xOWFFXYVpSMlF1VzVseFpIQ2ZTYUx1WHBOM0dyczY2cEpublY5MTlSMndBQVREbHJraXU1N3c3UldNWUlNQ05Ieno3QXNWQVpSU3Y5Z1JmcXFqYU42dkE0VTBtLW41UE9hNkw5alVEVlpjcGdhbUZrOEJhQ3JaeEk?oc=5"
+            },
+            {
+              "source": "ClickOnDetroit | WDIV Local 4",
+              "title": "Third Judicial Circuit of Michigan targeted by cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNHM3dGszUUJZSFB0dWZScTVTVy1vTkg3T1VMM1pWbTZlNTEzZ2dsMTFUSmcwckZod3BheFA1Y3R3UXpmdWZZLVZSVy1fSVVyNXJuajNMTWM4aG5nYXgxNUxpaTJzUXBUVy1qMjFUN19JQU1lczhwSzNhVElZN1hGWFdqRzdMaUhOSU52ZDlmTFpKLXB3VEtsT1BXXzd4ZVFkT1VVQXctV2hBN2lNYmZpZFdB?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Nearly 8 million Texans impacted by Nov. 2026 Baylor Scott & White data breach",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYzdDaVpBX1pvS1JJdHJkczUzd2d3UjV5Q0xWR1pBYjNPaDZEMkF4VzR2NUoweXQyeEc0bzFfcHFNdVVDNkVLeWJBc19ZRnNRSGtwUmxyeHNEWGVPRXo1emRkcW1wcDBDVzAwZUMyU2FLci1XbkI2cFRMUHJWNENILW5qNXBGdFB3S3oyUE9FNzQ0bWdhclhyZU9PNDB1dHpNVU9ja0diWG5jbHFGVDMxbm5B?oc=5",
+          "source": "KXXV",
+          "published": "2026-12-31T01:27:59+00:00",
+          "topic": "security",
+          "coverage": 6,
+          "score": 15.3,
+          "related": [
+            {
+              "source": "KVUE",
+              "title": "Baylor Scott and White announces data breach impacting nearly 8M Texans",
+              "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPMnA4Nm9VQWM4SnEwdUxHSDUwYVY1dlB5bUgtbmZxeTduUXMyYUY0UVlZdWx1UlFyMlhFUFZzSlJYNDMxT2Jxb1JjOVgzSDNObVZSY3hsQVViVXNVWHljbm0yRWtLWmpXRDNoLTdXSE43WVFWTnRnejBJMllKQTNRMC1xWkdCX0ZhSzlQMnFVSnB1UUF3NzAtTjlNY0FlQ1hsQjZGSU10eUE0cUQ4QUx3M0ZxNkZBVmRObW80YUJkUDRlR2pQNHkxX0dnMVVmcHg2MGxuX3RVNzBEVi1ITDJXM0xKX3FQNVZhUTNOdg?oc=5"
+            },
+            {
+              "source": "Dallas News",
+              "title": "Nearly 8M Texans' personal info exposed in Baylor Scott & White data breach",
+              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZ2k1eGszajFvOU5HWVV2bDNpblYxeHJoY3ZtdmR5cjBlcXJsUU5uTGVhaUw3ZTVmRTJhNF9FMXQzeDVuU3VERFpzTkVYYlhHdnFBXzNhRldFWU9BbzRVUVJYOXRsREJ3ZXZQbk5LQkZTSGc2MzhPcmxrX3Y4U1B0N2ZHNXNTbnV5VHVnMTMwcmJVdGxuSXc?oc=5"
+            },
+            {
+              "source": "KWTX",
+              "title": "CBS Texas: Personal information of nearly 8 million Texans exposed in Baylor Scott & White data breach",
+              "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNS1Mbk1NUTJRRXI1eEJ4SktpQU9ITTFSVFpnUjEyODk1WkFDOTRwSGdRSWV1cmE2ajNqTVRzYXp0QzRwM2NXNE5QNUZiZ0xCZ1dCUkVtd0dvbUhwX0NwVXlJSXNodFN2VFFheU5XNWpod0hPZmI3V3kxS25iX3FwV1RTenZvMW9qemZSLS0ydG1QU2JyTGIyTUlvcEFsVWlpdGIyb3pHR0hrOVZ5eWViMDIxMXJJTzdnYjdjOGJSeWd3eWt0?oc=5"
+            },
+            {
+              "source": "WFAA",
+              "title": "Baylor Scott & White revealing data breach",
+              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOTkwSE9jcE01SXZINFBxLUNxNXhuUjRBZ3RZZUV5VVhoQllQWTV3UjhzamZnWC1mS2RPcUpXbnE5aW16cGhDbm9VTk5xVGswOFp5WmVxdEp6WUZ3a1pRM01fdlpjOUJ1dDViTDA2aF9sQ2dSWjlxU0Y2RmFMWDlwSU9XNHByT2NmRVkyeE5fMENDQVpSWkJEenJyWjZwd3BCRUdQQm44YlBoX0lJcXlQSFJZTGwtakhseWZZ?oc=5"
+            },
+            {
+              "source": "CBS News",
+              "title": "Nearly 8 million Texans' information exposed in Baylor Scott & White data breach",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNkI5c3M5ZDFUcjg0S1VUd3JBbUVkQjdlRTdhRGN6MnFYanVCMEJzQThsWDdJeDdzVWlOTEthQTZwRUdEWTdZQjAyR3ktVGpCTklzYnBuRWVXa2dPUEV1alpDcUpBcHdaa3NwS3ViZXUybFVDckVVcWdncl9SNHV5WHR6QQ?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Australia's Woolworths loses $647 million in sales to cyberattacks, recovery underway",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRmh0RTVPN2N6VF95Rm55SlJkX09fd2dDZllrV3RUZlVheDJQSVB5QlZHMzkteFBrNkxBd21jX0M3RXZzNlBJT0tNV2lwTEFJQ0pNRGtqZWZHMEtHSUlTdVl1UXFkVDRrUGFSUjB2a0YwVGhJcHFxT0F6WDNYRzBibndkRWlLa0tJRWJGZmMwRlIxOXRmUmhKaHpGZmJZM2MxRVlTRFV6VWVsd25IYzI4NmRVbi0wM3FMb3FDMnU4NzBjeG5u?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-31T00:47:46+00:00",
+          "topic": "security",
+          "coverage": 2,
+          "score": 13,
+          "related": [
+            {
+              "source": "AFR",
+              "title": "Woolworths says cyberattack wiped out $1b in sales",
+              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMENRbEt6VWVhcEhUWC1TdUJ1Z1Z1QjNia3R1SWJKQmZDVTE4TGNnSzFJdU0zSFF1bkFoZ2pueUt1OHE3a2R0VFIzaTYxUHo0MlhCSUp4cjg1ajhXRzdCbmlEemNuTXdBaVdPNEw3QnEtVzFyWW0xSGNWdTlod2ZvVkEwVkhBS2VUWGJVMjZZN0RGd05wU3BJVE9sOHZrdFoxMnR0OA?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "GOBHI reports data breach involving foster care and behavioral health records",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNOXNjZ0d2WXYtRkQtT0JtdS0yM0tpQ2dNcmZkLUZBYU9FLUdjcExJdzhYazczNmppbE5xN2JPVkZpVUdIeURDek8wSThZYzA5Q0ZOWkNVTVNxV1A4c0VsNjhDa2tyV2dCa1JmUHVfZEFxWHROVzhIMV95QWpWUmI3czhJdWViMWVTRmtmaWFkVGotUlI3MHlXWVhYX3g3SGs3UXBENXlzWHVBVzNEeXI2ZUcyYUM1SUFlZUZScU5Ma1RrbFdZck5Z?oc=5",
+          "source": "Columbia Community Connection",
+          "published": "2026-12-30T23:35:32+00:00",
+          "topic": "security",
+          "coverage": 4,
+          "score": 13,
+          "related": [
+            {
+              "source": "KPTV",
+              "title": "Data breach exposes Oregon behavioral health records",
+              "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWWdQWWd5blZhZjJobFBha3pkczlGX1MxS0xJQWl0SEpKR1d3SjduRzRnWXYtRWNLa3RVM3JxZ1A4cm9rWVpUWnlCOEJJRkZiWDhFcWZQME9TUHBfUU1CVDJPU29pLUhaM1lYU2NZblhiWlRhS3RvVFpxQjRIal8xa3pXelRmdW16YWUyblJR?oc=5"
+            },
+            {
+              "source": "Yahoo",
+              "title": "Vancouver behavioral health group says former employee may be behind data breach",
+              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYUMyX1JuVWd3NzlNaXVUNGlyRml6THhrMGJZbHFKd2g5TEdRckpxOGJQbGRDUnJCUWJkMkJwWVdGTUswbmVya1pFYm9KVWRvcTdnWTNVNUllZnpjTDE2cDh2Mm5uckVKU2d6bHRTd3ZycnVZOWVvbVZ1cWY3RWxxcXBvNGhKaEtXc2NUaUhVR1k2TGwtN2Ew?oc=5"
+            },
+            {
+              "source": "La Grande Observer",
+              "title": "Greater Oregon Behavioral Health reports data breach of client information",
+              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQd0k4M1hmSU5CYmZneldVNFFIT3U4a3JtMWJCWDFESk54WnktMVpRM0VuWHJNZ1lpajZLT25NOWlFMlZCU3h5dVktcExJTkQ5UU5xSl9taW84UHJrZnZwMkQ5aHo3S0JTajJaUFZVZjhUNVVDZGp1QnlDR0Q4NWxGSGFYelU2M2tfWFNBdmtnSWNGSmNXVmpqcHJMTmVhVEtMWjNhMkpyRjczSi1DUEk1b0VDOS1kZw?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "policy",
+      "name": "Regulation & Policy",
+      "color": "#d97706",
+      "stories": [
+        {
+          "title": "Trump signs ban on prediction market gambling involving war and death",
+          "summary": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer. The CFTC had the power to block wagers on activities determined to be against the public interest, but backers have said the […]",
+          "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+          "source": "The Verge",
+          "published": "2026-12-30T13:25:25-05:00",
+          "topic": "policy",
+          "coverage": 1,
+          "score": 10,
+          "related": []
+        },
+        {
+          "title": "Judge Rejects Move by Google, Meta and TikTok to Block California Restrictions",
+          "summary": "The companies’ arguments were “unpersuasive,” the federal judge said, clearing the way for a state law to take effect on Friday.",
+          "url": "https://www.nytimes.com/2026/12/30/technology/google-meta-tiktok-california-law-judge.html",
+          "source": "The New York Times",
+          "published": "2026-12-31T00:21:07+00:00",
+          "topic": "policy",
+          "coverage": 1,
+          "score": 9,
+          "related": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": []
+}
