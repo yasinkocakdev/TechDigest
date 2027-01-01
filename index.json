@@ -1,7 +1,21 @@
 {
   "version": 1,
-  "updated": "2026-12-31T04:09:21.9454226+00:00",
+  "updated": "2027-01-01T04:05:53.6858636+00:00",
   "days": [
+    {
+      "date": "2027-01-01",
+      "stories": 20,
+      "headline": "France’s ID Card Agency Suspends Site After Cyberattack",
+      "topic": "security",
+      "topics": [
+        "ai",
+        "chips",
+        "markets",
+        "software",
+        "security",
+        "policy"
+      ]
+    },
     {
       "date": "2026-12-31",
       "stories": 20,

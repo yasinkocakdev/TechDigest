@@ -1,0 +1,560 @@
+{
+  "version": 1,
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T04:01:15.505441+00:00",
+  "model": "gemini-3.7-flash",
+  "stats": {
+    "fetched": 275,
+    "stories": 20,
+    "sources": 61,
+    "feeds": 12,
+    "feedsFailed": 2
+  },
+  "headline": {
+    "title": "France’s ID Card Agency Suspends Site After Cyberattack",
+    "tr": "Fransa'nın kimlik kartı kurumu, uğradığı siber saldırının ardından web sitesini geçici olarak kapattı. Olay, kritik kamu hizmetlerinin dijital saldırılara karşı hassasiyetini gösteriyor.",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMFBpQkc5Y3ZPSjRURmRWcUY3ZUNhTGRFWkxtNF9NTDdxYkxqMnVrV2E2ZTNZRkF1eXBSWVZTd3pZcDlyeFgxZ2I0VV9ZM1ZuamV2RGt5bGVEak5ERzBWc1phanpiU2tRVmw2a0tQeHV2ME5pWUdrbU1zSDE2dkZIblBVUC1TX0NEbEFPaV9DbHpiaV9fQ1hxWFdaRVR1aW5FTDlmUW5iZFFydw?oc=5",
+    "source": "Bloomberg",
+    "published": "2026-12-31T15:20:54+00:00",
+    "topic": "security",
+    "coverage": 7,
+    "score": 23.2,
+    "related": [
+      {
+        "source": "Briefs Finance",
+        "title": "France Suspends ID Agency Services After AI-enabled Cyberattack",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWWRVTlNzVll6bUhHeTNHZ25BSW1qMFVGcTF4clpndTFOMXhZalNqNFdhUXE1ZGZDQlZNc2YzYjYxRTlYOWpIWi1aejlWVTlqczh6REJRY2RSbTRrekxWNnZDQjhkVVVYMHFBVVJNRU40WmVJYmhLWXFwMjV0VFZtUWQ4NTE4YlJXcGRaQ1VlZ1pLQQ?oc=5"
+      },
+      {
+        "source": "Le Monde.fr",
+        "title": "France suspends ID card and passport website after data breach",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOV2VuMTg0X0swZmNiSUpYX05pTGpXdzNYeDJkRkVpLTVTRDRaRHpia1BwczVOSmFwY0tXckNRU0VXeUJrZkl3NVZuMGM1bTBsRkZ0WWZDSFdJbVpuRk0zc25EWW9tUHlDSFlEcGRyMmZiak9wSlM4VlZmTndCSmRKeEpJd2RKdlRDMy1BRE9fN1p4MXdhNExQclVJeFd6NjFKLVBIM3NqbkxUZ0NoMHJsTm0yRXJWSDFTMDRKOUpsQjNta2FCT3BseERB?oc=5"
+      },
+      {
+        "source": "The Next Web",
+        "title": "France shuts its passport and ID website after a data breach",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ZV01LeXZrRGNxczRJVTdkTmU1OGtoeGk4LU5EaTN6Yk5QbHE1SUtLX1pmSkVGcXA1aTZPd3dpcjJVZ04yNG9BRjc0UjRHb04wdkpIcGo2X2xIU2l1aGFrNkJ4eFVyWW9fT1RvbWZzSjJqNW5lbnJnRnE1UC1EZw?oc=5"
+      },
+      {
+        "source": "Arab News",
+        "title": "France ID card website offline after data breach: ministry",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbmhsVkVqRTk1R290bWxkR0tEd3FGXzZfaWoxWUt2ZzBaN3VmSTBoME4xOHcwZEF6d0E4VEZ5NG56VDcxeVVkR0Fyd3VnRUdJZGlWdjcwS2Z0dW42VzNHdm5ObFYyZHNiVFROZXNDU216MEVjZXotcVFQNWl4ekZkLTlLbFoxdkV2V1c5S0w5bk9sZTBuQWxKUERkbHQ?oc=5"
+      },
+      {
+        "source": "Biometric Update",
+        "title": "Ecuador cyberattack halts national ID and passport issuance as registry denies data breach",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZ2RESXpPZjlpWWxDVDdkdkVkbEp0SDlsQTY5UXA0SVFQdktGSVQzQjVRSTQ1YkpuUC13NXRzZEM0M3Z0Uk1SSHF1MzNFd1h5TWR6MnlxNWdkV2t1dUFPY1FRWWtmOE5scTlCVlBDN21DWnFxenMtMFVuMkhreDZ5SUEyU0o5X3VlWmQ3S0VaNTZQei1wQU1yS2U0WEVYQzAyb2NqV1RjNWRONzRCM1BqeVE2MTMtTjlkT0dsVDlEVjVSS0xSdzdxYg?oc=5"
+      },
+      {
+        "source": "France 24",
+        "title": "France takes down ID and passport website as a precaution after hacks",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPX1paOG5mVU9vWXZuWU1kR25vaDM1NndTUW1pbDIwaHg5NDF2Q1UxSlFSZk1iMzNuN2JZNXpBc1VvMjZ5V0hrdU90UGZ5Ri1iMnJvN0hkTXJNbGU0VVJjNEJWQ1M3MHE3R015OXdxcTl4U1JYMnhzMkJhRWlwWmhGb3NXdWZ6VnB0WXJmMFJmeERYblgzVDNnZkxYbm1MbHB6WUNtQXBfTnp3N25yYzZ3?oc=5"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "ai",
+      "name": "AI Companies & Models",
+      "color": "#7c3aed",
+      "stories": [
+        {
+          "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+          "tr": "Anthropic, Google AI ihlali döneminde kendisine yönelik siber saldırı girişimlerinin engellendiğini açıkladı. Gelişme, yapay zeka şirketlerinin yoğun tehdit altında olduğunu doğruluyor.",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcjRsY2NGRW1zaTN2MHhsd1A3bnYta2VzMk9oMzFzYzRzbWc4SmowYV9OVDYzcU9tVnB1dHFPZmwyQzB4NUJkVW43b294R1dTV0ZNZUNYa1RqeWJOaXV3TW52V1pzR29SaXFzck1NdDNUSkpCX3owbkdvaWVYUVk0OHl1ajNNaXJ4QVZ3NURzSXZKNy13cHlTcDNYVUtReWpoNHJGRVB6enlGajFM?oc=5",
+          "source": "BleepingComputer",
+          "published": "2026-12-31T16:14:11+00:00",
+          "topic": "ai",
+          "coverage": 7,
+          "score": 20.2,
+          "related": [
+            {
+              "source": "Euronews",
+              "title": "Anthropic blocks attempted cyberattack following Google AI code theft",
+              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYXFQQU1VZk9faDF4TDU5eUdEdXlHbmw1R1pVQkZKM19CSUhrNDBNTE91SWo5cEFCNkpaNzRDQkJhSlAyVS1iYXgzcklNUF9lMEpjbjNnenhPa1A4WnNiY3BuMHg1UFRVbi1JMFJFNWo4OWdHVzI5eVg3cnVTaVk2d21oNFptemJGOUVTUlRuSlFDaWotc3dlWVpMQXNScWpaVEsxSUx4ZVQ?oc=5"
+            },
+            {
+              "source": "ET CIO SEA",
+              "title": "Google confirms Gemini AI code theft in cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNS2tsWmV3QnRvdmQ2M2R5S0lTVWRmMTVVWFRlYnhxbFJpbEwxMVdYbWxiOU4tTk5VOWJzYmpFSWx4VlNpc0hNelhMcUpfNHJ2VFdEZXJmTjVVdHVtbjNnZ2V5c3U2UXpVcWpZcVFHSmJrZkJiZU5aS0VOWVB5QndEQy1FZ0Znd2xHSTNfeW5ra0kwQnpkZDh0VHJBYjVucTBJZV9lTFc2U095QTNxbTM2YkVDSnl3WUY2M0FR?oc=5"
+            },
+            {
+              "source": "The Hacker News",
+              "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+              "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBKMDhIZ3g5SW9RdmFCSHBWTFFPZ1k5dTlSUHBGVFR2VWc4bXhHRUpISUg3TDZjc2VWeWllNVlPeVA5b3RaaDRKOWRIV29pdXlyVlJRcWNzaVNmQXhYckhEVWFVY0h5YlNKYkJrVDZzNFpRVTBxUGdXRXBFRQ?oc=5"
+            },
+            {
+              "source": "Tech Edition",
+              "title": "Google confirms hacker stole code from two Gemini AI models",
+              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQXlzM2l1bGdxQ0M4V292VS1CV2Q3QzRGTzE3MGI4azhXVkItazQwQ1phYmc2NGM1RVFiQ0RoOENHTTh1TXFVZ054bjF4Qm9hNHFjMTJOUUVRSW1pWFp4azlIMG9nUVpVTWU5eTduTGE3OFhIRXZRNUE1ZGNkZmo1eE9SOHVGNHVfbjlB?oc=5"
+            },
+            {
+              "source": "Business Standard",
+              "title": "After Google Gemini breach, Anthropic reports attempted cyberattacks",
+              "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWmVOa0N4QVdkaVRFUE8xU2JGZlNNeDc0T3VSR3lfREsxZ3FtMm5QQW95bUVNbWpTcVRhT0FWNXI2dlBNZzFrNmhEQzI1cUJWZVV3dXkwWWtlOXZXbmRQVTBXd0MxUHZwYUp2NmtfRUg0MmlENXk0X2JYa09WOXlHUzdULVZWNUFBZk1NWFJjU3Vjc2RFRlhvRGNaLXVaRWlGeWhOclVFV0ZNVzlWNWtOQ3dYRzlkY3JIalRwaEkyakFSbUNqdEdkZEEzNE5INGZvbHNTeW1PaWJpUdIB3wFBVV95cUxPNlRHWXlwTVBhYXJQdVowRFcySVFTeW5LVzBjQ0QyVEJvYnE1clp5c1lHUTQ4eUZzOGphOGVVbVFYVDBRYjM3Ui1vNEJlZ0dueTgyRGh6d1R2dnNRMExOZU9EMmFwZ3dma0hhQm5sY2dBcEh1RFZ5Si1UOHJWWkZMRG5ZeWNZNWktUFpMVW94VkRrVC1lRVlZa3M2WEg3Z1J5c1ZibWRzTFQ0TS1ILUJCdHl0b1dWbFY5WTAyTFFtSmowaHMwYkd2NzBOYTBQa0dBejh1R2c4dXh4M3VVOVVJ?oc=5"
+            },
+            {
+              "source": "qz",
+              "title": "Google's Gemini 4 code theft follows 4 earlier tech secret losses",
+              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBGbzh3eXdjdHkxaEJIWHJtR3ItRUlfaTVXZlVPZEhwUjAtY1RGcE1qSWNoNmlKQVU4VkpEMUNrZmp4b2ROY0ZlUlBxcWZQQlJPRlhqVE5pMXc?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Anthropic to audit data practices, vendor ties after privacy incidents",
+          "tr": "Anthropic, yaşanan gizlilik vakalarının ardından veri yönetimi ve tedarikçi ilişkilerini denetleyeceğini duyurdu. Şirket, kurumsal güvenliği ve mevzuata uyumu güçlendirmeyi hedefliyor.",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaDBkVGJhR2kyXzlsWGZ2RFJKVmw0ek9nUjRMX0hpTkRfMm40LU9TT2RIVjFBVlVERUxWenFFb2tHX3JyX0hteXpXSnRHTGN3TDF0TWY0Tmt4ZGllT3k0b2J0elphQzVhWGlQLXRodVdQcTAtTjB2ZVRqbHZrSk9GZ3JhUzFPU2doaUJic0RNRWljelN4M0ZvSV9IU1pwSmtyNGpwQTh5SkhoSFlCQWdMWg?oc=5",
+          "source": "Reuters",
+          "published": "2027-01-01T03:14:44+00:00",
+          "topic": "ai",
+          "coverage": 4,
+          "score": 17,
+          "related": [
+            {
+              "source": "The Lufkin Daily News",
+              "title": "Anthropic to audit data practices, vendor ties after privacy incidents",
+              "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPcmhCS2tRUWpscUswXzBzY2QyRU9kWkRndjJyX0lHUDM2V3NTLXZHNXhlZHVPUnQzTzlSMTRsX19ZVEV2ZG9NLU0tZEJJbXlDNkJDNy1RajZ2eUxKeEdSUUp0NlVTYURDbXBmM3dvd052M1FQaGh2TFRzdTJFa3BQOU13cm9XRWk2OVgzYkZxdWtmUF85cjhXNmtjMTR6ZW5CR1FvVS1nR05pTHdDVTRqYl9MV1RRbVdDM29GYk4yM1E3R1hrSWRkOXBib1NITzAzemZpYVlpS1E5SjRvR1BzbDVhaDdyVXlaMVFFMmpRSDVBNmpJVGdFNGFuVkUtUQ?oc=5"
+            },
+            {
+              "source": "Investing",
+              "title": "Anthropic to audit data practices, vendor ties after privacy incidents By Reuters",
+              "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQenZmNzBSZXVwbXJITzIzUUtTNG84N0RMUHo5X1F1TkZ0V2EzaFVUNzlNclpoaDYyZ3ozb25Oc2ZBUFlhSjh0MEh5Vjc3QUVCZm44dUhBRmlBWU02eTVRMUNGUm1sY01tTDZNQ2tUajlZZF9IX05JZnZsWHdQLXVYNGliWEllNVk3TnY5aXhaaEN1d1Z1RzBxTlgwM3plX0E3NXo5d2FzTUVtSF9tTmdZbVBFc1pPVDQxSmxSSkNGWjFXRFpR?oc=5"
+            },
+            {
+              "source": "Crypto Briefing",
+              "title": "Anthropic’s Rahul Patil apologizes for two privacy incidents, pledges audits",
+              "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVGlFOFJSZXM1WG5ldnM3ZTFBTWF6Vm95LVZscFU1SE93RGlHYUxfelh4a1JKUWEtT1NOV2ZHZTR0X21GQ1dDY1VRWnZRSUZiUXNWVnZHUnVyOWl0dDlLTkV2bktJcDRSMnpLcnBKbVpRSU9DOUM4OWU0NmNDel85X21DZnk?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Anthropic Class Action Over Claude Desktop: 2 Plaintiffs",
+          "tr": "Anthropic'e Claude Desktop uygulaması sebebiyle iki davacı tarafından toplu dava açıldı. Süreç, yapay zeka masaüstü araçlarının veri gizliliği konusundaki hukuki risklerini gündeme taşıyor.",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdTI4LUZQZ2N2ZTRqSkNUM0lUa3oxelNQd1Zadjh5cjV1b0hxQkRLWFdLYzF3Q3FyeDV3Vjk4VlhKNGU5b3U4Y2pxU1lFcC1pQkJfbDIzeHU1enBoQ3dwWFNZeVRGZVZESkpnMGw5eG5oeWpXSnNPcFEzbWhhZkdYcFNPTjl0ZGJ1YWZtM25QSkFHc3B1aEZxLXpOdE9nczU5UlE?oc=5",
+          "source": "shattered.io",
+          "published": "2027-01-01T03:34:01+00:00",
+          "topic": "ai",
+          "coverage": 3,
+          "score": 14.3,
+          "related": [
+            {
+              "source": "ClashReport",
+              "title": "Anthropic Class Action Lawsuit Over Hidden Claude Desktop Device Check",
+              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWXM4dXZSaGVONFRuSjY5WUdDNU1sTjc1RnNtS0FxZmtDMk03dU5PcFZIcHI0c0dsNTJKYkh0ZjB3eU9TNkJqY3RoLXVvcVlTcFFuNjdEbXA5MWtwYTJkNktDNjNLc0FfdU1ZSVI5cWJKbTZxclNRZmdMblJ4U0ZBYzFhbE5uR3E0M0ROTTJPSjM1SnZSYTZTMHdILU02QVliQkZuRXZCU3VwXzdQTFpabWhJdUJCM09IZEFpa1VQYw?oc=5"
+            },
+            {
+              "source": "Notebookcheck",
+              "title": "Anthropic hit with class action lawsuit after Claude Desktop secretly scanned users' PCs",
+              "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRXJYbVhUVk9COXE1NU1RdTlta1ltS2d3eXRERU9KLTE2aTBNZWw1Z2FnVjlyeWRXQklIajE2Q2RCU1J0aEE5M25oMXRhZm9OWjhUYURzQ1FBU2FkaVNTcHZrQzBVWE5HSVpQdzN4cWRaWFg4aUFadjZ2RUpwVU53dWJsUnZvZlVubjFUTXZpX1V3c19VVDFJQmxUUFk4ZkpfRzREYkNTbWFPMEczdU4xRXdqTHNldFI1andXTk16V3NmT2doTTdZZURrc2I?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "ChatGPT Desktop bug sent users’ code to OpenAI servers",
+          "tr": "ChatGPT Desktop uygulamasındaki bir yazılım hatası, kullanıcıların kodlarını OpenAI sunucularına aktardı. Hata, geliştiricilerin tescilli ve gizli kodlarının sızması endişesini artırdı.",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbUotUlBod3FWSFhteF9uZjFsVXZlN3d4LWdfUWNCU0V2Wl9ucndDcUNWYjg2NnlTM3lXd0dfUG05c3VHMVdheHNfTEhibExHM2t2QThCSUltTXJQVWtWVjV1MDI4ZkhsMWhreFoxYk5DRFFlbDItSlRCVHptdFM3b3NmZE50WWxFdHJXc3lONUNxZk9w?oc=5",
+          "source": "SiliconANGLE",
+          "published": "2027-01-01T01:56:00+00:00",
+          "topic": "ai",
+          "coverage": 3,
+          "score": 14.3,
+          "related": [
+            {
+              "source": "CryptoSlate",
+              "title": "OpenAI’s Codex sent private code changes to its servers despite users disabling analytics",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYlJpS3d5cHJ0OHNUdUdGTmlIenR0ek9lSGVEYjJKWjloMlBheGw3Rm5QY2hQdlM3Rm5UbW5vUHBuOWlIV3ZsMnIwNVhHaU5qTDhfQURVQUNoVmU0a1E1Z3FiWlhFTUlYc2VFblBET2lwLUpkdVVEQjZ5amRhLVM5RmdvbV9yalNtWjJsTS1JQjh1R1hIdXNQN0lJSWwxTTcwMVlzY2tXaGJwRU1IejFCOHhlMA?oc=5"
+            },
+            {
+              "source": "CASRAI",
+              "title": "OpenAI admits its AI coding app sent users’ code changes to its servers with analytics off after June bug",
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMUhnV1pLSVhsVDl4cDNyV3pKQmdEcmxKcVFPaDhWRmFER3o1OW1sRHh4RVN3dDhjMDh3a0V6OFRNbHdkN3N2NmlpQXBac0pfQnZqUmtPMzQzaThsRTFZWGloNFFKcDBieGhJR19xUTlocktLdjA3Q3pXZFFURXExUXRraVBzQXk0RXlEMnFkdnh0M1B1TmZadk93?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chips",
+      "name": "Chips & US–China",
+      "color": "#0891b2",
+      "stories": [
+        {
+          "title": "US markets today: Nvidia, Broadcom to Anthropic – Which AI stocks ended 2026 with biggest gains and losses?",
+          "tr": "ABD piyasalarında Nvidia, Broadcom ve Anthropic gibi yapay zeka devlerinin 2026 performansı değerlendirildi. Yatırımcılar, sektördeki hisselerin kazanç ve kayıp dinamiklerini izliyor.",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPUXJCNnlUM2FTNEtrTFExNjJiV1FDV016eFpOOGZ5b19aNnFiTDZiejR4X0NNazdQdVdZQjRZdFdZazdNVUJuTGtwVWVRMXN6NnNQNzI3RFNsYmVjRWFhYUlCM3NIaEVLQURKNkJXTUxuMHVZeEtiM1VnUzMydDh2TGFkRWNuMWJCRzlBcDc1YVkzUkhuQ01NbUhwSlY1S3EtYm1fajUtZzBIUlo0SW9ZZDdQVFdwWG40OWxxT3Y0bzA4T2t2WF9LM1JCakxlTnU2aXFkOTg1RnRTMjZ5cy1kNWo0d0JYY1dqVVdtTTBRVHFQOE1zS1NlVU9vdFFoYlhrckHSAYcCQVVfeXFMTzYzV2xxSFUyMG9xQ1U4T05DVnpXeXFaVkg0NkJ2VEU0ZjlFZGdhc1JZcldZS0hkQ1RoSXIzVkNCXzdIQWFEVTV0NVF6dXBKY0MtX0I2STlMak44ZG9qQVgyZGxQWWJxa0stZ2plNnkyX3lRalRNSHRWb05CdDNFdnNjWlVqVTQ3TVdpWWJJTWJrTWFTd0JvUUNSUWtsT0hIU1lQdUNGRkxCbDY4Z0hiMkhOV1VwNFRkdy1ncVd3eHVHbEgwQWhxTUl1dnFhby1rTnFpMlNEVnh5Mkw1R0pRMjJUQTZIb2laNHZqLTM0UlVuVE1MOVBUeWpxRDV0eDlQbk5ESXhubms?oc=5",
+          "source": "Livemint",
+          "published": "2027-01-01T02:37:11+00:00",
+          "topic": "chips",
+          "coverage": 3,
+          "score": 14.3,
+          "related": [
+            {
+              "source": "Investing",
+              "title": "Why is Anthropic stock sliding today?",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONmludFFVMzZTUUtoV2I4MGZrcVlTb28tSnprSGo4SWw0WjhRZWtzeHIwelZzQ3U0VTIzeVFtSGd5LUYtWE5iSS1uRzExeC1NSDNtTVFNWXVTcHAwRklnUFBKQndKWmoyM29JbE9DYXItWGc3Vi1lNXNCd3R0YWdTVkhPNHJHc29laU5jc1MtT3o5aGNvOWp3SDZzU0Q1bHM?oc=5"
+            },
+            {
+              "source": "24/7 Wall St.",
+              "title": "Cathie Wood's ARK Owns About 1.6 Million Anthropic Shares. Today the Stock Is Falling 7%, Cutting Into Its 34% One-Month Rally",
+              "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQUGFzdlZsU0YyYk80bzViRXdaazJISzNSd2o1STZWRWl1ekJoMmFMZE9iVEJYcjlXOXVjMEE1U3hQcHR6ZjRWbDkzT0o1bmJtN3p2dkVxMnVCOHZ6MFdiUjU1a1lLQXhDenVrLTJ6WWpnRGpOUHkzV3Y1Tk9JaTFBX2E5TkFqbTlUZkMtYTRISWtUWmRESXg4MTZGcm5zM0o5WlpjTGQ3cjgtVlNoZmpkczA2alFMdzdEaFFFbDFVU3c1WFhGTTN0aFU1SXhXTjlhVGdXU3NtNFZBaERVYm9POE5kX3NOdE1PR25adjduM1pybnBTRl83OQ?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Capex trend: Will Chinese tech giants keep going with their massive AI spending in 2027?",
+          "summary": "Chinese tech giants’ massive spending spree on artificial intelligence – estimated by global equity research firm Bernstein to be US$174 billion in 2026 – is expected to reach a turning point in 2027, as uncertainty over how strictly the US will enforce new curbs on overseas chip access leaves analysts divided on the sector’s capital expenditure outlook. With a 90-day licensing window for existing overseas data centre leases closing in February, Chinese big tech’s access to advanced chips from...",
+          "tr": "Çinli teknoloji devlerinin 2026'daki 174 milyar dolarlık yapay zeka harcamalarının 2027'de dönüm noktasına gelmesi bekleniyor. ABD'nin çip kısıtlamaları yatırımların yönünü belirsizleştiriyor.",
+          "url": "https://www.scmp.com/tech/big-tech/article/3379653/capex-trend-will-chinese-tech-giants-keep-going-their-massive-ai-spending-2027",
+          "source": "South China Morning Post",
+          "published": "2027-01-01T01:00:12+00:00",
+          "topic": "chips",
+          "coverage": 1,
+          "score": 8,
+          "related": []
+        },
+        {
+          "title": "‘Good news’ coming: China teases chip gains at Z.ai amid tightening US curbs",
+          "summary": "Tightening US export controls will not guarantee victory over China in the artificial intelligence race, as domestic substitution efforts continue to make progress, with further breakthroughs expected soon, according to a state media commentary. Chinese AI model developers including Z.ai, also known as Zhipu, were “advancing the adaptation of domestically produced chips” and had “achieved results in model development”, said Yuyuan Tantian, a social media account affiliated with state broadcaster...",
+          "tr": "Z.ai dahil Çinli geliştiricilerin yerli çip alanında kaydettiği ilerlemeler kamuoyuna duyuruldu. Çin, ABD'nin ihracat kısıtlamalarını yerli ikame stratejileriyle aşmaya çalışıyor.",
+          "url": "https://www.scmp.com/tech/tech-war/article/3379910/good-news-coming-china-teases-chip-gains-zai-amid-tightening-us-curbs",
+          "source": "South China Morning Post",
+          "published": "2026-12-31T07:00:11+00:00",
+          "topic": "chips",
+          "coverage": 1,
+          "score": 8,
+          "related": []
+        },
+        {
+          "title": "Broadcom Reportedly Agrees to Lend Oracle Up to $15.7 Billion for OpenAI’s Chips as Nvidia Pushes Back. That’s More OpenAI Risk for Broadcom",
+          "tr": "Broadcom'un OpenAI çipleri için Oracle'a 15,7 milyar dolara kadar borç vermeyi kabul ettiği bildirildi. Bu hamle Broadcom'un finansal riskini artırırken Nvidia'nın tekelini kırmayı amaçlıyor.",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNakEtV0RwbTRzZG9wMGFpNmRTNWRERklmUl9UdkxSaEhmTFY2OTlvRnljcE42bXJoM2pOQTZ2bGpTWkJEbGVhYV9QNkFGTzZTNkZlelRRUDBNN1pKMURGMzl4TVdUbnc3QmtCajNUWWdIMGIwTDhkdkFHakczUExxYktocmhHTXNjSlYwTDAzOG4tQzZFZ2xVVEdiaC1fZVBacFkyRA?oc=5",
+          "source": "Yahoo Finance",
+          "published": "2026-12-31T21:20:25+00:00",
+          "topic": "chips",
+          "coverage": 1,
+          "score": 7,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "Markets & Big Tech",
+      "color": "#16a34a",
+      "stories": [
+        {
+          "title": "Mainland China, Hong Kong stocks end bruising year after stimulus hopes fade. What’s next?",
+          "summary": "Mainland Chinese and Hong Kong stocks endured a frustrating 2026 as Beijing held back from introducing large-scale stimulus measures and tighter global liquidity triggered capital outflows. The CSI 300 Index, which tracks yuan-denominated onshore stocks, ended the year with a 14 per cent decline, while the Hang Seng Index recorded an 11 per cent loss, leaving both among the world’s worst-performing equity benchmarks. In stark contrast, the S&P 500 has risen 7.1 per cent in 2026, heading for its...",
+          "tr": "Çin ve Hong Kong borsaları, teşvik beklentilerinin karşılanmaması ve sermaye çıkışlarıyla 2026'yı sert kayıplarla kapattı. CSI 300 endeksindeki düşüş ekonomik toparlanma kaygılarını derinleştirdi.",
+          "url": "https://www.scmp.com/business/china-business/article/3379834/mainland-china-hong-kong-stocks-end-bruising-year-after-stimulus-hopes-fade-whats-next",
+          "source": "South China Morning Post",
+          "published": "2026-12-31T09:00:11+00:00",
+          "topic": "markets",
+          "coverage": 1,
+          "score": 6,
+          "related": []
+        },
+        {
+          "title": "Nasdaq 100 forecast: US tech stocks extend decline as AI concerns intensify",
+          "tr": "Nasdaq 100 endeksi, yapay zeka yatırımlarının geri dönüşüne dair artan endişelerle gerilemesini sürdürdü. Piyasalardaki temkinli hava teknoloji hisselerindeki satışları hızlandırıyor.",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSWh1a3pJZVp1ZFpaekVmQkRhd2pwek9TT2VXMkF5NDZjN2x4cG95ZTRyemRfc2wtbGlhRTVDRWhxc1c5eGxGWXcySHoxaHBMU2xreHJ5UlAzTm5Za0cwX0dkbG9FQ1pab2tjcllrTnFsaWlOSHpwX2c1bWtwaFkybU5OYklPNnBPS0I1V1gxSlR2bUoxWkstRmZ2QjYtenFFUWQxQjZXOG51aXdpbTA3NzJwQXctUXFfVFJrekZ3?oc=5",
+          "source": "Forex",
+          "published": "2026-12-31T11:04:14+00:00",
+          "topic": "markets",
+          "coverage": 1,
+          "score": 6,
+          "related": []
+        },
+        {
+          "title": "Big Tech’s $1.2 Trillion Spending Bill for 2027 Beats the Rest of the S&P 500 Put Together",
+          "tr": "Büyük teknoloji firmalarının 2027 yılı için öngörülen 1,2 trilyon dolarlık harcama planı S&P 500'ün geri kalanını aştı. Yapay zeka altyapısına ayrılan sermaye tarihin en yüksek seviyesine ulaştı.",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQazlhekxhUWlfZmpBekM3WDZDTmJLa09pMlo4Snk0c2NsNFVYLWVHaHN0bkw5MWVzY05HM1E0RzZmTERfRzAzTURla3otZHdMWVhMLS1XQm1zdHAxVGJ4eUFyZ3Z2SlZEdkVTdVdqRG53YzQ4ZEpJTng2TW5UQlhRZXRFY3BMc040RXVGOHVPLUlLQTJmTWdWQVRpaDBWdnY5OEM1RVpuV0xzRl80UGlvMXZacEVGWE1saWVrSnFjWGZxSjBfc3R3b2NWUQ?oc=5",
+          "source": "24/7 Wall St.",
+          "published": "2026-12-31T19:02:00+00:00",
+          "topic": "markets",
+          "coverage": 1,
+          "score": 4,
+          "related": []
+        },
+        {
+          "title": "Anthropic Stock Falls Below Wall Street's Average Target: What's Going On?",
+          "tr": "Anthropic'in hisse değeri Wall Street analistlerinin belirlediği ortalama hedef fiyatın altına geriledi. Bu tablo, yapay zeka girişimlerine yönelik aşırı değerlemelerin sorgulandığını gösteriyor.",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTG9BQmQtQWk2UTA5eWNiWC1VaXA4cXcxeFBSa3MyUFNtUzF2MEJvTGdOczlRZnZrcVRYOHhrV2ZVdFNYTVlCV2hxcDd0eXJvNFhEWGRJdzVQbWlvZTNHaEI0WE9TUDRzSjRIeHpFUGVFMXdkRzFSZGdzWkF4NElnUHdva3REdjVVRjZEdUpPMFlJcjBkWXl6bFZGYjV0dmI0Mm92UFZ1MEI1V2NuVE5QVk9DX3U3TWgwSjItN0hMUDBuWTdMaDlIWFJhQQ?oc=5",
+          "source": "Benzinga",
+          "published": "2026-12-31T17:02:27+00:00",
+          "topic": "markets",
+          "coverage": 1,
+          "score": 4,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "software",
+      "name": "Software & Developers",
+      "color": "#2563eb",
+      "stories": [
+        {
+          "title": "Microsoft Poaches Google’s DeepMind AI Researchers for Copilot",
+          "tr": "Microsoft, Copilot ekibini güçlendirmek için Google DeepMind bünyesindeki yapay zeka araştırmacılarını kadrosuna kattı. Şirketler arasındaki bu transfer yarışı yetenek rekabetini kızıştırıyor.",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ0l0N190LU9YZHNmdjZJQnptTTFIeHVPY0pabEZJTnB4QXM1YWpSX2xHVWVhS3Q5aFpqU0t3X1QtM013bjNpUUlJNTFGcUVhSmdsSTNkWVRQOWE4YnF1RmhrQlpZd1JId0FaQTlMSXBqc3NqTHZnVmZCOG0ya2RKZ0s0M2ZTbklGOEFxeQ?oc=5",
+          "source": "TechRepublic",
+          "published": "2026-12-31T11:08:12+00:00",
+          "topic": "software",
+          "coverage": 1,
+          "score": 5,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "name": "Security",
+      "color": "#dc2626",
+      "stories": [
+        {
+          "title": "Nearly 8 million Texans affected by Baylor Scott & White data breach",
+          "tr": "Baylor Scott & White sağlık kuruluşundaki veri ihlali yaklaşık 8 milyon Teksaslıyı etkiledi. Olay, sağlık sektöründe hasta mahremiyetinin ne kadar büyük bir risk altında olduğunu ortaya koyuyor.",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNczR4RG5hY284S095RlRmMnhzXzV6MnVVY3Utd3R1Um5WODZUNmFRQ1JIekYyZmlqT1NDMGk4U3NiQVU2TTNQVDVoai1XWUtBT1o5S21lNUw0bFlMVk1nQzlKMEFrOTkySmZhcG5wWVh5N1ZuX0Rqd3Y5NFFMY3hKS2xlaGlzYi1sUTV3Y0tTNG00MmNzOW9rNDZncFBMOFozdTVNSm00NWc1cGdNMUNabE5BYnQxNldoMnI5c2RLZFdqMlZhME1jRHByenpSV2tvQk9PNUZTODE3RzNNd0dDT3JwWUhuUWxVQTBOSU5nNHlkNjZEU19LNzVvR1VyRjQ?oc=5",
+          "source": "kcentv",
+          "published": "2027-01-01T02:39:18+00:00",
+          "topic": "security",
+          "coverage": 10,
+          "score": 18.3,
+          "related": [
+            {
+              "source": "cbs19.tv",
+              "title": "Nearly 8 million Texans affected by Baylor Scott & White Health data breach, personal information stolen",
+              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWThVc1JYUVdPaW5ZVkdidGlmTWVTanBtbzl3ODRqQXRZZE4tYVRCdUFlWWgwY2VMQndka0NvYnFQSjhERXpDOXRoeEN2OVVleTQ0VWJFNVlzY0s3LS0tODZCX1dVUUhrY00yY3dWRmJteWxyWUdmYmlrRk9rYTdyMWVtd2pIYzV4NjhGbUtYbm4wd0hyMnRGNjRoSFh1YzNuZmdsRw?oc=5"
+            },
+            {
+              "source": "kcentv",
+              "title": "Baylor Scott & White data breach affects millions of Texans",
+              "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSjNOMml4cTdkcFpVMEJ2OEswZzZ0WDJka1RFb09ORDBSSWZwU1RrcXVVaFBOeDgyMFd3aGpuejBHUFNBVEdkRVI5UmczMXhvSWd0S1hGNW9paElacXlJUmcwZFlsZ2VXY0hoNTBNXzg0NU5YZFkyWEk1X0kxXzBCQVBwN3gyQkZobkd3OTZDZEJuX1d2TGgtY1pQUVFDS2F4SWZ1WmxPZUYtVTNkcGFlaDlYU3FWU2hCLUdMbU0xc1ViV1BCVlB3TFJFMUdrRTF4MnpiTWRQZ2w3cndq?oc=5"
+            },
+            {
+              "source": "FOX 4 News Dallas-Fort Worth",
+              "title": "Baylor Scott & White experiences data breach | Dallas News Live",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA4VDRKX05fNm5fcVA4MElySEg3dlpVWEJqMzBoeEZkNThhT1MtU2NnelQ3azNMSXZ3VUpaWFQwaHJzbkNNbVV4T3Z3d3VLMUdrekdvblV6WlRRaWRJVmlpVNIBZkFVX3lxTE4yeVNmSFc1R3hpUWVLbmZtWTRjckY3MnFra0dBdXhyelB2UUVqWEp1NFZHZjYzTVAwOXN3WDM2OW9oZDZXRVNZLS1XOFJxaWdleVhXeG9sX0kyNEpqTFd6UDhINkZxUQ?oc=5"
+            },
+            {
+              "source": "Yahoo",
+              "title": "Baylor Scott & White data breach exposes personal info of nearly 8 million Texans",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeFpjTkpEa3ltNFNXODRLdlkyR2FiX2tFOHlwSjJKLW1LMGpKaU0wNldqbkNwQUhkZ0FxUlR2VncxOGVjTDI5YzNLQUZqcThSR1V4SE9GblpXanhLaEJYV1JPMXA0LWtYekZBWjV0c1hxNFdQQ3dBYm0taWh3SHhHNG5JcnFjdDhBdUh4NA?oc=5"
+            },
+            {
+              "source": "Houston Chronicle",
+              "title": "Baylor Scott and White data breach affects nearly 8 million Texans",
+              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOTJ4bWFueTZxNGV4czQ4M3BVNUV6c1dReHJkamdlSG1BOUkwSjROUE14RWF3eG0wUTFIenhIbGJoVElzblRCT19jZGtWR3o3VDgxeFA0dkRrNnpYX2NZSnA1dkVIRDZ3M3Y5SWMtWXROUm5OeWhveEc5YXE2d2VsR3g3dTBQcFpUVlZnbjFrUG1kQk5XVXlNSTZieFpfb3FxdjRxME5UNEpZbFdmMXlDd1lpRDc?oc=5"
+            },
+            {
+              "source": "Fort Worth Star-Telegram",
+              "title": "Personal info of 8 million Texans compromised in Baylor Scott & White data breach",
+              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE90ZVRvYmlVU3ZxN3FMRzU1S2k4dDJ1bmhzUllIVEx5bW9tNXVRWnVMamhzbGlUVUktUUtScTVPeWpKRUhlSUxQZHF4WllOalI0V1lOSldtaC1VRFh3anlreXJwVExNaGNDNVNBUGRNTQ?oc=5"
+            },
+            {
+              "source": "Denton Record-Chronicle",
+              "title": "Baylor Scott & White Health data breach affects almost 8 million Texans",
+              "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNNDdLTGxuNnVXdm4tMEE3a1ByLWpIQ1NVU1dhV1NSanVWMnNBQmt3bDNXSmQzd0pHVW5xc2dNcFdja2VoX2NBVDR2QXczV2pscldwdWMyMVFSdG4xNEpZeDM2dHRRbGV5Qi1wWFFxSkNvZlVPTmoxakM1MVE0Q3JMVTFscTRZT25GRlhXa3pRMGlpb3VJN0pWamwxSWNDZ091YVNHSENsYXRFLTR3ZHRCR1lMN0JUaDZfZkpJU0tlanRpX0x6eHZKWVotc25WLWhnVHNXREU5N01vQ2ltS3YwYk5NQlFjQQ?oc=5"
+            },
+            {
+              "source": "KERA News Breakthroughs",
+              "title": "Baylor Scott and White Health data breach affects almost 8 million Texans",
+              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQY0hwd1FHWnNydEZ3SFA4akJoTloxVGVsZ09jWnJJRVNfQWdTelRwM0g2emljYVJIMzhtM2FzbUU0LTBRMmx3UTNXZFp1c2YxMDE0TUtQbmQ0MFE2S0RTZm1KVzFtU2I0cnN2NU1aMUVhVWdLNVR3Wm1BNDVLMWNyU0taM1JwZlNra3FtX2pqSXJXSzB1dVJ2RGF5ZHhoQmg0STF0VQ?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Baptist Health parent company restores health records system after cyberattack",
+          "tr": "Baptist Health'in çatı şirketi, siber saldırı sonrası sağlık kayıtları sistemini yeniden çalışır hale getirdi. Kesintinin aşılması, sağlık hizmetlerindeki aksamaların önüne geçilmesi açısından kritikti.",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbFgzd1dCdndJQ0dhRDQtT2VlRUx3SmdNbzNPNkpFYmZ5OVJqSUpMbjZTRFRESUpxX2lPNzJoVDZiUV9rblhRd3NiRHA0MERMRTlLNEZnaGJ0N1ZtdS1wWF83NGdXVDVuMm9PNEpmSWREb0w1eDRfUVk2RURSdzZBNXp6ZE5wVmdrVFZvMFhrOWwwYVNs?oc=5",
+          "source": "WVTM Channel 13",
+          "published": "2027-01-01T00:33:00+00:00",
+          "topic": "security",
+          "coverage": 6,
+          "score": 15.3,
+          "related": [
+            {
+              "source": "WBMA",
+              "title": "Orlando Health, Baptist Health restore Epic records system after cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcndFRjFCbksybC1IWFhuam1GZWc5UlFrVXp6cTUwUEl6Q3RGd01VN3dlSUNwZlVlS1FLUHExWTdZYVdGX2VTcGh3N0QwQktIbnQ3aTBSeTE1UXFDU3p4VDhGR08xQ2hYdzJjazJJWnc3M3ZIVzNzbjAxV2d2aTNROElxSXhxTF9JZk4xU3pUM3o1a05KeUlxa0ZvQzZYcUVvMU9nVlRsTnRXUQ?oc=5"
+            },
+            {
+              "source": "Florida Today",
+              "title": "Orlando health groups restore records systems after AI-enabled cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMnY4X2tweFNIekJidkRtVmxWZThMMDJHWlFwQkcyNU9DREFvQjQ4akpqMUw0WlZjeWphVXVLUzRNMVJqM1hTaHA2MGVHZU5yVXRqeHE3NGdXaVY2d3NyNms0TXNtWnN2b3ZQR29UV21IUDhOdjBXT0pDZ1p3MFF0d3VHZU54MXQwWmtFQ3dWb0JKQTBqTHphdHh2dU5HSWMtY3FMbHUwOVd6NWVTQTRybm0zaFVyVUY5X0E5eC1KYjJSUW1LcnotZ3ppX3o5SWVlVENxb0t4SXJhbDZpZHc?oc=5"
+            },
+            {
+              "source": "WESH",
+              "title": "Critical systems restored at Orlando Health after cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaWo5R3VkR0gwRWE3TXZMdW82X3JNODh0S1lIWXV3akhLU25Pajh5eGc2WkI3RHo3MUZFcEpabVNtVFRhM0k5VGMxek5mQWJGejZGWlhuUUdVYXFfeDhMN1E3XzZOUFJneGlUNTdJX0VzQzhldlRKZ3VEc0dfalpYSDA5bDRZaW11Zy1aQ1I5Z1hrd3pO?oc=5"
+            },
+            {
+              "source": "WFTV",
+              "title": "Orlando Health restores electronic records after cyberattack disrupts operations",
+              "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWTh4TGlJMG5QQ2hubHkyTDRzdzh5bENPVWlWOUMyeVJRR250SXZhdkhuTy1mcTBaNGpTcHI0ZF9tNjdIWnpVZDlEU1ZaQ1VJVXo5TWdnM3luc09MakFnelZ3THgzOTM0TzBwUzlzVFJ6RE4zMFZQSGlvLUt0Yl9vYzdsWU03R3BxUmNYNkJxNlRvcFpURTd4bUxROUcxdFQ4enBiM0NGeTRUTDFTSjh0dTV1VVVsNl9BNV93cVo5NmNWVlpkU1UwV0FiMkJmQVdfdENVeGhXUdIB6wFBVV95cUxQWnA0Qkw1RUxjT0VBRVQxcWptZjhIV1dLSGJ3dTExdTEtZnRBeWpvT2t2ZUlIY2VFVlFzNHhmWEFFSlBoVWJkRzl6WkNlSDFnTE56QktDN0pkT1M2ZjVCeGphMnBQaVpicGluUGlUU3F6Q2tNQkVVWGQ2REVjRk1tc3JLNzQxWk01RDNUMlVLdnpERGZzZ2VBMmppU2ZKN0VaMi00bU0xb204SnZhRl8waURySG1qc0R1bktERG81S1A4SW44YlNodXYwRWZNTEY5Mm5EVl9LOXFnZVh0NUdmSEJVT0RBUHlndWlJ?oc=5"
+            },
+            {
+              "source": "WUSF",
+              "title": "After AI cyberattack, Orlando Health's medical record system moves toward recovery",
+              "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNb2lxNW1mZ25kM2x0U1ZEYjFFalh3WEJCYlZsX25LWG9JRzhJTk5ET0dmMF8yYk9qYTdYc3FCR25UTDlQbGZyWllvUzd2b1hZOW51b1BDSHk4QUFGRWZxVWhDQnNLSW5IVEZIRXFNbDJNaWs2a1hYMnNPRDAwRHFzNEVkSnkyTWREREZuTjU3bG90N28tVWQ0a1RhWWt6TjBPS1VpUWc5M0pvdnpTZVdzbC1jdEJlOFpwMmtBb0FHYzgxUmt1VGVydGNQWS0?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Virginia is the 5th state this month to declare a cyber emergency",
+          "tr": "Virginia, bu ay siber acil durum ilan eden beşinci ABD eyaleti oldu. Bu adım, kamu kurumlarına yönelik organize siber saldırıların eyalet genelinde ciddi bir tehdit haline geldiğini gösteriyor.",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPckMwdlc1U2lSYm9tdi0ybmRjX3lPUW5OMWt5bVNMbndqaVMwdnJwZFpVU3lpc0liZnFDMWlQb1N3T01BUjhxQ0E3bXgtdGNGeFh5SlhmdnZKclZlUVlOeS1vSndrbk9oVjNvRXVuLUVTMElWVTV0MURpS3BBMk9MYg?oc=5",
+          "source": "Axios",
+          "published": "2026-12-31T21:04:42+00:00",
+          "topic": "security",
+          "coverage": 4,
+          "score": 15,
+          "related": [
+            {
+              "source": "CBS News",
+              "title": "Virginia becomes 5th state this month to declare emergency due to escalating cyberattacks",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQXN3UzZxOFJTcUdiY2lXaTN4LUhTbXVZZGpkR3A5YnVDamNNaU85Mlc0cU40QXh5ZFlYSWh2eHgzaW5QR0lweWdKUGh5bEJIX2tmZWhiSEsweFdvQzFyUngwU1VBaXpqaHBrMzdTRlpBQ0J2M1R1TU1xWUV4czFWWS05eWFQRW1qdEpxbw?oc=5"
+            },
+            {
+              "source": "WVVA",
+              "title": "Virginia declares state of emergency following unemployment cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVE4tZmtyaEM2bklELVBGLW5MYUs1VUJCRW16MjluV2J0QUpGZmgxNWRNbWpGMTVJWm40SWNJOWtiT3R0S3BSODltQ3Y2SERtR2pvbGgwdVpSSWtiSUp1VHJzVVBDZlViWGNhU0ZTMWJNc0JsZmpod2tQUVpMYVJPMGFxUFdYdTloanRzSUszNnFoRndab1BDNTFVdWRMV0RRNW9V0gG3AUFVX3lxTE9nN0ZLYUloQmtDMHlkQWV2N0R6WDAzeWw2bXVVb3RmbmZsdm5LZVZBM053UGJUeE5kQzdmSDFNLXhndVo0RmZnd0ZFNG4tRWZKUUhtM1UtODBjZlBfckUzZkhDcy1oYW1VbnBlSjlqWFVJVDNZNXB4ZjBTUUE2Mk80YzZ1QWlhazEyQ2loVmF2cGxoeWN2V2FKcjcyYkxQMGhyWjVDbF93VVd6RGFfNmdIeFZpeENxQQ?oc=5"
+            },
+            {
+              "source": "FOX 2",
+              "title": "Missouri among 5 states to declare emergency over AI-driven cyberattacks",
+              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZ2dIQjJBZExnNjBkMlRZX2Zld3VCWE9XVUdLeFV6d0JtbXFkVnBLTWUzdjFZT2otWlBDd2wwNkx1WlNrQ216cFJZak9STFNkZzBDT0ZQWXprRHEzWUFTVnZaMHJZUDJyZzZTTjhPT09DNlpZd01yUDUteXhLYWE1VG9VSWt0Zk1zel80VjJYRHBVRjJicC04SnV5RmlETkZROW1ld3VR0gGrAUFVX3lxTE42RlhlMDFqdUpNYzhlVXM5SVo2bE55SEpIeUg4OVA0T2JWSjhSYnUxOG1fNFJtRkszQlZrWXJUX2xDY1hXMjFyYWlyUFNOeTNKWGRqa0NxWVAxckpFNTNZZ0FLWHEteUN1YzdHUnBsUGh0LUU1b0FZay1YbGJfV1V1MENXR3FqdzREUE9hNXl3a0hva1Q3ZGlZTktNdzR5WHR5YWdodVRwazQzUQ?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Cyberattack on Wayne County Circuit Court will delay jury trials",
+          "tr": "Wayne County Circuit Court sistemine yapılan siber saldırı jürili davaların ertelenmesine yol açtı. Mahkemenin kilitlenmesi, adli süreçlerin siber saldırılardan doğrudan etkilendiğini kanıtlıyor.",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSkVQckF4UzhPZHNFb1VLMmJsR1kzTU9DOHo3R0tVLWlMb0Frd19PQVV0Mk9TVFNRbWdRNXhJM2pJUlBmV0xxUHlBNlFQTWRiaUtRb1JpQnduVkRXamhTNEpsZmxFdnFQbWtfazMtMHNUU0RYdVZfeTc5OVAxZ08xbGc3NV9wX2pQZTN6T1pkOGlCZmc0bGpzMWhxOWFaQ1dMaG9tYW1EMFhpaUs5RWdmSG1rd0s1bXJwVzJsUDJWYU1ZMEFVX0w5dnFzYnIyQ014QzdfTUhSbw?oc=5",
+          "source": "The Detroit News",
+          "published": "2027-01-01T02:31:00+00:00",
+          "topic": "security",
+          "coverage": 4,
+          "score": 13,
+          "related": [
+            {
+              "source": "CBS News",
+              "title": "Jury trials at Wayne County's 3rd Circuit Court adjourned through Jan. 15 amid cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUUtmbzRISVZOYVI0OWJTMmJQbXBWRGRsYXpmS1ZpbUJtSHlOM0p2ZHk1NlR1eDJsS2JrMnVkOWhqTFZvaUVVN1lsZ2ZXZEJ1TDVfcFhMc3VPMVNUTExDVWZfSXRMa1F3Z1VTVUljVEZkUFlmMUZLUG1iMkdUT05FX1lGYjR6amlySFY5UkNwc3lBc1NaQ1VXYTB6V2dRTmZkakEtQ2Vn?oc=5"
+            },
+            {
+              "source": "Audacy",
+              "title": "Cyberattack leads to delay in jury trials, jury duty in 3rd Circuit Court in Wayne County",
+              "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ueHViVGIxM3dPLWZnMHVTZnZNLXQ5SnpnWFNUVWFjWU5MdmJGNHFqdEZpOVJWLVZGUE9Ua015eTY4amxQOGQ4UXkxZ000ck9sbTFkcmZSazdNOHVYR3VzNmYzWjZWbGMwVGRiZ08zSURPcTVYR3lYUjdjTQ?oc=5"
+            },
+            {
+              "source": "Michigan Public",
+              "title": "Cyberattack on Wayne County court delays jury trials",
+              "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQV85anJvbjhuMmFpNDFTNmlTMm5IRnAycFJKZ0REVFhnb0NZUHNaM2ZrMjliSXp4Mko3SU5TT09sV0dOSzZtSkJoVV9lVzhwenllb0lXSUxBbDl5cmgyanhhVER6RzZ0X2I5TjlCNGZNQ2x6dU5tbDE4cnhBWUNjN1FkY0xjRHdNdWpYbWtGemhlV1FVNVFfc3BaN0RHQXRrRFduLVlIeWQ1enlHMFJXYUl1SFhveGZCQkFCRnhOUDNOalhveUxTdGZlLUxZa0E?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "policy",
+      "name": "Regulation & Policy",
+      "color": "#d97706",
+      "stories": [
+        {
+          "title": "Judge Rejects Move by Google, Meta and TikTok to Block California Restrictions",
+          "summary": "The companies’ arguments were “unpersuasive,” the federal judge said, clearing the way for a state law to take effect on Friday.",
+          "tr": "Federal yargıç; Google, Meta ve TikTok'un California'daki kısıtlamaları durdurma talebini reddetti. Bu karar, eyalet düzeyindeki düzenlemelerin cuma günü yürürlüğe girmesinin yolunu açtı.",
+          "url": "https://www.nytimes.com/2026/12/30/technology/google-meta-tiktok-california-law-judge.html",
+          "source": "The New York Times",
+          "published": "2026-12-31T16:16:54+00:00",
+          "topic": "policy",
+          "coverage": 6,
+          "score": 20.3,
+          "related": [
+            {
+              "source": "The Indian Express",
+              "title": "Judge rejects Google, Meta, TikTok bid to block California youth social media law",
+              "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOWXM3NmgxQzAxd3QwS0Y0SnhxWVZQNUh5MlJVc3BuX2xXYzZ2dzNFNWpnaHc5OHNSN2l6VC1BN2pZVGs5akxvNHJCR2xXVVpMR1h4cGIyQXNGWGk5U2w0NV9XM0FUOWFweHJ2dlBlS2NBZTJDUEdsTXNmQ0pkdl85dWdCb1BqVGx5V2xxbklEYVp3TXpVOTZTeFBhLW1xUWFjWHFZTVFNSWdrSFlRUm93eHhweG1pQjdDTzVaTnVBRE1LS3luczh2UzhTbkpBdDE1WjBFN3FTWmthU0NqLVBSai10Y2RJOC0xRHhv0gHyAUFVX3lxTE9ZWGZKMFl1Mm5Sb3Q2NVNXSTNxN2FuNWxLUWlpZHR4QnYyOGtUVnRiLVNZTlJHYTJQXzlfWU9VN3IydXlhX2d3b0xNd2NiMXd3Mkw3dE16MDE2YXI3eWV0aWhtN1MzdVVHeEV0eS0wZE5SSHNRMF9wT1NsY0pHN2dvXzhqYUVQUlZkWGhjLVVqRmRVaHBZWGUzMnZfVndOTktoT1p0Qmc5aVc3Um5vNW5YUUloT2ltWk94REd1YTY3eHQzNDR2Wmg4OVpWOFp3ZHBneW1nZnM1VUh6cUdKSWQzc0NBcW1FVUQ3aXN6MUFLU1FR?oc=5"
+            },
+            {
+              "source": "Mashable",
+              "title": "Google, Meta, and TikTok lose bid to block social media law",
+              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRmZScEROSktJVThBNUxKZzhOWUhuUGYzaDluVlBPNVFGMXhUaURDYTNDU0w4U2ZqS0UwTllMVmRsN2RmV0pDUnpxczh3RGFUdUdjZThCYlRhMEFzZW1abVgtblZEcURDdXBrTk4wVTRRRE1HLS1GRDRpbTlBOUwtVzNwQzZsZF95dnh3?oc=5"
+            },
+            {
+              "source": "Mashable SEA",
+              "title": "Google, Meta, and TikTok lose bid to block social media law",
+              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRFRwakZtVmJiQ2ZLaXhHWGxaZUlsVjhpaFFjNXRpUDZWeUlLWHV4cUpoM00wRjBXZV9fcG9wVFFKUXE4cktZTmhsV0F0SDgxVEQ5VG5ZbGl3ZXhrVDQ5R2NkT1pzRGdmTUFhTE9ENVlNTTFodi1ONXpGZWJxd0tORC0wNDZPNjRoRV9aTnRBR0VWNnBNZHVoVQ?oc=5"
+            },
+            {
+              "source": "Unboxholics",
+              "title": "California Law Wins: Google, Meta, and TikTok Fail to Block Youth Protections",
+              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZEwtMzlwMzZCX1lmQ1ZfQzNnMVkyUTBjTllpSDZKV2NPU2YwUTJoUlc0WXZseGF5V2Y2R0VsMnMtN2QtOHdYdFJMYjBGQmU5Y2lXRXk3UHplWUxfOHpJTm1KX096QkQyTjRHQWJYY0lqN25tQ01vYUVZNHNOUm8wRDdhUlU1V0lRLVlyTGFLVktTM1JMYllJV0NQajJpTmNIZlFLUA?oc=5"
+            },
+            {
+              "source": "Times Now",
+              "title": "Setback For Big Tech: Google And Meta Lose US Court Battle Over Social Media Rules For Kids",
+              "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOVERVcVhQQ29YakJqTzF5MG5wRE9oLUM4U1lYcl9scVNhWDVDeDV0eVVzamIzeGtNT1g1andPdUtBSUZJbmphSFdCZ3ZpTGhZemY5UDRmamNUdXhxalcxNnMyWndUWVlfYzVabUtxZlBUdWRVdnRPWGkwdnV5YThYYWlZT21OaUFmOXhpYjlnTy1IYkhHSU5QazEwelNucXFRWTQ0Qnl0OEY0QjFTdzdFbVhwTk1iME5uUTluMnE2enBFLUZzV2s5MWxPWFJrRlhfT3d1R053NjVoRnlHNW9xRXlSZ3FGd0otSWJwSdIB8gFBVV95cUxNRmJCTkY3VmdGR3lNUmloZUFsNXhfVko5dUNnaHlEU25OOTZkdHhLdzVuVmU5bEN2d2hvdzBsb0F2Q2RlR0VUTTdCY25VencwM0Ffc25Zai1zdjhxSEVRVmhvYzF3a1FTVGdwX2ljdERfVFRBckxDVDJpX0dRNGI2dkhyd1JBbXJrbFJUcmprUW1kc0UtamhoWFNNQ2x5blhKeDRWU3p4R2pxeUtoRFVxMTloaU5fTlNSa1l0dktidjZ6WE53VlFoMV9sNFMzN05ndnFJREtGZTZIRlpCYkZxLVNYZ0ZicGx1Q1NFS3ZiMDRxQQ?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Trump signs legislation to ban Chinese cars from US market",
+          "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+          "tr": "Trump, ulusal güvenlik ve istihdam gerekçeleriyle Çin menşeli otomobillerin ABD pazarına girişini yasakladı. Bu düzenleme, Amerikan otomotiv sektöründeki en sert korumacı adımlardan biri oldu.",
+          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-31T07:20:23+00:00",
+          "topic": "policy",
+          "coverage": 1,
+          "score": 11,
+          "related": []
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "unpersuasive",
+      "partOfSpeech": "adjective",
+      "meaningEn": "not convincing or compelling",
+      "meaningTr": "ikna edici olmayan",
+      "example": "The companies’ arguments were “unpersuasive,” the federal judge said, clearing the way for a state law to take effect on Friday.",
+      "storyUrl": "https://www.nytimes.com/2026/12/30/technology/google-meta-tiktok-california-law-judge.html"
+    },
+    {
+      "word": "compromise",
+      "partOfSpeech": "verb",
+      "meaningEn": "to expose a system, account, or information to security risks or unauthorized access",
+      "meaningTr": "güvenliğini ihlal etmek veya zafiyete uğratmak",
+      "example": "‼️ Zoho Confirms Data Breach After Hackers Compromise Employee Accounts In Social Engineering Attack",
+      "storyUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMkczMHpQQUw2eDhKTEVDZHJ0Z3V3cTdBX3FGam50bjBsZG5fS0tGRi0waDVEd3ZJUUkwUFlodkJPOGhyZDJNdHlRNWN2QnVmSU1RTm8xMy1iOThmdGFlQ2lMTTdWalFiWm1LZVNRSlpRQnJoUXJQYTdCanRyRlJ4R1lpVHJPNEI5RmQzbkttbzA?oc=5"
+    },
+    {
+      "word": "spree",
+      "partOfSpeech": "noun",
+      "meaningEn": "a brief period of excessive indulgence in an activity, especially spending money",
+      "meaningTr": "aşırı harcama çılgınlığı, cümbüş",
+      "example": "Chinese tech giants’ massive spending spree on artificial intelligence – estimated by global equity research firm Bernstein to be US$174 billion in 2026 – is expected to reach a turning point in 2027, as uncertainty over how strictly the…",
+      "storyUrl": "https://www.scmp.com/tech/big-tech/article/3379653/capex-trend-will-chinese-tech-giants-keep-going-their-massive-ai-spending-2027"
+    },
+    {
+      "word": "bruising",
+      "partOfSpeech": "adjective",
+      "meaningEn": "harsh, damaging, or emotionally and financially taxing",
+      "meaningTr": "yıpratıcı, hırpalayıcı veya ağır hasar veren",
+      "example": "Mainland China, Hong Kong stocks end bruising year after stimulus hopes fade. What’s next?",
+      "storyUrl": "https://www.scmp.com/business/china-business/article/3379834/mainland-china-hong-kong-stocks-end-bruising-year-after-stimulus-hopes-fade-whats-next"
+    },
+    {
+      "word": "poach",
+      "partOfSpeech": "verb",
+      "meaningEn": "to entice an employee away from an employer or competitor",
+      "meaningTr": "başka bir firmadan (çalışan) transfer etmek veya kapmak",
+      "example": "Microsoft Poaches Google’s DeepMind AI Researchers for Copilot",
+      "storyUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ0l0N190LU9YZHNmdjZJQnptTTFIeHVPY0pabEZJTnB4QXM1YWpSX2xHVWVhS3Q5aFpqU0t3X1QtM013bjNpUUlJNTFGcUVhSmdsSTNkWVRQOWE4YnF1RmhrQlpZd1JId0FaQTlMSXBqc3NqTHZnVmZCOG0ya2RKZ0s0M2ZTbklGOEFxeQ?oc=5"
+    }
+  ]
+}
