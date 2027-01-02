@@ -1,0 +1,448 @@
+{
+  "version": 1,
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T04:01:34.8187329+00:00",
+  "model": "gemini-3.6-flash",
+  "stats": {
+    "fetched": 278,
+    "stories": 20,
+    "sources": 37,
+    "feeds": 12,
+    "feedsFailed": 2
+  },
+  "headline": {
+    "title": "Nvidia Stock and the Chip Export Law: What Changes Friday",
+    "tr": "Nvidia hisseleri ve çip ihracat yasası Cuma günü yürürlüğe girecek değişikliklerle gündemde. Bu düzenlemeler şirketin küresel pazar stratejilerini ve yatırımcı beklentilerini etkileyebilir.",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9SY1BYNWxxSTdqYnJWNV9vVXZ2b3lYdVZveDBWTVBZRkxSZXpYcGRoQzEyV2tCVDdmbTY1SWRCOTQzSTNUcGNqaF9KenctVVdJVGhyRXpheUl5TDRySExuYThDNll2bWZqbFBhUG9tQUM5UTNtQnBQdDYtZS1SN2M?oc=5",
+    "source": "FinanceFeeds",
+    "published": "2027-01-02T00:54:27+00:00",
+    "topic": "chips",
+    "coverage": 5,
+    "score": 18.3,
+    "related": [
+      {
+        "source": "ClashReport",
+        "title": "U.S. Chip Export-Controls Bill Set to Become Law Friday on China",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOS0xjSTZiLXUyRGszMU5aZDJxSTNYSmJvOTdyVGZkVHZ3VXJSem1MZXRUNnMwaUZHTU91RWZManF3SGh6SDJrUWFVY2h5YVhhNmJRN2hiUXJRd29DU1dTcTd3NjBudEVnV3NLU0FXRnhjWG93NkR2MUZ1ZUdhTzhQZHBWTWN0MVZJVDJua2Y5bUk3T21Sa3JaMklmZXJKWDRhYnlQRHdlOW83ODA5dEJFUnZrTU5zb0ptRTJxT05RYUJiZw?oc=5"
+      },
+      {
+        "source": "The Straits Times",
+        "title": "US chip curbs on China set to become law, risking renewed trade tensions",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOE9MeGJHQWhrcDU5MmdGb3FDcmV3R2kxcms0amdvaklFTEVBUktCMy02aWw5VDZTYlpKS2J0R1Z6UjRDNGhpazlmenNTOV9ENDFLRDJDQmRqWWx3VnppYjA5aEpUWS1HMk5icFJLYnFteG5na3E0UWNIYTNwYkxsMS0wd0tMMEtOX1k4dHF0Q29JMGNFSzRYM0NPd2JWdDFwdFYzaGxFazhYSlJyVURha2F1SE01a1lybGo1Sg?oc=5"
+      },
+      {
+        "source": "The Globe and Mail",
+        "title": "U.S. AI chip export crackdown bill set to become law, risking renewed trade tensions with China",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTFB5YWpkT2FsamNndFBaVFBteG1EUEViUERKVVVWYlBQRENodmVlWVBSdHBzU3NmR2hVMUVkWlJ2OFdYSkZjM3JjUWpsNXNtX2d1U0FPdUxMSEc3c2t6REpOcXNWWVFfZkliRGN2bXpKZXI0TE9pa0p3TVpybUlSX0pYSE9yZl9NSXM5WE9tbkYzdw?oc=5"
+      },
+      {
+        "source": "The Financial Express",
+        "title": "How the new US chip law could hit China, Nvidia and global trade",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbEpMRldENk1OT3pFV3FHY1hDY01VTU1LRndnR0NGMm5MUG5vSGt3UVlYTXFOZzBEWlBfRFVNNHN6bmtoWGxjR1BZZ05fUnl6dmZ4eHZpRE5OTlY0amF6Nl9faEFQcW4tQXI1T20tZ3lNVDJ0QTdScWR5SVhyV1hEWG9BMnVUYVRmZkIxWmlJVHRkN0NvOXg1R3E2VW1ISkI3TXRSeHJlb1R6bTY4ckxKZVRVd1ZxdE3SAb4BQVVfeXFMT2puN0tqdDc3UDgtZlZDRzVhMThIQkhyZEFaekZULTBGeWstOXpvNFd2bnJRRFdPMEZyaklYTE12Nm9LY3hvNERLQkNBQ1FkbjBIRVp3SUZBZGxUbGZRLXRsWjREbDVCMHlTdlotRExjRVFpcjEtYm54NVJyZV9PMHlhekRmOUcwekpJTk9Xa280Sm5GZEl1dlhaTnk0SFlvcnZ3ZnpKWmlsZ3pMcHNLeWYwcTFwZU9BVG9PY29IQQ?oc=5"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "ai",
+      "name": "AI Companies & Models",
+      "color": "#7c3aed",
+      "stories": [
+        {
+          "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+          "summary": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.",
+          "tr": "New York'ta 1 Ocak'ta yürürlüğe giren RAISE Yasası ile OpenAI, Anthropic, Google ve Meta gibi yapay zeka devlerine sıkı güvenlik ihlali raporlama yükümlülükleri getirildi. Yasa, yapay zeka güvenliğini artırmayı hedefliyor.",
+          "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+          "source": "CNBC",
+          "published": "2027-01-01T17:22:10+00:00",
+          "topic": "ai",
+          "coverage": 1,
+          "score": 10,
+          "related": [
+            {
+              "source": "CNBC",
+              "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSmdYUl9iaXhuS2U0R2ppVy1rZkNPbGRaWS1sUXVLRS16MkQwQTVBUW1FdFRZR1lxTDRvRjh5VGhqOWx1X1FNWnkxOGhFV2hrc3RwVGNGNDdWUWJZR0tEQ0t3X0FzeGhzdkJka0ZfX0JHTjVCNkpKTHBEaFE3c2FFaUxPa2d1NlQ5YTRtMdIBkgFBVV95cUxPNHhfTWEwdjhEZFdmOXJxQ0V0QmlsNVVyaDJrVGNjOGZ3WlpCbERIQlBGLUczWEZmaXBtWmJUcmpqQjVRQVpJYmEwOXAwLXkyUXZHVlJUZm9oYTJZMTgxT01qc1Zla2tZT0lLWVlXN2FWTlFnNF9YWkRTdzhqOXJxUEUxVnNwM0cxeHNMeS1GOHE2dw?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "US AI models are pulling ahead, but Beijing still has an edge",
+          "summary": "AI models from the US are again pulling ahead of their Chinese counterparts. Two years ago, DeepSeek made headlines around the world when its R1 model matched OpenAI’s o1 on several reasoning tests. By July 2026, the strongest Chinese model (Moonshot AI’s Kimi K3) was within three points of the leader (Claude Fable 5) on the Artificial Analysis Intelligence Index. Three months later, the highest-ranked Chinese model (Kimi K3.1 Pro) was ninth. In December, a separate assessment by the China...",
+          "tr": "ABD yapay zeka modelleri yeniden öne geçerken Pekin rekabetteki gücünü koruyor. ABD modelleri muhakeme testlerinde liderliği ele geçirse de Çinli rakipler aradaki farkı kapatmaya devam ediyor.",
+          "url": "https://www.scmp.com/opinion/china-opinion/article/3379798/us-ai-models-are-pulling-ahead-beijing-still-has-edge",
+          "source": "South China Morning Post",
+          "published": "2027-01-01T12:30:06+00:00",
+          "topic": "ai",
+          "coverage": 1,
+          "score": 10,
+          "related": []
+        },
+        {
+          "title": "Nvidia reportedly plans to unveil AI model next week to rival Anthropic and OpenAI",
+          "tr": "Nvidia'nın önümüzdeki hafta Anthropic ve OpenAI'a rakip olacak yeni bir yapay zeka modeli tanıtmayı planladığı bildirildi. Bu hamle, yapay zeka pazarındaki rekabeti daha da kızıştırabilir.",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9wYkdqb2xrODNiOWZhUTZ5YU5OcFIyeDltbXhvcEktakRyem9kalljMHhUMmZ0TWFaMUZwTVhPdmExd0J2cDdvNjc0NkZwTkc1OWhYRk9uLXVnV0RPTTZhRjNSN2F0Qzd6dG4zOTJlQlVHWDFGTU0yQmNBVQ?oc=5",
+          "source": "Crypto Briefing",
+          "published": "2027-01-01T20:32:52+00:00",
+          "topic": "ai",
+          "coverage": 1,
+          "score": 10,
+          "related": []
+        },
+        {
+          "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+          "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it […]",
+          "tr": "Anthropic, Claude sohbet başlıklarını ve konum verilerini yanlışlıkla üçüncü taraf bir platform olan Sift'e gönderdiğini açıkladı. Şirket, veri paylaşımının gereksiz olduğunu belirterek durumu güncelledi.",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "source": "The Verge",
+          "published": "2027-01-01T11:56:47-05:00",
+          "topic": "ai",
+          "coverage": 1,
+          "score": 7,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "chips",
+      "name": "Chips & US–China",
+      "color": "#0891b2",
+      "stories": [
+        {
+          "title": "Jensen Huang donated $126 million in Nvidia stock in one day. Here's where the shares went",
+          "tr": "Jensen Huang, tek bir günde 126 milyon dolar değerinde Nvidia hissesi bağışladı. Bu dev bağışın hangi kurumlara ve amaçlara aktarıldığı detaylandırıldı.",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcHFuYmRHeXNmekxwWE5ibEhvOFpZMWlhNDJBc1BBSG0wX1pabFlyUlVUbXIxdWp2SHg1a2JZYzYxWlM1RVlwN3BxQ2dfMjNMalU5ODJIQ2pOeTloZE1XSFhjbWc1Zko1Nm5SM2ZWNmlhTUdyYXVReXNGT01Nd0VHc2dtbXhMSUM2Q2hGRGFHcDA4YVlEZXA3TlpfSlRBdw?oc=5",
+          "source": "Fortune",
+          "published": "2027-01-01T12:58:00+00:00",
+          "topic": "chips",
+          "coverage": 3,
+          "score": 15.3,
+          "related": [
+            {
+              "source": "Yahoo Finance UK",
+              "title": "Jensen Huang donated $126 million in Nvidia stock in a single day, including $42 million to an unnamed donor-advised fund",
+              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOek12MzZFRDB2Z2wwRVlGdTgxcHdJNG9DOUduYW5qTDhTSW5RUHpFVmI4b19BeFlFaXZwdDRkZGo0cC1FM3VibnluazFCYXR2b2ZVYmRBS3g0X1FPUkZMY19ZcEh2dW5YZWcza2FRNXJyWldvc3dxazNza0xjRnZCalNUVjd1bEZB?oc=5"
+            },
+            {
+              "source": "Nacionale",
+              "title": "Where did Jensen Huang's $126 million Nvidia stock donation go? His foundation and a donor-advised fund",
+              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVkFCdk5NbGhvSlZSVWJZVkhyZmJEdm9yTTVlUHFNNE1kcVNVS3M3SkNPTUt3cm55VWN5X0t5em5YSkFOQ09ISlA1TVJoZ01yY1dEMUxQa01FR242R0M2UlozR1loQWh3bEgtR3VPVGR2VW5iQk9DMWRqMXQ3cjlJU2Jtc2pzU0J2QmlYZUdPRGE4QmZpWlRxTVpFZ0pJeThVb2QxM2ZYYzFhX0VRdUJoVHNmYmt1RVFJQ0pVLTVUVmhSN0NPalE?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Nvidia CEO Jensen Huang Confronts a Very Unhappy New Year",
+          "tr": "Nvidia CEO'su Jensen Huang, yeni yıla zorlu piyasa koşulları ve sıkıntılarla giriyor. Şirketin karşı karşıya olduğu baskılar yeni yıldaki performansını zora sokabilir.",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbUJId2lFd2xHZnVCUnRuU3RVUWJSekhQN3pkMVQyVV9yaWVYS2gtWDFFLWFra3R5dE51TE8xd1RsQ0dtRkdYekh3Qmh0RHZqSkVFem1aQ205WmtQcXQwSTQ5MTdKVWdlZGx2cEU5WXhiN0JGLUg1MVNlUFRJNUZPTGtXVllON19lTlVVaXdoV0tvY0Q5RlNZdGxWSW9xYTYtaWw4LW93YTdOODJzWkJUMQ?oc=5",
+          "source": "Bloomberg",
+          "published": "2027-01-01T13:00:17+00:00",
+          "topic": "chips",
+          "coverage": 2,
+          "score": 15,
+          "related": [
+            {
+              "source": "Washington Reporter",
+              "title": "INTERVIEW: President Donald Trump stands by embattled Nvidia CEO Jensen Huang: ‘He is very smart’",
+              "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRFRSUmVIeExYMGtHREFKdDRUS2lkaWtwRVdMWl9IYTVzU2Y2VkxmUmNTbW5nUjBHOFVvNlc2NnFFTWhxMU5GNFY1UXo2WDlGeTc5MUE5N0t3Z2prX3Boc2hoTlU5T3VxNTY1bEZTSmVJLTF1YjFBbFpsUEVhS2tRV0RBc0lMQXVNaDg1VGxiSmFJYVhVMDFjZm5lNmVVZHhLUzZCVllzVGtHeFZ0N25RYS0xQVFQY0dqeVRHSTBXTHNWbkdR?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "What to expect at CES 2027",
+          "summary": "The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas. We'll be on-site to catch the best product demos, the most unique new gadgets, and the most confounding flops. It's the best place you can be to preview the technology these companies (mostly) hope […]",
+          "tr": "Gelecek hafta Las Vegas'ta başlayacak CES 2027, teknoloji dünyasının devlerini bir araya getirecek. Etkinlikte yeni ürün gösterimleri, özgün cihazlar ve dikkat çekici teknolojik yenilikler tanıtılacak.",
+          "url": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+          "source": "The Verge",
+          "published": "2027-01-01T08:00:00-05:00",
+          "topic": "chips",
+          "coverage": 2,
+          "score": 12,
+          "related": [
+            {
+              "source": "AI Weekly",
+              "title": "LG unveils Onspire AI-vehicle brand with Nvidia, Qualcomm, Google",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUy1zeGxvRGJ2QWZQeEJtajhTSDdpczFoR29SR19IYVcySVRvRGoxVkN0YXY2VThpcXdYYnk1ODhIQW9NNHZEZ3VXSGFVSTlWaHpSSTB6TlMwNzgxR3VneFZkZzZvcWdVNElRRDVZemJZRm8taXB4RDhlSTNYUWVWazhDYndmaDRBbEozRTlnNXJ4RVM1?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Predictions 2027: Nvidia Scandal Could Spark a Third Trump Impeachment",
+          "tr": "2027 tahminlerine göre olası bir Nvidia skandalı Trump için üçüncü bir azil sürecini tetikleyebilir. Bu iddia teknoloji ve siyaset dünyasında ilginç tartışmalara yol açıyor.",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOR3BBYnBnb0MxTnZpTm9RajY1cVZNOTZ1b3E0UXRWVFlxczRMcXQxckdyNWJrZG1Md2ctMFladnVqYmhyblZxLVk4bkc3dmZxQVRTZk5CbklDNGhwTVhULVZxVTYwcGdJVUVuYWxFMVhxQUF2bnByZ3VvQ0xWNG5SRTRpLUFNT3EyX1YtaGRFMF9oZV9oSjB0aXdHWkY0dzF5T3Nr?oc=5",
+          "source": "The Information",
+          "published": "2027-01-01T14:01:00+00:00",
+          "topic": "chips",
+          "coverage": 2,
+          "score": 12,
+          "related": [
+            {
+              "source": "TradingView",
+              "title": "The Information: Nvidia CEO Jensen Huang's Return Could Prompt Third Trump Impeachment in 2027",
+              "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNSnBCdk1Wd3E3TXc5ZWhQb19BVFdnTGlGUHNpQ0tLUWRBVUpKLUdSUU43eWZJWkEzU0ZhcXJFc3AycDF2M1o3NVYxWHZDVk1GS05vS1B5dmJhRERpdVg1X3laUzNvUV9oVnJfU21JYmdpWVVCZlpObXF3OHRxVzU1Sk9lTEF3U3hZaUh6OGV4YWtPRm02ZnFaSXlzQUstbzJTc2ctREtHZ1FyM2VtbXJhVnJEX2RqNXAxZ3prT2VONHlBajRGQ0xsYWQyRG1IaFpXNEdBcWprcmlvSE4tck01ZXJoWUJsLUdrX2FyMw?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "Markets & Big Tech",
+      "color": "#16a34a",
+      "stories": [
+        {
+          "title": "Nvidia Is at 9.3 Times Forward Earnings, and Wall Street Is Losing Interest",
+          "tr": "Nvidia hisselerinin ileriye dönük F/K oranı 9,3 seviyesine gerilerken Wall Street'in şirkete olan ilgisi azalıyor. Yatırımcıların ilgisindeki düşüş hisse değerlemesi üzerinde baskı oluşturuyor.",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQeFU1QXJQSTRJWlIwbEI5Q01jVzMyVXJPVy1nTmJJNlBvcnYtTGhjZE9VWmktNWJQZWh4QVFCRkF2aVc2aUNESDBKdWYyREZ1WldncUR3SW5iWlFweXRwcXl5UGVpRWtxZTA3YWpxWDB3V0I5YkxpeXFUbFhMbG9CcEktWUxrWEZ1MGxNN2llRVRzd1ZTX0oxZTJ5YXJlZ2VjTDZmY1J1UUhfQzJPTDFvMFNucTVWVFlrWGxoR24yR0VWM3VoT0pKbmFUWmxwbFdDVmdVLWNDUUdRUl9Oa0xNQkFsblZuTHU2aXhURTEzYw?oc=5",
+          "source": "The Globe and Mail",
+          "published": "2027-01-01T15:15:06+00:00",
+          "topic": "markets",
+          "coverage": 3,
+          "score": 12.3,
+          "related": [
+            {
+              "source": "Yahoo Finance",
+              "title": "Nvidia Is at 9.3 Times Forward Earnings, and Wall Street Is Losing Interest",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZDZnUEx2ejZEZFhwOUhLVEFXcU5NQVlOOVBENnB5aEZzT2oyM0w3QnRrYkpfUzlkZUtrRHBQNXUxT2pTQUpTRFFJLWttYklVS0drdXdYU0tSUG1xMXlwTFFVUUtxVTBYYVRJMXhEUGd1NGdzUEx5WUZhSS01SnZSQ3I0aW9Ib2VlOW1jMXAzbHBQRHM?oc=5"
+            },
+            {
+              "source": "24/7 Wall St.",
+              "title": "Nvidia Is at 9.3 Times Forward Earnings, and Wall Street Is Losing Interest",
+              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcS04X0UwX1dSVTRQb1R4UzBHeDg3QWg1RUpNd0RxWXB2UjZoRGlCRWJ2WFZHQlhaUndId2xkTjBlNzRHZ09xNUZ4cVo4MFRhWV9kem90RVJBWUdLZEJzbWIzUHBCUy1yVnVDaldrSGZaejB5djN1ZGlRT0pSTEtjXzJYUG9ZLVFiaUs1YThONmJBeEp5ZU5rYWY1SHNuZC1kelRQTkVSMVA1UUc2bFB1SVI0TEFmWHdpX0E?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Elon Musk Just Delivered Fantastic News for Nvidia Stock Investors",
+          "tr": "Elon Musk, Nvidia hisse yatırımcıları için sevindirici gelişmeler paylaştı. Bu açıklama, Nvidia yatırımcıları arasında olumlu bir hava yarattı.",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQbkVMSDkyZVdOT3ZZX1dfSTFoTEpnZkVzeGRfQXc4MDh2NDc4RWRWMU45ZmFGVE05dnlLZi1SS0Rod21aVFByVUsxWEhLZFBGOTlmNVFTc1BSOVZvVTl2aENxTHc2eFdUeUViOEVObkxmV25Xb2pBTE9kTElIS1JwcXhkQ2xWdUJ0cFJmNExmUXlSLS1BSFE1dUxxcXBmcXlObkNfZkRQRVZiMjBDbXQ5S0pnMnlwYTFUVlBsMlR5VVQ1VUlCTE1TS1B3UlkyeHlLejZETzBUaTQ1SzF4N2QxZHdTOHBaeGI3?oc=5",
+          "source": "The Globe and Mail",
+          "published": "2027-01-01T16:24:15+00:00",
+          "topic": "markets",
+          "coverage": 2,
+          "score": 11,
+          "related": [
+            {
+              "source": "Yahoo Finance",
+              "title": "Elon Musk Just Delivered Fantastic News for Nvidia Stock Investors",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTmtjeHpad2RaRVdUS0o4M1ctclFUUzM0bF9JbmVZcVhiVWp1WHM0Z01BOE1VVjllVW81RVZkT0VVUkhFTXFuZm5wVXduekctdDZ1aXRLZlJ5WUNpTzlFMkp1eW80R24xYzRrVUc3czZILVNCVmpHS0U2dTJSUzM4T1czbjdaNktwem9MaFJTOW9PQnF4WE5yU2ltWVE4Nlhp?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Nvidia Down 44% From Peak? Dan Ives Calls AI Selloff a 'Growth Scare' and Sees $1.5 Trillion Capex Wave",
+          "tr": "Nvidia hisseleri zirvesinden %44 düşerken Dan Ives bu satışı bir 'büyüme korkusu' olarak nitelendirdi. Ives, sektörde 1,5 trilyon dolarlık devasa bir sermaye harcaması dalgası bekliyor.",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5sd0p6NEVwMnJ1bW45WlZPQlY5ZjlXRmI0WVpnZW41WXRKbllDaWVVLW5tampMd2U0YTBkYm9rdkl4eDhUZHVfdTg3SGhzbWpDRGpaQmM1MHhwQ0t4VHEwVEI0Y01xWndLSEduZG95SVpVdnJaMHc?oc=5",
+          "source": "BigGo Finance",
+          "published": "2027-01-01T23:05:00+00:00",
+          "topic": "markets",
+          "coverage": 1,
+          "score": 8,
+          "related": []
+        },
+        {
+          "title": "NVDA: Nvidia Sheds $2.5 Trillion in Market Value from Its Peak. Can the AI Giant Rebuild?",
+          "tr": "Nvidia zirve noktasına göre piyasa değerinden 2,5 trilyon dolar kaybetti. Şirketin bu büyük kayıptan sonra yeniden toparlanıp toparlanamayacağı merak konusu.",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQTXpCMUlDc0NWdGlqZ0FTcElQM0hIWExRLTV2Vm5INWEwZm9PczNFMXhGLXZGUU1LLUJzR2t3alRGY0J6c1FLV21BUmQtUTY1TElNQWQ4T0hFYTBQal80enJWY1VlTVpsUDRVRm4xeWtVR2ctMnVaSlhxT0pPNk0wdHNzb1N3TGxWNU1xUmstRVJULUkzRDVMaUx2M3ktV1VnUVZiRGtja0RxMWtlNlBGelZLSFl3WnpnQno4bzVmTUM4RjMyNWYxWXZ0Mmw2Z0hUYjZoVmxYMVRiY2VncDZqNw?oc=5",
+          "source": "TradingView",
+          "published": "2027-01-01T09:48:17+00:00",
+          "topic": "markets",
+          "coverage": 1,
+          "score": 6,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "software",
+      "name": "Software & Developers",
+      "color": "#2563eb",
+      "stories": [
+        {
+          "title": "Google to shield app connections on Android 12 and newer against future quantum computers",
+          "tr": "Google, Android 12 ve üzeri sürümlerdeki uygulama bağlantılarını gelecekteki kuantum bilgisayar tehditlerine karşı koruma altına alıyor. Bu adım, uzun vadeli veri güvenliğini sağlamayı amaçlıyor.",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOTRiNUg2d0JxQzhOMXdUaVZ6dFREdm44VW9hTEFyZTF4dWY2LXZIMDFnUXNCVC0zbWYxLTRCektTaUpSYnFXeEp4b0Q4d1RzblJIRy05WXAybm9XRTBTc2J5N0R0WTVWQlJaUEtzYlpQNzRCY3ZhS2s0WTk2THl3VHlpWFB4RV9la01BRTVaTVp1bzNqbUhRa2FuM3NFdzlqS2cyeHJlaEZvUlBmTThWbWhqNFZQcU0?oc=5",
+          "source": "Arageek",
+          "published": "2027-01-01T12:31:34+00:00",
+          "topic": "software",
+          "coverage": 1,
+          "score": 5,
+          "related": []
+        },
+        {
+          "title": "Ransomware Protection: 12 Steps, 90 Min With Python",
+          "tr": "Python kullanarak 90 dakikada ve 12 adımda fidye yazılımlarına karşı koruma sağlama yöntemleri sunuluyor. Rehber, yazılımcılara pratik güvenlik çözümleri sunmayı hedefliyor.",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWmxvYmEzZVF3QmE0N3FnUWxJR2lrTVN6NWpNcUNYLXc0MGVOVjcwT08wb21YQlhmNVVSd25GMmg2TTNzMmFIbUt6N1NZdndvM21RSTJ4dHhPYTh1cElQSUZ1YVlkNm1JMElvQmh0T1JncnluZFQ1d0hTNVdpak9qYTVMbk1idGZqaHp5c1EwSFdodw?oc=5",
+          "source": "shattered.io",
+          "published": "2027-01-01T21:40:11+00:00",
+          "topic": "software",
+          "coverage": 1,
+          "score": 4,
+          "related": []
+        },
+        {
+          "title": "Apple may cover iPhone screen repairs linked to iOS 18 glitches: Report",
+          "tr": "Apple'ın iOS 18 sorunlarından kaynaklanan iPhone ekran tamir masraflarını karşılayabileceği bildirildi. Bu adım, yazılım hataları nedeniyle mağdur olan kullanıcıların sorunlarını çözebilir.",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOaGtmc3hXNWdWbTB0YmF0d0pNdEJ3aFlQSHRwd2tKTGNoRlhnZWlPUTNSUnV0eTN5RWNkQXp4TkJjVDFkSy0wclZYMDRzQTBMTGlQVWRYRnF0bFI5TEViaXBRcE1QMVprRDNYTjRKV3lMQVRhYVBYUTRpRkQtTy1tSGdBS3V1MzZFd0ZZczRYMFM0VGVwbl9ILWxJYTE5dXJ0aEo4WWlXU09ndU1RNzZqUGYzeXkyYmxfZ2RuN1NFYWxnNHByeXoyZHB5OEF2bjZDMTlQdHlXYkJGeXlSMkHSAeMBQVVfeXFMT2pvZ2ZTdXFzZTFEd1dLcm5vdk9XX3BCanAtSHRhbm1KdVhqVUhQc1RFQzBhZ2tHVFJoOVJQMk1fOTBYUnQ0SGpRY1h1M2hkVVFjMzJKRzlveGQxZjZIOGZKVmJZSXZuWm9NVjh3ZUhIN01aN0dfV1dpbWNpTHJzUmk0YnJ4WTc0RDJkdTZyMEM5X2VQbGNOMDh5dzBPRnR0bFlybkgtQkpDbHpjek91NXJHRnFpMGNxUHlqZzFNV3RkWERVYi1xNDlHcjNBY0RuMklRRzlIMG1acm9CcTkyYXlBQTg?oc=5",
+          "source": "Business Standard",
+          "published": "2027-01-01T05:58:36+00:00",
+          "topic": "software",
+          "coverage": 1,
+          "score": 4,
+          "related": []
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "name": "Security",
+      "color": "#dc2626",
+      "stories": [
+        {
+          "title": "Plaud confirms a data breach that exposed its users’ private recordings, transcripts, and AI summaries",
+          "tr": "Plaud, kullanıcıların özel ses kayıtlarını, deşifrelerini ve yapay zeka özetlerini ifşa eden bir veri ihlalini doğruladı. Olay, kullanıcı gizliliği ve veri güvenliği konularında büyük endişe yarattı.",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTlFPZmtLWUs1eG1RUVpYNnNWZzlHcmNKcHpNb3dIbXpMbGNxMEtVRlZTWDNYTWJUSjJqdzdPeWxnQm5uc1lQaElLcXh4b2lwTmVVRXVDbU10M2g5UUp2eW12VjVpbHktNVV3enVISnZhbDVGdmZQdmV4aWtwU2R5cjFjbw?oc=5",
+          "source": "Digital Trends",
+          "published": "2027-01-01T21:23:10+00:00",
+          "topic": "security",
+          "coverage": 7,
+          "score": 15.2,
+          "related": [
+            {
+              "source": "Techloy",
+              "title": "Plaud discloses data breach affecting user recordings and transcripts",
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaThkYmpoeHduR245UXJpSmdLelFrcUd5eEZfQVNsVFBZd3dvRDFoeVNUVGdIbGVVcmQwdXotYUYyOTVUMjdHLTJac1puemJTVEpqbWVPQnFKNWl6VWFyb2x2TWd0d0Fpc3ZqdGJIdnpzNE5SOXZwNjg2UGdnTUQ4Q0NITE5hay0zZ3V6OHBHYkZKbXZ1XzljUlFLRlRlSXNKQ2hRbV9lblE5bUU?oc=5"
+            },
+            {
+              "source": "The Tech Buzz",
+              "title": "Plaud data breach: Some users' recordings and AI summaries accessed",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUW8tV1BDeS1lQUl5UVpYSXVOSEczRVBjUkFOWHhsODlEalUzMGF3SUpoUEtZelVnczFwQWNUYlhDUjZmRHZ1ejNyU2ZJZ0RYS1poWWxMZjlqd0NjVEV0anJ6T1BwZ0lVVDdFWjRLRWxqVXFUR3gwRWhHNi1xSklrUmpxN1hPT2lFT2paRFY1SmdPSnJRbUZ6dGpwZWhpclE?oc=5"
+            },
+            {
+              "source": "The Mac Observer",
+              "title": "Plaud Data Breach Exposes Some Recordings, Transcripts, and AI Summaries",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU0xRYmhoN21VNTJmcUloYnBqUUdzVHpUUmZULWN2MWhYMTk2RlNyaEVhQXMtaTdjYWRIWEpaazBVUEJmS1ZrRlZQS1VSNXo0elZGQXVzeG5oN3RzTExfUUJiZndieHA4ajhJRHIySzFlYkpmNDNINThnb3NMWG9wR2xUWWUxYXd3MENJX0JZN21vX3JvbmlsT2tqWnZWSU9BTXB3eEtDTQ?oc=5"
+            },
+            {
+              "source": "Meteora Web",
+              "title": "Plaud data breach – recordings and transcripts exposed",
+              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdS1ESllRRXZRQ2g5TkJaSWltR18xS2YwaWJQc0NrZGRSZjBVVEwzU0xOaEsxQnpPZzA0VzVfT0tUNTNEak9YNTV0UmlTSGs5V0pySzh6c2NuaUUzOGdJaHFKWUl1UER1M1g5T1BnQlFZYzRkSmd3V3FyajZFSTFpRVRDYTJNc1BzdjRFX0ZodVFwMERvWjZxcVhORGVlQQ?oc=5"
+            },
+            {
+              "source": "9to5Google",
+              "title": "Plaud says data breach compromised user recordings and AI transcripts",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcFNVZHhtWmkwOE5CSDVPaEVtem8xdXYtaTItSlFtcHRDZktoMi0yT1BBWjE2SUI3YnBUU3R1c3NON0hHdW4wVFRQRGxHOFlxUWY5dk56NkFkeTVMdkVFeXFka0tteUlHaHhVZHA5akwtOWNCcGp0QVl1U19YVDZmWnltZ1VzZ0dVMEVTSGRlNGVTeEpVN29jbHVqY3NsNEYzelJ4dzVOcw?oc=5"
+            },
+            {
+              "source": "9to5Mac",
+              "title": "Plaud discloses data breach, says recordings, transcriptions, and AI summaries were accessed",
+              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTjU3Nk1DdUJJcGloMWMwXzFYMk5IbUJMZ3NVaEJ2ME5ScjV1U09kaGJCZGl4MGx3S2JqQjE1UWg1ZDdjWktmMlkxS0xYMy1odWhwVjhSQ041TThyNEdKWXI1UGc0eHZQdkd1NjlaNDNWanY4U0pBdld2WVlSd3NSR0dTYVpSSUtXc2RJdlNHcGEwYjJGYzNLM205Ny0tVVlvYTQ2THNvRUpYaU5aMU0tcmoyV2dGVVBiaWJjQ193?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "TriHealth warns patients after recent data breach",
+          "tr": "TriHealth, yaşanan veri ihlalinin ardından hastalarını bilgilendirerek uyarıda bulundu. Olay, hasta verilerinin güvenliği konusunda risk oluşturuyor.",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTlg1NWVkRm5VZ0FVMUJHbHJpeTF0M0l5SkRBMnd5RlFxZmdKRHFPQnNZZHBRQ0FHYzVwSFdEUm9taVptQUNOdVNHUDc0ZmRSM3UxNE94MDladWF2SFdaSkdPODhRRHRoWGZJZnZnMmppYTBNTnI0bEQzNGh6Yy1MVl81amVIOG9IR2FuVTBaVTI2NWRvWWZzV0pGUl93VWk2b19CNTdBTUVHV0NER0HSAcIBQVVfeXFMTS1oN0RxN0lsaWhRMTdMTEM5Yk16dm81VW9DZmJTN2lZRjlMcXhyclplVFhKMzFuT3NJcjh1cy1ZUDV4aWpVUlpIYlZjdEpKaVpKSUpTN0g2a3dKOVZIMTI1ZzFGbjBuX0xSY25WNzZoenVwUjQtT1c1aHA1cUFWN3ZQUU96SUxYVmt1anlTc0hpaHVzZUZoLXZBT2J1VWpBMXVHbmJOc1J1QS1TNWR4MFl3WWpEZld5Qld5QVF4UUZHemc?oc=5",
+          "source": "WHIO TV",
+          "published": "2027-01-02T03:11:00+00:00",
+          "topic": "security",
+          "coverage": 3,
+          "score": 14.3,
+          "related": [
+            {
+              "source": "WLWT",
+              "title": "Cybersecurity experts weigh in after TriHealth warns patients of recent data breach",
+              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeWNuRWJHYTFROTR2ODI3MkRTYUZDaktWblFnTDdiem81cThqM0JRN3V6Z0ItdGRnZ05YZDVDNlI3dUY5bUtxeFc0dG1VR3RXUUpWUGhWWXRiX0RFXzVNckZRWTVtLVE0azJfRldybnpxYWF0b2NJTi1FZjlKZWhTRUZoejF2MmJ1MXJ0cVdwanJCemI4YmQtT1o3YXNUYlFFTFFFeVdQTi0?oc=5"
+            },
+            {
+              "source": "Yahoo",
+              "title": "Cybersecurity experts weigh in after TriHealth warns patients of recent data breach",
+              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSl9MTlNKMm1jdEZ2MVRZS0xXNHgzeDVvRnN5d1d5SjZzamVxMWJnRFBkbThRRUJaUEpoTG5Ka0w0RkF4Z0ZETTh0bVBGN1U2NWk3M1VLd3M1NFMxRENPTFR2Wjh0TDgwdGFfRXAxWlo2eTZaQ3hfcGNxZ1owT3dnbDFIVURKVWxEcDhRbF9ibnNXLUNzcmVn?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Manitoba Workers Compensation Board hit by cyberattack, personal information exposed",
+          "tr": "Manitoba İşçi Tazminat Kurulu siber saldırıya uğradı ve kişisel bilgiler sızdırıldı. İhlal, sistemdeki kişisel verilerin güvenliğini tehlikeye attı.",
+          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOY2xiU2NXUHo4M3ZJRzkwOEU4Z3JUa1dCemtVU0NCR2k0c2VJVnZIQ1VkRi1SNHVVUGVVdmZqaUd2NEMyeXNTVi1CYTdIUkV1RXFVcno2MzROSXlwcDlqV0RrSVNYU1B5QWhFZlE4R1V2NUQ4anZ2LW1WanEzakJSLVZNUkEyYm1jSjI4T1RaY1B3bzcxVzVWTWNXeEJfTEhnZXpiMmRMUm4wWEtpN2ZkYWhlYl9ZRUZSb25zWHNRTW55dVlpTlFUWHBTSkZwRlNCdzg1R3Y1UU1nZzlkdHJBZVBKeUVLZEFJcmFLdlgzZjN0a1NQZ1ZMOXB4Z1pqd001RFpvNWVsNXhLdw?oc=5",
+          "source": "Toronto Star",
+          "published": "2027-01-02T02:01:40+00:00",
+          "topic": "security",
+          "coverage": 3,
+          "score": 11.3,
+          "related": [
+            {
+              "source": "Winnipeg Sun",
+              "title": "Manitoba Workers Compensation Board hit by cyberattack, personal information exposed",
+              "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNOV9PZ01kVk1vbmdGZExBTzliSFdUcmM5RlFSWUNLak9LRWl6VDlEZG9Bb21PM2gxTWctY2plNGYxZm52Qkp5NU5XLWpRLUpJSWVoR00yZi03R0E2ZDE0amZfanh2QndnakpINDg1THpSb2dwVGFLN2x2bm9PRl9pXzkza1pQb3BtVkx1cXNpY2FuemhWX3NPZENaODUtVmlhclh0U0J1RWFTUjdueUlqLWQzSGVLOGFEODlhcFNZRFY1MlEwX3QwZEprTTdDRmprU0JtU0loZE9lVnhJZFZYVHR5bEJRY0xQQjFRX2V2cnVXazIxY1RqdTJiS1Q5TnZRZUtPNUpB?oc=5"
+            },
+            {
+              "source": "CityNews Toronto",
+              "title": "Manitoba Workers Compensation Board hit by cyberattack, personal information exposed",
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMkFBTWQxZjZkUnV1YUVSM2UyeW5rNmduUUtlQjNvMWdja1FoanktWDJoZUlBSFdiVTVWQ2Q4SlVuZ3FHYUpCcWhHSVNXYkFuZjR1RnZUeHMzYnFINFVuWnNHY0xzY2RnQ1RwTEdJZy1aRG82aXM2MjJEc2QzSUpsSnBUUjNKc2tlX21lZkZ3cDVYbFpzbXRrQVR4TklnXzdvek1sRTBOcl9UOW5VZFdjc05yaXRVQ2pKTzU0aGJSS0Q?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Italian utility A2A says customer data stolen in AI-assisted cyberattack",
+          "tr": "İtalyan enerji şirketi A2A, yapay zeka destekli bir siber saldırıda müşteri verilerinin çalındığını duyurdu. Olay, yapay zekanın siber tehditlerdeki rolünü gözler önüne seriyor.",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUzFhUFNkZlE3clRWVDBFNEs1NFRLaXJlTWhLY0xNYmZybGZFZGFNdzFwVDJOVHp0bVh6Q19lWFAyZmRkdlJ0blFrNzFaRUozX2p3SnRWMkZZMkFLV2hOb0RqNml1VFc3NXVsd2RoWV96cGM3VGpKMS01dHU0d0NuUVd0UWZuUWg5QlNGUzREbWNZdGp6ZDRmTTNkOVdxdGoxejZUc29JcmsxdjlOaXVFUTRmTnc0M0xVaVk2R0VZbw?oc=5",
+          "source": "Reuters",
+          "published": "2027-01-01T14:56:15+00:00",
+          "topic": "security",
+          "coverage": 2,
+          "score": 11,
+          "related": [
+            {
+              "source": "The Straits Times",
+              "title": "Italian utility company A2A says customer data stolen in AI-assisted cyberattack",
+              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcjl4Vl8yMW50RWRCS2JQUzRmR3JlTXpLSmxkcmZyYTlSeHdmVlNlWml5WGZKY1h1bmdUOWR3X2ZYUFBlU2R4U2Fxb0tqTzFyWEFfcVZVQlNlR3RBaFRZQ0ZHVzlFcGhaNExmNkZKT1BITFZYVHd4bzNMWGRISHZBYTU5dFhDTVRXMmhpRnJ4bE5DUTNyZHJpa3VtaUZoWGZnNzdKWGFBRGpkVmpLUS01UmxXdDRKcFhsa0hOWlg3dw?oc=5"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "confounding",
+      "partOfSpeech": "adjective",
+      "meaningEn": "causing surprise or confusion; bewildering",
+      "meaningTr": "kafa karıştırıcı, şaşırtıcı",
+      "example": "We'll be on-site to catch the best product demos, the most unique new gadgets, and the most confounding flops.",
+      "storyUrl": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect"
+    },
+    {
+      "word": "unintentionally",
+      "partOfSpeech": "adverb",
+      "meaningEn": "not done on purpose; accidentally",
+      "meaningTr": "kazara, istemeden",
+      "example": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years.",
+      "storyUrl": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+    },
+    {
+      "word": "amassed",
+      "partOfSpeech": "verb",
+      "meaningEn": "gathered together or accumulated a large amount of something",
+      "meaningTr": "toplamış, biriktirmiş",
+      "example": "But on Hugging Face, its open-source AI models have quietly amassed nearly 11 million downloads, making the Shanghai-based firm an unlikely participant in the global AI race.",
+      "storyUrl": "https://www.scmp.com/tech/tech-trends/article/3379950/chinas-lifestyle-app-rednote-quietly-makes-ai-push-dots-models"
+    },
+    {
+      "word": "vulnerability",
+      "partOfSpeech": "noun",
+      "meaningEn": "the state of being exposed to the possibility of being attacked or harmed",
+      "meaningTr": "güvenlik açığı, zafiyet",
+      "example": "Microsoft MAI Cyber 2 Flash: New AI model cuts vulnerability testing costs by up to 70 times",
+      "storyUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQWU90M1lGSHJoMndtNFczYlJ4dUFVN0JUaHdGTXZxV0VJekpDX3l0X2F3QjVqZjdZbEh4a0dXek10ZnBTTzJScmNCNmFqZm5tT1I1d1V2VEFnYVlVbXZBRVlwdWlQZ0lveTlCc0ZNeE84Sm9DbEZwU0hEZWJSSFJnRzA5d1p6RHJMM2huamxIVXdzSGVZRUM5cWV5aFhPa2R5RjlrUU1CN29ISG5zdjBKSTUxcTRnSW9KdGs5YWRrUzFUS2N2dDZEZFZTYV80S3BtZXBwLU93NlBoUnNGYzFZ0gHmAUFVX3lxTE1NTjgxbjV2THdtZ25qZUZHdk5ianEyQm1ucHJiSlN4dHVhZmRTdmNCaFdnSEpZeUpldjhJS3FoeGltTm8xaVptcjhkN1pYVVZQZl9FM2lUai1aTHRkX3BTdElvUWJzNHp3RDloUnUtN2k4QTl6SjhleVZvSUE2YmlLaXItTW9tbkFLdFNQS3h3eU40blFoOHAtdFdDM0lxT2gyWmxtdVY1OEdqRnNidlJhUUg4TzU1QnA0bkYyUW5pRl9qaVBDc0Rid3NYZ0kwa0RFbHZReU9GZFNRUTg5LUE1ZEZqUEt3?oc=5"
+    },
+    {
+      "word": "glitches",
+      "partOfSpeech": "noun",
+      "meaningEn": "sudden, usually temporary malfunctions or faults in equipment or software",
+      "meaningTr": "yazılım/sistem aksaklıkları, küçük arızalar",
+      "example": "Apple may cover iPhone screen repairs linked to iOS 18 glitches: Report",
+      "storyUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOaGtmc3hXNWdWbTB0YmF0d0pNdEJ3aFlQSHRwd2tKTGNoRlhnZWlPUTNSUnV0eTN5RWNkQXp4TkJjVDFkSy0wclZYMDRzQTBMTGlQVWRYRnF0bFI5TEViaXBRcE1QMVprRDNYTjRKV3lMQVRhYVBYUTRpRkQtTy1tSGdBS3V1MzZFd0ZZczRYMFM0VGVwbl9ILWxJYTE5dXJ0aEo4WWlXU09ndU1RNzZqUGYzeXkyYmxfZ2RuN1NFYWxnNHByeXoyZHB5OEF2bjZDMTlQdHlXYkJGeXlSMkHSAeMBQVVfeXFMT2pvZ2ZTdXFzZTFEd1dLcm5vdk9XX3BCanAtSHRhbm1KdVhqVUhQc1RFQzBhZ2tHVFJoOVJQMk1fOTBYUnQ0SGpRY1h1M2hkVVFjMzJKRzlveGQxZjZIOGZKVmJZSXZuWm9NVjh3ZUhIN01aN0dfV1dpbWNpTHJzUmk0YnJ4WTc0RDJkdTZyMEM5X2VQbGNOMDh5dzBPRnR0bFlybkgtQkpDbHpjek91NXJHRnFpMGNxUHlqZzFNV3RkWERVYi1xNDlHcjNBY0RuMklRRzlIMG1acm9CcTkyYXlBQTg?oc=5"
+    }
+  ]
+}

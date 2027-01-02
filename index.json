@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated": "2027-01-01T04:05:53.6858636+00:00",
+  "updated": "2027-01-02T04:08:18.1977468+00:00",
   "days": [
+    {
+      "date": "2027-01-02",
+      "stories": 20,
+      "headline": "Nvidia Stock and the Chip Export Law: What Changes Friday",
+      "topic": "chips",
+      "topics": [
+        "ai",
+        "chips",
+        "markets",
+        "software",
+        "security"
+      ]
+    },
     {
       "date": "2027-01-01",
       "stories": 20,
